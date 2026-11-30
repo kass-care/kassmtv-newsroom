@@ -2,6 +2,214 @@
   "version": 1,
   "stories": [
     {
+      "title": "Sports roundup: Sawe's sub-2 run wins World Athletics Moment of the Year, Kenyan women sweep Florence, Arsenal and City draw",
+      "slug": "sports-roundup-sawe-moment-of-year-florence-marathon-arsenal-city-draw",
+      "category": "Sports",
+      "tags": [
+        "Sabastian Sawe",
+        "World Athletics",
+        "Florence Marathon",
+        "Arsenal",
+        "Liverpool"
+      ],
+      "key_points": [
+        "World Athletics named Sabastian Sawe's 1:59:30 London Marathon run its 2026 Moment of the Year, K24 reported.",
+        "Lucy Chepoghon Chelele led a Kenyan 1-2-3 in the women's race at the Florence Marathon.",
+        "Arsenal and Manchester City drew 2-2; Arsenal stay top, six points clear.",
+        "Everton held Liverpool 1-1 in the Merseyside derby."
+      ],
+      "content": "<p>Here are the top sports stories of the weekend, starting with good news for Kenyan athletics.</p>\n<h2>Sawe's sub-two-hour marathon is World Athletics Moment of the Year</h2>\n<p>World Athletics has named Kenya's Sabastian Sawe the winner of its 2026 Moment of the Year award, K24 Digital reported. Sawe ran 1:59:30 at the London Marathon in April, the first official marathon run in under two hours.</p>\n<p>K24 said the award was announced on Sunday, November 29. The newspaper said Sawe narrowly beat Britain's Josh Kerr, who set a men's mile world record this year.</p>\n<p>Other winners named by K24 were Masai Russell of the United States (female athlete of the year) and Brazil's Alison dos Santos (male athlete of the year). KASS-mtv could not yet confirm the full list on the World Athletics website.</p>\n<h2>Kenyan women sweep the Florence Marathon</h2>\n<p>Kenyan women took all three podium places at the Florence Marathon in Italy on Sunday, according to the athletics site World-Track. Lucy Chepoghon Chelele won in 2:25:51. Patience Jebet Kimutai was second in 2:29:27 and Gladys Chemutai third in 2:33:16.</p>\n<p>In the men's race, Ethiopia's Suyume Diriba won in 2:09:21. Kenyans Silas Sugut (2:10:26) and Meshack Kibil (2:11:27) were second and third, with Laban Kipkemboi fourth.</p>\n<h2>Premier League: Arsenal and City share four goals</h2>\n<p>Leaders Arsenal and Manchester City drew 2-2 at the Emirates Stadium on Sunday, ESPN and Arseblog reported.</p>\n<p>Erling Haaland put City ahead in the 34th minute, and Kai Havertz headed Arsenal level before half-time. Enzo Fernández made it 2-1 to City early in the second half. Jurriën Timber equalised for Arsenal from a corner in the 83rd minute after a long VAR check.</p>\n<p>City had a late penalty appeal turned down when the ball hit Viktor Gyökeres's arm; the officials judged his arm was in a natural position, AP reported via ESPN. Arsenal manager Mikel Arteta was booked and will miss Wednesday's game against Brentford through suspension, Arseblog said.</p>\n<p>After 12 games, Arsenal are top with 29 points, six ahead of City on 23, according to ESPN's table. Brighton and Liverpool have 22 each.</p>\n<h2>Everton hold Liverpool in the derby</h2>\n<p>Everton and Liverpool drew 1-1 in the Merseyside derby on Sunday, ESPN and Opta Analyst reported. Liverpool scored inside the first five minutes, but Everton levelled through an own goal by Liverpool defender Jeremie Frimpong, according to Opta Analyst. It was the first goal Liverpool had let in from a set piece, not counting penalties, this season.</p>\n<h2>Coming up</h2>\n<p>According to fixture lists on 365Scores, Manchester City host Leeds and Liverpool host Sunderland on Wednesday, December 2. Back home, the FKF Premier League continues, with KCB and Gor Mahia in the race at the top.</p>",
+      "sources": [
+        {
+          "outlet": "K24 Digital",
+          "title": "Sabastian Sawe's historic sub-two-hour marathon named World Athletics Moment of the Year",
+          "url": "https://k24.digital/sports/athletics/sabastian-sawes-historic-sub-two-hour-marathon-named-world-athletics-moment-of-the-year",
+          "date": "2026-11-30"
+        },
+        {
+          "outlet": "World-Track",
+          "title": "Florence Marathon 2026 Results: Diriba, Chelele Win",
+          "url": "https://world-track.org/2026/11/florence-marathon-2026-results-recap-tola-chelele/",
+          "date": "2026-11-29"
+        },
+        {
+          "outlet": "ESPN / AP",
+          "title": "Arsenal 2-2 Man City (Nov 29, 2026) Game Analysis",
+          "url": "https://www.espn.com/soccer/report/_/gameId/401878753",
+          "date": "2026-11-29"
+        },
+        {
+          "outlet": "Arseblog News",
+          "title": "Report: Arsenal 2-2 Manchester City (inc. goals)",
+          "url": "https://arseblog.news/2026/11/report-arsenal-2-2-manchester-city-inc-goals-2/",
+          "date": "2026-11-29"
+        },
+        {
+          "outlet": "Opta Analyst",
+          "title": "Everton 1-1 Liverpool Stats: Frimpong Own Goal Seals Derby Point for Hosts",
+          "url": "https://theanalyst.com/articles/everton-vs-liverpool-stats-premier-league-merseyside-derby-11-2026",
+          "date": "2026-11-29"
+        },
+        {
+          "outlet": "ESPN",
+          "title": "Everton 1-1 Liverpool (Nov 29, 2026) Final Score",
+          "url": "https://www.espn.com/soccer/match/_/gameId/401879229/liverpool-everton",
+          "date": "2026-11-29"
+        }
+      ],
+      "date": "2026-11-30T04:47:45Z",
+      "id": "2026-11-30-sports-roundup-sawes-sub-2-run-wins-world-athletics",
+      "image": "images/2026-11-30-sports-roundup-sawes-sub-2-run-wins-world-athletics.jpg",
+      "image_alt": "KASS-mtv news graphic: Sports roundup: Sawe's sub-2 run wins World Athletics Moment of the Year, Kenyan women sweep Florence, Arsenal and City draw"
+    },
+    {
+      "title": "World roundup: US says it hit Iranian mine-laying vessel in Hormuz, Congo's Ebola deaths pass 6,000, Russian strikes kill 3 in Ukraine",
+      "slug": "world-roundup-hormuz-mine-vessel-congo-ebola-6000-ukraine-strikes",
+      "category": "News",
+      "tags": [
+        "Strait of Hormuz",
+        "Iran",
+        "DR Congo",
+        "Ebola",
+        "Ukraine"
+      ],
+      "key_points": [
+        "The US military says it destroyed an Iranian vessel trying to lay sea mines in the Strait of Hormuz.",
+        "DR Congo's government says Ebola has killed 6,025 people, its worst outbreak on record.",
+        "Russian attacks killed at least three people in Ukraine, officials said; Russia claims it took a village.",
+        "North Korea's Kim Jong Un will make a state visit to China, state media in both countries said."
+      ],
+      "content": "<p>Here are the biggest world stories of the last 24 hours.</p>\n<h2>Hormuz: US says it destroyed Iranian mine-laying vessel</h2>\n<p>The US military said on Sunday that it destroyed an Iranian vessel that was trying to lay sea mines in the Strait of Hormuz, AFP reported. US Central Command (CENTCOM) said Iran's Revolutionary Guards launched a sea drone, and a US aircraft destroyed it \"before any sea mines were laid.\" Iran did not respond to this claim in the reports we saw.</p>\n<p>On the same day, Iran's Revolutionary Guards said three oil tankers exploded after hitting mines in the strait, according to Iranian state media quoted by Al Jazeera. Iran blamed ships for using routes it has not approved. No casualty numbers were given, and the claim could not be independently confirmed.</p>\n<p>Iran's Foreign Minister Abbas Araghchi said Tehran's offer to reopen the strait within two days is \"still on the table\" if the US meets Iran's demands. He said there was nothing new in talks with Washington.</p>\n<p><strong>What this means for Kenyans:</strong> About one-fifth of the world's oil passes through Hormuz, so trouble there can push up fuel prices at home and abroad.</p>\n<h2>DR Congo: Ebola deaths pass 6,000</h2>\n<p>Ebola has now killed 6,025 people in the Democratic Republic of Congo, with 12,254 confirmed infections in eight provinces, government data published on Saturday showed, Al Jazeera and Reuters reported. Reuters said satellite pictures of two of the worst-hit areas suggest the real toll could be much higher.</p>\n<p>It is Congo's deadliest Ebola outbreak on record. Most cases are in the eastern provinces of Ituri and North Kivu, where fighting makes it hard for health workers to reach people. There is no approved vaccine for this type of Ebola, called Bundibugyo. Uganda has started testing an mRNA vaccine, and a second vaccine from Oxford and the Serum Institute of India was due to begin trials in Congo on Monday, Al Jazeera said.</p>\n<p><strong>What this means for Kenyans:</strong> Al Jazeera reports that infections have also been recorded in Uganda, Kenya and Nigeria. Follow advice from the Ministry of Health, especially if you travel in the region.</p>\n<h2>Ukraine: Russian strikes kill three</h2>\n<p>Russian air attacks overnight killed at least three people and injured more than a dozen in Ukraine, Ukrainian officials said, according to Al Jazeera and AP. A strike in the Odesa region set an apartment block on fire, and guided bombs hit the centre of Zaporizhzhia, where a mother was killed and a 14-year-old girl was pulled alive from the rubble, the regional governor said.</p>\n<p>Russia's Defence Ministry claimed its forces captured the village of Kolomiytsi in the Dnipropetrovsk region. It also said it shot down 1,017 Ukrainian drones. These claims could not be independently confirmed. Ukraine's President Volodymyr Zelenskyy has said Ukraine is ready for a ceasefire along the front lines but will not recognise Russia's control of occupied land.</p>\n<h2>Kim Jong Un to visit China</h2>\n<p>North Korean leader Kim Jong Un will make a state visit to China at the invitation of President Xi Jinping, North Korea's KCNA and China's Xinhua news agencies announced on Monday, according to South Korea's SBS. No dates were given in the report.</p>",
+      "sources": [
+        {
+          "outlet": "EWN / AFP",
+          "title": "US says struck Iranian vessel laying sea mines in Hormuz",
+          "url": "https://www.ewn.co.za/2026/11/30/us-says-struck-iranian-vessel-laying-sea-mines-in-hormuz",
+          "date": "2026-11-30"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Iran's 'two-day proposal' to open Strait of Hormuz on table, Araghchi says",
+          "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says",
+          "date": "2026-11-30"
+        },
+        {
+          "outlet": "Al Jazeera / Reuters",
+          "title": "Ebola deaths surpass 6,000 in DR Congo's worst outbreak",
+          "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak",
+          "date": "2026-11-29"
+        },
+        {
+          "outlet": "Al Jazeera / AP",
+          "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+          "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village",
+          "date": "2026-11-29"
+        },
+        {
+          "outlet": "SBS News",
+          "title": "Today's Major News (November 30, 2026)",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008869915",
+          "date": "2026-11-30"
+        }
+      ],
+      "date": "2026-11-30T04:47:45Z",
+      "id": "2026-11-30-world-roundup-us-says-it-hit-iranian-mine-laying",
+      "image": "images/2026-11-30-world-roundup-us-says-it-hit-iranian-mine-laying.jpg",
+      "image_alt": "KASS-mtv news graphic: World roundup: US says it hit Iranian mine-laying vessel in Hormuz, Congo's Ebola deaths pass 6,000, Russian strikes kill 3 in Ukraine"
+    },
+    {
+      "title": "Green card applicants: USCIS will reject old travel permit forms from December 21. What Kenyans in the US need to know",
+      "slug": "uscis-i-131-new-edition-december-21-kenyans-us-green-card",
+      "category": "Diaspora",
+      "tags": [
+        "USCIS",
+        "Green card",
+        "Form I-131",
+        "Advance parole",
+        "United States"
+      ],
+      "key_points": [
+        "From December 21, 2026, USCIS will only accept the new 04/22/26 edition of Form I-131, Newsweek reports.",
+        "Form I-131 is used to ask for advance parole, re-entry permits and other travel documents.",
+        "Forms on an older edition sent or postmarked on or after December 21 will be rejected.",
+        "New, higher EB-5 investor visa fees also start this month."
+      ],
+      "content": "<p>Kenyans in the United States who are waiting for a green card, and who plan to travel abroad, should check their paperwork now. US immigration officials will soon stop accepting an older version of a key travel form.</p>\n<h2>What is changing</h2>\n<p>US Citizenship and Immigration Services (USCIS) will accept only the new edition of Form I-131 from December 21, 2026, according to Newsweek. The new edition is dated 04/22/26.</p>\n<p>Form I-131 is the application for travel documents. Many people use it to ask for \"advance parole\", a document that lets someone with a pending green card case (Form I-485) travel outside the US and come back without giving up their application. It is also used for re-entry permits and refugee travel documents.</p>\n<p>Until December 20, USCIS accepts both the older 01/20/25 edition and the new 04/22/26 edition, Newsweek said. From December 21, an application on an older edition that is filed online or postmarked on or after that date will be rejected.</p>\n<h2>Why this matters for your case</h2>\n<p>A rejected form can cost you weeks. You may need to fill in and send the form again, and your travel plans could be delayed. Many Kenyans travel home in December and January for holidays, weddings and family visits, so the timing is important.</p>\n<p>Newsweek also reminded readers that advance parole does not protect everyone. People who have been in the US without legal status for more than 180 days can face a 3-year or 10-year bar on returning. Speak to a qualified immigration lawyer before you travel if this could apply to you.</p>\n<h2>New fees for investor visas</h2>\n<p>A second change affects the EB-5 investor visa programme. Under a Department of Homeland Security rule published in September, new EB-5 fees take effect on November 30, 2026, Newsweek reported. For example, the fee for Form I-526, used by standalone investors, goes up from $3,675 to $7,615, and the fee for Form I-829 rises from $3,750 to $5,000. The minimum investment amount has not changed for now.</p>\n<h2>What you can do</h2>\n<ul>\n<li><strong>Look at the bottom of your form.</strong> The edition date is printed at the bottom of every page of the form and its instructions. Make sure it reads 04/22/26.</li>\n<li><strong>Download the form only from the official site.</strong> Go to <a href=\"https://www.uscis.gov/i-131\">uscis.gov/i-131</a>. Do not use copies from other websites.</li>\n<li><strong>Use one edition for every page.</strong> If you file on paper, all pages must come from the same edition and show the edition date and page numbers.</li>\n<li><strong>Re-do old drafts.</strong> If you filled in an older version earlier, copy your answers onto the new edition before you send it.</li>\n<li><strong>Send early.</strong> If you must use the form soon, file well before December 21 and keep proof of when you sent it.</li>\n<li><strong>Get advice before you travel.</strong> If you have ever been out of status, talk to a licensed immigration lawyer or an accredited representative first.</li>\n<li><strong>Watch for scams.</strong> USCIS fees are paid to USCIS only. Be careful of people who promise faster results for money.</li>\n</ul>\n<p>Rules can change. Always check the USCIS website for the latest version before you file.</p>",
+      "sources": [
+        {
+          "outlet": "Newsweek",
+          "title": "Green Card Update: Two Major Application Changes Coming in December",
+          "url": "https://www.newsweek.com/green-card-update-two-major-application-changes-coming-in-december-12774188",
+          "date": "2026-11-29"
+        },
+        {
+          "outlet": "Mwakilishi",
+          "title": "USCIS to Implement Two Major Green Card Application Changes in December, Affecting Kenyan Applicants",
+          "url": "https://mwakilishi.com/news/2026-11-29/uscis-to-implement-two-major-green-card-application-changes-in-december-affecting",
+          "date": "2026-11-29"
+        },
+        {
+          "outlet": "USCIS",
+          "title": "I-131, Application for Travel Documents, Parole Documents, and Arrival/Departure Records",
+          "url": "https://www.uscis.gov/i-131",
+          "date": "2026-11-30"
+        }
+      ],
+      "date": "2026-11-30T04:47:45Z",
+      "id": "2026-11-30-green-card-applicants-uscis-will-reject-old-travel",
+      "image": "images/2026-11-30-green-card-applicants-uscis-will-reject-old-travel.jpg",
+      "image_alt": "KASS-mtv news graphic: Green card applicants: USCIS will reject old travel permit forms from December 21. What Kenyans in the US need to know"
+    },
+    {
+      "title": "Linda Mwananchi rally in Machakos disrupted as vehicles are stoned; Eastleigh traders ask for no rallies over Christmas",
+      "slug": "linda-mwananchi-machakos-rally-disrupted-eastleigh-traders-rallies",
+      "category": "Politics",
+      "tags": [
+        "Linda Mwananchi",
+        "Machakos",
+        "Edwin Sifuna",
+        "Eastleigh",
+        "Kalonzo Musyoka"
+      ],
+      "key_points": [
+        "Youths with clubs disrupted a Linda Mwananchi rally in Machakos Town on Sunday, The Star reported.",
+        "The convoy was later stoned in Kyumbi; car windows were broken and some people were hurt.",
+        "Eastleigh traders want big political rallies stopped or moved during the Christmas shopping season.",
+        "Ruto allies are still trying to win over Wiper leader Kalonzo Musyoka, who has said no."
+      ],
+      "content": "<p>A rally by the Linda Mwananchi Movement, the party led by Nairobi Senator Edwin Sifuna, was cut short in Machakos on Sunday after a group of young men armed with clubs attacked the meeting, The Star reported.</p>\n<p>The same weekend, traders in Nairobi's Eastleigh area asked the government to stop or move big political rallies during the busy Christmas shopping season. Here is what happened, step by step.</p>\n<h2>What happened in Machakos</h2>\n<p>The rally was part of the party's grassroots \"Mashinani\" tour. According to The Star, the youths attacked while leaders were speaking to supporters in Machakos Town, and the meeting ended early.</p>\n<p>The convoy then moved towards Kyumbi, on the Mombasa highway, where it was stoned. Several vehicles had their windows broken and a number of people were injured, the paper said. It did not give a number for the injured.</p>\n<p>The roadshow later went on to Athi River and Mlolongo.</p>\n<p>The Star did not say who sent the attackers. It also did not report any arrests or any statement from the police. KASS-mtv could not confirm these details from a second source.</p>\n<h2>Who organised the rally</h2>\n<p>The event was hosted by the office of Mavoko MP Patrick Makau King'ola, the party's deputy leader, who wants to run for Machakos governor in 2027. Both Makau and Sifuna were in Houston, Texas, on Sunday as part of Sifuna's tour of Kenyan communities in the United States.</p>\n<p>Felix Mambo, a local party official, called for peace. He told the crowd the aim was to promote \"our party leader and presidential candidate Edwin Sifuna.\"</p>\n<h2>Eastleigh traders: no rallies in the festive season</h2>\n<p>In Nairobi, the Eastleigh Business District Association asked for large political rallies to be suspended or moved between November and January, the busiest trading months.</p>\n<p>The group, led by chairman Ahmed Abdullahi Yare, spoke after a rally in Eastleigh on Thursday. It said shoppers lost cash and valuables that day and that some shops were broken into, according to The Star. It did not give figures for the losses.</p>\n<p>The traders asked victims to record statements with the police and asked the National Police Service to add patrols. They also said they respect every Kenyan's right to hold meetings. No police response was reported.</p>\n<h2>Ruto camp still courting Kalonzo</h2>\n<p>In other political news, allies of President William Ruto are still trying to bring Wiper leader Kalonzo Musyoka to the government side, The Star reported on Sunday. The paper said the effort is being led by former Nairobi Governor Mike Sonko, former Machakos Senator Johnstone Muthama and Labour Cabinet Secretary Alfred Mutua.</p>\n<p>Kalonzo has rejected the offers. Opposition leader Rigathi Gachagua has accused the government of dangling a running-mate slot to pull Kalonzo away from the opposition.</p>\n<p>Ukambani, made up of Machakos, Kitui and Makueni counties, now has about 1.89 million registered voters, according to IEBC figures quoted by The Star, which is why both sides want Kalonzo's support.</p>\n<h2>What comes next</h2>\n<p>Kenya's next general election is due in August 2027. With rallies growing across the country, calls for peaceful campaigns are likely to grow too.</p>",
+      "sources": [
+        {
+          "outlet": "The Star",
+          "title": "Linda Mwananchi rally rocked by chaos as vehicles are stoned in Machakos",
+          "url": "https://www.the-star.co.ke/news/2026-11-29-chaos-erupt-at-linda-mwananchi-rally-in-machakos",
+          "date": "2026-11-29"
+        },
+        {
+          "outlet": "The Star",
+          "title": "Eastleigh traders call for suspension of political rallies during festive season after theft reports",
+          "url": "https://www.the-star.co.ke/news/2026-11-29-why-eastleigh-traders-want-political-rallies-halted-during-festive-season",
+          "date": "2026-11-29"
+        },
+        {
+          "outlet": "The Star",
+          "title": "Inside Ruto camp's renewed push to win over Kalonzo",
+          "url": "https://www.the-star.co.ke/news/2026-11-29-inside-ruto-camps-renewed-push-to-win-over-kalonzo",
+          "date": "2026-11-29"
+        },
+        {
+          "outlet": "Mwakilishi",
+          "title": "Gachagua Pushes Mt Kenya Unity Bid Ahead of 2027",
+          "url": "https://mwakilishi.com/news/2026-11-29/gachagua-pushes-mt-kenya-unity-bid-ahead-of-2027-says-ruto-developed-cold-foot-over",
+          "date": "2026-11-29"
+        }
+      ],
+      "date": "2026-11-30T04:47:44Z",
+      "id": "2026-11-30-linda-mwananchi-rally-in-machakos-disrupted-as-vehicles",
+      "image": "images/2026-11-30-linda-mwananchi-rally-in-machakos-disrupted-as-vehicles.jpg",
+      "image_alt": "KASS-mtv news graphic: Linda Mwananchi rally in Machakos disrupted as vehicles are stoned; Eastleigh traders ask for no rallies over Christmas"
+    },
+    {
       "title": "Sports roundup: Wanyama buys Nairobi City Stars, Brentford hit Man United for four, Forest beat Chelsea",
       "slug": "sports-roundup-wanyama-city-stars-brentford-forest-chelsea",
       "category": "Sports",
@@ -1838,5 +2046,5 @@
       "image_alt": "KASS-mtv news graphic: Ruto starts 8-day Western Kenya tour as poll shows Sifuna ahead in the region"
     }
   ],
-  "updated": "2026-11-29T04:48:41Z"
+  "updated": "2026-11-30T04:47:45Z"
 }
