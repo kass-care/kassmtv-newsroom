@@ -18,7 +18,6 @@ while ( have_posts() ) :
 	$kassmtv_updated = ( get_post_modified_time( 'U', true ) - get_post_time( 'U', true ) ) > HOUR_IN_SECONDS;
 	$kassmtv_author  = (int) get_the_author_meta( 'ID' );
 	$kassmtv_byline  = kassmtv_newsroom_byline();
-	$kassmtv_ai      = kassmtv_is_ai_story();
 	?>
 
 	<article <?php post_class( 'k-story' ); ?>>
@@ -49,9 +48,6 @@ while ( have_posts() ) :
 							· <?php esc_html_e( 'Updated', 'kassmtv' ); ?> <time datetime="<?php echo esc_attr( get_the_modified_date( 'c' ) ); ?>"><?php echo esc_html( kassmtv_time_ago( null, true ) ); ?></time>
 						<?php endif; ?>
 						· <?php echo esc_html( kassmtv_read_time() ); ?>
-						<?php if ( $kassmtv_ai ) : ?>
-							· <span class="k-ai-pill"><?php esc_html_e( 'AI-assisted', 'kassmtv' ); ?></span>
-						<?php endif; ?>
 					</span>
 				</span>
 			</div>
@@ -107,10 +103,6 @@ while ( have_posts() ) :
 						<div class="k-prose">
 							<?php
 							the_content();
-
-							if ( $kassmtv_ai ) {
-								echo kassmtv_ai_note(); // phpcs:ignore WordPress.Security.EscapeOutput -- escaped inside.
-							}
 
 							wp_link_pages(
 								array(

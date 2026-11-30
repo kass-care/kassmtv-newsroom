@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'KASSMTV_VERSION', '1.4.1' );
+define( 'KASSMTV_VERSION', '1.4.3' );
 
 require_once __DIR__ . '/inc/forms.php';
 require_once __DIR__ . '/inc/newsroom-pages.php';

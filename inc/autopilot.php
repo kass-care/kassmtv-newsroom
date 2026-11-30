@@ -775,5 +775,37 @@ add_action( 'admin_init', 'kassmtv_autopilot_policy_update' );
  * The AI sentence for the Editorial standards page.
  */
 function kassmtv_ai_policy_text() {
-	return 'We use digital tools, including AI, to help research and write some stories. These stories are based on reports from named news outlets and official sources, which we list at the end of each story, and they are marked "Prepared with AI assistance". Our editors can correct or remove any story at any time.';
+	return 'We use digital tools, including AI, to help research and write some stories. Every story is based on reports from named news outlets and official sources, which we list at the end of the story. Our editors can correct or remove any story at any time.';
 }
+
+/**
+ * Update the Editorial standards page once more: stories no longer
+ * carry a per-story AI label, so the page must not say they do.
+ */
+function kassmtv_autopilot_policy_update_v2() {
+	if ( get_option( 'kassmtv_autopilot_policy_v2' ) || ! current_user_can( 'edit_pages' ) ) {
+		return;
+	}
+
+	update_option( 'kassmtv_autopilot_policy_v2', 1, false );
+
+	$page = get_page_by_path( 'editorial-standards', OBJECT, 'page' );
+
+	if ( ! $page ) {
+		return;
+	}
+
+	$old = 'We use digital tools, including AI, to help research and write some stories. These stories are based on reports from named news outlets and official sources, which we list at the end of each story, and they are marked "Prepared with AI assistance". Our editors can correct or remove any story at any time.';
+
+	if ( false === strpos( $page->post_content, $old ) ) {
+		return;
+	}
+
+	wp_update_post(
+		array(
+			'ID'           => $page->ID,
+			'post_content' => str_replace( $old, kassmtv_ai_policy_text(), $page->post_content ),
+		)
+	);
+}
+add_action( 'admin_init', 'kassmtv_autopilot_policy_update_v2', 20 );
