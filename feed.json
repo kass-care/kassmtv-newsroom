@@ -2,6 +2,286 @@
   "version": 1,
   "stories": [
     {
+      "title": "Sports roundup: McCarthy reportedly takes FKF to FIFA, Gor Mahia close in on KCB, Kenyan 1-2-3 in La Rochelle",
+      "slug": "sports-roundup-mccarthy-fkf-fifa-gor-mahia-la-rochelle-marathon",
+      "category": "Sports",
+      "tags": [
+        "Benni McCarthy",
+        "Harambee Stars",
+        "Gor Mahia",
+        "John Mburu Muiruri",
+        "Premier League"
+      ],
+      "key_points": [
+        "Harambee Stars coach Benni McCarthy has reportedly filed a FIFA complaint against FKF over unpaid bonuses. FKF has not confirmed it.",
+        "Gor Mahia beat Mathare United 3-1 and are one point behind leaders KCB, with a game in hand.",
+        "John Mburu Muiruri won the La Rochelle Marathon in 2:09:00, leading a Kenyan 1-2-3.",
+        "World Championships hopefuls must now pass three surprise doping tests, The Star reports."
+      ],
+      "content": "<p>Here is the top sports news of the last two days.</p>\n<h2>Harambee Stars: McCarthy and FKF row reaches FIFA, reports say</h2>\n<p>Harambee Stars head coach Benni McCarthy has taken the Football Kenya Federation (FKF) to FIFA over unpaid bonuses and prize money, Mozzart Sport reported on November 30, citing South Africa's SABC Sport. His lawyers reportedly gave FKF seven days to take back remarks by its communications head, Jeff Kinyanjui, who said on radio that the coach was paid in advance. McCarthy's side disputes that.</p>\n<p>Separately, Pulse Sports reported on November 29 that FKF has started talks to end McCarthy's contract early by mutual agreement. FKF and FIFA have not publicly confirmed either report. McCarthy was appointed in March 2025. Kenya co-hosts AFCON 2027 with Uganda and Tanzania next June and July.</p>\n<h2>FKF Premier League: Gor Mahia win before the derby</h2>\n<p>Gor Mahia beat Mathare United 3-1 at Nyayo Stadium on Monday, November 30. According to Mozzart Sport, Alpha Onyango, Denis Omedi (penalty) and Paul Odhiambo scored for Gor, and David Simiyu scored late for Mathare. The win puts Gor one point behind leaders KCB, with a game in hand.</p>\n<p>KCB beat Bandari 1-0 on Sunday. AFC Leopards and Tusker drew 1-1, and Shabana beat Ulinzi Stars 2-1, according to Michezo Afrika. Gor Mahia face AFC Leopards in the Mashemeji derby on Sunday, December 6.</p>\n<h2>Athletics: Kenyan men sweep La Rochelle</h2>\n<p>John Mburu Muiruri won the La Rochelle Marathon in France on Sunday, November 29, in 2 hours, 9 minutes, World-Track and MyBestRuns reported. Kenyans also took second and third: Kipsambu Kimakal (2:09:49) and Anthony Kimtai (2:10:07), according to MyBestRuns. Ethiopia's Ashumar Zebenay won the women's race.</p>\n<h2>Anti-doping: new test rule for Beijing 2027 hopefuls</h2>\n<p>Kenyan athletes who want to run at the 2027 World Championships in Beijing must take at least three surprise out-of-competition doping tests between October 26, 2026, and August 26, 2027, The Star reported. The first test must happen by March 26, 2027. The rule was set out by the Athletics Integrity Unit (AIU), the Anti-Doping Agency of Kenya (ADAK) and Athletics Kenya. Athletes who do not comply cannot be selected. \"Compliance is mandatory,\" said Athletics Kenya official Barnaba Korir.</p>\n<h2>Premier League: Maddison double, Bournemouth keep winning</h2>\n<ul>\n<li><strong>Sunderland 0-2 Tottenham:</strong> James Maddison scored twice, once straight from a corner, after Sunderland's Thomas Meunier was sent off early, Sky Sports and beIN Sports reported.</li>\n<li><strong>Fulham 1-2 Bournemouth:</strong> Justin Kluivert scored the winner, extending Bournemouth's club-record run to 11 wins, ESPN and PA reported. Kluivert was later sent off.</li>\n<li><strong>Brighton 0-1 Newcastle:</strong> Harvey Barnes scored an early penalty. It was Brighton's first home league defeat this season, PA reported.</li>\n</ul>",
+      "sources": [
+        {
+          "outlet": "Mozzart Sport",
+          "title": "Details of Harambee Stars coach Benni McCarthy's case against FKF at FIFA",
+          "url": "https://www.mozzartsport.co.ke/football/news/details-of-harambee-stars-coach-benni-mccarthys-case-against-fkf-at-fifa/71058",
+          "date": "2026-11-30"
+        },
+        {
+          "outlet": "Pulse Sports Kenya",
+          "title": "Report: Benni McCarthy Set for Harambee Stars Exit as FKF Initiates Contract Termination Talks",
+          "url": "https://www.pulse.co.ke/story/report-benni-mccarthy-set-for-harambee-stars-exit-as-fkf-initiates-contract-termination-talks-2026112910084140203",
+          "date": "2026-11-29"
+        },
+        {
+          "outlet": "SportPesa Blog",
+          "title": "Reports: Benni McCarthy takes FKF to FIFA as uncertainty grows over Harambee Stars job",
+          "url": "https://blog.ke.sportpesa.com/2026/12/01/reports-benni-mccarthy-takes-fkf-to-fifa-as-uncertainty-grows-over-harambee-stars-job/",
+          "date": "2026-12-01"
+        },
+        {
+          "outlet": "Mozzart Sport",
+          "title": "Gor Mahia warm up for Mashemeji Derby with convincing win over Mathare United",
+          "url": "https://www.mozzartsport.co.ke/football/news/gor-mahia-warm-up-for-mashemeji-derby-with-convincing-win-over-mathare-united/71054",
+          "date": "2026-11-30"
+        },
+        {
+          "outlet": "Michezo Afrika",
+          "title": "FKF Premier League results",
+          "url": "https://www.michezoafrika.com/results?leagueid=1",
+          "date": "2026-12-01"
+        },
+        {
+          "outlet": "World-Track",
+          "title": "Muiruri (2:09:00), Chelele Lead Weekly Top Performances (Nov. 23-29)",
+          "url": "https://world-track.org/2026/11/weekly-top-performances-nov-23-29-2026/",
+          "date": "2026-11-30"
+        },
+        {
+          "outlet": "MyBestRuns",
+          "title": "Marathon de La Rochelle results",
+          "url": "https://mybestruns.com/MarathonDeLaRochelle?b=reat",
+          "date": "2026-11-29"
+        },
+        {
+          "outlet": "The Star",
+          "title": "AIU, ADAK, AK set strict anti-doping deadlines for World Championships hopefuls",
+          "url": "https://www.the-star.co.ke/sports/athletics/2026-11-30-aiu-adak-ak-set-strict-anti-doping-deadlines-for-world-championships-hopefuls",
+          "date": "2026-11-30"
+        },
+        {
+          "outlet": "Sky Sports",
+          "title": "Sunderland 0-2 Tottenham: James Maddison's double downs 10-man Sunderland after Thomas Meunier's red card",
+          "url": "https://www.skysports.com/football/news/13613234/sunderland-0-2-tottenham-james-maddisons-double-downs-10-man-sunderland-after-thomas-meuniers-red-card",
+          "date": "2026-11-29"
+        },
+        {
+          "outlet": "ESPN",
+          "title": "Fulham 1-2 Bournemouth (Nov 29, 2026) Game Analysis",
+          "url": "https://www.espn.com/soccer/report/_/gameId/401879228",
+          "date": "2026-11-29"
+        },
+        {
+          "outlet": "Irish News (PA)",
+          "title": "Brighton beaten again as Harvey Barnes penalty gives Newcastle away win",
+          "url": "https://www.irishnews.com/sport/soccer/brighton-beaten-again-as-harvey-barnes-penalty-gives-newcastle-away-win-MWXU44KTBJJFFDYFPGT4IKYI3E/",
+          "date": "2026-11-29"
+        }
+      ],
+      "date": "2026-12-01T04:51:53Z",
+      "id": "2026-12-01-sports-roundup-mccarthy-reportedly-takes-fkf-to-fifa",
+      "image": "images/2026-12-01-sports-roundup-mccarthy-reportedly-takes-fkf-to-fifa.jpg",
+      "image_alt": "KASS-mtv news graphic: Sports roundup: McCarthy reportedly takes FKF to FIFA, Gor Mahia close in on KCB, Kenyan 1-2-3 in La Rochelle"
+    },
+    {
+      "title": "World roundup: Rebels seize Congo town near Uvira, Israel approves Gaza force pilot, Iran vows new steps in Hormuz",
+      "slug": "world-roundup-congo-luvungi-gaza-isf-pilot-hormuz-iran",
+      "category": "News",
+      "tags": [
+        "DR Congo",
+        "Gaza",
+        "Strait of Hormuz",
+        "Sudan",
+        "Uganda"
+      ],
+      "key_points": [
+        "Rebels allied with M23 took the town of Luvungi in eastern DR Congo; thousands fled toward Uvira and Burundi.",
+        "Israel approved a first 'pilot' entry of the international force for Gaza. Uganda is among countries that pledged troops.",
+        "Iran's navy chief says new actions at sea are coming 'soon'; oil prices rose slightly.",
+        "In Sudan, senior RSF commanders keep defecting to the army, AP reports."
+      ],
+      "content": "<p>Here are the biggest world stories of the last 24 hours.</p>\n<h2>DR Congo: rebels take Luvungi, residents flee</h2>\n<p>Rebels took the town of Luvungi in South Kivu province, eastern DR Congo, on Monday, November 30, after overnight fighting, Reuters and AP reported. Luvungi is about 60 km north of Uvira, a city held by the government near the Burundi border.</p>\n<p>The fighters belong to the Front for the Refoundation of the Nation (FRN). It was formed in October by former president Joseph Kabila and includes the M23 rebels. Congo, the US and UN experts accuse Rwanda of backing M23. Rwanda has denied this in the past.</p>\n<p>South Kivu's deputy governor, Jean-Jacques Elakano, confirmed the town had fallen and urged people \"not to panic\", Reuters reported. A Red Cross official said thousands of civilians gathered near the border. There is no official count of deaths or of people who fled.</p>\n<p><strong>What this means for Kenyans:</strong> Kenya is part of East African peace efforts on eastern Congo, and new fighting can push more refugees across the region.</p>\n<h2>Gaza: Israel approves a 'pilot' of the international force</h2>\n<p>Israel's cabinet approved a first, \"pilot\" entry of the US-backed International Stabilization Force (ISF) into Gaza on Sunday evening, Reuters and Al Jazeera reported. Israel says the force has one mission: disarming Hamas.</p>\n<p>The force is led by US Major General Jasper Jeffers. Al Jazeera reported that countries that have pledged troops include Morocco, Kazakhstan, Kosovo, Albania and Uganda. No start date or size for the pilot has been announced.</p>\n<p>Nickolay Mladenov of the Board of Peace called it a \"critical and meaningful step\". A Hamas spokesman said it should not distract from Israel's duties under the ceasefire. Gaza's Health Ministry says at least 1,720 Palestinians have been killed since the October 2025 ceasefire.</p>\n<p><strong>What this means for Kenyans:</strong> Uganda, Kenya's neighbour, is among the countries ready to send soldiers.</p>\n<h2>Hormuz: Iran promises new moves at sea; oil edges up</h2>\n<p>Iran's navy commander, Shahram Irani, said Iran will \"soon\" take new actions at sea against the US naval blockade, Iran's Fars news agency reported, according to Al Jazeera. The UK's maritime agency UKMTO reported that a tanker was hit by an unknown object north of Khasab, Oman, while leaving the strait. It said there were no injuries. The date of that attack is not clear in reports.</p>\n<p>Yemen's Houthis also claimed a drone attack on a gas site in southern Saudi Arabia. The Saudi-led coalition said it caused a small fire and no injuries.</p>\n<p>Brent oil rose 22 cents to $90.66 a barrel early on Tuesday, Reuters reported.</p>\n<p><strong>What this means for Kenyans:</strong> Kenya imports all its fuel, so trouble in the Gulf can affect pump prices at home.</p>\n<h2>Sudan: RSF commanders defect to the army</h2>\n<p>Senior commanders of Sudan's Rapid Support Forces (RSF) have been crossing over to the army almost every week, AP reported. Army chief General Abdel-Fattah Burhan has offered them an amnesty. The RSF did not reply to AP.</p>\n<p>The army has retaken more than 30 villages and towns in Kordofan in November, according to the monitoring group ACLED. The RSF has opened a new front in Blue Nile state. Aid groups say nearly 60,000 people have been killed in the war and about 13 million forced from their homes.</p>",
+      "sources": [
+        {
+          "outlet": "AP via Arab News Pakistan",
+          "title": "Rebels advance toward key city in eastern Congo, sending residents fleeing",
+          "url": "https://www.arabnews.pk/world/rebels-advance-toward-key-city-in-eastern-congo-sending-residents-fleeing-3008576",
+          "date": "2026-11-30"
+        },
+        {
+          "outlet": "Nile Post (citing Reuters)",
+          "title": "Rebels Capture Key Town in Eastern DR Congo in Renewed Push",
+          "url": "https://nilepost.co.ug/news/391972/rebels-capture-key-town-in-eastern-dr-congo-in-renewed-push",
+          "date": "2026-11-30"
+        },
+        {
+          "outlet": "Reuters via Arab News",
+          "title": "Israel approves 'pilot' deployment of Gaza stabilization force",
+          "url": "https://www.arabnews.com/middle-east/israel-approves-pilot-deployment-of-gaza-stabilization-force-3014525",
+          "date": "2026-11-30"
+        },
+        {
+          "outlet": "Al Jazeera via Yahoo News",
+          "title": "Israel approves pilot entry of foreign force in Gaza for 'disarming Hamas'",
+          "url": "https://www.yahoo.com/news/us/articles/israel-approves-pilot-entry-foreign-000234472.html",
+          "date": "2026-11-30"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Iran war live: Iran vows new naval steps to counter US blockade 'soon'",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack",
+          "date": "2026-12-01"
+        },
+        {
+          "outlet": "Dawn",
+          "title": "Vessel struck by unknown projectile north of Oman's Khasab while leaving Strait of Hormuz: UKMTO",
+          "url": "https://www.dawn.com/news/2048152/vessel-struck-by-unknown-projectile-north-of-omans-khasab-while-leaving-strait-of-hormuz-ukmto",
+          "date": "2026-11-30"
+        },
+        {
+          "outlet": "Reuters via Business Recorder",
+          "title": "Oil edges higher as Mideast disruptions counter supply glut concern",
+          "url": "https://www.brecorder.com/news/40451496/oil-edges-higher-as-mideast-disruptions-counter-supply-glut-concern",
+          "date": "2026-12-01"
+        },
+        {
+          "outlet": "AP via ABC News",
+          "title": "Tide shifts in Sudan's war as commanders defect from a notorious militia",
+          "url": "https://abcnews.com/International/wireStory/tide-shifts-sudans-war-commanders-defect-notorious-militia-138525555",
+          "date": "2026-11-30"
+        }
+      ],
+      "date": "2026-12-01T04:51:53Z",
+      "id": "2026-12-01-world-roundup-rebels-seize-congo-town-near-uvira",
+      "image": "images/2026-12-01-world-roundup-rebels-seize-congo-town-near-uvira.jpg",
+      "image_alt": "KASS-mtv news graphic: World roundup: Rebels seize Congo town near Uvira, Israel approves Gaza force pilot, Iran vows new steps in Hormuz"
+    },
+    {
+      "title": "Body of Kenyan-born Alabama man John Anyiko, 23, found in Logan Martin Lake after 8-day search",
+      "slug": "john-anyiko-body-recovered-logan-martin-lake-alabama",
+      "category": "Diaspora",
+      "tags": [
+        "John Anyiko",
+        "Alabama",
+        "Birmingham",
+        "Logan Martin Lake",
+        "Homewood"
+      ],
+      "key_points": [
+        "John O. Anyiko, 23, from the Birmingham, Alabama area, went overboard from a pontoon boat on November 21.",
+        "His body was recovered on Sunday, November 29, after an eight-day search.",
+        "Alabama state troopers are still investigating. No cause has been given.",
+        "Friends have started a GoFundMe to help the family with funeral costs."
+      ],
+      "content": "<p>Rescue teams in Alabama have recovered the body of John O. Anyiko, a 23-year-old man from the Birmingham area, after an eight-day search on Logan Martin Lake. Mwakilishi, a Kenyan diaspora news site, reports that he was Kenyan-born.</p>\n<h2>What happened</h2>\n<p>Anyiko was out with friends on a 22-foot pontoon boat early on Saturday, November 21. He fell overboard near Clear Creek on Logan Martin Lake in Talladega County and did not come back up, local station WAKA and AL.com reported.</p>\n<p>The Alabama Law Enforcement Agency (ALEA) Marine Patrol was told at about 4:16 a.m. that day. At first it helped the Talladega County Sheriff's Office. On Monday, November 23, the Marine Patrol took the lead in the search.</p>\n<p>Divers found his body at about 6:57 a.m. on Sunday, November 29, close to where he went into the water, WAKA and AL.com reported, citing ALEA.</p>\n<p>The Anniston Star reported that he was not wearing a life vest. We did not see this in other reports.</p>\n<h2>A big search</h2>\n<p>Many teams joined the search. They included the Alabama and Talladega emergency management agencies, dive teams from Jefferson County and Pell City, several rescue squads and fire departments, Christian Aid Ministries Search and Rescue, and volunteers, WAKA reported.</p>\n<h2>Who he was</h2>\n<p>Anyiko was a graduate of Homewood High School, near Birmingham, AL.com reported. Friends have described him as deeply loved.</p>\n<p>Most reports give his age as 23. Mwakilishi said early reports said 22, and ALEA later confirmed 23. One local paper gave a different age, which appears to be an error.</p>\n<p>AL.com did not mention his Kenyan background. No family members have been named in the reports we saw.</p>\n<h2>The investigation</h2>\n<p>ALEA Marine Patrol troopers are still investigating, and no more details have been released. No cause of death has been given. Funeral and burial plans have not been announced.</p>\n<h2>The family's appeal</h2>\n<p>A GoFundMe called \"In Loving Memory of John Anyiko\" has been set up to help with funeral costs and the family's needs, AL.com reported. One message on it reads: \"John, you were taken from us far too soon.\"</p>\n<h2>What you can do</h2>\n<ul>\n<li><strong>Support the family:</strong> If you want to give, search GoFundMe for \"In Loving Memory of John Anyiko\". Before you give to any fundraiser, check that it is linked to the family or a trusted community group.</li>\n<li><strong>Stay safe on the water:</strong> Always wear a life jacket on a boat, even if you can swim. Take extra care on lakes at night and in cold weather.</li>\n<li><strong>Know who to call:</strong> If someone falls into the water, call 911 at once and tell them your exact location on the lake.</li>\n</ul>\n<p>KASS-mtv Diaspora News sends condolences to the Anyiko family and friends in Alabama and in Kenya.</p>",
+      "sources": [
+        {
+          "outlet": "Mwakilishi",
+          "title": "Body of Kenyan-Born Birmingham Man John Anyiko Recovered From Alabama Lake After 8-Day Search",
+          "url": "https://mwakilishi.com/news/2026-11-30/body-of-kenyan-born-birmingham-man-john-anyiko-recovered-from-alabama-lake-after-8",
+          "date": "2026-11-30"
+        },
+        {
+          "outlet": "WAKA 8",
+          "title": "Body of missing boater recovered following incident on Logan Martin Lake",
+          "url": "https://www.waka.com/2026/11/30/body-of-missing-boater-recovered-following-incident-on-logan-martin-lake/",
+          "date": "2026-11-30"
+        },
+        {
+          "outlet": "AL.com (via Yahoo News)",
+          "title": "Homewood High School graduate John Anyiko mourned after fatal lake accident",
+          "url": "https://www.yahoo.com/news/articles/homewood-high-school-graduate-john-144647500.html",
+          "date": "2026-11-30"
+        },
+        {
+          "outlet": "The Anniston Star / St. Clair Times",
+          "title": "Logan Martin drowning victim recovered from lake Sunday",
+          "url": "https://www.annistonstar.com/the_st_clair_times/stclair_news/logan-martin-drowning-victim-recovered-from-lake-sunday/article_ff318313-e1b9-4786-af93-41b8c127c109.html",
+          "date": "2026-11-30"
+        }
+      ],
+      "date": "2026-12-01T04:51:53Z",
+      "id": "2026-12-01-body-of-kenyan-born-alabama-man-john-anyiko-23",
+      "image": "images/2026-12-01-body-of-kenyan-born-alabama-man-john-anyiko-23.jpg",
+      "image_alt": "KASS-mtv news graphic: Body of Kenyan-born Alabama man John Anyiko, 23, found in Logan Martin Lake after 8-day search"
+    },
+    {
+      "title": "Ruto and Sifuna clash over SHA and housing as President tells rivals to 'cut down on alcohol' in Western tour",
+      "slug": "ruto-sifuna-clash-sha-housing-alcohol-western-tour",
+      "category": "Politics",
+      "tags": [
+        "William Ruto",
+        "Edwin Sifuna",
+        "SHA",
+        "Kakamega",
+        "Mumias"
+      ],
+      "key_points": [
+        "President Ruto warned of a \"revolution\" if anyone tries to scrap SHA, the national health insurer.",
+        "In Mumias on Monday, he told his rivals to cut down on alcohol, The Star and The Standard reported.",
+        "Senator Edwin Sifuna, speaking on his US tour, says SHA is unsustainable and housing is the wrong priority.",
+        "Ruto's four-day Western Kenya tour ends today in Vihiga and Kakamega."
+      ],
+      "content": "<p>President William Ruto and opposition figure Edwin Sifuna are trading words over the Social Health Authority (SHA) and the government's housing plan. The clash came during the President's four-day tour of Western Kenya, which ends today, Tuesday, December 1.</p>\n<h2>What Ruto said about SHA</h2>\n<p>Speaking at the Kakamega State Lodge on Sunday, November 29, Ruto defended SHA, the national health insurer that replaced NHIF in October 2024. He dared leaders who promise to scrap it to try, warning: \"There will be a revolution,\" The Star and Nairobi Wire reported.</p>\n<p>According to The Star, Ruto said SHA has registered 33.7 million Kenyans, compared with about 8 million under NHIF. He also said monthly collections have risen to Sh9 billion from Sh2.6 billion. The Star was the only outlet we saw with these figures.</p>\n<p>At a church service at Malava Boys High School on the same day, Ruto challenged the opposition to offer other policies instead of criticism, KBC reported.</p>\n<h2>The alcohol jibe in Mumias</h2>\n<p>On Monday, November 30, Ruto was in Mumias, Kakamega County, to pay Sh484 million in bonuses to sugarcane farmers who supply Mumias Sugar Company. More than 21,000 farmers were expected to benefit, The Star and The Standard reported.</p>\n<p>At the event, Ruto told his political rivals to cut down on drinking. He criticised leaders who call alcohol \"uji\" (porridge) and who ask supporters for money to buy whisky. He compared them with market women who work with babies on their backs. Neither newspaper said he named a specific person.</p>\n<p>Ruto also said ethanol made from local sugarcane should be used as a fuel additive, not for drinking, according to The Standard.</p>\n<h2>What Sifuna says</h2>\n<p>Nairobi Senator Edwin Sifuna, who leads the Linda Mwananchi movement, is touring the United States to meet Kenyans in the diaspora. He has said SHA cannot last in its current form. According to The Star, he said about 33 million people are registered, but only about 5 million pay every month.</p>\n<p>Sifuna also called the Affordable Housing programme the wrong priority. He said building markets is a job for county governments, not the national government. He has promised to abolish SHA if he is elected in 2027, The Star and Nairobi Wire reported.</p>\n<p>Former Deputy President Rigathi Gachagua, who leads the DCP party, has also called SHA a failed model and wants NHIF brought back, according to Nairobi Wire.</p>\n<p>We did not find a direct reply from the opposition to the President's alcohol remarks by the time of writing.</p>\n<h2>Ruto's answer on housing and markets</h2>\n<p>In Kakamega, Ruto called criticism of the housing and markets projects backward. He said 600 markets are being built across the country, The Star and KBC reported. He said national issues are \"about people issues.\"</p>\n<h2>The tour</h2>\n<p>This is the second phase of the President's Western Kenya development tour. It started on Saturday, November 28, and covers Busia, Bungoma, Kakamega and Vihiga counties. On the last day, today, he is expected in Hamisi in Vihiga and in Lurambi and Kakamega town, according to The Star.</p>\n<h2>What to watch</h2>\n<ul>\n<li>SHA, housing and the tone of campaigns are becoming main issues for the 2027 election.</li>\n<li>A TIFA Research poll released on November 12 showed Ruto and Sifuna tied at 31%, The Star reported.</li>\n<li>Watch for any opposition reply when Sifuna returns from his US tour.</li>\n</ul>",
+      "sources": [
+        {
+          "outlet": "The Star",
+          "title": "Punguzeni pombe: Ruto takes swipe at rivals over alcohol",
+          "url": "https://www.the-star.co.ke/news/2026-11-30-punguzeni-pombe-ruto-takes-swipe-at-rivals-over-alcohol",
+          "date": "2026-11-30"
+        },
+        {
+          "outlet": "The Standard",
+          "title": "Ruto takes fresh swipe at rivals over drinking habits",
+          "url": "https://www.standardmedia.co.ke/politics/article/2001563342/ruto-takes-fresh-swipe-at-rivals-over-drinking-habits",
+          "date": "2026-11-30"
+        },
+        {
+          "outlet": "The Star",
+          "title": "Removing SHA will spark a revolution",
+          "url": "https://www.the-star.co.ke/news/2026-11-30-removing-sha-will-spark-a-revolution-ruto",
+          "date": "2026-11-30"
+        },
+        {
+          "outlet": "The Star",
+          "title": "Ruto, Sifuna clash over housing, SHA and development priorities ahead of 2027",
+          "url": "https://www.the-star.co.ke/news/2026-11-30-ruto-sifuna-clash-over-policy-priorities-as-2027-race-gathers-steam",
+          "date": "2026-11-30"
+        },
+        {
+          "outlet": "KBC",
+          "title": "Ruto hits back at Sifuna over SHA, challenges opposition to offer alternative policies",
+          "url": "https://www.kbc.co.ke/ruto-hits-back-at-sifuna-over-sha-challenges-opposition-to-offer-alternative-policies/",
+          "date": "2026-11-29"
+        },
+        {
+          "outlet": "Nairobi Wire",
+          "title": "Ruto Warns of 'Revolution' if Anyone Tries to Scrap SHA",
+          "url": "https://nairobiwire.com/2026/12/ruto-warns-revolution-scrapping-sha.html",
+          "date": "2026-12-01"
+        },
+        {
+          "outlet": "The Star",
+          "title": "Ruto resumes Western tour with four-day development drive",
+          "url": "https://www.the-star.co.ke/news/2026-11-27-ruto-resumes-western-tour-with-four-day-development-drive",
+          "date": "2026-11-27"
+        }
+      ],
+      "date": "2026-12-01T04:51:53Z",
+      "id": "2026-12-01-ruto-and-sifuna-clash-over-sha-and-housing",
+      "image": "images/2026-12-01-ruto-and-sifuna-clash-over-sha-and-housing.jpg",
+      "image_alt": "KASS-mtv news graphic: Ruto and Sifuna clash over SHA and housing as President tells rivals to 'cut down on alcohol' in Western tour"
+    },
+    {
       "title": "Sports roundup: Sawe's sub-2 run wins World Athletics Moment of the Year, Kenyan women sweep Florence, Arsenal and City draw",
       "slug": "sports-roundup-sawe-moment-of-year-florence-marathon-arsenal-city-draw",
       "category": "Sports",
@@ -2046,5 +2326,5 @@
       "image_alt": "KASS-mtv news graphic: Ruto starts 8-day Western Kenya tour as poll shows Sifuna ahead in the region"
     }
   ],
-  "updated": "2026-11-30T04:47:45Z"
+  "updated": "2026-12-01T04:51:53Z"
 }
