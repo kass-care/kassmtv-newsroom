@@ -158,9 +158,10 @@ function kassmtv_fix_page_content( $content ) {
 		$content
 	);
 
-	if ( false !== strpos( $content, '[Name]' ) || false !== strpos( $content, '[Ngigi]' ) ) {
-		$content = preg_replace( '#<li>\s*\[Name\]\s*(?:—|&\#8212;|-)\s*Editor-in-chief\s*</li>#u', '<li>Gideon Ngigi — Founder and Editor-in-Chief</li>', $content );
-		$content = preg_replace( '#(<!-- wp:list-item -->\s*)?<li>[^<]*\[(?:Name|Ngigi|city)\][^<]*</li>(\s*<!-- /wp:list-item -->)?#u', '', $content );
+	if ( false !== strpos( $content, '[' ) && false !== stripos( $content, 'Editor-in-chief' ) ) {
+		$content = preg_replace( '#<li>\s*\[[^\]<]*\]\s*(?:—|&\#8212;|&mdash;|-)\s*Editor-in-chief\s*</li>#iu', '<li>Gideon Ngigi — Founder and Editor-in-Chief</li>', $content );
+		$content = preg_replace( '#<li>[^<]*\[(?:Name|Ngigi|city)\][^<]*</li>#u', '', $content );
+		$content = str_replace( '[Bell]', 'Bell', $content );
 	}
 
 	return $content;
@@ -174,4 +175,9 @@ add_filter( 'elementor/frontend/the_content', 'kassmtv_fix_page_content', 9999 )
 function kassmtv_front_title( $title ) {
 	return is_front_page() ? kassmtv_home_title() : $title;
 }
-add_filter( 'pre_get_document_title', 'kassmtv_front_title', 20 );
+add_filter( 'pre_get_document_title', 'kassmtv_front_title', 99 );
+
+/* SEO plugins: home page title and share title (was "Home 2"). */
+foreach ( array( 'wpseo_title', 'wpseo_opengraph_title', 'rank_math/frontend/title', 'rank_math/opengraph/facebook/og_title', 'aioseo_title' ) as $kassmtv_hook ) {
+	add_filter( $kassmtv_hook, 'kassmtv_front_title', 99 );
+}
