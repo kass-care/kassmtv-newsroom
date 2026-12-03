@@ -96,6 +96,9 @@ $kassmtv_tel   = preg_replace( '/[^0-9+]/', '', (string) $kassmtv_phone );
 			<?php if ( $kassmtv_phone ) : ?>
 				<a href="tel:<?php echo esc_attr( $kassmtv_tel ); ?>"><?php echo esc_html( $kassmtv_phone ); ?></a>
 			<?php endif; ?>
+			<?php if ( kassmtv_privacy_url() ) : ?>
+				· <a href="<?php echo esc_url( kassmtv_privacy_url() ); ?>"><?php esc_html_e( 'Privacy Policy', 'kassmtv' ); ?></a>
+			<?php endif; ?>
 			<?php if ( kassmtv_advertise_url() ) : ?>
 				· <a href="<?php echo esc_url( kassmtv_advertise_url() ); ?>"><?php esc_html_e( 'Advertise with us', 'kassmtv' ); ?></a>
 			<?php endif; ?>

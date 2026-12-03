@@ -9,10 +9,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'KASSMTV_VERSION', '1.4.3' );
+define( 'KASSMTV_VERSION', '1.4.4' );
 
 require_once __DIR__ . '/inc/forms.php';
 require_once __DIR__ . '/inc/newsroom-pages.php';
+require_once __DIR__ . '/inc/trust-pages.php';
 require_once __DIR__ . '/inc/speed.php';
 require_once __DIR__ . '/inc/autopilot.php';
 require_once __DIR__ . '/inc/ads.php';
@@ -748,7 +749,9 @@ function kassmtv_share_meta() {
 	$image = '';
 	$type  = 'website';
 
-	if ( is_singular() ) {
+	if ( is_front_page() ) {
+		$title = kassmtv_home_title();
+	} elseif ( is_singular() ) {
 		$post  = get_queried_object();
 		$title = wp_strip_all_tags( get_the_title( $post ) );
 		$desc  = has_excerpt( $post ) ? wp_strip_all_tags( get_the_excerpt( $post ) ) : wp_trim_words( wp_strip_all_tags( strip_shortcodes( $post->post_content ) ), 30, '…' );

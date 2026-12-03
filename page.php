@@ -13,7 +13,9 @@ while ( have_posts() ) :
 
 	$kassmtv_builder = 'builder' === get_post_meta( get_the_ID(), '_elementor_edit_mode', true );
 
-	if ( $kassmtv_builder ) :
+	if ( kassmtv_is_about_page() ) :
+		get_template_part( 'template-parts/about' );
+	elseif ( $kassmtv_builder ) :
 		?>
 		<div class="k-builder-content">
 			<?php the_content(); ?>
