@@ -2,6 +2,55 @@
   "version": 1,
   "stories": [
     {
+      "title": "New COVID variant 'Perijove' spreads across the US. What Kenyans in America should know before the holidays",
+      "slug": "perijove-covid-variant-pj21-us-what-kenyans-should-know",
+      "category": "Diaspora",
+      "tags": [
+        "COVID-19",
+        "PJ.2.1",
+        "World Health Organization",
+        "CDC",
+        "Kenyans in the US"
+      ],
+      "key_points": [
+        "A new COVID-19 variant called PJ.2.1, nicknamed 'Perijove', is spreading in the United States and has been found in at least 18 countries.",
+        "The WHO is watching it closely but says the global risk is low. There is no evidence it causes more severe illness.",
+        "Early lab tests suggest updated vaccines still produce antibodies against it, but real-world protection is not yet proven.",
+        "No reports were found of the variant in Kenya. Simple steps can protect family members, especially older relatives, this holiday season."
+      ],
+      "content": "<p>A new COVID-19 variant is spreading across the United States as Kenyans prepare for Christmas gatherings and trips home. Health experts say there is no sign that it makes people sicker than earlier strains, but cases are rising.</p>\n<h2>What is 'Perijove'?</h2>\n<p>The variant's official name is <strong>PJ.2.1</strong>. “Perijove” is a nickname, not an official World Health Organization (WHO) name. It comes from the Omicron family, from the JN.1 branch, according to Becker's Hospital Review.</p>\n<p>The earliest known sample was collected in May 2026. By November 8, scientists had shared 722 samples from 18 countries, Becker's Hospital Review and Outlook India reported, citing the WHO.</p>\n<p>The variant has about 24 changes in its spike protein, the part the virus uses to enter human cells. The WHO says it binds strongly to human cells, which may help it spread, but that alone does not prove it spreads more easily.</p>\n<h2>What the WHO says</h2>\n<p>On November 19, the WHO listed PJ.2.1 as a <strong>Variant Under Monitoring</strong>. This means scientists are watching it closely. It is not the WHO's highest warning level.</p>\n<p>The WHO rated the risk to global public health as <strong>low</strong>, Outlook India and Becker's Hospital Review reported. Outlook added that the WHO said confidence in that view is limited because some data are missing.</p>\n<h2>How fast is it spreading in the US?</h2>\n<ul>\n<li>PJ.2.1 made up about 20% of sequenced COVID samples in the US in the four weeks to October 24, according to US Centers for Disease Control and Prevention (CDC) data reported by Axios and Becker's.</li>\n<li>As of November 25, COVID infections were growing or likely growing in 47 states and Washington, DC, the CDC said, according to both outlets.</li>\n<li>Axios reported that overall COVID activity in the US is still low, according to the CDC.</li>\n</ul>\n<p>Some experts do not expect a big wave. Dr Jennifer Nuzzo of Brown University described the trend as <strong>“a slow, steady chugging along”</strong>, according to CNN, as quoted by Becker's.</p>\n<h2>Is it more dangerous? Do vaccines work?</h2>\n<p>There is <strong>no evidence</strong> that PJ.2.1 causes more severe illness or different symptoms, the reports say. Symptoms look like other COVID cases and the flu: fever, cough, sore throat, tiredness and body aches. You cannot tell COVID from flu by symptoms alone. A test is needed.</p>\n<p>There is no vaccine made just for this variant. Two small lab studies in Germany found that people given the latest updated vaccines made antibodies that worked against PJ.2.1, Becker's reported. These are early lab results. They do not yet prove how well vaccines protect people in real life.</p>\n<h2>Is it in Kenya?</h2>\n<p>KASS-mtv found no report of PJ.2.1 in Kenya, and none of the reports we checked mentioned Africa. This could change. Kenyans travelling home should follow advice from Kenya's Ministry of Health.</p>\n<h2>What you can do</h2>\n<ul>\n<li><strong>Get your updated COVID shot</strong> and flu shot if you have not. Most US pharmacies offer them. Ask your doctor or pharmacist what is right for you.</li>\n<li><strong>Test if you feel sick</strong>, especially before visiting older relatives, newborns or anyone with a long-term illness, in the US or in Kenya.</li>\n<li><strong>Stay home when you are sick</strong>, and wear a mask if you must go out or travel.</li>\n<li><strong>Wash your hands often.</strong></li>\n<li><strong>If you are older or have a health condition</strong> and get symptoms, call your doctor early. Treatment works best when started quickly.</li>\n<li><strong>If you work in healthcare or care homes</strong>, as many Kenyans in the US do, follow your employer's testing and mask rules.</li>\n</ul>\n<p>The WHO says its existing advice has not changed. KASS-mtv will report any new official guidance.</p>",
+      "sources": [
+        {
+          "outlet": "Becker's Hospital Review",
+          "title": "'Perijove' COVID variant spreads nationwide: 5 notes",
+          "url": "https://www.beckershospitalreview.com/quality/public-health/perijove-covid-variant-spreads-nationwide-5-notes/",
+          "date": "2026-12-03"
+        },
+        {
+          "outlet": "Axios",
+          "title": "New COVID variant is spreading fast. What to know about \"Perijove\"",
+          "url": "https://www.axios.com/2026/12/02/covid-variant-symptoms-perijove-pj21",
+          "date": "2026-12-02"
+        },
+        {
+          "outlet": "Outlook India",
+          "title": "New Covid Variant 'Perijove' PJ.2.1 Spreads To 18 Countries, WHO Says Risk Is Low",
+          "url": "https://www.outlookindia.com/international/new-covid-variant-perijove-pj21-spreads-to-18-countries-who-says-risk-is-low",
+          "date": "2026-12-04"
+        },
+        {
+          "outlet": "NBC Palm Springs",
+          "title": "New COVID Variant PJ.2.1 Spreads as Flu Cases Also Rise Across U.S.",
+          "url": "https://www.nbcpalmsprings.com/your-health-today/2026/12/02/new-covid-variant-pj21-spreads-as-flu-cases-also-rise-across-us",
+          "date": "2026-12-02"
+        }
+      ],
+      "date": "2026-12-04T07:52:44Z",
+      "id": "2026-12-04-new-covid-variant-perijove-spreads-across-the-us",
+      "image": "images/2026-12-04-new-covid-variant-perijove-spreads-across-the-us.jpg",
+      "image_alt": "KASS-mtv news graphic: New COVID variant 'Perijove' spreads across the US. What Kenyans in America should know before the holidays"
+    },
+    {
       "title": "Sports roundup: Hakimi and Chawinga win CAF awards, McCarthy warns FKF, late winners for Liverpool and Chelsea",
       "slug": "sports-roundup-caf-awards-hakimi-chawinga-mccarthy-fkf-liverpool-chelsea",
       "category": "Sports",
@@ -2342,55 +2391,7 @@
       "id": "2026-11-25-world-roundup-israeli-strike-kills-hamas-security-chief",
       "image": "images/2026-11-25-world-roundup-israeli-strike-kills-hamas-security-chief.jpg",
       "image_alt": "KASS-mtv news graphic: World roundup: Israeli strike kills Hamas security chief, Russia hits Zaporizhzhia, Amnesty raises Tigray war crimes concern"
-    },
-    {
-      "title": "eCitizen hack claim: what Kenyans in the US should do now to protect their accounts",
-      "slug": "ecitizen-hack-claim-what-kenyans-in-us-should-do",
-      "category": "Diaspora",
-      "tags": [
-        "eCitizen",
-        "Immigration and Citizen Services",
-        "Kenyans in the US",
-        "Cyber security"
-      ],
-      "key_points": [
-        "Hackers claim they stole about 740GB of data from Kenya's eCitizen portal. The government has not confirmed any data loss.",
-        "The State Department for Immigration and Citizen Services says it is investigating and eCitizen still works as usual.",
-        "Users are told to change their password, use a strong one, and never share their password or OTP code.",
-        "Kenyans abroad use eCitizen for passports and other services, so this matters to the diaspora."
-      ],
-      "content": "<p>The Kenyan government is investigating claims that hackers broke into eCitizen, the website Kenyans use for most government services. It has asked users to change their passwords. For Kenyans in the United States, who use eCitizen for passports and many other services, this is a good time to check your account.</p>\n<h2>What happened</h2>\n<p>On Tuesday, November 24, the State Department for Immigration and Citizen Services said it was aware of reports of a possible hack and was investigating. This office is part of the Ministry of Interior, led by Cabinet Secretary Kipchumba Murkomen.</p>\n<p>The office said it is checking how far any damage went and whether any data reached the wrong people. It said <em>\"eCitizen services remain available\"</em> and people can keep using government services as usual. It promised updates after its technical investigation.</p>\n<h2>What the hackers claim</h2>\n<p>A group calling itself \"ByteToBreach\" claims it took about 740GB of data, according to Mwakilishi, which cited a cyber security monitoring firm called VECERT Analyser. The group claims this includes:</p>\n<ul>\n<li>about 600GB of personal identity and verification documents;</li>\n<li>about 100GB of government database records;</li>\n<li>about 40GB of computer code.</li>\n</ul>\n<p>Reports also say the attackers claim they reached systems linked to the Social Health Authority (SHA), the DCI and the National Police Service. <strong>None of these claims has been confirmed.</strong> The government has not confirmed a breach, the amount of data, or that any data was lost.</p>\n<h2>What you should do now: step by step</h2>\n<ul>\n<li><strong>Step 1:</strong> Log in to eCitizen only by typing the official address yourself. Do not click links in texts or emails.</li>\n<li><strong>Step 2:</strong> Change your eCitizen password. Choose a long, strong password you do not use anywhere else.</li>\n<li><strong>Step 3:</strong> If you used the same password for email, banking or M-Pesa, change those passwords too.</li>\n<li><strong>Step 4:</strong> Never share your password or one-time PIN (OTP). The government says eCitizen will never ask you for them.</li>\n<li><strong>Step 5:</strong> Be careful with calls, WhatsApp messages or emails that say they are from eCitizen, the embassy or immigration. Scammers often use news like this to trick people.</li>\n<li><strong>Step 6:</strong> Check your account for anything strange, such as applications or payments you did not make, and report it through official channels.</li>\n</ul>\n<h2>Why this matters for the diaspora</h2>\n<p>Kenyans abroad depend on eCitizen for passport applications and renewals, ID and civil registration services, and paying government fees. Many of them upload copies of passports, IDs and birth certificates. That is why the claim of stolen identity documents worries many people abroad, even though it is not yet confirmed.</p>\n<p>If you have a passport or other application in progress, the government says services are still running. Keep watching official government and embassy channels for updates, and avoid sharing unverified posts.</p>\n<h2>Also this week</h2>\n<p>Nairobi Senator Edwin Sifuna's Linda Mwananchi Movement tour of the US continues in the Maryland and Washington DC area this week. Next is a Thanksgiving dinner in Dallas on November 27, then Houston on November 29, according to the tour schedule reported by Capital FM.</p>",
-      "sources": [
-        {
-          "outlet": "Kenyans.co.ke",
-          "title": "Kenyans Advised to Change eCitizen Passwords After Reports of Data Breach",
-          "url": "https://www.kenyans.co.ke/news/129647-kenyans-advised-change-ecitizen-passwords-after-reports-data-breach",
-          "date": "2026-11-24"
-        },
-        {
-          "outlet": "Mwakilishi",
-          "title": "How Hackers Allegedly Stole 740GB of Sensitive Data From Kenya's eCitizen Portal",
-          "url": "https://mwakilishi.com/news/2026-11-24/how-hackers-allegedly-stole-740gb-of-sensitive-data-from-kenyas-ecitizen-portal",
-          "date": "2026-11-24"
-        },
-        {
-          "outlet": "Nation",
-          "title": "State investigates claims of eCitizen hack targeting government identity databases",
-          "url": "https://nation.africa/kenya/news/state-investigates-ecitizen-hack-government-identity-databases-5682984",
-          "date": "2026-11-24"
-        },
-        {
-          "outlet": "Capital FM",
-          "title": "Sifuna announces Eldoret rally after US diaspora tour",
-          "url": "https://capitalfm.africa/sifuna-announces-eldoret-rally-after-us-diaspora-tour/",
-          "date": "2026-11-19"
-        }
-      ],
-      "date": "2026-11-25T04:48:15Z",
-      "id": "2026-11-25-ecitizen-hack-claim-what-kenyans-in-the-us",
-      "image": "images/2026-11-25-ecitizen-hack-claim-what-kenyans-in-the-us.jpg",
-      "image_alt": "KASS-mtv news graphic: eCitizen hack claim: what Kenyans in the US should do now to protect their accounts"
     }
   ],
-  "updated": "2026-12-04T04:48:24Z"
+  "updated": "2026-12-04T07:52:44Z"
 }
