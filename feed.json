@@ -2,6 +2,255 @@
   "version": 1,
   "stories": [
     {
+      "title": "Sports roundup: Hakimi and Chawinga win CAF awards, McCarthy warns FKF, late winners for Liverpool and Chelsea",
+      "slug": "sports-roundup-caf-awards-hakimi-chawinga-mccarthy-fkf-liverpool-chelsea",
+      "category": "Sports",
+      "tags": [
+        "CAF Awards",
+        "Achraf Hakimi",
+        "Benni McCarthy",
+        "Harambee Stars",
+        "Premier League"
+      ],
+      "key_points": [
+        "Morocco's Achraf Hakimi kept the CAF Men's Player of the Year award; Malawi's Temwa Chawinga won the women's award in Lagos.",
+        "Former Harambee Stars coach Benni McCarthy said FKF will get “what's coming to them” after his sacking.",
+        "Liverpool and Chelsea won with stoppage-time goals; Newcastle beat Manchester United 2-1.",
+        "Tottenham drew 1-1 with Fulham on Thursday ahead of Sunday's north London derby."
+      ],
+      "content": "<p>Here is the top sports news of the last two days, starting with Africa.</p>\n<h2>CAF Awards: Hakimi keeps his crown, Chawinga wins for the women</h2>\n<p>Morocco and PSG defender Achraf Hakimi has been named CAF Men's Player of the Year again. The awards were held on Wednesday night, December 2, at the National Theatre in Lagos, Nigeria, Naija News and BellaNaija reported.</p>\n<p>Malawi forward Temwa Chawinga, who plays for Orlando Pride in the United States, won Women's Player of the Year.</p>\n<p>Other winners, according to Naija News:</p>\n<ul>\n<li><strong>Men's Coach of the Year:</strong> Mohamed Ouahbi (Morocco)</li>\n<li><strong>Men's National Team of the Year:</strong> Morocco</li>\n<li><strong>Women's National Team of the Year:</strong> Cameroon</li>\n<li><strong>Men's Club of the Year:</strong> Mamelodi Sundowns (South Africa)</li>\n<li><strong>Men's Goalkeeper of the Year:</strong> Yassine Bounou (Morocco)</li>\n<li><strong>Men's Young Player of the Year:</strong> Yan Diomande (Côte d'Ivoire)</li>\n<li><strong>Goal of the Year:</strong> Teboho Mokoena (South Africa)</li>\n</ul>\n<p>Nigeria's under-17 women's team, the Flamingos, won a youth award after winning the U-17 Women's World Cup. Senegal's Sadio Mané received a special CAF award. No Kenyan player or team was named among the winners in the reports we checked.</p>\n<h2>McCarthy speaks after Harambee Stars sacking</h2>\n<p>Benni McCarthy, who was sacked as Harambee Stars coach on Tuesday, December 1, spoke to journalists on the sidelines of the CAF Awards in Lagos. He warned that the Football Kenya Federation (FKF) <strong>“will get what's coming to them”</strong>, Radio47 reported. He did not explain what he meant and said he would speak about it “when it is time”.</p>\n<p>McCarthy said he left the team in a better place than he found it. He coached Kenya for 21 months, and FKF ended his contract about seven months early, K24 Digital reported. According to K24, he had complained to FIFA about unpaid salary and bonuses. FKF has not publicly answered those claims. His record was 8 wins, 7 draws and 9 defeats in 24 matches, according to K24.</p>\n<p>FKF has not yet named a new coach. Kenya co-hosts the 2027 Africa Cup of Nations with Uganda and Tanzania.</p>\n<h2>Premier League: late drama on Wednesday</h2>\n<ul>\n<li><strong>Liverpool 2-1 Sunderland:</strong> Bradley Barcola scored the winner in the fifth minute of added time at Anfield. Liverpool moved up to third for now, the Associated Press reported.</li>\n<li><strong>Chelsea 2-1 Crystal Palace:</strong> Palace led, but Levi Colwill and Estevao scored in stoppage time. The win ended a run of three straight defeats for Chelsea, AP reported.</li>\n<li><strong>Newcastle 2-1 Manchester United:</strong> United's defeat left them 19th in the table, according to RTÉ and Bleacher Report.</li>\n</ul>\n<p>As reported yesterday, leaders Arsenal drew 1-1 at Brentford and Manchester City beat Leeds 2-0.</p>\n<h2>Tottenham 1-1 Fulham</h2>\n<p>On Thursday night, Fulham's Rodrigo Muniz scored after 21 minutes. Tottenham's Pedro Porro had a goal ruled out for a foul. Substitute Lucas Bergvall equalised in the 60th minute with a deflected shot, ESPN reported. Spurs are eighth with 19 points and play Arsenal in the north London derby on Sunday.</p>",
+      "sources": [
+        {
+          "outlet": "Naija News",
+          "title": "2026 CAF Awards: Achraf Hakimi Wins Men's Honour In Lagos [See All Winners]",
+          "url": "https://www.naijanews.com/2026/12/02/2026-caf-awards-achraf-hakimi-wins-mens-honour-in-lagos-see-all-winners/",
+          "date": "2026-12-02"
+        },
+        {
+          "outlet": "BellaNaija",
+          "title": "Achraf Hakimi Retains CAF Men's Player of the Year Title at 2026 Awards in Lagos",
+          "url": "https://www.bellanaija.com/2026/12/achraf-hakimi-2026-caf-mens-player-of-the-year-lagos/",
+          "date": "2026-12-03"
+        },
+        {
+          "outlet": "Radio47",
+          "title": "'I'm very proud of the job I did in Kenya' – Benni McCarthy breaks silence after sacking by FKF",
+          "url": "https://www.radio47.fm/sports/im-very-proud-of-the-job-i-did-in-kenya-benni-mccarthy-breaks-silence-after-sacking-by-fkf-46055/",
+          "date": "2026-12-03"
+        },
+        {
+          "outlet": "K24 Digital",
+          "title": "McCarthy warns FKF of what is coming after Harambee Stars exit",
+          "url": "https://k24.digital/sports/afcon/mccarthy-warns-fkf-of-what-is-coming-after-harambee-stars-exit",
+          "date": "2026-12-03"
+        },
+        {
+          "outlet": "Associated Press (via Medicine Hat News)",
+          "title": "Liverpool and Chelsea secure dramatic late wins in the Premier League",
+          "url": "https://medicinehatnews.com/sports/national-sports/2026/12/02/liverpool-and-chelsea-secure-dramatic-late-wins-in-the-premier-league/",
+          "date": "2026-12-02"
+        },
+        {
+          "outlet": "RTÉ",
+          "title": "Wednesday's Premier League recap",
+          "url": "https://www.rte.ie/sport/soccer/2026/1202/1601464-wednesdays-premier-league-updates/",
+          "date": "2026-12-02"
+        },
+        {
+          "outlet": "ESPN",
+          "title": "Spurs held to draw by Fulham after goal controversially ruled out",
+          "url": "https://www.espn.com/soccer/report/_/gameId/401878749",
+          "date": "2026-12-03"
+        }
+      ],
+      "date": "2026-12-04T04:48:24Z",
+      "id": "2026-12-04-sports-roundup-hakimi-and-chawinga-win-caf-awards",
+      "image": "images/2026-12-04-sports-roundup-hakimi-and-chawinga-win-caf-awards.jpg",
+      "image_alt": "KASS-mtv news graphic: Sports roundup: Hakimi and Chawinga win CAF awards, McCarthy warns FKF, late winners for Liverpool and Chelsea"
+    },
+    {
+      "title": "World roundup: Russian strike on Kyiv mall kills 4, NATO split on missile response, floods hit Gaza tents, UN site in Sudan hit",
+      "slug": "world-roundup-kyiv-mall-strike-nato-gaza-floods-sudan-nyala",
+      "category": "News",
+      "tags": [
+        "Ukraine",
+        "NATO",
+        "Gaza",
+        "Sudan",
+        "United Nations"
+      ],
+      "key_points": [
+        "A Russian drone strike on a shopping centre in Kyiv killed 4 people and injured 26, police said.",
+        "NATO foreign ministers met in Brussels but found no agreement on shooting down Russian missiles over Ukraine.",
+        "Storms flooded thousands of tents in Gaza. The UN chief told Israel to remove all obstacles to aid.",
+        "A suspected drone hit a building housing UN staff in Nyala, Sudan. No one was hurt."
+      ],
+      "content": "<p>Here are the biggest world stories of the last 24 hours.</p>\n<h2>Ukraine: Russian strike on Kyiv shopping centre kills 4</h2>\n<p>A Russian strike hit the roof of the Oasis shopping centre in Kyiv's Obolon district on Thursday morning, December 3. The mall sits above the Heroiv Dnipra metro station. Kyiv police said 4 people were killed and 26 injured, Interfax-Ukraine reported. Earlier figures from Kyiv Mayor Vitali Klitschko put the injured at 12. The Kyiv Independent reported that there was no air raid alert at the time.</p>\n<p>It was the third day in a row of daytime attacks on the capital. Ukrainian officials said Russian strikes across the country on Wednesday killed at least 24 people, Euronews reported. President Volodymyr Zelensky said a Russian drone had <strong>“struck an ordinary shopping centre”</strong>, according to The Guardian, carried by The Irish Times. Klitschko declared Friday a day of mourning in Kyiv.</p>\n<p>Debris damaged several diplomatic buildings, including the German embassy and the British ambassador's home. Germany summoned Russia's ambassador in Berlin. Russia said it shot down more than 900 Ukrainian drones overnight across 20 regions; this could not be independently confirmed.</p>\n<h2>NATO: no agreement on shooting down Russian missiles over Ukraine</h2>\n<p>NATO foreign ministers met in Brussels on Wednesday, December 2. Poland asked allies to discuss shooting down Russian missiles and drones over Ukraine after three Russian cruise missiles entered Polish airspace on November 20, Al Jazeera reported.</p>\n<p>NATO Secretary-General Mark Rutte said there was “no consensus” on that idea, according to Radio Free Europe/Radio Liberty (RFE/RL). Germany's foreign minister, Johann Wadephul, said NATO should defend allied territory, no more and no less. US Secretary of State Marco Rubio warned the war could spread but said the danger had not reached an emergency level. RFE/RL reported that Rubio said the US is not leaving NATO but is “recalibrating” its commitments around the world.</p>\n<p><em>What this means for Kenyans:</em> a wider war in Europe could push up fuel and food prices worldwide, including in Kenya.</p>\n<h2>Gaza: storms flood tents as UN calls for more aid</h2>\n<p>Heavy rain flooded tents and hospital wards in Gaza this week. Gaza's government media office said more than 20,000 tents were flooded or damaged, Dawn reported. Arab News reported that a 5-year-old boy drowned in floodwater in Al-Qarara, north of Khan Younis.</p>\n<p>UN Secretary-General António Guterres called on Israel to “immediately remove all obstacles” to aid and let in tents, pumps and heavy machinery, his spokesperson said. COGAT, the Israeli agency that handles aid to Gaza, said it had helped bring in more than 103,000 tents and 9,400 truckloads of winter supplies, according to Dawn.</p>\n<h2>Sudan: suspected drone strike hits UN staff building in Nyala</h2>\n<p>A suspected drone strike hit a building housing UN staff and international aid workers in Nyala, South Darfur, Al Jazeera reported, citing AFP. Nyala is controlled by the paramilitary Rapid Support Forces (RSF). No one was physically harmed. It was not said who carried out the strike.</p>\n<p>Guterres said he was “appalled”. Denise Brown, the UN's top aid official in Sudan, was inside the building. The UN says drone attacks in Sudan have killed more than 1,630 civilians this year, and the war has forced about 13 million people from their homes.</p>\n<p><em>What this means for Kenyans:</em> Kenya hosts refugees from Sudan, and many aid groups working there run their regional operations from Nairobi. Attacks on aid workers make it harder to help civilians.</p>",
+      "sources": [
+        {
+          "outlet": "Interfax-Ukraine",
+          "title": "Injured in strike on Kyiv's Obolonskyi district mall rises to 26, 4 killed – police",
+          "url": "https://en.interfax.com.ua/news/general/1246554.html",
+          "date": "2026-12-03"
+        },
+        {
+          "outlet": "The Kyiv Independent",
+          "title": "Russia strikes shopping center in Kyiv, killing at least 4, injuring 12",
+          "url": "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/",
+          "date": "2026-12-03"
+        },
+        {
+          "outlet": "The Irish Times / The Guardian",
+          "title": "Russia strikes shopping centre as it bombs Kyiv for third consecutive day",
+          "url": "https://www.irishtimes.com/world/europe/2026/12/03/russia-strikes-shopping-centre-as-it-bombs-kyiv-for-third-consecutive-day/",
+          "date": "2026-12-03"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "At least 24 killed in Russian strikes across Ukraine, with four more dead in Kyiv shopping centre attack",
+          "url": "https://www.euronews.com/2026/12/03/at-least-24-killed-in-russian-strikes-across-ukraine-with-four-more-dead-in-kyiv-shopping-",
+          "date": "2026-12-03"
+        },
+        {
+          "outlet": "RFE/RL",
+          "title": "At NATO, No Consensus Over Response To Russia's Threats As Allies Face Risk Of Ukraine War Spillover",
+          "url": "https://www.rferl.org/a/nato-rubio-ukraine-russia-war/33912063.html",
+          "date": "2026-12-03"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
+          "url": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in",
+          "date": "2026-12-03"
+        },
+        {
+          "outlet": "Arab News",
+          "title": "Stop blocking aid to Gaza, UN chief tells Israel as 5-year-old drowns in floodwaters",
+          "url": "https://www.arabnews.com/middle-east/stop-blocking-aid-to-gaza-un-chief-tells-israel-as-5-year-old-drowns-in-floodwaters-3015138",
+          "date": "2026-12-03"
+        },
+        {
+          "outlet": "Dawn",
+          "title": "Heavy rain floods tents, hospitals in Gaza",
+          "url": "https://www.dawn.com/news/2048667/heavy-rain-floods-tents-hospitals-in-gaza",
+          "date": "2026-12-03"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "UN chief condemns drone strike on humanitarian site in Sudan",
+          "url": "https://www.aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan",
+          "date": "2026-12-03"
+        }
+      ],
+      "date": "2026-12-04T04:48:23Z",
+      "id": "2026-12-04-world-roundup-russian-strike-on-kyiv-mall-kills",
+      "image": "images/2026-12-04-world-roundup-russian-strike-on-kyiv-mall-kills.jpg",
+      "image_alt": "KASS-mtv news graphic: World roundup: Russian strike on Kyiv mall kills 4, NATO split on missile response, floods hit Gaza tents, UN site in Sudan hit"
+    },
+    {
+      "title": "US warns green card dates could move back or freeze before September 2027. What Kenyans in America should know",
+      "slug": "us-warns-green-card-dates-could-move-back-2027-kenyans",
+      "category": "Diaspora",
+      "tags": [
+        "Green card",
+        "US State Department",
+        "Visa Bulletin",
+        "Kenyans in the US"
+      ],
+      "key_points": [
+        "The US State Department has warned that some immigrant visa dates may move backward, or visas may run out, before the US fiscal year ends on September 30, 2027.",
+        "It has not said which family or work categories are most at risk.",
+        "Kenya is not on the list of 75 countries whose immigrant visas were paused in January 2026, according to the State Department's notice.",
+        "Kenyans waiting for a green card should check the monthly Visa Bulletin and keep their papers ready."
+      ],
+      "content": "<p>Kenyans in the United States who are waiting for a green card, or who have relatives waiting in Kenya, may face longer waits next year. The US State Department has warned that some immigrant visa dates could move backward, and some categories could even close for a while, before the end of the US government's 2027 financial year on September 30, 2027.</p>\n<p>The warning was reported this week by Mwakilishi, a Kenyan diaspora news site, and by YEN.com.gh in Ghana. YEN said the department warned that immigrant visa numbers <strong>“could be reduced or suspended entirely.”</strong></p>\n<h2>What the warning says, in simple words</h2>\n<p>Every year the US gives out a fixed number of family and work green cards. Each applicant has a <strong>priority date</strong>, usually the day their petition was filed. Each month the State Department publishes the <strong>Visa Bulletin</strong>, which shows whose turn has come.</p>\n<p>In recent months many of those dates moved forward, so more people became eligible. According to both outlets, the department now says demand may force it to move some dates back. This is called <strong>retrogression</strong>. If a yearly limit is reached, a category can be marked “unavailable” until the new year starts on October 1.</p>\n<p>The outlets say the department linked the recent changes to two presidential proclamations, numbers 10949 and 10998. The department did not say which categories are closest to their limits.</p>\n<h2>Is Kenya affected?</h2>\n<ul>\n<li>The warning applies to applicants from all countries. It does not single out Kenya, according to the reports.</li>\n<li>Kenyan applicants are counted under the “All Chargeability Areas” column of the Visa Bulletin, the column for most countries. Mwakilishi says Kenyans and Nigerians face the risk of dates moving back.</li>\n<li>Kenya is <strong>not</strong> on the list of 75 countries whose immigrant visa issuance the State Department paused from January 21, 2026. That list includes Kenya's neighbours Tanzania, Uganda, Ethiopia, Somalia and South Sudan, according to the department's notice, last updated in February.</li>\n<li>The warning is about immigrant visas (green cards). It does not change tourist or student visas.</li>\n</ul>\n<p>Separately, Mwakilishi reported on Thursday that a bill in the US Congress could clear the green card backlog. The bill has not been named in the reports and has not passed, so nothing has changed yet.</p>\n<h2>What you can do</h2>\n<ul>\n<li><strong>Know your priority date.</strong> It is on your I-797 approval or receipt notice for the I-130 (family) or I-140 (work) petition.</li>\n<li><strong>Check the Visa Bulletin every month</strong> on travel.state.gov. Look at the “All Chargeability Areas” column and your category (for example F1, F2A, F4 or EB-2).</li>\n<li><strong>Act quickly when your date is current.</strong> If you are in the US, ask your lawyer about filing the I-485. If your relative is in Kenya, answer any National Visa Center request fast.</li>\n<li><strong>Keep documents ready</strong>: valid passports, birth and marriage certificates, police certificates and the affidavit of support. Delays on your side can cost you a place if dates move back.</li>\n<li><strong>Use only official websites</strong> such as uscis.gov and travel.state.gov. Nobody can sell you a faster green card.</li>\n<li><strong>Get proper advice</strong> from a licensed immigration lawyer or a US Justice Department–accredited representative before making big decisions such as travel.</li>\n</ul>\n<p>KASS-mtv will report when the State Department publishes its next Visa Bulletin.</p>",
+      "sources": [
+        {
+          "outlet": "Mwakilishi",
+          "title": "US Warns Kenyans of Possible Green Card Delays and Visa Suspensions in 2027",
+          "url": "https://mwakilishi.com/news/2026-12-02/us-warns-kenyans-of-possible-green-card-delays-and-visa-suspensions-in-2027",
+          "date": "2026-12-02"
+        },
+        {
+          "outlet": "YEN.com.gh",
+          "title": "US Issues Update on Possible Immigrant Visa Reductions and Suspension Before 2027 Ends",
+          "url": "https://yen.com.gh/world/316690-us-issues-update-immigrant-visa-reductions-suspension-2027-ends/",
+          "date": "2026-12-01"
+        },
+        {
+          "outlet": "US Department of State",
+          "title": "Immigrant Visa Processing Updates for Nationalities at High Risk of U.S. Public Benefits Reliance",
+          "url": "https://travel.state.gov/content/travel/en/News/visas-news/immigrant-visa-processing-updates-for-nationalities-at-high-risk-of-public-benefits-usage.html",
+          "date": "2026-02-02"
+        },
+        {
+          "outlet": "Mwakilishi",
+          "title": "Major US Immigration Bill Could Eliminate Green Card Backlog, Raising Stakes for Kenyan Applicants",
+          "url": "https://mwakilishi.com/news/2026-12-03/major-us-immigration-bill-could-eliminate-green-card-backlog-raising-stakes-for",
+          "date": "2026-12-03"
+        }
+      ],
+      "date": "2026-12-04T04:48:23Z",
+      "id": "2026-12-04-us-warns-green-card-dates-could-move-back",
+      "image": "images/2026-12-04-us-warns-green-card-dates-could-move-back.jpg",
+      "image_alt": "KASS-mtv news graphic: US warns green card dates could move back or freeze before September 2027. What Kenyans in America should know"
+    },
+    {
+      "title": "IEBC chief tells senators the commission takes no orders from Murkomen as Ruto and Gachagua clash over the poll body",
+      "slug": "iebc-chief-tells-senators-no-orders-from-murkomen-ruto-gachagua-clash",
+      "category": "Politics",
+      "tags": [
+        "IEBC",
+        "Erastus Ethekon",
+        "William Ruto",
+        "Rigathi Gachagua",
+        "Senate"
+      ],
+      "key_points": [
+        "IEBC chair Erastus Ethekon told a Senate committee on Thursday that the commission is independent and takes no orders from Interior CS Kipchumba Murkomen.",
+        "He said the voter register has grown from 22 million to 25.3 million, with a target of 28.4 million and a last big registration drive in January and February 2027.",
+        "President Ruto defended Ethekon in Turkana and dared the opposition to show its agenda.",
+        "Opposition leader Rigathi Gachagua told Ruto to stop defending the IEBC and accused him of planning to rig the 2027 vote, a claim no official body has backed."
+      ],
+      "content": "<p>The head of Kenya's election body has told senators that the commission works on its own and does not take orders from any minister or politician. On the same day, President William Ruto and opposition leader Rigathi Gachagua exchanged sharp words over the commission at separate rallies.</p>\n<h2>What the IEBC chair told the Senate</h2>\n<p>Erastus Ethekon, chairperson of the Independent Electoral and Boundaries Commission (IEBC), appeared before the Senate committee on national cohesion and equal opportunity on Thursday, December 3, Citizen Digital reported. Senators had summoned him after he missed earlier invitations to brief them on preparations for the 2027 General Election.</p>\n<p>Ethekon rejected claims that Interior Cabinet Secretary Kipchumba Murkomen, or any other politician, gives the commission instructions. <strong>“We are an independent commission and we know what to do,”</strong> he told the committee, according to Citizen Digital.</p>\n<p>He also played down reports of divisions among IEBC commissioners, especially over decisions on buying equipment and services.</p>\n<h2>The voter register in numbers</h2>\n<ul>\n<li>The register has grown from about 22 million to 25.3 million voters, Ethekon said.</li>\n<li>The commission's target for the 2027 vote is 28.4 million voters. That leaves a gap of about 3.1 million.</li>\n<li>A final mass voter registration drive is planned for January and February 2027.</li>\n<li>The IEBC says it is cleaning the register, including removing dead voters, before an independent firm audits it.</li>\n</ul>\n<p>These figures were reported by both Citizen Digital and The Rio Times. The Senate committee has not yet published its own report of the session.</p>\n<h2>Ruto: “come with your agenda”</h2>\n<p>Speaking in Kakuma, Turkana County, on Thursday, President Ruto defended Ethekon, calling him a qualified professional, The Star reported. Mwakilishi said the President was speaking at the launch of the Kakuma affordable housing project.</p>\n<p>Ruto said opposition leaders who claim to control millions of votes should present their plans and their record to voters instead of attacking the commission. <strong>“Stop the contempt and arrogance,”</strong> he said, according to The Star.</p>\n<h2>Gachagua: “stop defending IEBC”</h2>\n<p>Hours later, former Deputy President Rigathi Gachagua, who leads the Democracy for Citizens Party (DCP), hit back at a rally in Embakasi Central, Nairobi, Citizen Digital reported. Speaking in Swahili, he told the President to stop defending the IEBC and accused him of plotting to rig the 2027 election. These are claims by a political rival; no court or official body has found any plan to rig the election.</p>\n<p>Gachagua said opposition leaders had agreed to meet and back one candidate against Ruto. He also raised concerns about how election technology is being bought and claimed that some areas face discrimination in voter registration.</p>\n<h2>Why the poll body is under pressure</h2>\n<p>The opposition walked out of an IEBC consultative meeting on November 19 and boycotted a follow-up meeting on November 26, according to Mwakilishi. It has threatened nationwide protests from January 2027 unless Parliament changes the Elections Act.</p>\n<p>Its demands include a clean voter register, making constituency results final, live broadcasting of voting and counting, and a pilot of electronic voting for Kenyans abroad.</p>\n<p>Kenya's next General Election is set for August 10, 2027.</p>\n<h2>What happens next</h2>\n<p>The Senate committee is expected to write a report on the IEBC's preparedness. The commission's January–February registration drive will be the last big chance for new voters, including young people who have just got their ID cards, to register before the election.</p>",
+      "sources": [
+        {
+          "outlet": "Citizen Digital",
+          "title": "IEBC dismisses claims of Murkomen's influence, internal divisions in 2027 elections preparations",
+          "url": "https://citizen.digital/article/iebc-dismisses-claims-of-murkomens-influence-internal-divisions-in-2027-elections-preparations-n395032",
+          "date": "2026-12-03"
+        },
+        {
+          "outlet": "Citizen Digital",
+          "title": "'Stop defending IEBC!' Gachagua accuses Ruto of plotting to rig 2027 election",
+          "url": "https://citizen.digital/article/stop-defending-iebc-gachagua-accuses-ruto-of-plotting-to-rig-2027-election-n395038",
+          "date": "2026-12-03"
+        },
+        {
+          "outlet": "The Star",
+          "title": "Ruto challenges opposition over numbers, agenda",
+          "url": "https://www.the-star.co.ke/news/2026-12-04-ruto-challenges-opposition-over-numbers-agenda",
+          "date": "2026-12-04"
+        },
+        {
+          "outlet": "Mwakilishi",
+          "title": "Ruto Tells Opposition to Present Track Records Instead of Attacking IEBC",
+          "url": "https://mwakilishi.com/news/2026-12-03/ruto-tells-opposition-to-present-track-records-instead-of-attacking-iebc",
+          "date": "2026-12-03"
+        },
+        {
+          "outlet": "The Rio Times",
+          "title": "Kenya Poll Body Denies Minister Influence",
+          "url": "https://www.riotimesonline.com/kenya-iebc-tells-senate-no-orders-from-minister-voter-register/",
+          "date": "2026-12-03"
+        }
+      ],
+      "date": "2026-12-04T04:48:23Z",
+      "id": "2026-12-04-iebc-chief-tells-senators-the-commission-takes-no",
+      "image": "images/2026-12-04-iebc-chief-tells-senators-the-commission-takes-no.jpg",
+      "image_alt": "KASS-mtv news graphic: IEBC chief tells senators the commission takes no orders from Murkomen as Ruto and Gachagua clash over the poll body"
+    },
+    {
       "title": "Sports roundup: AFCON final venue decision due in January, Kenyan runner Kiptoo banned, Arsenal held at Brentford",
       "slug": "sports-roundup-afcon-venue-january-kiptoo-ban-arsenal-brentford",
       "category": "Sports",
@@ -2141,245 +2390,7 @@
       "id": "2026-11-25-ecitizen-hack-claim-what-kenyans-in-the-us",
       "image": "images/2026-11-25-ecitizen-hack-claim-what-kenyans-in-the-us.jpg",
       "image_alt": "KASS-mtv news graphic: eCitizen hack claim: what Kenyans in the US should do now to protect their accounts"
-    },
-    {
-      "title": "Kenya and DR Congo agree to bring back ambassadors after Ruto-Tshisekedi talks in Oyo",
-      "slug": "kenya-dr-congo-restore-ties-ruto-tshisekedi-oyo",
-      "category": "Politics",
-      "tags": [
-        "William Ruto",
-        "Felix Tshisekedi",
-        "DR Congo",
-        "Oyo",
-        "Hustler Fund"
-      ],
-      "key_points": [
-        "Ruto and DR Congo's President Tshisekedi met in Oyo, Republic of the Congo, on Sunday, November 22.",
-        "They agreed to work towards full diplomatic ties, including the return of ambassadors. No date has been given.",
-        "The two countries have had no ambassadors in each other's capitals for years, after a row over the M23-linked AFC alliance launched in Nairobi in December 2023.",
-        "At home on Tuesday, Ruto said the Hustler Fund will get Ksh5 billion more and some borrowing limits will rise."
-      ],
-      "content": "<p>Kenya and the Democratic Republic of Congo (DRC) have agreed to repair their broken relationship. President William Ruto and DRC President Felix Tshisekedi met on Sunday, November 22, in Oyo, a town in the Republic of the Congo. They agreed to work towards full diplomatic ties, including bringing back ambassadors.</p>\n<h2>Who brought them together</h2>\n<p>The talks were hosted by Republic of the Congo President Denis Sassou N'Guesso. Togo's leader, Faure Gnassingbé, who is the African Union's mediator for eastern DRC, helped lead the talks. Ruto cut short his tour of Western Kenya to travel to Oyo, Dawan Africa and Xinhua reported.</p>\n<h2>What went wrong between the two countries</h2>\n<p>The trouble started in December 2023. A new political and military alliance, the Congo River Alliance (AFC), was launched in Nairobi. The AFC is linked to the M23 rebels who fight the Congolese army in eastern DRC. Kinshasa was angry and recalled its ambassador from Kenya, according to Xinhua and Uganda's The Independent.</p>\n<p>Relations got worse after that. In January 2025, rioters in Kinshasa attacked and looted the Kenyan embassy, Kenyans.co.ke reported. The DRC also did not accept Kenya's chosen ambassador, Peter Tum. In October 2025, Nairobi hosted Congolese opposition figures, including former president Joseph Kabila. Kenya said it could not stop people from expressing political views.</p>\n<h2>What they agreed</h2>\n<p>According to a joint statement reported by several outlets, the two leaders agreed to:</p>\n<ul>\n<li>work towards full diplomatic relations, including the return of ambassadors;</li>\n<li>restart their Joint Grand Commission for Cooperation and hold regular talks;</li>\n<li>solve differences through dialogue and respect each other's borders and independence;</li>\n<li>grow trade, investment and security cooperation;</li>\n<li>work together on stopping Ebola.</li>\n</ul>\n<p>Ruto said the two countries had agreed to <em>\"open a new chapter\"</em>, Dawan Africa reported. The DRC presidency said on X that the leaders agreed to fully restore relations, notably through the return of their ambassadors, according to Xinhua.</p>\n<p>Outlets used slightly different words. Citizen Digital said the leaders agreed to \"work towards\" restoring ambassadors, while Xinhua said they agreed to \"fully restore\" ties. No outlet has reported a date for the ambassadors to return. Kenya's foreign ministry has not given further details in the reports we saw.</p>\n<h2>Why it matters</h2>\n<p>The DRC is a big trade partner for Kenya and a member of the East African Community (EAC). Many Kenyan traders, truck drivers and businesses work in eastern DRC. Better ties could make trade and travel easier. The two countries also share the fight against Ebola in the region.</p>\n<h2>Also in Kenya politics on Tuesday</h2>\n<p><strong>Hustler Fund:</strong> Speaking at State House, Nairobi, at a Joyful Women Organisation (JOYWO) event, Ruto said the government will add Ksh5 billion to the Hustler Fund. He said more than 4.5 million borrowers will move to a bridge loan of up to Ksh150,000, and those stuck at a Ksh10,000 limit will get higher limits if they repay, Kenyans.co.ke reported.</p>\n<p><strong>Malala stays with DCP:</strong> Cleophas Malala, deputy leader of Rigathi Gachagua's DCP party, denied reports that he has joined Senator Edwin Sifuna's Linda Mwananchi Movement or is running for Nairobi governor. He said he is still running for Kakamega governor on a DCP ticket, according to Kenyans.co.ke.</p>",
-      "sources": [
-        {
-          "outlet": "Citizen Digital",
-          "title": "Ruto and Tshisekedi hold talks to resolve Kenya-DRC standoff, restore diplomatic relations",
-          "url": "https://citizen.digital/article/ruto-and-tshisekedi-hold-talks-to-resolve-kenya-drc-standoff-restore-diplomatic-relations-n394360",
-          "date": "2026-11-22"
-        },
-        {
-          "outlet": "Xinhua",
-          "title": "Kenya, DR Congo agree to fully restore diplomatic ties",
-          "url": "https://english.news.cn/africa/20261123/395007b12bf34324bd7465e1d96ad176/c.html",
-          "date": "2026-11-23"
-        },
-        {
-          "outlet": "Dawan Africa",
-          "title": "Kenya, DRC Agree to Restore Diplomatic Ties After Ruto, Tshisekedi Talks in Oyo",
-          "url": "https://www.dawan.africa/news/kenya-drc-agree-to-restore-diplomatic-ties-after-ruto-tshisekedi-talks-in-oyo",
-          "date": "2026-11-22"
-        },
-        {
-          "outlet": "Kenyans.co.ke",
-          "title": "Kenya, DR Congo Agree to Restore Ambassadorial Relations After Diplomatic Fallout",
-          "url": "https://www.kenyans.co.ke/news/129594-kenya-dr-congo-agree-restore-ambassadorial-relations-after-diplomatic-fallout",
-          "date": "2026-11-23"
-        },
-        {
-          "outlet": "The Independent (Uganda)",
-          "title": "DRC, Kenya agree to restore diplomatic ties after Oyo Summit",
-          "url": "https://www.independent.co.ug/drc-kenya-agree-to-restore-diplomatic-ties-after-oyo-summit/",
-          "date": "2026-11-23"
-        },
-        {
-          "outlet": "Kenyans.co.ke",
-          "title": "Ruto Increases Hustler Fund Capital by Ksh5 Billion, Raises Borrowing Limits",
-          "url": "https://www.kenyans.co.ke/news/129636-ruto-increases-hustler-fund-capital-ksh5-billion-raises-borrowing-limits",
-          "date": "2026-11-24"
-        },
-        {
-          "outlet": "Kenyans.co.ke",
-          "title": "Malala Dismisses Fake Nairobi Gubernatorial Race Poster, Reaffirms Kakamega Bid on DCP Ticket",
-          "url": "https://www.kenyans.co.ke/news/129646-malala-dismisses-fake-nairobi-gubernatorial-race-poster-reaffirms-kakamega-bid-dcp",
-          "date": "2026-11-24"
-        }
-      ],
-      "date": "2026-11-25T04:48:15Z",
-      "id": "2026-11-25-kenya-and-dr-congo-agree-to-bring-back",
-      "image": "images/2026-11-25-kenya-and-dr-congo-agree-to-bring-back.jpg",
-      "image_alt": "KASS-mtv news graphic: Kenya and DR Congo agree to bring back ambassadors after Ruto-Tshisekedi talks in Oyo"
-    },
-    {
-      "date": "2026-11-24T08:15:00Z",
-      "title": "Sports roundup: FKF hits back at McCarthy, Brentford thrash Everton, US and UK to host Women's World Cups",
-      "slug": "sports-roundup-fkf-mccarthy-brentford-everton-womens-world-cup",
-      "category": "Sports",
-      "tags": [
-        "Harambee Stars",
-        "Benni McCarthy",
-        "FKF",
-        "Brentford",
-        "Women's World Cup"
-      ],
-      "key_points": [
-        "FKF says it never picks the Harambee Stars squad and that McCarthy's November pay was made early.",
-        "Brentford beat Everton 4-0 on Monday night to close the Premier League round.",
-        "FIFA gave the 2031 Women's World Cup to the US, Mexico, Costa Rica and Jamaica, and 2035 to the UK, Anadolu reported.",
-        "Big game on Sunday: Arsenal v Manchester City."
-      ],
-      "content": "<p>Here is the latest sports news, starting at home.</p>\n<h2>Harambee Stars: FKF and McCarthy row grows</h2>\n<p>The Football Kenya Federation (FKF) has rejected claims that its officials interfere in choosing the Harambee Stars squad, Dawan Africa reported. FKF Head of Communications Jeff Kinyanjui said on X that only the coach and his technical staff pick the players.</p>\n<p>The row started after Kenya lost 2-1 to South Africa at Nyayo Stadium on November 17 in an AFCON qualifier. Coach Benni McCarthy then complained about hotels, meals, transport and late payments to players, The Star reported. He said the players came close to a strike before they were paid.</p>\n<p>Kinyanjui said on local radio that McCarthy was trying to shift attention from his comments after the match. He said McCarthy's November salary was paid in advance, and that the government, not FKF, pays the coach. Dawan Africa noted that in March 2025, FKF President Hussein Mohamed said the federation would pay McCarthy, according to K24 Digital.</p>\n<p>McCarthy apologised on November 19 for his reaction to online criticism after the loss. Kenya is third in its group with two points from four games. The team is already in AFCON 2027 as a co-host with Uganda and Tanzania, and FIFA ranks Kenya 115th in the world, Kenya Today reported.</p>\n<h2>Premier League: Brentford 4-0 Everton</h2>\n<p>Brentford beat Everton 4-0 at home on Monday night to finish the weekend's games.</p>\n<p>The weekend's other results were:</p>\n<ul>\n<li>Liverpool 4-0 Manchester United</li>\n<li>Newcastle 2-2 Arsenal</li>\n<li>Chelsea 1-4 Leeds</li>\n<li>Manchester City 1-1 Fulham</li>\n<li>Tottenham 2-0 Ipswich</li>\n<li>Coventry 3-2 Crystal Palace</li>\n<li>Bournemouth 2-0 Nottingham Forest</li>\n<li>Aston Villa 0-0 Sunderland</li>\n<li>Hull 2-0 Brighton</li>\n</ul>\n<p><strong>Coming up:</strong> Nottingham Forest v Chelsea on Friday, November 27, and Arsenal v Manchester City on Sunday, November 29.</p>\n<h2>Women's World Cup hosts chosen</h2>\n<p>FIFA has given the 2031 Women's World Cup to the United States, Mexico, Costa Rica and Jamaica. It gave the 2035 tournament to the United Kingdom, Anadolu Agency reported. Both bids had no rivals, and the vote was held at an online FIFA meeting.</p>\n<p>The 2031 tournament will be the first with 48 teams, up from 32, and will have 104 matches. ESPN reported that Jamaica's matches will be the first senior World Cup games played in the Caribbean.</p>\n<p><strong>Why it matters:</strong> more teams means more places for African women's teams, including Kenya's Harambee Starlets.</p>\n<h2>Also in sport</h2>\n<ul>\n<li>Spain's LaLiga said a cyberattack between November 14 and 16 exposed personal details of fans registered on its digital services. It says the attack has been stopped.</li>\n</ul>",
-      "sources": [
-        {
-          "outlet": "Dawan Africa",
-          "title": "FKF Denies Interfering in Harambee Stars Selection as Row With McCarthy Grows",
-          "url": "https://dawan.africa/news/fkf-denies-interfering-in-harambee-stars-selection-as-row-with-mccarthy-grows",
-          "date": "2026-11-22"
-        },
-        {
-          "outlet": "The Star",
-          "title": "McCarthy speaks out on challenges facing Harambee Stars",
-          "url": "https://www.the-star.co.ke/news/2026-11-20-mccarthy-speaks-out-on-challenges-facing-harambee-stars",
-          "date": "2026-11-20"
-        },
-        {
-          "outlet": "Nation",
-          "title": "Harambee Stars fall to Bafana Bafana in hard fought contest",
-          "url": "https://nation.africa/kenya/sports/football/harambee-stars-fall-to-bafana-bafana-in-hard-fought-contest-5674466",
-          "date": "2026-11-17"
-        },
-        {
-          "outlet": "Kenya Today",
-          "title": "Harambee Stars slip to 115th in FIFA rankings after AFCON qualifier double-header",
-          "url": "https://kenya-today.com/report-harambee-stars-slip-to-115th-in-fifa-rankings-after-afcon-qualifier-doubleheader-29610/",
-          "date": "2026-11-18"
-        },
-        {
-          "outlet": "Anadolu Agency",
-          "title": "Morning Briefing: Nov. 24, 2026",
-          "url": "https://www.aa.com.tr/en/world/morning-briefing-nov-24-2026/4135240",
-          "date": "2026-11-24"
-        },
-        {
-          "outlet": "ESPN",
-          "title": "U.S. Soccer announces co-hosts for 2031 Women's World Cup bid",
-          "url": "https://global.espn.com/football/story/_/id/46662891/usa-soccer-announces-cohosts-2031-world-cup-bid",
-          "date": "2025-10-20"
-        },
-        {
-          "outlet": "TSN",
-          "title": "FIFA releases evaluation reports for the 2031 and 2035 Women's World Cup",
-          "url": "https://www.tsn.ca/soccer/article/fifa-releases-evaluation-reports-for-the-2031-and-2035-womens-world-cup/",
-          "date": "2026-11-11"
-        }
-      ],
-      "id": "2026-11-24-sports-roundup-fkf-hits-back-at-mccarthy-brentford",
-      "image": "images/2026-11-24-sports-roundup-fkf-hits-back-at-mccarthy-brentford.jpg",
-      "image_alt": "KASS-mtv news graphic: Sports roundup: FKF hits back at McCarthy, Brentford thrash Everton, US and UK to host Women's World Cups"
-    },
-    {
-      "date": "2026-11-24T08:10:00Z",
-      "title": "World roundup: Iran says 3 tankers hit mines in Hormuz, Gaza strike kills 3, Russia and Ukraine clash at the UN",
-      "slug": "world-roundup-hormuz-tankers-gaza-russia-ukraine-un",
-      "category": "News",
-      "tags": [
-        "Strait of Hormuz",
-        "Gaza",
-        "Ukraine",
-        "United Nations",
-        "Nvidia"
-      ],
-      "key_points": [
-        "Iran's Revolutionary Guard says mines set three oil tankers on fire in the Strait of Hormuz; this is not independently confirmed.",
-        "An Israeli drone strike killed three Palestinians at a police post in Khan Younis, a Gaza hospital source said.",
-        "Russia ruled out reviving a Black Sea grain deal at the UN; the EU announced new sanctions on Russia.",
-        "Nvidia brought back Jensen Huang as CEO."
-      ],
-      "content": "<p>Here are the biggest world stories of the last day, in short and simple form.</p>\n<h2>1. Iran says three tankers hit mines in the Strait of Hormuz</h2>\n<p>Iran's Islamic Revolutionary Guard Corps (IRGC) Navy said late on Monday that three oil tankers struck mines in the Strait of Hormuz and caught fire, Anadolu Agency reported. The IRGC also said US air cover did not stop the incidents, and warned ships not to use what it calls \"unauthorized routes.\"</p>\n<p>These are Iran's claims and have not been independently confirmed. Iran closed the strait in July after US strikes resumed, and it has reported similar tanker fires several times since October, Al Jazeera and other outlets reported.</p>\n<p><strong>Why it matters for Kenya:</strong> a large share of the world's oil passes through this strait. Trouble there can push up fuel prices, including in Kenya.</p>\n<h2>2. Gaza: drone strike and winter floods</h2>\n<p>An Israeli drone strike killed three Palestinians and wounded five at a police post in Al-Mawasi, Khan Younis, early on Tuesday, a medical source at Nasser Hospital said, according to Anadolu. Gaza's Health Ministry says 1,675 Palestinians have been killed since the ceasefire began on October 10, 2025.</p>\n<p>US Senator Brian Schatz has asked Israel to let in winter supplies and building materials after heavy rain flooded more than 70,000 tents. Israel's aid agency, COGAT, has said it delivered tens of thousands of tents before the storms, Latin Times reported.</p>\n<h2>3. Russia and Ukraine clash at the UN</h2>\n<p>At the UN Security Council on Monday, Russia ruled out bringing back a Black Sea grain deal. It accused Ukraine of attacking more than 200 commercial ships since July, Anadolu reported. Ukraine's President Volodymyr Zelenskyy warned of new Russian strikes and asked allies for more Patriot air-defence missiles.</p>\n<p>The President of the European Commission announced a new package of sanctions on Russia. It targets banks and crypto platforms and Russia's role in European sports and cultural events.</p>\n<p><strong>Why it matters for Africa:</strong> the Black Sea is a major route for wheat and fertiliser bought by African countries.</p>\n<h2>4. Nvidia brings back its CEO</h2>\n<p>Nvidia, the world's leading maker of AI chips, has reinstated Jensen Huang as president and chief executive. The company said talks with senior US officials led its board to decide his return poses no national security risk, Anadolu reported.</p>\n<h2>5. Also today</h2>\n<ul>\n<li>South Korea sent fighter jets after Russian military planes entered its air defence zone, Yonhap reported.</li>\n<li>Libya's leaders warned that the country risks being dragged into the Russia–Ukraine and Sudan conflicts.</li>\n<li>Zambia and Türkiye agreed to work together on water projects, investment and climate resilience.</li>\n</ul>",
-      "sources": [
-        {
-          "outlet": "Anadolu Agency",
-          "title": "Morning Briefing: Nov. 24, 2026",
-          "url": "https://www.aa.com.tr/en/world/morning-briefing-nov-24-2026/4135240",
-          "date": "2026-11-24"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Iran says two tankers catch fire after hitting mines in Strait of Hormuz",
-          "url": "https://www.aljazeera.com/news/2026/10/18/iran-says-two-tankers-catch-fire-after-hitting-mines-in-strait-of-hormuz",
-          "date": "2026-10-18"
-        },
-        {
-          "outlet": "Middle East Monitor",
-          "title": "US Sen. Schatz urges Israel to allow winter supplies into Gaza",
-          "url": "https://www.middleeastmonitor.com/?p=877640",
-          "date": "2026-11"
-        },
-        {
-          "outlet": "Latin Times",
-          "title": "Gaza winter storm floods displacement tents",
-          "url": "https://www.latintimes.com/gaza-winter-storm-floods-displacement-tents-601032",
-          "date": "2026-11"
-        },
-        {
-          "outlet": "10 Things Global News",
-          "title": "10 Things Global News - 24th November 2026",
-          "url": "https://www.10things.news/p/10-things-global-news-24th-november-b13",
-          "date": "2026-11-24"
-        }
-      ],
-      "id": "2026-11-24-world-roundup-iran-says-3-tankers-hit-mines",
-      "image": "images/2026-11-24-world-roundup-iran-says-3-tankers-hit-mines.jpg",
-      "image_alt": "KASS-mtv news graphic: World roundup: Iran says 3 tankers hit mines in Hormuz, Gaza strike kills 3, Russia and Ukraine clash at the UN"
-    },
-    {
-      "date": "2026-11-24T08:05:00Z",
-      "title": "Sifuna's US tour moves to Maryland and DC after packed Allentown town hall",
-      "slug": "sifuna-us-tour-maryland-dc-after-allentown-town-hall",
-      "category": "Diaspora",
-      "tags": [
-        "Edwin Sifuna",
-        "Maryland",
-        "Washington DC",
-        "Allentown",
-        "Kenyans in the US"
-      ],
-      "key_points": [
-        "The Allentown, Pennsylvania town hall on Sunday was filled to capacity, Mwakilishi and K24 reported.",
-        "Sifuna opened the movement's first overseas office in Hackettstown, New Jersey.",
-        "Today (Nov 24) he has a policy meeting and a luncheon with Maryland elected officials; Wednesday ends with a town hall.",
-        "Next stops: Dallas and Houston, then Seattle and California, ending December 7."
-      ],
-      "content": "<p>WASHINGTON, DC — Nairobi Senator Edwin Sifuna's tour of the United States has reached Maryland and the Washington DC area, after a busy first weekend in New Jersey and Pennsylvania.</p>\n<p>Sifuna leads the Linda Mwananchi Movement (LMM) and wants to run for president in Kenya's August 2027 election. His trip runs from November 21 to December 7, according to Mwakilishi, a news site for Kenyans in the US.</p>\n<h2>What happened at the weekend</h2>\n<p>In our Sunday story, we promised to report what happened at the Allentown town hall. Here it is.</p>\n<ul>\n<li><strong>New Jersey:</strong> supporters met him at Newark airport with songs, dances and banners. He opened the movement's first office outside Kenya, in Hackettstown, New Jersey. Mwakilishi said the office will run volunteer work, voter outreach and fundraising on the East Coast.</li>\n<li><strong>Pennsylvania:</strong> on Sunday, November 22, he went to a morning service at Grace Community Church in Allentown. In the afternoon, he spoke at a town hall at The Palace Center. Mwakilishi said the hall was full, with Kenyans from Pennsylvania, New York and New Jersey. K24 Digital said a video Sifuna shared showed every seat taken.</li>\n</ul>\n<p>At the town hall, Sifuna answered critics who had doubted his support in the region. He talked about governance, economic accountability and the constitution, Mwakilishi reported.</p>\n<h2>This week in Maryland and DC</h2>\n<ul>\n<li><strong>Monday, Nov 23:</strong> business community dinner in Maryland.</li>\n<li><strong>Today, Tuesday, Nov 24:</strong> an East Africa politics and policy meeting, then a luncheon with Afri Thrive and Maryland elected officials.</li>\n<li><strong>Wednesday, Nov 25:</strong> a brunch with women from the DC area, a talk with the 6.25 Movement and Gen Z Movement, and an evening town hall.</li>\n</ul>\n<h2>The rest of the tour</h2>\n<ul>\n<li><strong>Texas:</strong> Thanksgiving dinner with families in Dallas on November 27; women's meeting and town hall in Houston on November 29.</li>\n<li><strong>Washington State:</strong> December 3–4, church service in Federal Way and a gala dinner in Renton.</li>\n<li><strong>California:</strong> December 5, town hall in San Francisco and a gala in Oakland; December 7, closing dinner with Kenyan professionals in Silicon Valley.</li>\n</ul>\n<p>Dates and venues can change, so check with local organisers before you travel.</p>\n<h2>Why it matters</h2>\n<p>Kenyans abroad send home billions of shillings every year. But very few vote: fewer than 600 Kenyans living in the US were registered to vote in 2022, Mwakilishi reported. Analysts say tours like this one matter mostly for raising campaign money and shaping debate at home.</p>\n<p>Back in Kenya, the opposition is asking the electoral commission to allow electronic voting for Kenyans abroad. That could change how much the diaspora vote counts in the future.</p>\n<p>Other leaders, including Rigathi Gachagua and David Maraga, have made similar trips to the US. The Nation noted that these tours include a large fundraising part.</p>",
-      "sources": [
-        {
-          "outlet": "Mwakilishi",
-          "title": "Sifuna's U.S. Diaspora Tour Gains Momentum Following High-Energy Stops in New Jersey and Pennsylvania",
-          "url": "https://mwakilishi.com/news/2026-11-23/sifunas-us-diaspora-tour-gains-momentum-following-high-energy-stops-in-new-jersey",
-          "date": "2026-11-23"
-        },
-        {
-          "outlet": "K24 Digital",
-          "title": "Kenyans in America send Sifuna into excitement as hundreds fill venue during his Pennsylvania event",
-          "url": "https://k24.digital/entertainment/celebrity/kenyans-in-america-send-sifuna-into-excitement-as-hundreds-fill-venue-during-his-pennsylvania-event",
-          "date": "2026-11-23"
-        },
-        {
-          "outlet": "Nation",
-          "title": "Kenyans in US await Sifuna's arrival",
-          "url": "https://nation.africa/kenya/news/politics/kenyans-in-us-await-sifuna-s-arrival-5678984",
-          "date": "2026-11-21"
-        },
-        {
-          "outlet": "Capital FM",
-          "title": "Opposition leaders walk out of IEBC talks over disputed agenda",
-          "url": "https://capitalfm.africa/opposition-leaders-walk-out-of-iebc-talks-over-disputed-agenda/",
-          "date": "2026-11-19"
-        }
-      ],
-      "id": "2026-11-24-sifunas-us-tour-moves-to-maryland-and-dc",
-      "image": "images/2026-11-24-sifunas-us-tour-moves-to-maryland-and-dc.jpg",
-      "image_alt": "KASS-mtv news graphic: Sifuna's US tour moves to Maryland and DC after packed Allentown town hall"
     }
   ],
-  "updated": "2026-12-03T04:49:12Z"
+  "updated": "2026-12-04T04:48:24Z"
 }
