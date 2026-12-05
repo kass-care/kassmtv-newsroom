@@ -2,6 +2,55 @@
   "version": 1,
   "stories": [
     {
+      "title": "Five Kenyans arrested in Kenya over alleged $1.8 million US 'ghost student' aid fraud. What Kenyans in America should know",
+      "slug": "five-kenyans-arrested-alleged-us-ghost-student-aid-fraud",
+      "category": "Diaspora",
+      "tags": [
+        "DCI",
+        "FBI",
+        "Operation Ghostbusters",
+        "US student aid",
+        "Meru"
+      ],
+      "key_points": [
+        "Kenya's DCI, helped by the FBI, arrested five Kenyans in Nairobi, Meru and Maua over an alleged fraud on US federal student aid.",
+        "Kenyan media say about $1.8 million (about KSh234 million) reached the suspects between 2022 and 2025.",
+        "The suspects have not yet been charged in Kenya. They are presumed innocent until a court decides.",
+        "The arrests are part of a wider US crackdown called Operation Ghostbusters, which US officials link to fraud worth more than $200 million."
+      ],
+      "content": "<p>Five Kenyans have been arrested in Kenya in a joint operation with American investigators. They are suspected of taking part in a scheme that allegedly stole US government money meant for college students. None of them has been convicted. They are presumed innocent until a court decides.</p>\n<h2>What happened</h2>\n<p>Detectives from Kenya's Directorate of Criminal Investigations (DCI) arrested the five in Nairobi, Meru and Maua, Citizen Digital and Kenyans.co.ke reported on Saturday, December 5. FBI officers based at the US Embassy in Nairobi supported the operation, according to Citizen Digital.</p>\n<p>Police seized more than 30 phones and computers, three vehicles and cash worth about KSh2 million, the two outlets reported. A sixth suspect is still being sought.</p>\n<p>The suspects were taken to Milimani Law Courts in Nairobi. Detectives asked for more time to hold them while they finish investigations and prepare charges, Kenyans.co.ke reported.</p>\n<h2>How the scheme allegedly worked</h2>\n<p>US officials call this a \"ghost student\" scheme. According to the US Department of Justice, it worked like this:</p>\n<ul>\n<li>Fraudsters used stolen American identities to apply for federal student aid.</li>\n<li>They enrolled fake students, who never attended class, at community colleges and universities.</li>\n<li>After tuition was paid, the extra aid money was sent to bank accounts opened in other people's names.</li>\n<li>The money was then moved abroad, sometimes changed into cryptocurrency, and used to buy cars, land and property.</li>\n</ul>\n<p>Kenyan media say about <strong>$1.8 million (about KSh234 million)</strong> reached the five suspects between January 2022 and June 2025. This figure comes from press reports. The US Justice Department has not published it.</p>\n<h2>Part of a bigger US case</h2>\n<p>In October, the US Justice Department announced charges in several US states under what it calls <strong>Operation Ghostbusters</strong>. It said the wider fraud may be worth \"well over $200 million\" and is linked to a network in Kenya.</p>\n<p>The US cases include a Kenyan man charged in Nebraska and three people charged in New Jersey, who prosecutors say acted as \"money mules\" to move the cash. The Justice Department also said it had seized more than $750,000 in cryptocurrency. It stressed that everyone charged is presumed innocent until proven guilty.</p>\n<p>The US Assistant Attorney General, Colin McDonald, said the operation \"is taking the fight against fraud across borders,\" as quoted by Kenyans.co.ke.</p>\n<h2>What this means for Kenyans in America</h2>\n<p>The case does not change any rules for Kenyan students in the US. But US colleges and aid offices are checking applications more closely, so genuine students may be asked for extra proof of identity. Being asked for documents is normal and is not an accusation.</p>\n<h2>What you can do</h2>\n<ul>\n<li><strong>Never lend your bank account</strong> to anyone to receive money for them, even a relative or friend. People who do this can be charged as money mules.</li>\n<li><strong>Do not share</strong> your Social Security number, student aid (FSA) login or bank details with anyone who promises easy money or \"help\" with school.</li>\n<li><strong>Check your records.</strong> If you see a student loan or college account you did not open, report it to the US Education Department's Office of Inspector General hotline at oig.ed.gov.</li>\n<li><strong>Got a letter from the FBI?</strong> The Justice Department says the FBI has written to known victims. Follow the steps in the letter or call your local FBI office.</li>\n</ul>",
+      "sources": [
+        {
+          "outlet": "Citizen Digital",
+          "title": "Five Kenyans arrested over multimillion-shilling US student aid fraud",
+          "url": "https://citizen.digital/article/five-kenyans-arrested-over-multimillion-shilling-us-student-aid-fraud-n395106",
+          "date": "2026-12-05"
+        },
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "DCI, U.S. Authorities Arrest Five Kenyans Over Alleged Ksh234 Million Student Aid Fraud",
+          "url": "https://www.kenyans.co.ke/news/130024-dci-us-authorities-arrest-five-kenyans-over-alleged-ksh234-million-student-aid-fraud",
+          "date": "2026-12-05"
+        },
+        {
+          "outlet": "Nation",
+          "title": "How five Kenyans were arrested in Sh234m US student aid fraud probe",
+          "url": "https://nation.africa/kenya/news/how-five-kenyans-were-arrested-in-sh234m-us-student-aid-fraud-probe-11240064",
+          "date": "2026-12-05"
+        },
+        {
+          "outlet": "US Department of Justice",
+          "title": "Justice Department unveils indictments in nationwide ghost student fraud scam linked to Kenyan network",
+          "url": "https://www.justice.gov/opa/pr/justice-department-unveils-indictments-nationwide-ghost-student-fraud-scam-linked-kenyan",
+          "date": "2026-10-29"
+        }
+      ],
+      "date": "2026-12-05T09:03:16Z",
+      "id": "2026-12-05-five-kenyans-arrested-in-kenya-over-alleged-18",
+      "image": "images/2026-12-05-five-kenyans-arrested-in-kenya-over-alleged-18.jpg",
+      "image_alt": "KASS-mtv news graphic: Five Kenyans arrested in Kenya over alleged $1.8 million US 'ghost student' aid fraud. What Kenyans in America should know"
+    },
+    {
       "title": "Sports roundup: Ngetich makes marathon debut in Valencia, McCarthy opens new case against FKF, Chelsea host Liverpool",
       "slug": "sports-roundup-ngetich-valencia-mccarthy-fkf-chelsea-liverpool",
       "category": "Sports",
@@ -2274,92 +2323,7 @@
       "id": "2026-11-26-sports-roundup-fkf-signs-ksh54m-red-cross-deal",
       "image": "images/2026-11-26-sports-roundup-fkf-signs-ksh54m-red-cross-deal.jpg",
       "image_alt": "KASS-mtv news graphic: Sports roundup: FKF signs KSh54m Red Cross deal, Liverpool win in Bruges, Bayern and PSG stumble"
-    },
-    {
-      "title": "World roundup: Houthi-Saudi fighting spreads to ports, Ukraine strike in Libya kills 2, Cairo tanker fire kills 31",
-      "slug": "world-roundup-houthi-saudi-libya-sudan-cairo-tariffs",
-      "category": "News",
-      "tags": [
-        "Saudi Arabia",
-        "Yemen",
-        "Libya",
-        "Sudan",
-        "Egypt"
-      ],
-      "key_points": [
-        "Houthi rebels and the Saudi-led coalition traded strikes on ports and oil sites; Iran says 2 more tankers hit mines.",
-        "Two Libyan officers died after a Ukrainian drone attack on a Russian warship in Benghazi.",
-        "Drone strikes in Sudan's Blue Nile state killed about 19 civilians, rights groups say.",
-        "A fuel tanker fire on a Cairo highway killed at least 31 people; the US proposed new tariffs on 14 economies."
-      ],
-      "content": "<p>Here are the biggest world stories of the last 24 hours, and what they mean for Kenyans and Africans.</p>\n<h2>1. Houthi-Saudi fighting spreads to ports and oil sites</h2>\n<p>Fighting between Yemen's Houthi rebels and the Saudi-led coalition grew this week. On Tuesday a Houthi drone hit a tower in Riyadh's financial district. Saudi authorities said 11 people were hurt. The coalition then struck Hodeidah port in Yemen, which, according to the UN, handles most of Yemen's aid. No casualty figures were given.</p>\n<p>On Wednesday the Houthis said they hit Saudi Arabia's Ras Tanura oil refinery. The coalition said it shot down four drones there and did not confirm any hit. The Houthis also told workers at Saudi Red Sea ports, including Jeddah, to leave. Early Thursday the coalition said it stopped two missiles aimed at Riyadh, Anadolu reported.</p>\n<p>Separately, Iran's Revolutionary Guard said two more oil tankers hit mines in the Strait of Hormuz on Wednesday. The ships were not named and the claim has not been independently confirmed.</p>\n<p><em>Why it matters:</em> Many Kenyans live and work in Saudi Arabia and the Gulf. Higher oil prices also push up fuel costs at home.</p>\n<h2>2. Ukraine's war reaches Libya</h2>\n<p>Two officers of Khalifa Haftar's Libyan National Army died on Tuesday of wounds from a Ukrainian sea-drone attack on a Russian warship in Benghazi on Sunday, AP and Al Jazeera reported. Ukraine's President Volodymyr Zelenskyy confirmed the attack. Kyiv says the ship was sunk; Libyan officials told AP it was badly damaged. The Libyan army has vowed to respond. Ukraine said it did not target Libyans.</p>\n<p><em>Why it matters:</em> Analysts say the attack could disrupt Russia's supply route to its forces in the Sahel, pulling Africa deeper into a war far away.</p>\n<h2>3. Sudan: drone strikes kill civilians in Blue Nile</h2>\n<p>Night drone strikes on homes in Damazin, capital of Sudan's Blue Nile state, killed 19 civilians on Tuesday, according to the rights group Emergency Lawyers. The Sudan Doctors Network gave a toll of 17. Both groups blamed the paramilitary Rapid Support Forces (RSF), which did not respond to Reuters. Blue Nile borders South Sudan and Ethiopia.</p>\n<p><em>Why it matters:</em> Fighting near East Africa's borders raises the risk of more people fleeing to neighbouring countries.</p>\n<h2>4. Egypt: tanker fire on Cairo highway kills 31</h2>\n<p>A fuel tanker crashed and caught fire on the Ring Road in Giza, part of Greater Cairo, on Wednesday evening. Egypt's Health Ministry said at least 31 people died and 21 were injured. More than two dozen vehicles burned. The cause has not been confirmed.</p>\n<h2>5. US proposes new tariffs on 14 economies</h2>\n<p>The US Trade Representative proposed new import taxes on 14 trading partners, including China, the European Union, India and Vietnam. Trade chief Jamieson Greer said most rates would be 15 to 20 percent and nothing would start for at least a couple of months, according to reports quoting CNBC. Public hearings start in January. No African country is on the list. Asian stock markets fell on the news.</p>\n<p><em>Why it matters:</em> Some of Kenya's competitors in selling clothes to the US are on the list, while Kenya is not.</p>",
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "title": "Saudi-led coalition intercepts Houthi attacks after Hodeidah strike",
-          "url": "https://www.aljazeera.com/news/2026/11/25/saudi-led-coalition-intercepts-houthi-attacks-after-hodeidah-strike",
-          "date": "2026-11-25"
-        },
-        {
-          "outlet": "The National",
-          "title": "Saudi-led coalition strikes Hodeidah port after Riyadh attack",
-          "url": "https://www.thenationalnews.com/news/mena/2026/11/25/saudi-led-coalition-strikes-hodeidah-port-after-riyadh-attack/",
-          "date": "2026-11-25"
-        },
-        {
-          "outlet": "Anadolu Agency",
-          "title": "Saudi-led coalition intercepts 2 Houthi ballistic missiles launched toward Riyadh",
-          "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-2-houthi-ballistic-missiles-launched-toward-riyadh/4138108",
-          "date": "2026-11-26"
-        },
-        {
-          "outlet": "OilPrice.com",
-          "title": "Iran Reports Fresh Tanker Explosions as Hormuz Attacks Intensify",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Fresh-Tanker-Explosions-as-Hormuz-Attacks-Intensify.html",
-          "date": "2026-11-25"
-        },
-        {
-          "outlet": "AP (via News4Jax)",
-          "title": "Libyan army vows retaliation after 2 naval officers die of wounds from Ukrainian drone attack",
-          "url": "https://www.news4jax.com/news/2026/11/25/2-libyan-naval-officers-die-of-wounds-from-ukrainian-drone-attack-on-russian-warship-in-benghazi/",
-          "date": "2026-11-25"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Two Libyan soldiers die after Ukraine attack on Russian vessel",
-          "url": "https://www.aljazeera.com/news/2026/11/25/two-libyan-soldiers-die-after-ukraine-attack-on-russian-vessel",
-          "date": "2026-11-25"
-        },
-        {
-          "outlet": "Reuters (via Yahoo News)",
-          "title": "Drone strikes kill 19 civilians in southeastern Sudan, says rights group",
-          "url": "https://www.yahoo.com/news/articles/drone-strikes-kill-19-civilians-104018651.html",
-          "date": "2026-11-25"
-        },
-        {
-          "outlet": "Xinhua",
-          "title": "Around 19 civilians killed in drone attacks in SE Sudan: volunteer groups",
-          "url": "https://english.news.cn/20261125/8669676aa809476288376b053122e9f7/c.html",
-          "date": "2026-11-25"
-        },
-        {
-          "outlet": "Gulf News (AFP)",
-          "title": "Cairo Ring Road fuel tanker crash fire kills at least 31 people",
-          "url": "https://gulfnews.com/world/mena/cairo-ring-road-fuel-tanker-crash-fire-kills-at-least-31-people-1.500761391",
-          "date": "2026-11-26"
-        },
-        {
-          "outlet": "CNBC",
-          "title": "U.S. proposes new tariffs on 14 trading partners, including China and the EU",
-          "url": "https://www.cnbc.com/2026/11/25/us-tariffs-trump-section-301.html",
-          "date": "2026-11-25"
-        }
-      ],
-      "date": "2026-11-26T04:51:56Z",
-      "id": "2026-11-26-world-roundup-houthi-saudi-fighting-spreads-to-ports-ukraine",
-      "image": "images/2026-11-26-world-roundup-houthi-saudi-fighting-spreads-to-ports-ukraine.jpg",
-      "image_alt": "KASS-mtv news graphic: World roundup: Houthi-Saudi fighting spreads to ports, Ukraine strike in Libya kills 2, Cairo tanker fire kills 31"
     }
   ],
-  "updated": "2026-12-05T04:47:40Z"
+  "updated": "2026-12-05T09:03:16Z"
 }
