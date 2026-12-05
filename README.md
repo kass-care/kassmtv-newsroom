@@ -16,7 +16,7 @@ in WordPress (ON / drafts only / OFF).
 ## Daily picture for the WhatsApp channel
 
 `python3 tools/make_daily.py --out /tmp/daily.png` draws "Today's top stories"
-(up to 4 headlines from today's stories in `feed.json`) on one 1080 × 1350 picture.
+(up to 6 headlines from today's stories in `feed.json`) on one 1080 × 1350 picture.
 Post it in the WhatsApp channel with the story links as the caption.
 
 ## Rules

@@ -36,6 +36,8 @@ CATEGORY_COLOURS = {
     "development": ((16, 185, 129), (2, 24, 16)),
     "sports": ((99, 102, 241), WHITE),
     "technology": ((168, 85, 247), WHITE),
+    "immigration": ((249, 115, 22), (26, 10, 0)),
+    "community": ((236, 72, 153), WHITE),
 }
 
 

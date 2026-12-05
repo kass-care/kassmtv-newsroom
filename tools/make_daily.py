@@ -2,10 +2,10 @@
 """Make the daily "Today on KASS-mtv" picture for the WhatsApp channel.
 
 Usage:
-  python3 tools/make_daily.py                 # today's stories (UTC date), else the newest 4
+  python3 tools/make_daily.py                 # today's stories (UTC date), else the newest 6
   python3 tools/make_daily.py --date 2026-11-22 --out images/daily/2026-11-22.png
 
-It reads feed.json and draws up to 4 headlines with their sections on one
+It reads feed.json and draws up to 6 headlines with their sections on one
 1080 x 1350 picture (good for WhatsApp channels, Status, Facebook and
 Instagram). KASS-mtv's own design only: no photos from other websites.
 """
@@ -27,15 +27,16 @@ from make_card import CATEGORY_COLOURS, NAVY, NAVY_2, RED, SOFT, WHITE, font, lo
 
 W, H = 1080, 1350
 PAD = 80
-ICONS = {"politics": "POLITICS", "diaspora": "DIASPORA", "news": "WORLD", "sports": "SPORTS"}
+ICONS = {"politics": "POLITICS", "diaspora": "DIASPORA", "immigration": "IMMIGRATION", "community": "COMMUNITY", "news": "WORLD", "sports": "SPORTS"}
+MAX = 6
 
 
 def pick(stories, day):
     todays = [s for s in stories if str(s.get("id", "")).startswith(day)]
     chosen = todays if todays else stories
-    order = ["politics", "diaspora", "news", "sports"]
-    chosen = sorted(chosen[:4], key=lambda s: order.index(s.get("category", "").lower()) if s.get("category", "").lower() in order else 9)
-    return chosen[:4]
+    order = ["politics", "diaspora", "immigration", "community", "news", "sports"]
+    chosen = sorted(chosen[:MAX], key=lambda s: order.index(s.get("category", "").lower()) if s.get("category", "").lower() in order else 9)
+    return chosen[:MAX]
 
 
 def make(stories, day, out):
@@ -61,9 +62,13 @@ def make(stories, day, out):
 
     # Stories
     y = 316
-    box_h = 200
-    gap = 16
-    head = font("Inter-ExtraBold.otf", 32)
+    cta_top = H - 168
+    if len(stories) <= 4:
+        box_h, gap, head, line_h, max_lines, pill_top, text_top = 200, 16, font("Inter-ExtraBold.otf", 32), 39, 3, 22, 70
+    else:
+        gap = 12
+        box_h = (cta_top - 18 - y - gap * (len(stories) - 1)) // len(stories)
+        box_h, head, line_h, max_lines, pill_top, text_top = box_h, font("Inter-ExtraBold.otf", 27), 33, 2, 14, 56
     for n, s in enumerate(stories):
         top = y + n * (box_h + gap)
         draw.rounded_rectangle([PAD, top, W - PAD, top + box_h], radius=26, fill=(255, 255, 255, 18), outline=(255, 255, 255, 40), width=2)
@@ -72,24 +77,23 @@ def make(stories, day, out):
         label = ICONS.get(cat, cat.upper())
         cf = font("Inter-ExtraBold.otf", 20)
         tw = draw.textlength(label, font=cf)
-        draw.rounded_rectangle([PAD + 28, top + 22, PAD + 28 + tw + 28, top + 56], radius=17, fill=bg)
-        draw.text((PAD + 42, top + 27), label, font=cf, fill=fg)
-        draw.text((W - PAD - 70, top + 14), str(n + 1), font=font("ArchivoBlack-Regular.ttf", 46), fill=(255, 255, 255, 70))
+        draw.rounded_rectangle([PAD + 28, top + pill_top, PAD + 28 + tw + 28, top + pill_top + 34], radius=17, fill=bg)
+        draw.text((PAD + 42, top + pill_top + 5), label, font=cf, fill=fg)
+        draw.text((W - PAD - 70, top + pill_top - 8), str(n + 1), font=font("ArchivoBlack-Regular.ttf", 46 if max_lines == 3 else 38), fill=(255, 255, 255, 70))
         title = s.get("title", "")
         for prefix in ("World roundup: ", "Sports roundup: "):
             if title.startswith(prefix):
                 title = title[len(prefix):]
         lines = wrap(draw, title, head, W - PAD * 2 - 56)
-        if len(lines) > 3:
-            lines = lines[:3]
+        if len(lines) > max_lines:
+            lines = lines[:max_lines]
             lines[-1] = lines[-1].rstrip(".,;:") + "…"
-        ty = top + 70
+        ty = top + text_top
         for line in lines:
             draw.text((PAD + 28, ty), line, font=head, fill=WHITE)
-            ty += 39
+            ty += line_h
 
     # Call to action
-    cta_top = H - 168
     draw.rounded_rectangle([PAD, cta_top, W - PAD, cta_top + 72], radius=36, fill=(37, 211, 102))
     cta = "Tap the links below to read  ↓"
     cf = font("Inter-ExtraBold.otf", 34)
