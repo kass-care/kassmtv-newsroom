@@ -36,7 +36,7 @@ $kassmtv_watch    = is_front_page() ? '#watch' : home_url( '/#watch' );
 
 			if ( $kassmtv_tip_page && 'publish' === $kassmtv_tip_page->post_status ) :
 				?>
-				<a class="k-topbar-link" href="<?php echo esc_url( get_permalink( $kassmtv_tip_page ) ); ?>"><?php esc_html_e( 'Send a tip', 'kassmtv' ); ?></a>
+				<a class="k-topbar-link" href="<?php echo esc_url( get_permalink( $kassmtv_tip_page ) ); ?>"><?php esc_html_e( 'Send us your story', 'kassmtv' ); ?></a>
 			<?php endif; ?>
 			<a class="k-topbar-link" href="<?php echo esc_url( is_front_page() ? '#newsletter' : home_url( '/#newsletter' ) ); ?>"><?php esc_html_e( 'Newsletter', 'kassmtv' ); ?></a>
 			<?php if ( kassmtv_option( 'whatsapp' ) ) : ?>

@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'KASSMTV_VERSION', '1.4.5' );
+define( 'KASSMTV_VERSION', '1.5.0' );
 
 require_once __DIR__ . '/inc/forms.php';
 require_once __DIR__ . '/inc/newsroom-pages.php';
@@ -427,11 +427,20 @@ function kassmtv_default_menu() {
 
 	$items = array(
 		array( __( 'News', 'kassmtv' ), kassmtv_news_url() ),
-		array( __( 'Platforms', 'kassmtv' ), home_url( '/#platforms' ) ),
-		array( __( 'Services', 'kassmtv' ), home_url( '/#services' ) ),
-		array( __( 'About', 'kassmtv' ), $about ? get_permalink( $about ) : home_url( '/#about' ) ),
-		array( __( 'Contact', 'kassmtv' ), $contact ? get_permalink( $contact ) : home_url( '/#contact' ) ),
 	);
+
+	// News sections, shown once they have at least one story.
+	foreach ( kassmtv_menu_sections() as $slug => $label ) {
+		$cat = get_category_by_slug( $slug );
+
+		if ( $cat && $cat->count > 0 ) {
+			$items[] = array( $label, get_category_link( $cat->term_id ) );
+		}
+	}
+
+	$items[] = array( __( 'Services', 'kassmtv' ), home_url( '/#services' ) );
+	$items[] = array( __( 'About', 'kassmtv' ), $about ? get_permalink( $about ) : home_url( '/#about' ) );
+	$items[] = array( __( 'Contact', 'kassmtv' ), $contact ? get_permalink( $contact ) : home_url( '/#contact' ) );
 
 	echo '<ul class="k-menu">';
 
@@ -441,6 +450,55 @@ function kassmtv_default_menu() {
 
 	echo '</ul>';
 }
+
+/**
+ * News sections in the top menu, in order: category slug => menu label.
+ */
+function kassmtv_menu_sections() {
+	return apply_filters(
+		'kassmtv_menu_sections',
+		array(
+			'politics'    => __( 'Politics', 'kassmtv' ),
+			'diaspora'    => __( 'Diaspora', 'kassmtv' ),
+			'immigration' => __( 'Immigration', 'kassmtv' ),
+			'community'   => __( 'Community', 'kassmtv' ),
+			'news'        => __( 'World', 'kassmtv' ),
+			'business'    => __( 'Business', 'kassmtv' ),
+			'sports'      => __( 'Sports', 'kassmtv' ),
+		)
+	);
+}
+
+/**
+ * Make the Immigration and Community sections once, so the newsroom
+ * and editors can file stories under them.
+ */
+function kassmtv_make_sections() {
+	if ( get_option( 'kassmtv_sections_v1' ) ) {
+		return;
+	}
+
+	$sections = array(
+		'immigration' => array( 'Immigration', 'US visas, green cards, citizenship and immigration rules that affect Kenyans in America.' ),
+		'community'   => array( 'Community', 'Kenyans in America: families, churches, achievements, events, memorials and fundraisers.' ),
+	);
+
+	foreach ( $sections as $slug => $section ) {
+		if ( ! get_category_by_slug( $slug ) && ! term_exists( $section[0], 'category' ) ) {
+			wp_insert_term(
+				$section[0],
+				'category',
+				array(
+					'slug'        => $slug,
+					'description' => $section[1],
+				)
+			);
+		}
+	}
+
+	update_option( 'kassmtv_sections_v1', 1, false );
+}
+add_action( 'admin_init', 'kassmtv_make_sections' );
 
 /**
  * Up to $limit categories that have posts, biggest first.

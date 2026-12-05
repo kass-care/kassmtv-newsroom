@@ -10,7 +10,9 @@ line (its card stays hidden while empty).
 
 == Menus ==
 Until a menu is chosen under Appearance > Menus ("KASS-mtv: top menu"),
-the header shows: News, Platforms, Services, About, Contact.
+the header shows: News, then the news sections that have stories
+(Politics, Diaspora, Immigration, Community, World, Business, Sports),
+then Services, About, Contact.
 
 == News ==
 The homepage fills itself from the posts: newest post = Top story,
@@ -29,3 +31,13 @@ then the latest stories. Give every post a featured image and a category.
 * Speed: Slider Revolution and Contact Form 7 files load only on pages
   that use them; no emoji script; fewer font weights; the top photo
   loads first.
+
+== 1.5: Fresh homepage, new sections, community stories ==
+* The page cache is cleared whenever a story goes live, so the homepage
+  shows new stories at once (LiteSpeed Cache, WP Rocket, W3 Total Cache,
+  WP Super Cache, WP Fastest Cache, Breeze).
+* New sections: Immigration and Community (made once, automatically).
+* The top menu lists the news sections that have stories.
+* "Send us your story": the form now asks what is being sent - a news tip,
+  community news, an event, a memorial, a fundraiser or an immigration
+  problem. The type shows in the email alert and in WP Admin > Story tips.

@@ -115,3 +115,51 @@ function kassmtv_speed_hints( $urls, $relation ) {
 	return $urls;
 }
 add_filter( 'wp_resource_hints', 'kassmtv_speed_hints', 10, 2 );
+
+/**
+ * Clear the saved (cached) copies of the site's pages.
+ *
+ * Hosting caches keep a copy of each page to make the site fast. Without
+ * this, the homepage can keep showing yesterday's stories for hours after
+ * a new story goes live. Works with LiteSpeed Cache (Hostinger), WP Rocket,
+ * W3 Total Cache, WP Super Cache, WP Fastest Cache and Breeze when present.
+ */
+function kassmtv_purge_page_cache() {
+	do_action( 'litespeed_purge_all' );
+	do_action( 'breeze_clear_all_cache' );
+
+	if ( function_exists( 'rocket_clean_domain' ) ) {
+		rocket_clean_domain();
+	}
+
+	if ( function_exists( 'w3tc_flush_all' ) ) {
+		w3tc_flush_all();
+	}
+
+	if ( function_exists( 'wp_cache_clear_cache' ) ) {
+		wp_cache_clear_cache();
+	}
+
+	if ( isset( $GLOBALS['wp_fastest_cache'] ) && is_object( $GLOBALS['wp_fastest_cache'] ) && method_exists( $GLOBALS['wp_fastest_cache'], 'deleteCache' ) ) {
+		$GLOBALS['wp_fastest_cache']->deleteCache( true );
+	}
+}
+
+/**
+ * When a story goes live (now or at its scheduled time), clear the cache
+ * so the homepage, section pages and "Most read" show it straight away.
+ *
+ * @param string  $new_status New status.
+ * @param string  $old_status Old status.
+ * @param WP_Post $post       Post.
+ */
+function kassmtv_purge_on_publish( $new_status, $old_status, $post ) {
+	if ( 'post' !== $post->post_type ) {
+		return;
+	}
+
+	if ( 'publish' === $new_status || 'publish' === $old_status ) {
+		kassmtv_purge_page_cache();
+	}
+}
+add_action( 'transition_post_status', 'kassmtv_purge_on_publish', 20, 3 );

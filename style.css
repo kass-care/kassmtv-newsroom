@@ -4,7 +4,7 @@ Theme URI: https://kassmtvusa.com
 Author: KASS MTV USA
 Author URI: https://kassmtvusa.com
 Description: The KASS-mtv Diaspora News theme. News first, with ad spaces (your own ads and Google AdSense), the KASS platforms, services, video and contact — built for phones and computers.
-Version: 1.4.5
+Version: 1.5.0
 Requires at least: 6.0
 Tested up to: 6.8
 Requires PHP: 7.4
@@ -3007,6 +3007,7 @@ h4 {
 }
 
 .k-field input,
+.k-field select,
 .k-field textarea {
 	width: 100%;
 	padding: 12px 14px;
@@ -3024,6 +3025,7 @@ h4 {
 }
 
 .k-field input:focus,
+.k-field select:focus,
 .k-field textarea:focus {
 	border-color: var(--k-dark);
 	outline: none;

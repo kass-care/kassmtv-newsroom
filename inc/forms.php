@@ -245,7 +245,14 @@ function kassmtv_handle_tip() {
 	$name    = isset( $_POST['kass_name'] ) ? sanitize_text_field( wp_unslash( $_POST['kass_name'] ) ) : '';
 	$contact = isset( $_POST['kass_contact'] ) ? sanitize_text_field( wp_unslash( $_POST['kass_contact'] ) ) : '';
 	$link    = isset( $_POST['kass_link'] ) ? esc_url_raw( wp_unslash( $_POST['kass_link'] ) ) : '';
+	$kind    = isset( $_POST['kass_kind'] ) ? sanitize_key( wp_unslash( $_POST['kass_kind'] ) ) : 'news';
 	// phpcs:enable
+
+	$kinds = kassmtv_story_kinds();
+
+	if ( ! isset( $kinds[ $kind ] ) ) {
+		$kind = 'news';
+	}
 
 	if ( mb_strlen( trim( $tip ) ) < 20 ) {
 		kassmtv_form_reply( false, __( 'Please tell us a little more (at least a sentence or two).', 'kassmtv' ), 'tip' );
@@ -257,7 +264,7 @@ function kassmtv_handle_tip() {
 		array(
 			'post_type'    => 'kass_tip',
 			'post_status'  => 'private',
-			'post_title'   => wp_trim_words( $tip, 10, '…' ),
+			'post_title'   => '[' . ucfirst( $kind ) . '] ' . wp_trim_words( $tip, 10, '…' ),
 			'post_content' => $tip,
 		)
 	);
@@ -266,13 +273,16 @@ function kassmtv_handle_tip() {
 		update_post_meta( $id, 'kass_name', $name );
 		update_post_meta( $id, 'kass_contact', $contact );
 		update_post_meta( $id, 'kass_link', $link );
+		update_post_meta( $id, 'kass_kind', $kind );
 
 		wp_mail(
 			get_option( 'admin_email' ),
-			__( 'New story tip on KASS-mtv', 'kassmtv' ),
+			/* translators: %s: kind of story, e.g. Community notice */
+			sprintf( __( 'New on KASS-mtv: %s', 'kassmtv' ), $kinds[ $kind ] ),
 			sprintf(
-				/* translators: 1: tip text 2: name 3: contact 4: link 5: admin link */
-				__( "A reader sent a story tip:\n\n%1\$s\n\nName: %2\$s\nContact: %3\$s\nLink: %4\$s\n\nSee all tips: %5\$s", 'kassmtv' ),
+				/* translators: 1: kind 2: tip text 3: name 4: contact 5: link 6: admin link */
+				__( "A reader sent us something.\n\nType: %1\$s\n\n%2\$s\n\nName: %3\$s\nContact: %4\$s\nLink: %5\$s\n\nSee everything sent: %6\$s", 'kassmtv' ),
+				$kinds[ $kind ],
 				$tip,
 				$name ? $name : '—',
 				$contact ? $contact : '—',
@@ -282,10 +292,24 @@ function kassmtv_handle_tip() {
 		);
 	}
 
-	kassmtv_form_reply( true, __( 'Thank you. Our newsroom has your tip.', 'kassmtv' ), 'tip' );
+	kassmtv_form_reply( true, __( 'Thank you. Our newsroom has it, and we will contact you if we need more details.', 'kassmtv' ), 'tip' );
 }
 add_action( 'admin_post_nopriv_kassmtv_tip', 'kassmtv_handle_tip' );
 add_action( 'admin_post_kassmtv_tip', 'kassmtv_handle_tip' );
+
+/**
+ * What readers can send: key => label.
+ */
+function kassmtv_story_kinds() {
+	return array(
+		'news'        => __( 'A news tip', 'kassmtv' ),
+		'community'   => __( 'Community news (achievement, wedding, graduation, new business)', 'kassmtv' ),
+		'event'       => __( 'An event (meeting, church, cultural or sports event)', 'kassmtv' ),
+		'memorial'    => __( 'A memorial or funeral notice', 'kassmtv' ),
+		'fundraiser'  => __( 'A fundraiser or family in need', 'kassmtv' ),
+		'immigration' => __( 'An immigration problem or question', 'kassmtv' ),
+	);
+}
 
 function kassmtv_tip_form() {
 	ob_start();
@@ -298,8 +322,17 @@ function kassmtv_tip_form() {
 		</div>
 
 		<label class="k-field">
-			<span><?php esc_html_e( 'What is the story? *', 'kassmtv' ); ?></span>
-			<textarea name="kass_tip" rows="6" required minlength="20" maxlength="5000" placeholder="<?php esc_attr_e( 'What happened, where, when, and who is involved?', 'kassmtv' ); ?>"></textarea>
+			<span><?php esc_html_e( 'What are you sending us?', 'kassmtv' ); ?></span>
+			<select name="kass_kind">
+				<?php foreach ( kassmtv_story_kinds() as $kassmtv_kind => $kassmtv_kind_label ) : ?>
+					<option value="<?php echo esc_attr( $kassmtv_kind ); ?>"><?php echo esc_html( $kassmtv_kind_label ); ?></option>
+				<?php endforeach; ?>
+			</select>
+		</label>
+
+		<label class="k-field">
+			<span><?php esc_html_e( 'Tell us about it *', 'kassmtv' ); ?></span>
+			<textarea name="kass_tip" rows="6" required minlength="20" maxlength="5000" placeholder="<?php esc_attr_e( 'What happened, where, when, and who is involved? For a memorial, fundraiser or event, include names, dates, the place and how people can help or attend.', 'kassmtv' ); ?>"></textarea>
 		</label>
 
 		<label class="k-field">
@@ -320,7 +353,7 @@ function kassmtv_tip_form() {
 
 		<p class="k-form-note"><?php esc_html_e( 'You can stay anonymous. We never publish your name or contact details without your permission.', 'kassmtv' ); ?></p>
 
-		<button type="submit" class="k-btn k-btn-dark"><?php esc_html_e( 'Send the tip', 'kassmtv' ); ?></button>
+		<button type="submit" class="k-btn k-btn-dark"><?php esc_html_e( 'Send it to KASS-mtv', 'kassmtv' ); ?></button>
 		<p class="k-form-msg" role="status" aria-live="polite" data-k-msg></p>
 	</form>
 	<?php

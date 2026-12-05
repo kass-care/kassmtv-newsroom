@@ -173,6 +173,10 @@ function kassmtv_autopilot_run( $force = false ) {
 	kassmtv_autopilot_log( 0 === $counts['failed'], $message );
 	delete_transient( 'kassmtv_autopilot_lock' );
 
+	if ( $counts['new'] && function_exists( 'kassmtv_purge_page_cache' ) ) {
+		kassmtv_purge_page_cache();
+	}
+
 	return $counts;
 }
 
