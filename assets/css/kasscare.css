@@ -1,0 +1,21 @@
+/* KassCare page (page-kasscare.php) — classic navy, cream and gold. */
+.kc{font-family:'Source Sans 3',system-ui,sans-serif;color:#2B2B2B;background:#FAF7F0;font-size:17px;line-height:1.65}
+.kc *,.kc *::before,.kc *::after{box-sizing:border-box}
+.kc h1,.kc h2,.kc h3,.kc p{letter-spacing:normal;text-transform:none}
+.kc a{color:#14213D}
+.kc a:hover{color:#7A5C1E}
+.kc a[style*="background:#14213D"]:hover{color:#FAF7F0;background:#0E1830 !important}
+.kc img,.kc svg{max-width:100%}
+.kc-wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.kc-serif{font-family:'Cormorant Garamond',Georgia,serif}
+.kc-grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:32px}
+.kc-grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:56px;align-items:center}
+.kc-navlinks{display:flex;gap:32px;flex-wrap:wrap}
+.kc ul{list-style:disc}
+@media (max-width:760px){
+  .kc-navlinks{display:none}
+  .kc-wrap{padding:0 20px}
+  .kc-hero-h{font-size:44px !important}
+  .kc h2{font-size:36px !important}
+  .kc-grid2{grid-template-columns:1fr}
+}

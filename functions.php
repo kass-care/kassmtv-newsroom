@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'KASSMTV_VERSION', '1.5.0' );
+define( 'KASSMTV_VERSION', '1.5.1' );
 
 require_once __DIR__ . '/inc/forms.php';
 require_once __DIR__ . '/inc/newsroom-pages.php';
@@ -112,6 +112,30 @@ function kassmtv_assets() {
 	}
 }
 add_action( 'wp_enqueue_scripts', 'kassmtv_assets' );
+
+/* -------------------------------------------------------------------------
+ * KassCare page: its own classic fonts and styles, only on /kasscare/
+ * ---------------------------------------------------------------------- */
+function kassmtv_kasscare_assets() {
+	if ( ! is_page( 'kasscare' ) ) {
+		return;
+	}
+
+	wp_enqueue_style(
+		'kassmtv-kasscare-fonts',
+		'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Source+Sans+3:wght@400;600;700&display=swap',
+		array(),
+		null
+	);
+
+	wp_enqueue_style(
+		'kassmtv-kasscare',
+		get_template_directory_uri() . '/assets/css/kasscare.css',
+		array( 'kassmtv-style', 'kassmtv-kasscare-fonts' ),
+		KASSMTV_VERSION
+	);
+}
+add_action( 'wp_enqueue_scripts', 'kassmtv_kasscare_assets' );
 
 function kassmtv_resource_hints( $urls, $relation ) {
 	if ( 'preconnect' === $relation ) {

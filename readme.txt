@@ -41,3 +41,10 @@ then the latest stories. Give every post a featured image and a category.
 * "Send us your story": the form now asks what is being sent - a news tip,
   community news, an event, a memorial, a fundraiser or an immigration
   problem. The type shows in the email alert and in WP Admin > Story tips.
+
+== 1.5.1: Classic KassCare page ==
+* kassmtvusa.com/kasscare now uses its own classic design (page-kasscare.php):
+  navy, cream and gold, KassCare's real features, the $79 Facility plan and
+  the $99 Provider Solo / $199 Provider Pro plans, with buttons straight
+  into app.kasscarehealth.com. It is used automatically for the page whose
+  slug is "kasscare"; the words typed into that page in WordPress are not shown.
