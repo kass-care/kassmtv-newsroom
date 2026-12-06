@@ -1,0 +1,51 @@
+{
+  "title": "Immigration court appeal deadline drops from 30 days to 10 on December 17",
+  "slug": "immigration-court-appeal-deadline-10-days-december-17",
+  "category": "Immigration",
+  "tags": [
+    "Board of Immigration Appeals",
+    "Justice Department",
+    "EOIR",
+    "deportation",
+    "asylum"
+  ],
+  "key_points": [
+    "From December 17, most people who lose before a US immigration judge will have 10 days, not 30, to appeal.",
+    "Thirty days remain only for some asylum cases decided on their merits.",
+    "Any issue not listed on the appeal form will be treated as given up.",
+    "Most appeals can be dismissed by one Board member within 15 days unless a majority votes to hear them."
+  ],
+  "content": "<p>People who lose their cases in US immigration court will have just 10 days to appeal from Thursday, December 17, down from 30 days, under a Justice Department rule that takes effect in 11 days.</p>\n<p>The final rule, \"Appellate Procedures for the Board of Immigration Appeals\", was published in the Federal Register on November 17 (91 FR 73876). It applies to decisions by immigration judges issued on or after December 17. Appeals already filed, and decisions issued before that date, stay under the old 30-day deadline.</p>\n<p>The Board of Immigration Appeals (BIA) is the appeals body inside the Justice Department's Executive Office for Immigration Review (EOIR). It hears challenges to immigration judges' rulings, most often deportation orders. Its rulings decide whether people facing deportation, Kenyans among them, can stay in the country.</p>\n<h2>Who keeps 30 days</h2>\n<p>The 30-day window survives only where a judge decided an asylum claim on its merits. If the judge applied any of three bars, the one-year filing deadline, a safe-third-country agreement or a previous asylum denial, the whole appeal falls under the 10-day limit, according to analyses by Immigration Analytics and GSM Global News. Appeals in withholding-only and Convention Against Torture-only cases can also face 10 days, VisaVerge reported, citing the Catholic Legal Immigration Network.</p>\n<h2>Other changes in the rule</h2>\n<ul>\n<li>Every issue must be listed on the notice of appeal (Form EOIR-26). Anything left out is treated as waived.</li>\n<li>Most appeals will be summarily dismissed by a single Board member within 15 days unless a majority of the Board's permanent members votes to accept the case. Bond and custody appeals are among the exceptions.</li>\n<li>Where an appeal goes ahead, both sides file briefs at the same time within 20 days. Reply briefs are no longer allowed and extensions are limited.</li>\n</ul>\n<h2>Why the government made the change, and the objections</h2>\n<p>The Justice Department says the Board's backlog has grown from about 35,800 pending cases in 2017 to more than 325,000 in 2026, and that electronic filing removes the mail delays that once justified 30 days. It first tried the changes in an interim rule in February. A federal court in Washington set parts of that rule aside in March, finding the government had skipped public comment. The department says the final rule, issued after more than 1,600 comments, fixes that problem.</p>\n<p>Immigrant rights lawyers say the rule will leave many people unable to appeal at all, especially those without a lawyer. Victoria Neilson of the National Immigration Project told VisaVerge it would let the Board \"rubber-stamp removal orders from immigration judges\". Immigration Analytics reported on December 1 that an emergency request had been made to a court to put the rule on hold before it starts. KASS-mtv could not confirm the status of that request.</p>\n<h2>Other dates this month</h2>\n<p>US Citizenship and Immigration Services (USCIS) changed where several family-based forms, including the I-130 and I-485, must be mailed on December 1. Packages sent to the old address are accepted if postmarked by January 4, 2027. From December 21, USCIS will only accept the 04/22/26 edition of Form I-131, the travel document application, and will reject older versions.</p>\n<p>Anyone with a case in immigration court should check their own deadlines now with an immigration lawyer or an accredited representative. The EOIR website lists free legal service providers by state.</p>",
+  "sources": [
+    {
+      "outlet": "Immigration Analytics",
+      "title": "BIA Appeal Final Rule Explained: 10-Day Deadline, Summary Dismissal",
+      "url": "https://immigration-analytics.com/2026/11/17/bia-appeal-final-rule-explained/",
+      "date": "2026-11-28"
+    },
+    {
+      "outlet": "VisaVerge",
+      "title": "DOJ finalizes Board of Immigration Appeals rule with 10-day filing deadline",
+      "url": "https://www.visaverge.com/uscis/doj-finalizes-board-of-immigration-appeals-rule-with-10-day-filing-deadline/",
+      "date": "2026-11-18"
+    },
+    {
+      "outlet": "GSM Global News",
+      "title": "US Immigration Appeal Deadline Cut to 10 Days From December 17",
+      "url": "https://gsmglobalnews.com/article/d20261127-sub7420-biaappeal1.html",
+      "date": "2026-11-27"
+    },
+    {
+      "outlet": "Federal Register",
+      "title": "Appellate Procedures for the Board of Immigration Appeals (2026-23320)",
+      "url": "https://www.federalregister.gov/d/2026-23320",
+      "date": "2026-11-17"
+    },
+    {
+      "outlet": "CitizenPath",
+      "title": "Weekly Immigration News: USCIS changed the address for family-based forms",
+      "url": "https://citizenpath.com/immigration-news/",
+      "date": "2026-12-04"
+    }
+  ]
+}
