@@ -28,14 +28,22 @@ from make_card import CATEGORY_COLOURS, NAVY, NAVY_2, RED, SOFT, WHITE, font, lo
 W, H = 1080, 1350
 PAD = 80
 ICONS = {"politics": "POLITICS", "diaspora": "DIASPORA", "immigration": "IMMIGRATION", "community": "COMMUNITY", "news": "WORLD", "sports": "SPORTS"}
-MAX = 6
+MAX = 7
+
+
+def is_sa(s):
+    return str(s.get("title", "")).startswith("South Africa roundup:")
 
 
 def pick(stories, day):
     todays = [s for s in stories if str(s.get("id", "")).startswith(day)]
     chosen = todays if todays else stories
-    order = ["politics", "diaspora", "immigration", "community", "news", "sports"]
-    chosen = sorted(chosen[:MAX], key=lambda s: order.index(s.get("category", "").lower()) if s.get("category", "").lower() in order else 9)
+    order = ["politics", "diaspora", "immigration", "community", "southafrica", "news", "sports"]
+
+    def key(s):
+        cat = "southafrica" if is_sa(s) else s.get("category", "").lower()
+        return order.index(cat) if cat in order else 9
+    chosen = sorted(chosen[:MAX], key=key)
     return chosen[:MAX]
 
 
@@ -65,6 +73,10 @@ def make(stories, day, out):
     cta_top = H - 168
     if len(stories) <= 4:
         box_h, gap, head, line_h, max_lines, pill_top, text_top = 200, 16, font("Inter-ExtraBold.otf", 32), 39, 3, 22, 70
+    elif len(stories) >= 7:
+        gap = 10
+        box_h = (cta_top - 18 - y - gap * (len(stories) - 1)) // len(stories)
+        box_h, head, line_h, max_lines, pill_top, text_top = box_h, font("Inter-ExtraBold.otf", 24), 29, 2, 10, 48
     else:
         gap = 12
         box_h = (cta_top - 18 - y - gap * (len(stories) - 1)) // len(stories)
@@ -74,14 +86,16 @@ def make(stories, day, out):
         draw.rounded_rectangle([PAD, top, W - PAD, top + box_h], radius=26, fill=(255, 255, 255, 18), outline=(255, 255, 255, 40), width=2)
         cat = s.get("category", "News").lower()
         bg, fg = {"news": ((16, 185, 129), (2, 24, 16))}.get(cat) or CATEGORY_COLOURS.get(cat, ((225, 29, 72), WHITE))
-        label = ICONS.get(cat, cat.upper())
+        label = "SOUTH AFRICA" if is_sa(s) else ICONS.get(cat, cat.upper())
+        if is_sa(s):
+            bg, fg = (250, 204, 21), (40, 30, 0)
         cf = font("Inter-ExtraBold.otf", 20)
         tw = draw.textlength(label, font=cf)
         draw.rounded_rectangle([PAD + 28, top + pill_top, PAD + 28 + tw + 28, top + pill_top + 34], radius=17, fill=bg)
         draw.text((PAD + 42, top + pill_top + 5), label, font=cf, fill=fg)
         draw.text((W - PAD - 70, top + pill_top - 8), str(n + 1), font=font("ArchivoBlack-Regular.ttf", 46 if max_lines == 3 else 38), fill=(255, 255, 255, 70))
         title = s.get("title", "")
-        for prefix in ("World roundup: ", "Sports roundup: "):
+        for prefix in ("World roundup: ", "Sports roundup: ", "South Africa roundup: "):
             if title.startswith(prefix):
                 title = title[len(prefix):]
         lines = wrap(draw, title, head, W - PAD * 2 - 56)
