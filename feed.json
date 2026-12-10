@@ -2,6 +2,511 @@
   "version": 1,
   "stories": [
     {
+      "title": "South Africa roundup: Ramaphosa refuses to quit, Constitution turns 30, Batohi grilled",
+      "slug": "south-africa-roundup-ramaphosa-constitution-batohi",
+      "category": "News",
+      "tags": [
+        "South Africa",
+        "Cyril Ramaphosa",
+        "Madlanga Commission",
+        "Shamila Batohi",
+        "Durban"
+      ],
+      "key_points": [
+        "President Cyril Ramaphosa told the National Assembly on Wednesday he will not resign and said the GNU coalition is intact.",
+        "South Africa marks 30 years since Nelson Mandela signed the Constitution in Sharpeville on 10 December 1996, with a three-day event at Constitution Hill.",
+        "Former prosecutions chief Shamila Batohi told the Madlanga commission she was briefed in March 2025 on alleged links between prosecutor Andrew Chauke and the 'Big Five' cartel.",
+        "Two police officers were shot near Durban early on Thursday as jewellery robbers fled; the suspects are still at large."
+      ],
+      "content": "<p>President Cyril Ramaphosa has rejected a call from the MK Party to step down, telling MPs that his coalition government is holding together. In Pretoria, former national prosecutions head Shamila Batohi faced a second day of questions at the Madlanga commission, while the country on Thursday marked 30 years of its Constitution.</p><h2>Ramaphosa tells MPs he will not resign</h2><p>Ramaphosa answered oral questions in the National Assembly on Wednesday, December 9, his last session with MPs this year. MK Party MP Philasande Mkhize asked him to resign, pointing to falling voter turnout and struggling municipalities. Mkhize said only 41 of 257 municipalities received clean audits, BusinessDay reported.</p><p>Ramaphosa refused. \"The GNU is intact,\" he said, adding that the Government of National Unity was making steady progress. According to EWN, he also said the coalition partners together drew more than 70% of the vote, and pointed to Parliament's backing for the NHI and BELA laws.</p><p>ActionSA's Athol Trollip raised the 2022 theft of US dollars at Ramaphosa's Phala Phala farm, noting that the president had once offered to resign over a parliamentary panel's report. Ramaphosa said he would leave the matter to the courts and other institutions. EFF leader Julius Malema asked about outsourcing, and Ramaphosa said the government wants more accounting work brought back in-house.</p><h2>Constitution marks 30 years</h2><p>Nelson Mandela signed South Africa's Constitution into law in Sharpeville on 10 December 1996, International Human Rights Day. The town was chosen to honour the 69 people killed there on 21 March 1960 while protesting against pass laws.</p><p>Ramaphosa was due to give the keynote address at the Constitutional Court in Braamfontein, Johannesburg, on Thursday morning, the government said. The programme includes a ceremonial signing of the Bill of Rights with Chief Justice Mandisa Maya and the launch of a commemorative coin by the South African Reserve Bank. The events form part of a three-day festival at Constitution Hill running until December 12.</p><h2>Batohi questioned on Chauke and Idac</h2><p>Shamila Batohi, who retired as National Director of Public Prosecutions at the start of 2026, gave her first evidence to the Madlanga commission on Wednesday. The commission is investigating alleged criminality, political interference and corruption in the justice system.</p><p>Batohi said national police commissioner Fannie Masemola and Crime Intelligence head Dumisani Khumalo briefed her in March 2025 that Andrew Chauke, the Director of Public Prosecutions for South Gauteng, was allegedly linked to a criminal network known as the \"Big Five\". According to Daily Maverick and SABC News, the briefing also named Vusimuzi \"Cat\" Matlala and former deputy national police commissioner Shadrack Sibiya. Batohi said these were allegations, not proof. Chauke was cleared by a separate inquiry in July 2026, and Daily Maverick reported that his side has not yet been put to the commission.</p><p>Messages shown at the hearing suggested Batohi was uneasy about how Andrea Johnson, then head of the Investigating Directorate Against Corruption (Idac), pursued Khumalo, Daily Maverick reported. Johnson has since been charged with defeating the ends of justice and is presumed innocent.</p><p>Batohi's questioning continues on Thursday. The commission must give its final report to Ramaphosa by 25 January 2027.</p><h2>Police shot near England cricket team's Durban hotel</h2><p>Armed robbers hit a jewellery store in a shopping mall in Umhlanga, north of Durban, in the early hours of Thursday. Police chased them, and the suspects fired at officers, wounding two, who were taken to hospital. The robbers' car crashed into a parked vehicle and they ran off on foot. Police said a manhunt is under way.</p><p>The scene was about a mile from the hotel where England's cricket team is staying, Sky Sports and CricTracker reported. England's plans have not changed, but players were told to stay alert. The first Test against South Africa starts in Johannesburg on December 17.</p>",
+      "sources": [
+        {
+          "outlet": "BusinessDay",
+          "title": "'I will not step down': Ramaphosa rejects calls to resign",
+          "url": "https://www.businessday.co.za/politics/2026-12-09-i-will-not-step-down-ramaphosa-rejects-calls-to-resign/",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "allAfrica (EWN, SABC News)",
+          "title": "South Africa Marks 30 Years of Its Constitution - South African News Briefs",
+          "url": "https://allafrica.com/stories/202612100135.html",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "South African Government",
+          "title": "President Cyril Ramaphosa commemorates 30th anniversary of the signing of South Africa's Constitution",
+          "url": "https://www.gov.za/news/media-advisories/government-activities/president-cyril-ramaphosa-commemorates-30th-anniversary",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "Daily Maverick",
+          "title": "'Case better be watertight': Messages reveal Batohi's fears about Johnson targeting Crime Intelligence",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-09-case-better-be-watertight-messages-reveal-batohis-fears-about-johnson-targeting-crime-intelligence/",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "EWN",
+          "title": "Madlanga Commission set to resume with further testimony relating to IDAC",
+          "url": "https://www.ewn.co.za/2026/12/09/madlanga-commission-set-to-resume-with-further-testimony-relating-to-idac",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "Sky Sports",
+          "title": "England's cricketers told to remain on alert at all times after shooting incident close to their team hotel in South Africa",
+          "url": "https://www.skysports.com/cricket/news/13622240/englands-cricketers-told-to-remain-on-alert-at-all-times-after-shooting-incident-close-to-their-team-hotel-in-south-africa",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "CricTracker",
+          "title": "England cricketers told to stay alert after shooting near their Umhlanga hotel",
+          "url": "https://www.crictracker.com/cricket-news/england-cricketers-told-to-stay-alert-after-shooting-near-their-umhlanga-hotel-9141/",
+          "date": "2026-12-10"
+        }
+      ],
+      "date": "2026-12-10T14:08:49Z",
+      "id": "2026-12-10-south-africa-roundup-ramaphosa-refuses-to-quit-constitution",
+      "image": "images/2026-12-10-south-africa-roundup-ramaphosa-refuses-to-quit-constitution.jpg",
+      "image_alt": "KASS-mtv news graphic: South Africa roundup: Ramaphosa refuses to quit, Constitution turns 30, Batohi grilled"
+    },
+    {
+      "title": "Orphaned at eight in Kenya, Emma Onsongo now runs her own law firm in Boston",
+      "slug": "emma-onsongo-boston-law-firm",
+      "category": "Community",
+      "tags": [
+        "Emma Nyabisi Onsongo",
+        "Boston",
+        "Massachusetts",
+        "Northeastern University",
+        "Starehe Girls' Centre"
+      ],
+      "key_points": [
+        "Kenyan lawyer Emma Nyabisi Onsongo runs Nyabisi Law LLC, a practice based in Boston, Massachusetts.",
+        "She came to the US in 2022 for a Master of Laws at Northeastern University School of Law.",
+        "Her name is on the New York Board of Law Examiners' list of candidates who passed the July 2025 bar exam.",
+        "She lost her mother, her only parent, in 2003 when she was eight, Diaspora Messenger reported."
+      ],
+      "content": "<p>A Kenyan woman who lost her only parent at the age of eight is now practising law in Massachusetts, where she has opened her own firm in Boston.</p><p>Emma Nyabisi Onsongo is the founder of Nyabisi Law LLC. Her story was told in a profile published on Wednesday, December 9, by Diaspora Messenger, a US-based Kenyan diaspora news site.</p><p>The firm's website describes it as a Massachusetts-based practice that also serves clients in Kenya. It lists four areas of work: family law and guardianship, care and protection cases, estate planning and civil litigation, and immigration.</p><h2>From boarding school to Starehe</h2><p>According to Diaspora Messenger, Onsongo's mother, who was raising the family alone, died in 2003. Onsongo was eight. She and her siblings were split up and sent to live with different relatives, and she was placed in a boarding school.</p><p>She went on to top her class and won a place at Starehe Girls' Centre in Nairobi. The profile credits several people with keeping her in school, among them the late Sr. Mary Mamwacha, Sr. Maryanne Nyamusi, who was headmistress of St. Mary's Nyabururu Boarding School, and Margaret Smart and her family.</p><p>She then studied law at the University of Nairobi with full funding from the Global Give Back Circle, Diaspora Messenger reported. After the Kenya School of Law she was admitted as an Advocate of the High Court of Kenya. In 2021 she co-founded a Kenyan firm, Magomere &amp; Nyabisi Co. Advocates.</p><h2>Northeastern and the New York bar</h2><p>In 2022 she moved to the US to take a Master of Laws (LLM) at Northeastern University School of Law in Boston. Diaspora Messenger said a full-tuition scholarship from the African Global Initiative paid for the course.</p><p>While at Northeastern she was one of three spring scholars named in December 2022 by the school's Program on Human Rights and the Global Economy. The law school said she would be placed with the Massachusetts Law Reform Institute in Boston, doing research and advocacy in its family law and domestic violence department.</p><p>Onsongo then sat the New York bar exam. Her name, \"Onsongo, Emma Nyabisi\", appears on the New York State Board of Law Examiners' list of candidates who passed the July 2025 exam. Diaspora Messenger said she passed at her first attempt and transferred her score to Massachusetts, where she was admitted to practise. It did not give the date of her admission there.</p><h2>Transferring the score</h2><p>New York uses the Uniform Bar Exam, whose scores can be carried over to other states that accept it, Massachusetts among them. That route lets a lawyer who passes in New York seek admission in Massachusetts without sitting a second exam.</p><p>Onsongo's firm says on its website that it offers \"practical, client-centered legal guidance\" to people in Massachusetts and Kenya.</p>",
+      "sources": [
+        {
+          "outlet": "Diaspora Messenger",
+          "title": "Emma Nyabisi Onsongo: From Orphan to Attorney in USA",
+          "url": "https://diasporamessenger.com/2026/12/emma-nyabisi-onsongo-from-orphan-to-attorney-in-usa/",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "New York State Board of Law Examiners",
+          "title": "July 2025 bar exam pass list",
+          "url": "https://www.nybarexam.org/EXJ25/OR210.html",
+          "date": "2025"
+        },
+        {
+          "outlet": "Northeastern University School of Law",
+          "title": "PHRGE Announces Its Spring Scholars",
+          "url": "https://law.northeastern.edu/phrge-announces-its-spring-scholars/",
+          "date": "2022-12-16"
+        },
+        {
+          "outlet": "Nyabisi Law LLC",
+          "title": "Nyabisi Law LLC website",
+          "url": "https://nyabisilaw.com",
+          "date": "2026-08-26"
+        }
+      ],
+      "date": "2026-12-10T14:08:49Z",
+      "id": "2026-12-10-orphaned-at-eight-in-kenya-emma-onsongo-now",
+      "image": "images/2026-12-10-orphaned-at-eight-in-kenya-emma-onsongo-now.jpg",
+      "image_alt": "KASS-mtv news graphic: Orphaned at eight in Kenya, Emma Onsongo now runs her own law firm in Boston"
+    },
+    {
+      "title": "Supreme Court splits over Trump's deportations to third countries",
+      "slug": "supreme-court-splits-third-country-deportations",
+      "category": "Immigration",
+      "tags": [
+        "US Supreme Court",
+        "DHS v. D.V.D.",
+        "Third-country deportations",
+        "South Sudan",
+        "Liberia"
+      ],
+      "key_points": [
+        "The US Supreme Court heard arguments on Wednesday, December 9, in DHS v. D.V.D., over deporting people to countries not named in their removal orders.",
+        "Justices appeared divided; several questioned whether 24 hours' notice is enough to raise a fear of torture.",
+        "Third-country removals continue while the case is pending, under a September 29 Supreme Court order.",
+        "A ruling is expected by the end of the court's term in late June or early July 2027."
+      ],
+      "content": "<p>The US Supreme Court appeared divided on Wednesday, December 9, as it heard arguments over the Trump administration's practice of deporting immigrants to countries that are not their own and were not named in their removal orders, often with only 24 hours' notice.</p><p>The case, <em>Department of Homeland Security v. D.V.D.</em> (No. 26-426), will decide whether federal courts can review the policy at all, and if so, whether it gives people a fair chance to say they would be tortured or persecuted in the new country. Removals to third countries are continuing while the justices decide.</p><h2>How the policy works</h2><p>Under Department of Homeland Security (DHS) guidance issued after a January 2025 executive order, the government can send a person with a final deportation order to a third country without telling them where they are going, if that country has given general assurances that deportees will not be harmed. Where there are no such assurances, DHS must give notice and allow 24 hours for the person to raise a fear of torture, which US Citizenship and Immigration Services (USCIS) then screens, according to SCOTUSblog.</p><p>CBS News reported that more than 30 countries have agreed to take such deportees. Most have gone to Mexico, but countries named in coverage of the case include South Sudan, Libya, Liberia, the Central African Republic and El Salvador. Liberia has agreed to receive 1,200 third-country deportees, according to CBS News.</p><h2>The arguments in court</h2><p>Solicitor General D. John Sauer, arguing for the government, said federal law strips courts of the power to hear these challenges. Roll Call reported that he described the 24-hour window as a courtesy rather than a legal requirement, and that the deportations depend on diplomatic negotiations and tight timelines.</p><p>Matthew Adams, the lawyer for the immigrants, said the administration had broken with about 50 years of practice by giving no hearing and no chance to challenge a country's assurances. He told the court that immigration judges granted more than 6,000 protection requests in 2024 involving countries that later gave the administration what he called boilerplate assurances, CBS News reported.</p><h2>What the justices said</h2><p>Chief Justice John Roberts raised concern about courts second-guessing executive decisions that involve diplomatic relations. He also asked what a person receives in the 24 hours before removal, including whether they are told how to reach a lawyer.</p><p>Justice Brett Kavanaugh pressed the government on why the notice period could not be 72 hours. \"The delay between 24 and 72 hours is a huge problem?\" he asked, according to CBS News and Roll Call.</p><p>Justice Samuel Alito said court challenges could drag on for months and that some deportees are hardened criminals whom their home countries will not take back. Justice Sonia Sotomayor answered that most people affected have not been, and asked how someone in detention could find a lawyer and build a case in a day.</p><p>Justice Elena Kagan raised the risk that a third country could send deportees on to a place where they face torture. Justice Neil Gorsuch called it a sprawling case and suggested immigrants could bring individual challenges instead of a class action. Justice Amy Coney Barrett said the questions of procedure may be very difficult, but that the challengers first had to clear jurisdictional hurdles, SCOTUSblog reported.</p><h2>How the case reached the court</h2><p>The lawsuit began in March 2025, when four immigrants sued in federal court in Massachusetts. US District Judge Brian Murphy blocked third-country removals without written notice and a meaningful chance to object, and in February 2026 struck down the policy. The 1st US Circuit Court of Appeals largely upheld him on September 18, 2026. On September 29 the Supreme Court paused that ruling, letting removals continue, and agreed to hear the case. The court's three liberal justices said they would have refused the pause.</p><h2>What happens next</h2><p>A decision is expected by the end of the term in late June or early July 2027.</p><p>Kenyans and other Africans who have a final order of removal, or who won protection from being sent to their home country, should check their own situation with an immigration lawyer or a DOJ-accredited representative.</p>",
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "title": "Supreme Court grapples with Trump's \"third-country\" deportation policy",
+          "url": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "SCOTUSblog",
+          "title": "Supreme Court appears split over Trump administration's policy for deportation of immigrants to third-party countries",
+          "url": "https://www.scotusblog.com/2026/12/supreme-court-appears-split-over-trump-administrations-policy-for-deportation-of-immigrants-to-t/",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "Roll Call",
+          "title": "Supreme Court wrestles with Trump's deportations",
+          "url": "https://www.rollcall.com/2026/12/09/supreme-court-wrestles-with-trumps-deportations",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "SCOTUSblog",
+          "title": "Justices to hear challenge to Trump administration's deportation of immigrants to third-party countries",
+          "url": "https://scotusblog.com/2026/12/justices-to-hear-challenge-to-trump-administrations-deportation-of-immigrants-to-third-party-cou/",
+          "date": "2026-12-04"
+        }
+      ],
+      "date": "2026-12-10T14:08:49Z",
+      "id": "2026-12-10-supreme-court-splits-over-trumps-deportations-to-third",
+      "image": "images/2026-12-10-supreme-court-splits-over-trumps-deportations-to-third.jpg",
+      "image_alt": "KASS-mtv news graphic: Supreme Court splits over Trump's deportations to third countries"
+    },
+    {
+      "title": "Sports roundup: Real Madrid win 4-2 at Arsenal, Porto stun Liverpool, FKF boss reassures fans",
+      "slug": "real-madrid-beat-arsenal-porto-stun-liverpool-fkf",
+      "category": "Sports",
+      "tags": [
+        "Real Madrid",
+        "Arsenal",
+        "Liverpool",
+        "Harambee Stars",
+        "Hussein Mohamed"
+      ],
+      "key_points": [
+        "Real Madrid won 4-2 at Arsenal on Wednesday and became the first team into the Champions League round of 16.",
+        "Porto came from behind to beat Liverpool 2-1 at Anfield, with Borja Sainz scoring in the 89th minute.",
+        "FKF president Hussein Mohamed promised the Harambee Stars full support before AFCON 2027 but has not named a new coach.",
+        "Three of Benni McCarthy's former Harambee Stars staff have joined South African club Cape Town City."
+      ],
+      "content": "<p>Real Madrid beat Arsenal 4-2 at the Emirates Stadium in London on Wednesday night to become the first club through to the round of 16 of the UEFA Champions League. In the other big result of the night, Porto came from a goal down to win 2-1 at Liverpool.</p><p>Kylian Mbappé scored twice for Madrid. Yan Diomande also scored inside the first four minutes, and Jude Bellingham added a fourth just before half-time. All six goals came in the first half. Martin Ødegaard and Viktor Gyökeres replied for Arsenal. Madrid have won all six league-phase games and have 18 points, three more than Barcelona. Mbappé now leads the competition with eight goals, IOL reported, and Yahoo Sports said he passed Lionel Messi's record of 78 Champions League goals scored before the age of 28.</p><h2>Liverpool caught late at Anfield</h2><p>Florian Wirtz put Liverpool ahead. Porto levelled when a shot by Pepê was deflected in off Liverpool's Trey Nyoni about ten minutes from time. Borja Sainz then scored the winner in the 89th minute. UEFA said the defeat left Liverpool seventh.</p><p>In Germany, Guinea striker Serhou Guirassy scored a second-half penalty as Borussia Dortmund came from behind to beat Inter Milan 2-1. Federico Dimarco had given Inter the lead just before the break, and Maximilian Beier won it for Dortmund in the 95th minute. It was Guirassy's fifth goal in the competition this season, according to IOL.</p><p>Wednesday's other results:</p><ul><li>Real Betis 0-0 Como</li><li>PSV Eindhoven 1-1 Atlético Madrid</li><li>LASK 2-2 Fenerbahçe</li><li>Slovan Bratislava 0-3 Shakhtar Donetsk</li><li>Lens 4-0 Bodø/Glimt</li><li>Stuttgart 0-1 Lille</li></ul><p>Como, Betis and Dortmund are level on 13 points. Slovan Bratislava are the only side without a point after six games. The league phase now breaks until the new year.</p><h2>FKF president speaks on Harambee Stars</h2><p>Football Kenya Federation (FKF) president Hussein Mohamed told fans not to worry about the national team after the sacking of coach Benni McCarthy. Speaking in Nairobi, he promised the Harambee Stars the best possible preparation for the 2027 Africa Cup of Nations, which Kenya co-hosts with Uganda and Tanzania, and an experienced technical bench. \"It is not time for politics right now, it is time to work,\" he said, according to Capital FM.</p><p>He did not name a new coach or give a date for an appointment. Belgian Tom Saintfiet remains the name most widely linked with the job, but FKF has not confirmed it. Africa Top Sports reported on Thursday that Jonathan McKinstry, the former Gor Mahia coach who now manages Gambia, is also a candidate. It cited no source, and FKF has not commented.</p><p>McCarthy has taken FKF to FIFA over unpaid salary, Kenyan outlets reported.</p><h2>McCarthy's former staff move to Cape Town City</h2><p>Three members of McCarthy's Harambee Stars staff have found new work in South Africa. Vasili Manousakis, his former assistant, is the new head coach of second-tier Cape Town City, replacing Andries Ulderink. Former Bafana Bafana goalkeeper Moeneeb Josephs joins him as goalkeeper coach, and Pilela Maposa as performance analyst. Cape Town City are fourth in the league after four games without a win. Manousakis' first match is against Highbury FC on Friday, December 11, according to K24 Digital.</p><h2>Europa League on Thursday, Premier League at the weekend</h2><p>Sunderland play AC Milan in the Europa League on Thursday, December 10, at 12:00 noon Pacific (11:00pm Kenya). Bayer Leverkusen host Beşiktaş and Lyon host Union Saint-Gilloise at the same time. Earlier, Juventus play Hapoel Beer Sheva in Bucharest at 9:45am Pacific (8:45pm Kenya). Sport News Africa lists Crystal Palace at Jagiellonia and Celtic at Omonia Nicosia in the early slot, and Bournemouth at home to Viktoria Plzen in the late one.</p><p>Premier League leaders Arsenal, on 31 points, host Bournemouth on Sunday. Key games:</p><ul><li>Saturday, December 12: Liverpool v Leeds, 7:00am Pacific (6:00pm Kenya)</li><li>Saturday, December 12: Manchester City v Chelsea, 9:30am Pacific (8:30pm Kenya)</li><li>Sunday, December 13: Arsenal v Bournemouth, 6:00am Pacific (5:00pm Kenya)</li><li>Sunday, December 13: Crystal Palace v Manchester United, 11:00am Pacific (10:00pm Kenya)</li><li>Monday, December 14: Hull City v Tottenham, 12:00 noon Pacific (11:00pm Kenya)</li></ul>",
+      "sources": [
+        {
+          "outlet": "UEFA",
+          "title": "Champions League highlights and round-up: Real Madrid win thriller at Arsenal to qualify, Porto beat Liverpool, Dortmund leave it late",
+          "url": "https://www.uefa.com/uefachampionsleague/news/02ac-2244b9dcbe25-4147e55a5c4c-1000--champions-league-highlights-and-round-up-real-madrid-win/",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "IOL",
+          "title": "Real Madrid down Arsenal to reach Champions League last 16, Liverpool beaten",
+          "url": "https://iol.co.za/sport/soccer/uefa-champions-league/2026-12-10-real-madrid-down-arsenal-to-reach-champions-league-last-16-liverpool-beaten/",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "Yahoo Sports",
+          "title": "Champions League scores, results: Real Madrid clinches Round of 16 berth with win over Arsenal; Liverpool stunned by Porto",
+          "url": "https://sports.yahoo.com/soccer/live/champions-league-live-scores-updates-highlights-arsenal-vs-real-madrid-liverpool-vs-porto-190000904.html",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "Capital FM",
+          "title": "FKF president gives way forward for Harambee Stars after McCarthy dismissal",
+          "url": "https://capitalfm.africa/fkf-president-gives-way-forward-for-harambee-stars-after-mccarthy-dismissal/",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "Pulse Kenya",
+          "title": "FKF President Promises New Dawn for Harambee Stars After Benni McCarthy Sacking",
+          "url": "https://www.pulse.co.ke/story/fkf-president-promises-new-dawn-for-harambee-stars-after-benni-mccarthy-sacking-2026121010515969463",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "Africa Top Sports",
+          "title": "Jonathan McKinstry Emerges as Candidate for Harambee Stars Coaching Job",
+          "url": "https://en.africatopsports.com/jonathan-mckinstry-emerges-as-candidate-for-harambee-stars-coaching-job/",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "K24 Digital",
+          "title": "Benni McCarthy's assistants at Harambee Stars secure coaching jobs in South Africa",
+          "url": "https://k24.digital/sports/benni-mccarthys-assistants-at-harambee-stars-secure-coaching-jobs-in-south-africa",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "Pulse Kenya",
+          "title": "Benni McCarthy's Harambee Stars assistants land new jobs one week after Kenya sacking",
+          "url": "https://www.pulse.co.ke/story/benni-mccarthys-harambee-stars-assistants-land-new-jobs-one-week-after-kenya-sacking-2026120913054483686",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "Mozzart Sport",
+          "title": "Former Harambee Stars coach outlines ambitions after landing new job in South Africa",
+          "url": "https://www.mozzartsport.co.ke/football/news/former-harambee-stars-coach-outlines-ambitions-after-landing-new-job-in-south-africa/71261",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "Sport News Africa",
+          "title": "Europa League fixtures: midweek schedule and kick-off times (10 December 2026)",
+          "url": "https://sportnewsafrica.com/en/news/europa-league-fixtures-midweek-schedule-and-kick-off-times-10-december-2026/",
+          "date": "2026-12-07"
+        },
+        {
+          "outlet": "World Today Journal",
+          "title": "TV Schedule Dec 10: Europa League Matchday, Biathlon World Cup Opens, Figure Skating Grand Prix Final",
+          "url": "https://world-today-journal.com/tv-schedule-dec-10-europa-league-matchday-biathlon-world-cup-opens-figure-skating-grand-prix-final/",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "Sport News Africa",
+          "title": "Premier League fixtures: weekend schedule and kick-off times (12-14 December 2026)",
+          "url": "https://sportnewsafrica.com/en/news/premier-league-fixtures-weekend-schedule-and-kick-off-times-12-14-december-2026/",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "Fox Sports",
+          "title": "2026 English Premier League Schedule and Fixtures",
+          "url": "https://www.foxsports.com/soccer/premier-league/schedule?date=2026-12-12",
+          "date": "2026-12-09"
+        }
+      ],
+      "date": "2026-12-10T14:08:49Z",
+      "id": "2026-12-10-sports-roundup-real-madrid-win-4-2-at-arsenal",
+      "image": "images/2026-12-10-sports-roundup-real-madrid-win-4-2-at-arsenal.jpg",
+      "image_alt": "KASS-mtv news graphic: Sports roundup: Real Madrid win 4-2 at Arsenal, Porto stun Liverpool, FKF boss reassures fans"
+    },
+    {
+      "title": "World roundup: Senate stalls as shutdown nears, Fed raises rates, WHO seeks Ebola truce",
+      "slug": "world-roundup-shutdown-fed-ebola-truce",
+      "category": "News",
+      "tags": [
+        "United States",
+        "Federal Reserve",
+        "DR Congo",
+        "Israel",
+        "Russia"
+      ],
+      "key_points": [
+        "The US House passed a stopgap bill 344-74 to fund the government to March 19, but a Senate test vote on a larger package failed; funding runs out at 11:59pm ET on Friday.",
+        "The Federal Reserve raised its key interest rate by a quarter point to 4%-4.25%, its second hike since September.",
+        "WHO chief Tedros asked the UN Security Council to back a truce of at least six months in eastern DR Congo so the Ebola outbreak can be contained.",
+        "Israel's Knesset votes on Thursday on Gadi Eisenkot's government, which would end Benjamin Netanyahu's time as prime minister."
+      ],
+      "content": "<h2>House passes stopgap, Senate stalls before Friday deadline</h2><p>The US House of Representatives on Wednesday passed a short-term funding bill by 344 votes to 74, but the Senate has not agreed on a way forward, leaving a government shutdown possible at the end of the week. Funding runs out at 11:59pm Eastern time on Friday, December 11 (8:59pm Pacific, 7:59am Saturday in Kenya).</p><p>The House bill keeps most of the government running at current levels until March 19. It also gives full-year funding to veterans affairs, military construction and Congress itself, and extends farm programmes to September.</p><p>In the Senate, a procedural vote on a much larger package failed on Wednesday. That package would have combined government funding with the annual defence policy bill, a farm bill, extra aviation money and an extension of a surveillance programme. Democrats, including Senator Tim Kaine of Virginia, said the text was not final. A Democratic amendment to bar Pentagon money for offensive operations in the Iran war without approval from Congress was still being negotiated. Majority Leader John Thune then took a first step towards taking up the House bill.</p><p>President Donald Trump has threatened to pull US troops from Europe, Asia and Africa and cut aid to Ukraine if there is no deal.</p><h2>Federal Reserve raises interest rates again</h2><p>The US Federal Reserve on Wednesday raised its benchmark interest rate by a quarter of a percentage point, to a range of 4% to 4.25%. It is the second increase since September. The decision was unanimous, according to Yahoo Finance.</p><p>Inflation has risen since the Iran war began in late February and pushed up oil prices. The Fed's preferred price measure rose at a 3.8% annual rate in October, against a 2% target. Most Fed officials expect two or three more hikes in 2027. Chair Kevin Warsh said the Fed was using its tools to lower inflation in a strong economy. Trump had called for a large rate cut and said rates were far too high.</p><h2>WHO asks UN Security Council for a six-month truce in Congo to fight Ebola</h2><p>World Health Organization chief Tedros Adhanom Ghebreyesus asked the UN Security Council on Wednesday to back a truce of at least six months in eastern DR Congo so health workers can reach Ebola patients. He said the main obstacle was a \"lack of security\", not money or vaccines.</p><p>The outbreak has caused more than 12,700 confirmed cases and over 6,300 deaths since May across eight provinces. The virus is still spreading in four of them, where fighting continues between Congolese forces and Rwanda-backed rebels. The WHO has recorded 119 attacks on health workers and facilities. The strain, Bundibugyo, has no approved vaccine or treatment. The mandate of the UN peacekeeping mission, MONUSCO, expires on December 20, and its renewal could include the truce call.</p><p>For Kenyans: Kenya is one of the countries that have reported cases linked to the outbreak; the WHO says each has prevented or quickly contained spread, according to AP.</p><h2>Israel's parliament votes on Eisenkot government</h2><p>Israel's Knesset votes on Thursday on a new government led by former army chief Gadi Eisenkot. If it is approved, he will be sworn in as Israel's 15th prime minister and Benjamin Netanyahu will become opposition leader.</p><p>On Wednesday, Eisenkot's Yashar party signed a coalition deal with the ultra-Orthodox United Torah Judaism, which had long been allied with Netanyahu, the Times of Israel reported. As part of the deal, Yashar dropped its election pledge to draft almost all ultra-Orthodox men into the army. The coalition has promised a state inquiry into the October 7 attack and to carry out Trump's Gaza plan.</p><h2>Putin says capture of all of Donetsk is \"inevitable\"</h2><p>Russian President Vladimir Putin said on Thursday that Russia's full takeover of Ukraine's Donetsk region was certain and only the timing was open, Reuters reported from his annual televised press conference in Moscow. He claimed Russian forces control 92% of the region and that Russia holds the initiative on the battlefield.</p><p>Putin did not speak about the US-mediated peace talks, which are largely deadlocked. He also pledged to strengthen Russia's military presence in its Baltic exclave of Kaliningrad.</p>",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "US House passes stopgap funding bill as government shutdown looms",
+          "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "Yahoo News",
+          "title": "Government shutdown live updates: Key Senate vote fails after House passes government funding bill",
+          "url": "https://yahoo.com/news/politics/live/government-shutdown-live-updates-congress-struggles-to-reach-a-deal-with-2-days-left-before-funding-lapses-170327490.html",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "The Boston Report",
+          "title": "House passes stopgap 344-74 but Senate stalls on bigger bill",
+          "url": "https://thebostonreport.com/2026/12/10/house-passes-stopgap-344-74-but-senate-stalls-on-bigger-bill-leaving-friday-shutdown-deadline-unresolved",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "Just Security",
+          "title": "Early Edition: December 10, 2026",
+          "url": "https://www.justsecurity.org/178053/early-edition-december-10-2026/",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "Federal Reserve",
+          "title": "Implementation Note issued December 9, 2026",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "Yahoo Finance",
+          "title": "Fed raises interest rates by quarter percentage point, projects at least 2 more hikes next year",
+          "url": "https://finance.yahoo.com/economy/policy/article/fed-raises-interest-rates-by-quarter-percentage-point-projects-at-least-2-more-hikes-next-year-205600290.html",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "ABC News",
+          "title": "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
+          "url": "https://abcnews.com/Business/federal-reserve-expected-raise-interest-rates-ratcheting-inflation/story?id=138750377",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "UN News",
+          "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
+          "url": "https://news.un.org/en/story/2026/12/1168970",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "AP (via WKMG)",
+          "title": "UN health chief urges UN to demand a truce to tackle Ebola epidemic in Congo",
+          "url": "https://www.clickorlando.com/news/world/2026/12/09/un-health-chief-urges-un-to-demand-a-truce-to-tackle-ebola-epidemic-in-congo/",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "Times of Israel",
+          "title": "Knesset set to approve Eisenkot's coalition, paving way for new era of Israeli politics",
+          "url": "https://www.timesofisrael.com/knesset-to-vote-on-eisenkots-coalition-today-paving-way-for-new-era-of-israeli-politics/",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "The Media Line",
+          "title": "Knesset Sets Thursday Confidence Vote and Swearing-In Ceremony for Eisenkot Government",
+          "url": "https://themedialine.org/news/knesset-sets-thursday-confidence-vote-and-swearing-in-ceremony-for-eisenkot-government/",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "Reuters (via Yahoo News)",
+          "title": "Putin takes questions on Ukraine war at annual press conference and phone-in",
+          "url": "https://www.yahoo.com/news/articles/putin-takes-questions-ukraine-war-113126434.html",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "Reuters (via Yahoo News UK)",
+          "title": "Putin doubles down on Ukraine war aims as Russians ask when it will end",
+          "url": "https://uk.news.yahoo.com/putin-doubles-down-ukraine-war-123620619.html",
+          "date": "2026-12-10"
+        }
+      ],
+      "date": "2026-12-10T14:08:48Z",
+      "id": "2026-12-10-world-roundup-senate-stalls-as-shutdown-nears-fed",
+      "image": "images/2026-12-10-world-roundup-senate-stalls-as-shutdown-nears-fed.jpg",
+      "image_alt": "KASS-mtv news graphic: World roundup: Senate stalls as shutdown nears, Fed raises rates, WHO seeks Ebola truce"
+    },
+    {
+      "title": "Kenya to appeal after High Court voids $2.45bn health deal with the US",
+      "slug": "kenya-appeal-us-health-deal-ruling",
+      "category": "Diaspora",
+      "tags": [
+        "Kenya",
+        "United States",
+        "Aden Duale",
+        "Okiya Omtatah",
+        "Patricia Nyaundi"
+      ],
+      "key_points": [
+        "Justice Patricia Nyaundi of the High Court on Tuesday, December 8, nullified the Kenya-US health cooperation framework and a health data-sharing agreement.",
+        "She found Kenyans were not given a chance to take part before the deals were signed on December 4, 2025, and refused the government's request for a 30-day stay.",
+        "Health CS Aden Duale said the government will obey the orders but appeal, and that HIV, TB and malaria treatment will continue.",
+        "The US had committed $1.6 billion and Kenya $850 million under the deal, the first under Washington's America First health funding policy."
+      ],
+      "content": "<p>The Kenyan government says it will go to the Court of Appeal after the High Court struck down the health funding agreement it signed with the United States a year ago, the first deal of its kind under President Donald Trump's America First global health policy.</p><p>Justice Patricia Nyaundi ruled at the Milimani High Court in Nairobi on Tuesday, December 8, that the Kenya-US Cooperation Framework for Health and a separate Health Data Sharing Agreement violated the Constitution. She declared both nullified with immediate effect. The government asked her to suspend the orders for 30 days to allow diplomatic and legislative consultations. She refused.</p><p>Under the framework, the US committed $1.6 billion and Kenya $850 million, a total of $2.45 billion, according to the Associated Press. The money was aimed at HIV/AIDS, malaria and tuberculosis, with an emphasis on faith-based health providers. The Nation reported that the US share, about Sh206 billion, was spread over five years.</p><h2>Why the judge threw the deals out</h2><p>Foreign Affairs Cabinet Secretary Musalia Mudavadi and US Secretary of State Marco Rubio signed the framework on December 4, 2025, with President William Ruto watching, the Nation reported.</p><p>Justice Nyaundi found that the process leading to the signing broke Article 10 of the Constitution, which requires public participation. The Standard reported that she said the agreements were made public only after they were signed, leaving Kenyans with a decision already made. She also found that the framework was a binding agreement between two states, not a mere administrative arrangement, so the government could not skip its constitutional duties.</p><p>On the data-sharing deal, the court found no Data Protection Impact Assessment was done before signing, as the Data Protection Act requires. Critics had warned that the deal could give the US access to Kenyans' medical records. The Standard reported that the judge described health data, including records of people living with HIV and of children, as a national strategic asset.</p><p>The government had argued in court that the framework was a non-binding policy roadmap for 2026 to 2030, and Attorney-General Dorcas Oduor said only aggregated data that could not identify anyone would be shared.</p><h2>Who brought the case</h2><p>Busia Senator Okiya Omtatah, the Law Society of Kenya and the Consumers Federation of Kenya (Cofek) filed petitions, which the court heard together. They argued the deal was signed without public participation, without proper parliamentary oversight and without consulting counties, and that it put sensitive health data at risk.</p><p>Omtatah told the AP the ruling was \"refreshing\" and said Americans should respect local laws when they sign such deals.</p><h2>What the government says</h2><p>Health CS Aden Duale said in a statement on Tuesday that the Attorney-General would file the appeal. He said the government would comply with the court orders until the appeal is decided, Citizen Digital reported.</p><p>Duale said HIV, TB and malaria treatment, immunisation and maternal and child health services will continue, and urged patients not to stop taking their medicine. He said the ministry is working with counties and development partners to keep drugs and other supplies flowing, and that health data remains protected under Kenyan law.</p><p>None of the reports reviewed by KASS-mtv carried a response from the US government or the US Embassy in Nairobi by Thursday.</p><h2>A case that has been in court for a year</h2><p>Omtatah first went to court in December 2025, days after the signing. The High Court issued orders on December 19, 2025 stopping the government from implementing the framework. A three-judge Court of Appeal bench lifted those orders in May 2026, saying a suspension could disrupt HIV, TB, malaria and immunisation services, and gave its full reasons in October. It said at the time that it was not deciding whether the deal was constitutional.</p><p>That question has now been answered by the High Court. The Court of Appeal will decide whether the ruling stands. No date for the appeal had been announced by Thursday.</p>",
+      "sources": [
+        {
+          "outlet": "Associated Press via ABC News",
+          "title": "A Kenyan court nullifies a $2.5bn 'America First' health deal",
+          "url": "https://abcnews.com/International/wireStory/kenyan-court-nullifies-25bn-america-health-deal-138747785",
+          "date": "2026-12-08"
+        },
+        {
+          "outlet": "PBS NewsHour (AP)",
+          "title": "Kenyan court nullifies $2.5B 'America First' health deal with Trump administration",
+          "url": "https://www.pbs.org/newshour/health/kenyan-court-nullifies-2-5b-america-first-health-deal-with-trump-administration",
+          "date": "2026-12-08"
+        },
+        {
+          "outlet": "Nation",
+          "title": "High Court nullifies Sh208bn Kenya-US health deal over lack of public participation",
+          "url": "https://nation.africa/kenya/news/kenyan-court-voids-us-health-funding-pact--11242944",
+          "date": "2026-12-08"
+        },
+        {
+          "outlet": "The Standard",
+          "title": "Court nullifies Sh208b Kenya-US health deal over constitutional breaches",
+          "url": "https://www.standardmedia.co.ke/health/health-science/article/2001563858/court-nullifies-sh208b-kenya-us-health-deal-over-constitutional-breaches",
+          "date": "2026-12-08"
+        },
+        {
+          "outlet": "Citizen Digital",
+          "title": "Gov't to appeal High Court decision on Kenya-US health deal - CS Duale",
+          "url": "https://citizen.digital/article/govt-to-appeal-high-court-decision-on-kenya-us-health-deal-cs-duale-n395317",
+          "date": "2026-12-08"
+        },
+        {
+          "outlet": "Citizen Digital",
+          "title": "Court of Appeal lifts orders blocking Kenya-U.S health deal",
+          "url": "https://citizen.digital/article/court-of-appeal-lifts-orders-blocking-kenya-us-health-deal-n391972",
+          "date": "2026-10-13"
+        }
+      ],
+      "date": "2026-12-10T14:08:48Z",
+      "id": "2026-12-10-kenya-to-appeal-after-high-court-voids-245bn",
+      "image": "images/2026-12-10-kenya-to-appeal-after-high-court-voids-245bn.jpg",
+      "image_alt": "KASS-mtv news graphic: Kenya to appeal after High Court voids $2.45bn health deal with the US"
+    },
+    {
+      "title": "Ruto hosts Gachagua's Wamunyoro neighbours at Sagana as ex-DP hits back from home",
+      "slug": "ruto-hosts-wamunyoro-residents-sagana-gachagua-responds",
+      "category": "Politics",
+      "tags": [
+        "William Ruto",
+        "Rigathi Gachagua",
+        "Wamunyoro",
+        "Sagana State Lodge",
+        "Nyeri"
+      ],
+      "key_points": [
+        "President Ruto hosted residents of Wamunyoro, Rigathi Gachagua's home village, at Sagana State Lodge in Nyeri on Thursday morning.",
+        "On the same day, Gachagua spoke at his Wamunyoro home and rejected Ruto's description of him as a brother.",
+        "On Wednesday in Othaya, Ruto said he would not kneel to anyone to visit Wamunyoro, saying he kneels only to God.",
+        "The first phase of Ruto's Mt Kenya tour ends on December 11; a second phase runs from December 16 to 18."
+      ],
+      "content": "<p>President William Ruto on Thursday morning hosted residents of Wamunyoro, the Nyeri County village that is home to his former deputy Rigathi Gachagua, at Sagana State Lodge. Gachagua used a meeting at his Wamunyoro home the same day to attack the President and reject any suggestion that the two are still brothers.</p><p>The Sagana meeting came on the sixth day of Ruto's development tour of the Mt Kenya region, where his ruling UDA party and Gachagua's Democracy for the Citizens Party (DCP) are competing for votes ahead of the August 2027 General Election.</p><h2>The meeting at Sagana</h2><p>Ruto confirmed the meeting in a post on X, saying he had hosted Wamunyoro residents at the State Lodge \"this morning\". National Assembly Majority Leader Kimani Ichung'wah and Public Service Cabinet Secretary Geoffrey Ruku were with him, according to The Star and Tuko.</p><p>The President greeted the visitors warmly, telling them they had not visited him for many days and promising to come back to see them more often, The Star reported. He also thanked the people of Mathira, the constituency that includes Wamunyoro, for receiving him. The number of residents who attended was not reported.</p><p>According to The Star, Ruto did not mention Gachagua by name at the meeting. During the 2022 campaign, Gachagua had promised Wamunyoro residents they would eat \"rice and meat\" at State House.</p><h2>Gachagua's reply from Wamunyoro</h2><p>Speaking at Wamunyoro on Thursday, Gachagua, who was impeached as Deputy President in October 2024, accused Ruto of speaking gently about him in Mt Kenya while attacking him elsewhere in the country. He said Ruto had called him a tribalist and \"Mr Texas\" in other regions, and dared the President to repeat those words in Mt Kenya, People Daily reported.</p><p>\"I am not your brother,\" Gachagua said, according to People Daily. He also called Ruto a coward and blamed him for the deaths of young people during the 2024 protests against the Finance Bill. These are Gachagua's claims. No response from Ruto to them had been reported by Thursday afternoon.</p><p>Gachagua further claimed that some crowds at Ruto's events had been paid to attend, and said he had told his supporters to go to the President's meetings and take any money handed out. People Daily noted that it could not verify the claims.</p><p>Capital FM reported that Gachagua was hosting elders from Nyeri County at his residence and told them he would spend the Christmas period building alliances with other communities instead of taking a long holiday. He said he had already reached out to leaders in Ukambani, Western, Kisii and the Coast, and asked the elders to back formal talks with them. He described the effort as a response to what he called the government's attempt to isolate Mt Kenya.</p><h2>Ruto's message in Othaya</h2><p>The exchange followed Ruto's stop in Othaya on Wednesday. There, he told residents that Gachagua had said he should kneel and go to Wamunyoro. \"I don't kneel to anyone, I kneel only to God,\" Ruto said in Kiswahili, according to The Star.</p><p>He asked voters to judge leaders by their work rather than by noise or insults, and said his government had delivered on most of its promises in farming, education, roads and health. Earlier on Wednesday, in Nyandarua County, he launched construction of the 19-kilometre KALRO-Ngano-Kwa Lord road in Ol Joro Orok and flagged off a Sh30 million electricity connection project, The Star reported.</p><p>Earlier in the tour, in Embu and Meru, Ruto said Gachagua would not dictate to anyone how to vote, Mwakilishi reported. In Tharaka Nithi, KBC quoted him as saying anyone who claims he will choose leaders for residents \"is a conman\".</p><h2>What comes next</h2><p>The first phase of the tour, which covers nine Mt Kenya counties, ends on Friday, December 11. Ruto is due back in the region for a second phase from December 16 to 18, according to The Star. He said in Othaya that he would also return next year so voters can assess his record before the 2027 election.</p>",
+      "sources": [
+        {
+          "outlet": "The Star",
+          "title": "Ruto hosts Wamunyoro residents at Sagana State Lodge",
+          "url": "https://www.the-star.co.ke/news/2026-12-10-ruto-hosts-wamunyoro-residents-at-sagana-state-lodge",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "The Star",
+          "title": "'I only kneel before God': Ruto takes Mt Kenya tour to Gachagua's doorstep in Nyeri",
+          "url": "https://www.the-star.co.ke/news/2026-12-09-ruto-takes-mt-kenya-tour-to-gachaguas-doorstep-in-nyeri",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "People Daily",
+          "title": "Ruto takes political battle to Gachagua's Wamunyoro backyard",
+          "url": "https://peopledaily.digital/inside-politics/ruto-takes-political-battle-to-gachaguas-wamunyoro-backyard",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "People Daily",
+          "title": "Gachagua to Ruto: I cannot be your brother",
+          "url": "https://peopledaily.digital/inside-politics/gachagua-to-ruto-i-cannot-be-your-brother",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "Capital FM",
+          "title": "Gachagua rules out Christmas break, says focus is on building wider political alliances",
+          "url": "https://capitalfm.africa/gachagua-rules-out-christmas-break-says-focus-is-on-building-wider-political-alliances/",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "Tuko (via Ghanamma)",
+          "title": "William Ruto Hosts Wamunyoro Residents at Sagana State Lodge",
+          "url": "https://www.ghanamma.com/2026/12/10/william-ruto-hosts-wamunyoro-residents-at-sagana-state-lodge/",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "Mwakilishi",
+          "title": "Ruto Hits Back at Gachagua During Mt Kenya Tour: 'You're Not Going to Dictate to Anyone'",
+          "url": "https://mwakilishi.com/news/2026-12-09/ruto-hits-back-at-gachagua-during-mt-kenya-tour-youre-not-going-to-dictate-to",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "KBC",
+          "title": "Ruto takes on Gachagua over political control of Mt Kenya",
+          "url": "https://www.kbc.co.ke/ruto-takes-on-gachagua-over-political-control-of-mt-kenya/",
+          "date": "2026-12-05"
+        }
+      ],
+      "date": "2026-12-10T14:08:48Z",
+      "id": "2026-12-10-ruto-hosts-gachaguas-wamunyoro-neighbours-at-sagana-as",
+      "image": "images/2026-12-10-ruto-hosts-gachaguas-wamunyoro-neighbours-at-sagana-as.jpg",
+      "image_alt": "KASS-mtv news graphic: Ruto hosts Gachagua's Wamunyoro neighbours at Sagana as ex-DP hits back from home"
+    },
+    {
       "title": "South Africa roundup: Pretoria works to bring home Pakistan mine victims, man rushes Madlanga panel",
       "slug": "south-africa-roundup-reko-diq-madlanga-ramaphosa-g20",
       "category": "News",
@@ -1909,378 +2414,7 @@
       "id": "2026-12-04-sports-roundup-hakimi-and-chawinga-win-caf-awards",
       "image": "images/2026-12-04-sports-roundup-hakimi-and-chawinga-win-caf-awards.jpg",
       "image_alt": "KASS-mtv news graphic: Sports roundup: Hakimi and Chawinga win CAF awards, McCarthy warns FKF, late winners for Liverpool and Chelsea"
-    },
-    {
-      "title": "World roundup: Russian strike on Kyiv mall kills 4, NATO split on missile response, floods hit Gaza tents, UN site in Sudan hit",
-      "slug": "world-roundup-kyiv-mall-strike-nato-gaza-floods-sudan-nyala",
-      "category": "News",
-      "tags": [
-        "Ukraine",
-        "NATO",
-        "Gaza",
-        "Sudan",
-        "United Nations"
-      ],
-      "key_points": [
-        "A Russian drone strike on a shopping centre in Kyiv killed 4 people and injured 26, police said.",
-        "NATO foreign ministers met in Brussels but found no agreement on shooting down Russian missiles over Ukraine.",
-        "Storms flooded thousands of tents in Gaza. The UN chief told Israel to remove all obstacles to aid.",
-        "A suspected drone hit a building housing UN staff in Nyala, Sudan. No one was hurt."
-      ],
-      "content": "<p>Here are the biggest world stories of the last 24 hours.</p>\n<h2>Ukraine: Russian strike on Kyiv shopping centre kills 4</h2>\n<p>A Russian strike hit the roof of the Oasis shopping centre in Kyiv's Obolon district on Thursday morning, December 3. The mall sits above the Heroiv Dnipra metro station. Kyiv police said 4 people were killed and 26 injured, Interfax-Ukraine reported. Earlier figures from Kyiv Mayor Vitali Klitschko put the injured at 12. The Kyiv Independent reported that there was no air raid alert at the time.</p>\n<p>It was the third day in a row of daytime attacks on the capital. Ukrainian officials said Russian strikes across the country on Wednesday killed at least 24 people, Euronews reported. President Volodymyr Zelensky said a Russian drone had <strong>“struck an ordinary shopping centre”</strong>, according to The Guardian, carried by The Irish Times. Klitschko declared Friday a day of mourning in Kyiv.</p>\n<p>Debris damaged several diplomatic buildings, including the German embassy and the British ambassador's home. Germany summoned Russia's ambassador in Berlin. Russia said it shot down more than 900 Ukrainian drones overnight across 20 regions; this could not be independently confirmed.</p>\n<h2>NATO: no agreement on shooting down Russian missiles over Ukraine</h2>\n<p>NATO foreign ministers met in Brussels on Wednesday, December 2. Poland asked allies to discuss shooting down Russian missiles and drones over Ukraine after three Russian cruise missiles entered Polish airspace on November 20, Al Jazeera reported.</p>\n<p>NATO Secretary-General Mark Rutte said there was “no consensus” on that idea, according to Radio Free Europe/Radio Liberty (RFE/RL). Germany's foreign minister, Johann Wadephul, said NATO should defend allied territory, no more and no less. US Secretary of State Marco Rubio warned the war could spread but said the danger had not reached an emergency level. RFE/RL reported that Rubio said the US is not leaving NATO but is “recalibrating” its commitments around the world.</p>\n<p><em>What this means for Kenyans:</em> a wider war in Europe could push up fuel and food prices worldwide, including in Kenya.</p>\n<h2>Gaza: storms flood tents as UN calls for more aid</h2>\n<p>Heavy rain flooded tents and hospital wards in Gaza this week. Gaza's government media office said more than 20,000 tents were flooded or damaged, Dawn reported. Arab News reported that a 5-year-old boy drowned in floodwater in Al-Qarara, north of Khan Younis.</p>\n<p>UN Secretary-General António Guterres called on Israel to “immediately remove all obstacles” to aid and let in tents, pumps and heavy machinery, his spokesperson said. COGAT, the Israeli agency that handles aid to Gaza, said it had helped bring in more than 103,000 tents and 9,400 truckloads of winter supplies, according to Dawn.</p>\n<h2>Sudan: suspected drone strike hits UN staff building in Nyala</h2>\n<p>A suspected drone strike hit a building housing UN staff and international aid workers in Nyala, South Darfur, Al Jazeera reported, citing AFP. Nyala is controlled by the paramilitary Rapid Support Forces (RSF). No one was physically harmed. It was not said who carried out the strike.</p>\n<p>Guterres said he was “appalled”. Denise Brown, the UN's top aid official in Sudan, was inside the building. The UN says drone attacks in Sudan have killed more than 1,630 civilians this year, and the war has forced about 13 million people from their homes.</p>\n<p><em>What this means for Kenyans:</em> Kenya hosts refugees from Sudan, and many aid groups working there run their regional operations from Nairobi. Attacks on aid workers make it harder to help civilians.</p>",
-      "sources": [
-        {
-          "outlet": "Interfax-Ukraine",
-          "title": "Injured in strike on Kyiv's Obolonskyi district mall rises to 26, 4 killed – police",
-          "url": "https://en.interfax.com.ua/news/general/1246554.html",
-          "date": "2026-12-03"
-        },
-        {
-          "outlet": "The Kyiv Independent",
-          "title": "Russia strikes shopping center in Kyiv, killing at least 4, injuring 12",
-          "url": "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/",
-          "date": "2026-12-03"
-        },
-        {
-          "outlet": "The Irish Times / The Guardian",
-          "title": "Russia strikes shopping centre as it bombs Kyiv for third consecutive day",
-          "url": "https://www.irishtimes.com/world/europe/2026/12/03/russia-strikes-shopping-centre-as-it-bombs-kyiv-for-third-consecutive-day/",
-          "date": "2026-12-03"
-        },
-        {
-          "outlet": "Euronews",
-          "title": "At least 24 killed in Russian strikes across Ukraine, with four more dead in Kyiv shopping centre attack",
-          "url": "https://www.euronews.com/2026/12/03/at-least-24-killed-in-russian-strikes-across-ukraine-with-four-more-dead-in-kyiv-shopping-",
-          "date": "2026-12-03"
-        },
-        {
-          "outlet": "RFE/RL",
-          "title": "At NATO, No Consensus Over Response To Russia's Threats As Allies Face Risk Of Ukraine War Spillover",
-          "url": "https://www.rferl.org/a/nato-rubio-ukraine-russia-war/33912063.html",
-          "date": "2026-12-03"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
-          "url": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in",
-          "date": "2026-12-03"
-        },
-        {
-          "outlet": "Arab News",
-          "title": "Stop blocking aid to Gaza, UN chief tells Israel as 5-year-old drowns in floodwaters",
-          "url": "https://www.arabnews.com/middle-east/stop-blocking-aid-to-gaza-un-chief-tells-israel-as-5-year-old-drowns-in-floodwaters-3015138",
-          "date": "2026-12-03"
-        },
-        {
-          "outlet": "Dawn",
-          "title": "Heavy rain floods tents, hospitals in Gaza",
-          "url": "https://www.dawn.com/news/2048667/heavy-rain-floods-tents-hospitals-in-gaza",
-          "date": "2026-12-03"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "UN chief condemns drone strike on humanitarian site in Sudan",
-          "url": "https://www.aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan",
-          "date": "2026-12-03"
-        }
-      ],
-      "date": "2026-12-04T04:48:23Z",
-      "id": "2026-12-04-world-roundup-russian-strike-on-kyiv-mall-kills",
-      "image": "images/2026-12-04-world-roundup-russian-strike-on-kyiv-mall-kills.jpg",
-      "image_alt": "KASS-mtv news graphic: World roundup: Russian strike on Kyiv mall kills 4, NATO split on missile response, floods hit Gaza tents, UN site in Sudan hit"
-    },
-    {
-      "title": "US warns green card dates could move back or freeze before September 2027. What Kenyans in America should know",
-      "slug": "us-warns-green-card-dates-could-move-back-2027-kenyans",
-      "category": "Diaspora",
-      "tags": [
-        "Green card",
-        "US State Department",
-        "Visa Bulletin",
-        "Kenyans in the US"
-      ],
-      "key_points": [
-        "The US State Department has warned that some immigrant visa dates may move backward, or visas may run out, before the US fiscal year ends on September 30, 2027.",
-        "It has not said which family or work categories are most at risk.",
-        "Kenya is not on the list of 75 countries whose immigrant visas were paused in January 2026, according to the State Department's notice.",
-        "Kenyans waiting for a green card should check the monthly Visa Bulletin and keep their papers ready."
-      ],
-      "content": "<p>Kenyans in the United States who are waiting for a green card, or who have relatives waiting in Kenya, may face longer waits next year. The US State Department has warned that some immigrant visa dates could move backward, and some categories could even close for a while, before the end of the US government's 2027 financial year on September 30, 2027.</p>\n<p>The warning was reported this week by Mwakilishi, a Kenyan diaspora news site, and by YEN.com.gh in Ghana. YEN said the department warned that immigrant visa numbers <strong>“could be reduced or suspended entirely.”</strong></p>\n<h2>What the warning says, in simple words</h2>\n<p>Every year the US gives out a fixed number of family and work green cards. Each applicant has a <strong>priority date</strong>, usually the day their petition was filed. Each month the State Department publishes the <strong>Visa Bulletin</strong>, which shows whose turn has come.</p>\n<p>In recent months many of those dates moved forward, so more people became eligible. According to both outlets, the department now says demand may force it to move some dates back. This is called <strong>retrogression</strong>. If a yearly limit is reached, a category can be marked “unavailable” until the new year starts on October 1.</p>\n<p>The outlets say the department linked the recent changes to two presidential proclamations, numbers 10949 and 10998. The department did not say which categories are closest to their limits.</p>\n<h2>Is Kenya affected?</h2>\n<ul>\n<li>The warning applies to applicants from all countries. It does not single out Kenya, according to the reports.</li>\n<li>Kenyan applicants are counted under the “All Chargeability Areas” column of the Visa Bulletin, the column for most countries. Mwakilishi says Kenyans and Nigerians face the risk of dates moving back.</li>\n<li>Kenya is <strong>not</strong> on the list of 75 countries whose immigrant visa issuance the State Department paused from January 21, 2026. That list includes Kenya's neighbours Tanzania, Uganda, Ethiopia, Somalia and South Sudan, according to the department's notice, last updated in February.</li>\n<li>The warning is about immigrant visas (green cards). It does not change tourist or student visas.</li>\n</ul>\n<p>Separately, Mwakilishi reported on Thursday that a bill in the US Congress could clear the green card backlog. The bill has not been named in the reports and has not passed, so nothing has changed yet.</p>\n<h2>What you can do</h2>\n<ul>\n<li><strong>Know your priority date.</strong> It is on your I-797 approval or receipt notice for the I-130 (family) or I-140 (work) petition.</li>\n<li><strong>Check the Visa Bulletin every month</strong> on travel.state.gov. Look at the “All Chargeability Areas” column and your category (for example F1, F2A, F4 or EB-2).</li>\n<li><strong>Act quickly when your date is current.</strong> If you are in the US, ask your lawyer about filing the I-485. If your relative is in Kenya, answer any National Visa Center request fast.</li>\n<li><strong>Keep documents ready</strong>: valid passports, birth and marriage certificates, police certificates and the affidavit of support. Delays on your side can cost you a place if dates move back.</li>\n<li><strong>Use only official websites</strong> such as uscis.gov and travel.state.gov. Nobody can sell you a faster green card.</li>\n<li><strong>Get proper advice</strong> from a licensed immigration lawyer or a US Justice Department–accredited representative before making big decisions such as travel.</li>\n</ul>\n<p>KASS-mtv will report when the State Department publishes its next Visa Bulletin.</p>",
-      "sources": [
-        {
-          "outlet": "Mwakilishi",
-          "title": "US Warns Kenyans of Possible Green Card Delays and Visa Suspensions in 2027",
-          "url": "https://mwakilishi.com/news/2026-12-02/us-warns-kenyans-of-possible-green-card-delays-and-visa-suspensions-in-2027",
-          "date": "2026-12-02"
-        },
-        {
-          "outlet": "YEN.com.gh",
-          "title": "US Issues Update on Possible Immigrant Visa Reductions and Suspension Before 2027 Ends",
-          "url": "https://yen.com.gh/world/316690-us-issues-update-immigrant-visa-reductions-suspension-2027-ends/",
-          "date": "2026-12-01"
-        },
-        {
-          "outlet": "US Department of State",
-          "title": "Immigrant Visa Processing Updates for Nationalities at High Risk of U.S. Public Benefits Reliance",
-          "url": "https://travel.state.gov/content/travel/en/News/visas-news/immigrant-visa-processing-updates-for-nationalities-at-high-risk-of-public-benefits-usage.html",
-          "date": "2026-02-02"
-        },
-        {
-          "outlet": "Mwakilishi",
-          "title": "Major US Immigration Bill Could Eliminate Green Card Backlog, Raising Stakes for Kenyan Applicants",
-          "url": "https://mwakilishi.com/news/2026-12-03/major-us-immigration-bill-could-eliminate-green-card-backlog-raising-stakes-for",
-          "date": "2026-12-03"
-        }
-      ],
-      "date": "2026-12-04T04:48:23Z",
-      "id": "2026-12-04-us-warns-green-card-dates-could-move-back",
-      "image": "images/2026-12-04-us-warns-green-card-dates-could-move-back.jpg",
-      "image_alt": "KASS-mtv news graphic: US warns green card dates could move back or freeze before September 2027. What Kenyans in America should know"
-    },
-    {
-      "title": "IEBC chief tells senators the commission takes no orders from Murkomen as Ruto and Gachagua clash over the poll body",
-      "slug": "iebc-chief-tells-senators-no-orders-from-murkomen-ruto-gachagua-clash",
-      "category": "Politics",
-      "tags": [
-        "IEBC",
-        "Erastus Ethekon",
-        "William Ruto",
-        "Rigathi Gachagua",
-        "Senate"
-      ],
-      "key_points": [
-        "IEBC chair Erastus Ethekon told a Senate committee on Thursday that the commission is independent and takes no orders from Interior CS Kipchumba Murkomen.",
-        "He said the voter register has grown from 22 million to 25.3 million, with a target of 28.4 million and a last big registration drive in January and February 2027.",
-        "President Ruto defended Ethekon in Turkana and dared the opposition to show its agenda.",
-        "Opposition leader Rigathi Gachagua told Ruto to stop defending the IEBC and accused him of planning to rig the 2027 vote, a claim no official body has backed."
-      ],
-      "content": "<p>The head of Kenya's election body has told senators that the commission works on its own and does not take orders from any minister or politician. On the same day, President William Ruto and opposition leader Rigathi Gachagua exchanged sharp words over the commission at separate rallies.</p>\n<h2>What the IEBC chair told the Senate</h2>\n<p>Erastus Ethekon, chairperson of the Independent Electoral and Boundaries Commission (IEBC), appeared before the Senate committee on national cohesion and equal opportunity on Thursday, December 3, Citizen Digital reported. Senators had summoned him after he missed earlier invitations to brief them on preparations for the 2027 General Election.</p>\n<p>Ethekon rejected claims that Interior Cabinet Secretary Kipchumba Murkomen, or any other politician, gives the commission instructions. <strong>“We are an independent commission and we know what to do,”</strong> he told the committee, according to Citizen Digital.</p>\n<p>He also played down reports of divisions among IEBC commissioners, especially over decisions on buying equipment and services.</p>\n<h2>The voter register in numbers</h2>\n<ul>\n<li>The register has grown from about 22 million to 25.3 million voters, Ethekon said.</li>\n<li>The commission's target for the 2027 vote is 28.4 million voters. That leaves a gap of about 3.1 million.</li>\n<li>A final mass voter registration drive is planned for January and February 2027.</li>\n<li>The IEBC says it is cleaning the register, including removing dead voters, before an independent firm audits it.</li>\n</ul>\n<p>These figures were reported by both Citizen Digital and The Rio Times. The Senate committee has not yet published its own report of the session.</p>\n<h2>Ruto: “come with your agenda”</h2>\n<p>Speaking in Kakuma, Turkana County, on Thursday, President Ruto defended Ethekon, calling him a qualified professional, The Star reported. Mwakilishi said the President was speaking at the launch of the Kakuma affordable housing project.</p>\n<p>Ruto said opposition leaders who claim to control millions of votes should present their plans and their record to voters instead of attacking the commission. <strong>“Stop the contempt and arrogance,”</strong> he said, according to The Star.</p>\n<h2>Gachagua: “stop defending IEBC”</h2>\n<p>Hours later, former Deputy President Rigathi Gachagua, who leads the Democracy for Citizens Party (DCP), hit back at a rally in Embakasi Central, Nairobi, Citizen Digital reported. Speaking in Swahili, he told the President to stop defending the IEBC and accused him of plotting to rig the 2027 election. These are claims by a political rival; no court or official body has found any plan to rig the election.</p>\n<p>Gachagua said opposition leaders had agreed to meet and back one candidate against Ruto. He also raised concerns about how election technology is being bought and claimed that some areas face discrimination in voter registration.</p>\n<h2>Why the poll body is under pressure</h2>\n<p>The opposition walked out of an IEBC consultative meeting on November 19 and boycotted a follow-up meeting on November 26, according to Mwakilishi. It has threatened nationwide protests from January 2027 unless Parliament changes the Elections Act.</p>\n<p>Its demands include a clean voter register, making constituency results final, live broadcasting of voting and counting, and a pilot of electronic voting for Kenyans abroad.</p>\n<p>Kenya's next General Election is set for August 10, 2027.</p>\n<h2>What happens next</h2>\n<p>The Senate committee is expected to write a report on the IEBC's preparedness. The commission's January–February registration drive will be the last big chance for new voters, including young people who have just got their ID cards, to register before the election.</p>",
-      "sources": [
-        {
-          "outlet": "Citizen Digital",
-          "title": "IEBC dismisses claims of Murkomen's influence, internal divisions in 2027 elections preparations",
-          "url": "https://citizen.digital/article/iebc-dismisses-claims-of-murkomens-influence-internal-divisions-in-2027-elections-preparations-n395032",
-          "date": "2026-12-03"
-        },
-        {
-          "outlet": "Citizen Digital",
-          "title": "'Stop defending IEBC!' Gachagua accuses Ruto of plotting to rig 2027 election",
-          "url": "https://citizen.digital/article/stop-defending-iebc-gachagua-accuses-ruto-of-plotting-to-rig-2027-election-n395038",
-          "date": "2026-12-03"
-        },
-        {
-          "outlet": "The Star",
-          "title": "Ruto challenges opposition over numbers, agenda",
-          "url": "https://www.the-star.co.ke/news/2026-12-04-ruto-challenges-opposition-over-numbers-agenda",
-          "date": "2026-12-04"
-        },
-        {
-          "outlet": "Mwakilishi",
-          "title": "Ruto Tells Opposition to Present Track Records Instead of Attacking IEBC",
-          "url": "https://mwakilishi.com/news/2026-12-03/ruto-tells-opposition-to-present-track-records-instead-of-attacking-iebc",
-          "date": "2026-12-03"
-        },
-        {
-          "outlet": "The Rio Times",
-          "title": "Kenya Poll Body Denies Minister Influence",
-          "url": "https://www.riotimesonline.com/kenya-iebc-tells-senate-no-orders-from-minister-voter-register/",
-          "date": "2026-12-03"
-        }
-      ],
-      "date": "2026-12-04T04:48:23Z",
-      "id": "2026-12-04-iebc-chief-tells-senators-the-commission-takes-no",
-      "image": "images/2026-12-04-iebc-chief-tells-senators-the-commission-takes-no.jpg",
-      "image_alt": "KASS-mtv news graphic: IEBC chief tells senators the commission takes no orders from Murkomen as Ruto and Gachagua clash over the poll body"
-    },
-    {
-      "title": "Sports roundup: AFCON final venue decision due in January, Kenyan runner Kiptoo banned, Arsenal held at Brentford",
-      "slug": "sports-roundup-afcon-venue-january-kiptoo-ban-arsenal-brentford",
-      "category": "Sports",
-      "tags": [
-        "AFCON 2027",
-        "Harambee Stars",
-        "Vincent Kiptoo",
-        "Kasarani",
-        "Premier League"
-      ],
-      "key_points": [
-        "CAF says the AFCON 2027 opening and final venues will most likely be named in January.",
-        "Kenyan runner Vincent Kiptoo has been banned for three years after a positive doping test.",
-        "MPs gave the Kenya Academy of Sports 14 days to explain Ksh1.2 billion spent on a Kasarani project.",
-        "In England, Arsenal drew 1-1 at Brentford and Man City beat Leeds 2-0."
-      ],
-      "content": "<p>Here is the top sports news of the last two days, starting with Kenya and East Africa.</p>\n<h2>AFCON 2027: venue decision expected in January</h2>\n<p>Kenya, Tanzania and Uganda will host the 2027 Africa Cup of Nations (AFCON), which starts in June 2027. The three countries all want the opening match and the final.</p>\n<p>CAF Secretary-General Samson Adamu told journalists in Lagos on Tuesday, December 1, that the decision will \"most likely\" be announced in January, Kenyans.co.ke reported. He said CAF wants agreement with the three sports ministries and local organising committees first. \"We are almost at the decision, so be patient,\" he said.</p>\n<p>Nairobi's Talanta Stadium will host a friendly between Bayern Munich and Ajax on January 5, followed by AFCON qualifiers in March, according to Kenyans.co.ke.</p>\n<h2>Harambee Stars still without a coach</h2>\n<p>The Football Kenya Federation (FKF) has not yet named a new Harambee Stars coach after parting ways with Benni McCarthy and his whole technical bench on Tuesday. FKF said it is working to rebuild the bench \"as quickly as possible\" before AFCON 2027, Kenyans.co.ke reported. McCarthy's last match was a 2-1 home loss to South Africa on November 17.</p>\n<h2>Kenyan runner Vincent Kiptoo banned for three years</h2>\n<p>The Athletics Integrity Unit (AIU) has banned Kenyan runner Vincent Kiptoo for three years, Kenyans.co.ke reported on Wednesday.</p>\n<p>A urine sample taken at the Tallinn Half Marathon in Estonia on September 12, 2026, tested positive for norandrosterone, a substance linked to the steroid nandrolone. Kiptoo won that race in a course record of 59:48. His result, title and prize money have now been taken away.</p>\n<p>The normal ban is four years. Kiptoo got one year off because he admitted the violation. His ban runs from October 16, 2026, when he was provisionally suspended. He told the AIU he had received an injection for knee pain at a pharmacy in Eldoret in April, according to Kenyans.co.ke.</p>\n<h2>MPs question Ksh1.2 billion Kasarani project</h2>\n<p>Members of Parliament have given the Kenya Academy of Sports 14 days to explain spending on the International Sports Academy project at the Moi International Sports Centre, Kasarani. Payments have reached about Ksh1.2 billion, although the project was first awarded at about Ksh859.8 million, Kenyans.co.ke reported. MPs on the Public Investments Committee asked for documents on contracts and payments to contractors and consultants.</p>\n<h2>English Premier League: Arsenal held, City and Liverpool win</h2>\n<p>Leaders Arsenal drew 1-1 at Brentford on Wednesday night. Dango Ouattara scored Brentford's equaliser in the 88th minute, The Sports Encounter reported, citing Reuters and The Guardian.</p>\n<p>Other results on Wednesday, according to the same report:</p>\n<ul>\n<li>Manchester City 2-0 Leeds United. Erling Haaland scored in the 40th minute, his 100th home goal for City.</li>\n<li>Liverpool 2-1 Sunderland, with a winner in stoppage time.</li>\n<li>Chelsea 2-1 Crystal Palace, with both Chelsea goals in stoppage time.</li>\n<li>Newcastle United 2-1 Manchester United.</li>\n<li>Aston Villa 2-1 Everton.</li>\n<li>Hull City 1-1 Nottingham Forest.</li>\n<li>Bournemouth 0-0 Brighton.</li>\n</ul>\n<p>Arsenal stay top with 30 points from 13 games, four ahead of Manchester City. Manchester United are 19th after a third league defeat in a row, The Sports Encounter reported.</p>",
-      "sources": [
-        {
-          "outlet": "Kenyans.co.ke",
-          "title": "Kenya, Tanzania and Uganda to Wait Until 2027 for AFCON Final Venue Decision",
-          "url": "https://www.kenyans.co.ke/news/129868-caf-official-gives-way-forward-afcon-final-hosts-amid-battle-between-kenya-uganda-and",
-          "date": "2026-12-02"
-        },
-        {
-          "outlet": "Kenyans.co.ke",
-          "title": "AIU Bans Kenyan Runner Vincent Kiptoo for Three Years After Positive Doping Test",
-          "url": "https://www.kenyans.co.ke/news/129885-aiu-bans-kenyan-runner-vincent-kiptoo-three-years-after-positive-doping-test",
-          "date": "2026-12-02"
-        },
-        {
-          "outlet": "Kenyans.co.ke",
-          "title": "MPs Give Sports Academy 14 Days to Account for Ksh1.2 Billion Project",
-          "url": "https://www.kenyans.co.ke/news/129849-mps-give-sports-academy-14-days-account-ksh12-billion-project",
-          "date": "2026-12-02"
-        },
-        {
-          "outlet": "Kenyans.co.ke",
-          "title": "FKF Parts Ways With Harambee Stars Coach Benni McCarthy",
-          "url": "https://www.kenyans.co.ke/news/129835-fkf-parts-ways-harambee-stars-coach-benni-mccarthy",
-          "date": "2026-12-01"
-        },
-        {
-          "outlet": "The Sports Encounter",
-          "title": "Premier League Results: Arsenal's Cushion Shrinks as Manchester United's Survival Chances Worsen",
-          "url": "https://thesportsencounter.com/2026/12/02/premier-league-results-haaland-arsenal-man-united/",
-          "date": "2026-12-02"
-        }
-      ],
-      "date": "2026-12-03T04:49:12Z",
-      "id": "2026-12-03-sports-roundup-afcon-final-venue-decision-due-in",
-      "image": "images/2026-12-03-sports-roundup-afcon-final-venue-decision-due-in.jpg",
-      "image_alt": "KASS-mtv news graphic: Sports roundup: AFCON final venue decision due in January, Kenyan runner Kiptoo banned, Arsenal held at Brentford"
-    },
-    {
-      "title": "World roundup: UAE quits Sudan peace group, Russian strike hits Kharkiv bus station, Congo tests Ebola vaccine",
-      "slug": "world-roundup-uae-quits-sudan-quad-kharkiv-ebola-vaccine",
-      "category": "News",
-      "tags": [
-        "Sudan",
-        "UAE",
-        "Ukraine",
-        "DR Congo",
-        "Ebola"
-      ],
-      "key_points": [
-        "The UAE says it is leaving the US-led 'Quad' group working to end Sudan's war.",
-        "A Russian strike on a bus station in Kharkiv killed at least six people, local officials said.",
-        "DR Congo has started testing a vaccine made for the Bundibugyo strain of Ebola.",
-        "East African neighbours, including Tanzania, are stepping up Ebola checks."
-      ],
-      "content": "<p>Here are the biggest world stories from Wednesday, December 2, 2026, with a focus on what matters to Africans and Kenyans abroad.</p>\n<h2>Sudan: UAE leaves the 'Quad' peace group</h2>\n<p>The United Arab Emirates (UAE) said on Wednesday it is leaving the Quad, a US-led group of countries trying to help end the war in Sudan, the Morning Star reported. The news site Afreeque also reported the move.</p>\n<p>The UAE foreign ministry said there was no \"full consensus\" in the group on how to end the war and set up a civilian-led government, according to the Morning Star.</p>\n<p>Sudan's army and the Rapid Support Forces (RSF) have been fighting since April 2023. Sudan's army has in the past accused the UAE of backing the RSF. The UAE has denied this. The war has caused one of the world's largest hunger and displacement crises.</p>\n<p>Afreeque also carried a report that US Secretary of State Marco Rubio called for a 90-day humanitarian truce in Sudan. KASS-mtv could not confirm the details in a second source.</p>\n<p><strong>What this means for Kenyans:</strong> Kenya hosts Sudanese refugees and has tried to help with peace efforts. A weaker peace process could mean a longer war and more people fleeing.</p>\n<h2>Ukraine: Russian strike hits Kharkiv bus station</h2>\n<p>At least six people were killed and 12 injured when a Russian strike hit a bus station in Kharkiv, Ukraine's second-largest city, local officials said, according to the Morning Star. Afreeque also reported six deaths at the bus station.</p>\n<p>Russia also attacked the capital, Kyiv, with missiles and drones. Reports gave different numbers for deaths in Kyiv during the day, so KASS-mtv is not giving one figure. President Volodymyr Zelenskyy said the attack included ballistic and cruise missiles and nearly 100 drones, CurrentPH reported. Ukraine's air force gave a lower count of 77 drones overnight, according to the Morning Star.</p>\n<p>Russia's defence ministry said it shot down more than 850 Ukrainian drones, according to Afreeque. This claim could not be independently checked.</p>\n<p><strong>What this means for Kenyans:</strong> The war still affects world prices of fuel, wheat and fertiliser, which shape the cost of living in Kenya.</p>\n<h2>DR Congo: Ebola vaccine trial begins</h2>\n<p>A vaccine made for the Bundibugyo strain of Ebola has entered efficacy testing in the Democratic Republic of Congo, CurrentPH reported. Afreeque also reported the trial. There is no approved vaccine or specific treatment for this strain yet.</p>\n<p>The outbreak has spread across several provinces of DR Congo. Health workers in Ituri province are offering free care to encourage people to get checked early, according to Afreeque. Neighbouring Tanzania has stepped up Ebola preparedness in the Kilimanjaro region, Afreeque reported.</p>\n<p><strong>What this means for Kenyans:</strong> If you plan to travel home for the holidays, expect health checks at airports and borders. Follow advice from Kenya's Ministry of Health.</p>",
-      "sources": [
-        {
-          "outlet": "Morning Star",
-          "title": "World in brief: December 2, 2026",
-          "url": "https://www.morningstaronline.co.uk/article/world-brief-72",
-          "date": "2026-12-02"
-        },
-        {
-          "outlet": "Afreeque",
-          "title": "News of 2 December 2026",
-          "url": "https://afreeque.com/en/news/day/2026-12-02",
-          "date": "2026-12-02"
-        },
-        {
-          "outlet": "CurrentPH",
-          "title": "World Today News Roundup: 2 December 2026",
-          "url": "https://currentph.com/2026/12/02/world-today-news-roundup-2-december-2026/",
-          "date": "2026-12-02"
-        }
-      ],
-      "date": "2026-12-03T04:49:12Z",
-      "id": "2026-12-03-world-roundup-uae-quits-sudan-peace-group-russian",
-      "image": "images/2026-12-03-world-roundup-uae-quits-sudan-peace-group-russian.jpg",
-      "image_alt": "KASS-mtv news graphic: World roundup: UAE quits Sudan peace group, Russian strike hits Kharkiv bus station, Congo tests Ebola vaccine"
-    },
-    {
-      "title": "Money sent home from the US fell 28% in October, CBK data shows. What Kenyans in America should know",
-      "slug": "us-remittances-kenya-fall-october-2026",
-      "category": "Diaspora",
-      "tags": [
-        "Central Bank of Kenya",
-        "Remittances",
-        "United States",
-        "Kenyans in the US"
-      ],
-      "key_points": [
-        "Kenyans in the US sent home US$178.5 million in October 2026, down from US$248 million a year earlier.",
-        "From January to October, money from the US fell 14.3% to about US$1.97 billion.",
-        "Total money from all countries stayed almost flat, so the US share has dropped below half.",
-        "A 1% US tax on cash-funded transfers started this year; bank and card transfers are exempt."
-      ],
-      "content": "<p>Kenyans in the United States are sending less money home than last year. That is what the latest Central Bank of Kenya (CBK) figures show, according to an analysis by The Rio Times, updated on December 1, 2026.</p>\n<p>The US is still the biggest source of money sent to Kenya (called remittances or diaspora money). But its lead is shrinking.</p>\n<h2>The numbers</h2>\n<ul>\n<li><strong>October 2026:</strong> US$178.5 million came from the US. That is about 28% less than the US$248 million sent in October 2025.</li>\n<li><strong>January to October 2026:</strong> US$1.97 billion came from the US, down 14.3% from US$2.30 billion in the same months of 2025.</li>\n<li><strong>All countries, January to October:</strong> US$4.20 billion, down only 0.3%. Money from other countries rose and covered most of the US drop.</li>\n<li><strong>US share:</strong> The US sent 46.9% of all diaspora money from January to October, down from 54.5% a year earlier. In October alone, the share was 41.5%.</li>\n</ul>\n<p>These figures come from the CBK's remittances-by-source data for October 2026, as reported by The Rio Times. KASS-mtv could not open the CBK file directly today, so readers may wish to check the CBK's diaspora remittances page.</p>\n<h2>Why money from the US is falling</h2>\n<p>The CBK data does not give reasons. But several changes this year affect Kenyans in the US:</p>\n<ul>\n<li><strong>A new US tax on some transfers.</strong> Since January 1, 2026, the US has charged a 1% federal excise tax on certain money transfers abroad. It applies when the sender pays with cash, a money order or a cashier's check. Transfers paid from a US bank account or with a US debit or credit card are not taxed, according to The Rio Times.</li>\n<li><strong>Tighter US immigration rules.</strong> Pauses and delays in some visa and green card processes have made life less certain for many immigrants. This can affect jobs and how much people are able to send.</li>\n<li><strong>More money flowing through other routes.</strong> Some money may be moving through channels that the CBK does not count, such as informal transfers.</li>\n</ul>\n<p>These are possible factors. No official body has said which one matters most.</p>\n<h2>Why this matters at home</h2>\n<p>Diaspora money is one of Kenya's largest sources of US dollars. In 2025, Kenya received about US$5.04 billion from abroad, with roughly 54% from the US, according to The Rio Times' reading of CBK figures. Families use this money for school fees, rent, land, health and business.</p>\n<h2>What you can do</h2>\n<ul>\n<li><strong>Avoid the 1% tax:</strong> Pay for transfers from your US bank account or with a US debit or credit card, not with cash or money orders.</li>\n<li><strong>Compare costs:</strong> Check both the fee and the exchange rate before you send. A good rate can matter more than a low fee.</li>\n<li><strong>Use licensed services:</strong> Send through banks, licensed money transfer firms or mobile money partners. This keeps your money safer and is counted in official data.</li>\n<li><strong>Keep records:</strong> Save receipts for your transfers in case of tax or immigration questions.</li>\n<li><strong>Check the source:</strong> The CBK publishes monthly diaspora remittance figures on its website.</li>\n</ul>",
-      "sources": [
-        {
-          "outlet": "The Rio Times",
-          "title": "The Kenya Diaspora in the United States Explained",
-          "url": "https://www.riotimesonline.com/kenya-diaspora-united-states-explained-2026/",
-          "date": "2026-12-01"
-        },
-        {
-          "outlet": "Central Bank of Kenya",
-          "title": "Diaspora Remittances",
-          "url": "https://www.centralbank.go.ke/diaspora-remittances/",
-          "date": "2026-12-01"
-        }
-      ],
-      "date": "2026-12-03T04:49:11Z",
-      "id": "2026-12-03-money-sent-home-from-the-us-fell-28",
-      "image": "images/2026-12-03-money-sent-home-from-the-us-fell-28.jpg",
-      "image_alt": "KASS-mtv news graphic: Money sent home from the US fell 28% in October, CBK data shows. What Kenyans in America should know"
-    },
-    {
-      "title": "Kenya starts commercial oil production in Turkana as Ruto sets out how the money will be shared",
-      "slug": "kenya-turkana-oil-production-ruto-revenue-sharing",
-      "category": "Politics",
-      "tags": [
-        "William Ruto",
-        "Turkana",
-        "Lokichar",
-        "Gulf Energy",
-        "Oil"
-      ],
-      "key_points": [
-        "President Ruto commissioned Kenya's first commercial oil production in Turkana on Wednesday, December 2.",
-        "He said oil money will be shared 75% national government, 20% county, 5% local communities.",
-        "The government expects about Ksh375 billion over the life of the project, according to Kenyans.co.ke.",
-        "Turkana MCAs have asked for more openness on jobs, land compensation and oil volumes."
-      ],
-      "content": "<p>Kenya has officially started producing oil for sale. President William Ruto commissioned oil production in the South Lokichar Basin in Turkana County on Wednesday, December 2, 2026, Kenyans.co.ke reported.</p>\n<p>Oil was first found in Turkana in 2012. Many years of delays followed. Wednesday's launch makes Kenya an oil producer for the first time.</p>\n<h2>How the money will be shared</h2>\n<p>At the launch, President Ruto explained how oil money will be divided under the Petroleum Act. According to Kenyans.co.ke:</p>\n<ul>\n<li><strong>75%</strong> goes to the national government.</li>\n<li><strong>20%</strong> goes to the Turkana County government.</li>\n<li><strong>5%</strong> goes to local communities, through a fund the county will set up with residents.</li>\n</ul>\n<p>The President said the government expects about Ksh375 billion from the project over its lifetime. Earlier reports in November put the figure at about Ksh371 billion over a 25-year contract, depending on oil prices and volumes.</p>\n<p>Ruto also said 30% of petroleum and mineral revenue will go to a Future Generations Fund under the Sovereign Wealth Fund, to save money for the future. \"One day, these oil wells will run dry,\" he said, as quoted by Kenyans.co.ke.</p>\n<p>The state holds a 20% share in the project through the National Oil Corporation of Kenya.</p>\n<h2>Who is doing the work</h2>\n<p>The oil fields are being developed by Gulf Energy, a Kenyan company that took over the project from earlier developers. Drilling began at the Amosing field on November 20, with a rig leased from Great Wall Drilling Company, Kenyans.co.ke and the Nation reported.</p>\n<p>The first phase aims to produce about 20,000 barrels a day from four fields: Ngamia, Amosing, Twiga and Ekales. A second phase targets 50,000 barrels a day, according to Kenyans.co.ke.</p>\n<h2>How the oil will move</h2>\n<p>At first, the crude oil will be carried by trucks to Mombasa and stored there, Gulf Energy said in November. Energy Cabinet Secretary Opiyo Wandayi had said the President would flag off the first trucks to the Port of Mombasa in the first week of December, the Nation reported.</p>\n<p>On Wednesday, Ruto said the government plans a crude oil pipeline from Lokichar to Lamu. He said he had asked investors in Nigeria's Dangote Refinery to work with Gulf Energy on a proposal for it. The Kenya News Agency earlier reported that the energy regulator EPRA expects the first export from Mombasa in the first quarter of 2027.</p>\n<h2>Concerns from Turkana</h2>\n<p>Not everyone is fully satisfied. Turkana Members of County Assembly (MCAs) have asked for more openness and for local people to be involved, the Nation reported. Their concerns include jobs and tenders for residents, payment for land taken for the project, who gets the trucking contracts, and independent tracking of how much oil is produced.</p>\n<p>Gulf Energy says it has installed a system that lets the national government, the county and EPRA watch production, according to the Nation.</p>\n<h2>What this means for Kenyans abroad</h2>\n<p>Oil money could add to government income in the coming years. But the amounts depend on world oil prices and on how much oil is actually produced. How the 5% community share is managed will be closely watched, as the 2027 election season heats up.</p>",
-      "sources": [
-        {
-          "outlet": "Kenyans.co.ke",
-          "title": "Ruto Announces 75:20:5 Formula for Sharing Kenya's Oil Revenue",
-          "url": "https://www.kenyans.co.ke/news/129888-ruto-announces-75205-formula-sharing-kenyas-oil-revenue",
-          "date": "2026-12-02"
-        },
-        {
-          "outlet": "Nation",
-          "title": "Oil drilling starts in Turkana as Kenya chases big oil dreams",
-          "url": "https://nation.africa/kenya/business/oil-drilling-starts-in-turkana-as-kenya-chases-big-oil-dreams-5678990",
-          "date": "2026-11"
-        },
-        {
-          "outlet": "Kenyans.co.ke",
-          "title": "Kenya Eyes Ksh 371B as Turkana Drilling Begins, Production Targets 20,000 Barrels Daily",
-          "url": "https://www.kenyans.co.ke/news/129554-kenya-eyes-ksh-371b-turkana-drilling-begins-production-targets-20000-barrels-daily",
-          "date": "2026-11-20"
-        },
-        {
-          "outlet": "Kenya News Agency",
-          "title": "Kenya on schedule to pipe oil by December 2026",
-          "url": "https://www.kenyanews.go.ke/kenya-on-schedule-to-pipe-oil-by-december-2026/",
-          "date": "2026-09-15"
-        },
-        {
-          "outlet": "The Standard",
-          "title": "All set for Kenya's first commercial oil output",
-          "url": "https://www.standardmedia.co.ke/sports/business/2001562715/all-set-for-kenyas-first-commercial-oil-output",
-          "date": "2026-11-21"
-        }
-      ],
-      "date": "2026-12-03T04:49:11Z",
-      "id": "2026-12-03-kenya-starts-commercial-oil-production-in-turkana-as",
-      "image": "images/2026-12-03-kenya-starts-commercial-oil-production-in-turkana-as.jpg",
-      "image_alt": "KASS-mtv news graphic: Kenya starts commercial oil production in Turkana as Ruto sets out how the money will be shared"
     }
   ],
-  "updated": "2026-12-09T16:06:49Z"
+  "updated": "2026-12-10T14:08:49Z"
 }
