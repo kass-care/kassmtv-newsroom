@@ -1,0 +1,38 @@
+{
+  "title": "Foreign hackers broke into two US Cyber Command networks, NBC reports",
+  "slug": "us-cyber-command-networks-hacked-nbc-report",
+  "category": "News",
+  "tags": [
+    "US Cyber Command",
+    "Pentagon",
+    "Cybersecurity",
+    "United States"
+  ],
+  "key_points": [
+    "A foreign adversary hacked two internal networks used by US Cyber Command, NBC News reported on Thursday, citing two unnamed sources.",
+    "The report did not name the country behind the attack or say how much damage was done.",
+    "Cyber Command did not comment directly; the Pentagon has not confirmed the breach.",
+    "It follows other recent intrusions into US government systems, including an Air Force cloud platform."
+  ],
+  "content": "<p>A foreign adversary has hacked two networks used by US Cyber Command, the military unit that defends Pentagon computer systems and carries out US cyber operations, NBC News reported on Thursday, December 10. The report, carried by Reuters, cited two people familiar with the matter who were not named.</p><p>According to the report, the two networks are used for Cyber Command's internal work. It did not say which country was behind the intrusion, when it was found, or whether any classified information was taken. It was not clear how much disruption the hack caused.</p><p>The breach has not been officially confirmed. Cyber Command did not respond to Reuters' request for comment. The Jerusalem Post, also citing NBC, said Cyber Command declined to discuss the intrusion and referred questions to the Pentagon.</p><h2>Pentagon software shutdown</h2><p>NBC also reported that the Pentagon found the threat while checking its own defences, after a commercial software supplier warned that unauthorised changes had been made to its source code. According to a former US official and a cybersecurity specialist quoted by NBC, the Defense Department ordered its software development operations shut down and isolated last Friday. It is not clear whether this is linked to the Cyber Command breach.</p><p>A Defense Department spokesperson told NBC the shutdowns had not affected critical missions, saying the department remains <em>\"mission-capable and fully operational.\"</em></p><h2>A run of attacks on US systems</h2><p>The report comes after several other intrusions into US government computers in recent weeks. Hackers got into the US Air Force's Cloud One computing platform earlier this year, Reuters reported on November 27. One person familiar with that incident told the Associated Press it did not affect mission-critical or classified systems.</p><p>Earlier NBC reporting said systems hit in the wider wave include an unclassified intelligence network shared by the CIA and the Office of the Director of National Intelligence, the FBI's National Crime Information Center, and a Department of Agriculture platform that pays farmers. A Western government official told NBC that hackers with suspected links to China were likely behind several of those incidents. China has not commented on the reports, and NBC did not establish whether China was involved in the Cyber Command breach.</p><p>No official statement on the Cyber Command networks had been released by Thursday afternoon US time.</p>",
+  "sources": [
+    {
+      "outlet": "Reuters (via Yahoo News)",
+      "title": "Foreign adversary hacked two US Cyber Command networks, NBC reports",
+      "url": "https://www.yahoo.com/news/us/articles/foreign-adversary-hacked-two-us-171123013.html",
+      "date": "2026-12-10"
+    },
+    {
+      "outlet": "The Jerusalem Post",
+      "title": "Foreign adversary hacks US Cyber Command amid wave of federal cyberattacks - report",
+      "url": "https://www.jpost.com/international/article-917816",
+      "date": "2026-12-10"
+    },
+    {
+      "outlet": "Associated Press (via ABC7)",
+      "title": "Hackers got into the Air Force cloud computing system but critical parts not impacted",
+      "url": "https://abc7.com/post/hackers-got-air-force-cloud-computing-system-critical-parts-not-impacted/20099159",
+      "date": "2026-11-29"
+    }
+  ]
+}

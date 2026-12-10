@@ -2,6 +2,48 @@
   "version": 1,
   "stories": [
     {
+      "title": "Foreign hackers broke into two US Cyber Command networks, NBC reports",
+      "slug": "us-cyber-command-networks-hacked-nbc-report",
+      "category": "News",
+      "tags": [
+        "US Cyber Command",
+        "Pentagon",
+        "Cybersecurity",
+        "United States"
+      ],
+      "key_points": [
+        "A foreign adversary hacked two internal networks used by US Cyber Command, NBC News reported on Thursday, citing two unnamed sources.",
+        "The report did not name the country behind the attack or say how much damage was done.",
+        "Cyber Command did not comment directly; the Pentagon has not confirmed the breach.",
+        "It follows other recent intrusions into US government systems, including an Air Force cloud platform."
+      ],
+      "content": "<p>A foreign adversary has hacked two networks used by US Cyber Command, the military unit that defends Pentagon computer systems and carries out US cyber operations, NBC News reported on Thursday, December 10. The report, carried by Reuters, cited two people familiar with the matter who were not named.</p><p>According to the report, the two networks are used for Cyber Command's internal work. It did not say which country was behind the intrusion, when it was found, or whether any classified information was taken. It was not clear how much disruption the hack caused.</p><p>The breach has not been officially confirmed. Cyber Command did not respond to Reuters' request for comment. The Jerusalem Post, also citing NBC, said Cyber Command declined to discuss the intrusion and referred questions to the Pentagon.</p><h2>Pentagon software shutdown</h2><p>NBC also reported that the Pentagon found the threat while checking its own defences, after a commercial software supplier warned that unauthorised changes had been made to its source code. According to a former US official and a cybersecurity specialist quoted by NBC, the Defense Department ordered its software development operations shut down and isolated last Friday. It is not clear whether this is linked to the Cyber Command breach.</p><p>A Defense Department spokesperson told NBC the shutdowns had not affected critical missions, saying the department remains <em>\"mission-capable and fully operational.\"</em></p><h2>A run of attacks on US systems</h2><p>The report comes after several other intrusions into US government computers in recent weeks. Hackers got into the US Air Force's Cloud One computing platform earlier this year, Reuters reported on November 27. One person familiar with that incident told the Associated Press it did not affect mission-critical or classified systems.</p><p>Earlier NBC reporting said systems hit in the wider wave include an unclassified intelligence network shared by the CIA and the Office of the Director of National Intelligence, the FBI's National Crime Information Center, and a Department of Agriculture platform that pays farmers. A Western government official told NBC that hackers with suspected links to China were likely behind several of those incidents. China has not commented on the reports, and NBC did not establish whether China was involved in the Cyber Command breach.</p><p>No official statement on the Cyber Command networks had been released by Thursday afternoon US time.</p>",
+      "sources": [
+        {
+          "outlet": "Reuters (via Yahoo News)",
+          "title": "Foreign adversary hacked two US Cyber Command networks, NBC reports",
+          "url": "https://www.yahoo.com/news/us/articles/foreign-adversary-hacked-two-us-171123013.html",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "The Jerusalem Post",
+          "title": "Foreign adversary hacks US Cyber Command amid wave of federal cyberattacks - report",
+          "url": "https://www.jpost.com/international/article-917816",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "Associated Press (via ABC7)",
+          "title": "Hackers got into the Air Force cloud computing system but critical parts not impacted",
+          "url": "https://abc7.com/post/hackers-got-air-force-cloud-computing-system-critical-parts-not-impacted/20099159",
+          "date": "2026-11-29"
+        }
+      ],
+      "date": "2026-12-10T21:23:55Z",
+      "id": "2026-12-10-foreign-hackers-broke-into-two-us-cyber-command",
+      "image": "images/2026-12-10-foreign-hackers-broke-into-two-us-cyber-command.jpg",
+      "image_alt": "KASS-mtv news graphic: Foreign hackers broke into two US Cyber Command networks, NBC reports"
+    },
+    {
       "title": "Kilifi team wins Special Olympics Kenya football title as Chile squad selection begins",
       "slug": "kilifi-special-olympics-kenya-football-title-chile",
       "category": "Sports",
@@ -2347,56 +2389,7 @@
       "id": "2026-12-05-ruto-starts-10-day-mt-kenya-tour-with-title",
       "image": "images/2026-12-05-ruto-starts-10-day-mt-kenya-tour-with-title.jpg",
       "image_alt": "KASS-mtv news graphic: Ruto starts 10-day Mt Kenya tour with title deeds and roads as Kindiki ties his re-election to a 2032 bid"
-    },
-    {
-      "title": "New COVID variant 'Perijove' spreads across the US. What Kenyans in America should know before the holidays",
-      "slug": "perijove-covid-variant-pj21-us-what-kenyans-should-know",
-      "category": "Diaspora",
-      "tags": [
-        "COVID-19",
-        "PJ.2.1",
-        "World Health Organization",
-        "CDC",
-        "Kenyans in the US"
-      ],
-      "key_points": [
-        "A new COVID-19 variant called PJ.2.1, nicknamed 'Perijove', is spreading in the United States and has been found in at least 18 countries.",
-        "The WHO is watching it closely but says the global risk is low. There is no evidence it causes more severe illness.",
-        "Early lab tests suggest updated vaccines still produce antibodies against it, but real-world protection is not yet proven.",
-        "No reports were found of the variant in Kenya. Simple steps can protect family members, especially older relatives, this holiday season."
-      ],
-      "content": "<p>A new COVID-19 variant is spreading across the United States as Kenyans prepare for Christmas gatherings and trips home. Health experts say there is no sign that it makes people sicker than earlier strains, but cases are rising.</p>\n<h2>What is 'Perijove'?</h2>\n<p>The variant's official name is <strong>PJ.2.1</strong>. “Perijove” is a nickname, not an official World Health Organization (WHO) name. It comes from the Omicron family, from the JN.1 branch, according to Becker's Hospital Review.</p>\n<p>The earliest known sample was collected in May 2026. By November 8, scientists had shared 722 samples from 18 countries, Becker's Hospital Review and Outlook India reported, citing the WHO.</p>\n<p>The variant has about 24 changes in its spike protein, the part the virus uses to enter human cells. The WHO says it binds strongly to human cells, which may help it spread, but that alone does not prove it spreads more easily.</p>\n<h2>What the WHO says</h2>\n<p>On November 19, the WHO listed PJ.2.1 as a <strong>Variant Under Monitoring</strong>. This means scientists are watching it closely. It is not the WHO's highest warning level.</p>\n<p>The WHO rated the risk to global public health as <strong>low</strong>, Outlook India and Becker's Hospital Review reported. Outlook added that the WHO said confidence in that view is limited because some data are missing.</p>\n<h2>How fast is it spreading in the US?</h2>\n<ul>\n<li>PJ.2.1 made up about 20% of sequenced COVID samples in the US in the four weeks to October 24, according to US Centers for Disease Control and Prevention (CDC) data reported by Axios and Becker's.</li>\n<li>As of November 25, COVID infections were growing or likely growing in 47 states and Washington, DC, the CDC said, according to both outlets.</li>\n<li>Axios reported that overall COVID activity in the US is still low, according to the CDC.</li>\n</ul>\n<p>Some experts do not expect a big wave. Dr Jennifer Nuzzo of Brown University described the trend as <strong>“a slow, steady chugging along”</strong>, according to CNN, as quoted by Becker's.</p>\n<h2>Is it more dangerous? Do vaccines work?</h2>\n<p>There is <strong>no evidence</strong> that PJ.2.1 causes more severe illness or different symptoms, the reports say. Symptoms look like other COVID cases and the flu: fever, cough, sore throat, tiredness and body aches. You cannot tell COVID from flu by symptoms alone. A test is needed.</p>\n<p>There is no vaccine made just for this variant. Two small lab studies in Germany found that people given the latest updated vaccines made antibodies that worked against PJ.2.1, Becker's reported. These are early lab results. They do not yet prove how well vaccines protect people in real life.</p>\n<h2>Is it in Kenya?</h2>\n<p>KASS-mtv found no report of PJ.2.1 in Kenya, and none of the reports we checked mentioned Africa. This could change. Kenyans travelling home should follow advice from Kenya's Ministry of Health.</p>\n<h2>What you can do</h2>\n<ul>\n<li><strong>Get your updated COVID shot</strong> and flu shot if you have not. Most US pharmacies offer them. Ask your doctor or pharmacist what is right for you.</li>\n<li><strong>Test if you feel sick</strong>, especially before visiting older relatives, newborns or anyone with a long-term illness, in the US or in Kenya.</li>\n<li><strong>Stay home when you are sick</strong>, and wear a mask if you must go out or travel.</li>\n<li><strong>Wash your hands often.</strong></li>\n<li><strong>If you are older or have a health condition</strong> and get symptoms, call your doctor early. Treatment works best when started quickly.</li>\n<li><strong>If you work in healthcare or care homes</strong>, as many Kenyans in the US do, follow your employer's testing and mask rules.</li>\n</ul>\n<p>The WHO says its existing advice has not changed. KASS-mtv will report any new official guidance.</p>",
-      "sources": [
-        {
-          "outlet": "Becker's Hospital Review",
-          "title": "'Perijove' COVID variant spreads nationwide: 5 notes",
-          "url": "https://www.beckershospitalreview.com/quality/public-health/perijove-covid-variant-spreads-nationwide-5-notes/",
-          "date": "2026-12-03"
-        },
-        {
-          "outlet": "Axios",
-          "title": "New COVID variant is spreading fast. What to know about \"Perijove\"",
-          "url": "https://www.axios.com/2026/12/02/covid-variant-symptoms-perijove-pj21",
-          "date": "2026-12-02"
-        },
-        {
-          "outlet": "Outlook India",
-          "title": "New Covid Variant 'Perijove' PJ.2.1 Spreads To 18 Countries, WHO Says Risk Is Low",
-          "url": "https://www.outlookindia.com/international/new-covid-variant-perijove-pj21-spreads-to-18-countries-who-says-risk-is-low",
-          "date": "2026-12-04"
-        },
-        {
-          "outlet": "NBC Palm Springs",
-          "title": "New COVID Variant PJ.2.1 Spreads as Flu Cases Also Rise Across U.S.",
-          "url": "https://www.nbcpalmsprings.com/your-health-today/2026/12/02/new-covid-variant-pj21-spreads-as-flu-cases-also-rise-across-us",
-          "date": "2026-12-02"
-        }
-      ],
-      "date": "2026-12-04T07:52:44Z",
-      "id": "2026-12-04-new-covid-variant-perijove-spreads-across-the-us",
-      "image": "images/2026-12-04-new-covid-variant-perijove-spreads-across-the-us.jpg",
-      "image_alt": "KASS-mtv news graphic: New COVID variant 'Perijove' spreads across the US. What Kenyans in America should know before the holidays"
     }
   ],
-  "updated": "2026-12-10T14:40:01Z"
+  "updated": "2026-12-10T21:23:55Z"
 }
