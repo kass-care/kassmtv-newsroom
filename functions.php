@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'KASSMTV_VERSION', '1.5.1' );
+define( 'KASSMTV_VERSION', '1.5.2' );
 
 require_once __DIR__ . '/inc/forms.php';
 require_once __DIR__ . '/inc/newsroom-pages.php';
@@ -399,14 +399,6 @@ function kassmtv_platforms() {
 			'link'  => 'https://os.kassmtvusa.com/edtech',
 			'cta'   => __( 'Open the classroom', 'kassmtv' ),
 			'icon'  => '<path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/>',
-		),
-		array(
-			'name'  => 'Kass Church',
-			'short' => __( 'Members, giving, finances', 'kassmtv' ),
-			'text'  => __( 'Church administration made simple: members, giving and finances, all in one secure system.', 'kassmtv' ),
-			'link'  => 'https://church.kasscare.health/',
-			'cta'   => __( 'Open Kass Church', 'kassmtv' ),
-			'icon'  => '<path d="M12 2v6M9 5h6"/><path d="M5 22V12l7-4 7 4v10"/><path d="M10 22v-5h4v5"/>',
 		),
 		array(
 			'name'  => 'KassBooking',

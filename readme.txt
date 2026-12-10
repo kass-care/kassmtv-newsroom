@@ -48,3 +48,7 @@ then the latest stories. Give every post a featured image and a category.
   the $99 Provider Solo / $199 Provider Pro plans, with buttons straight
   into app.kasscarehealth.com. It is used automatically for the page whose
   slug is "kasscare"; the words typed into that page in WordPress are not shown.
+
+== 1.5.2: Kass Church removed ==
+* The Kass Church platform no longer appears on the homepage, the About
+  section or the footer.
