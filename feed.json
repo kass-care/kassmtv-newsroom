@@ -2,6 +2,433 @@
   "version": 1,
   "stories": [
     {
+      "title": "South Africa roundup: Envoy's US minerals offer had no mandate, Lamola says",
+      "slug": "south-africa-roundup-envoy-us-minerals-offer",
+      "category": "News",
+      "tags": [
+        "South Africa",
+        "Ronald Lamola",
+        "Roelf Meyer",
+        "Madlanga Commission",
+        "Nigeria"
+      ],
+      "key_points": [
+        "Foreign minister Ronald Lamola said ambassador Roelf Meyer sent trade proposals to Washington without a government mandate.",
+        "Minister Khumbudzo Ntshavheni told the Madlanga commission she asked the intelligence watchdog to pause a probe, not drop it.",
+        "Nigeria demanded justice after its citizen Peter Nonso Nnondu was shot by South African police.",
+        "Mining output fell 7.3% year on year in October, led by coal."
+      ],
+      "content": "<h2>Ambassador's minerals offer to the US had no mandate</h2><p>South Africa's ambassador to the United States, Roelf Meyer, sent trade proposals to Washington that had not been approved by the government, Foreign Minister Ronald Lamola told reporters on Friday, December 11. The Financial Times first reported the proposals.</p><p>According to IOL and BusinessDay, the package offered the US first opportunity to bid for South African chrome, manganese, vanadium and platinum-group metals. South Africa would also buy up to 3 million tonnes a year of US liquefied natural gas for 20 years, worth about $31 billion. BusinessDay reported that it asked Washington to delay South Africa's removal from the AGOA duty-free trade programme, due on January 1, 2027, by six months.</p><p>“At this stage, all those issues have not yet been processed here at Dirco,” Lamola said, BusinessDay reported. He said Meyer had promised to use official channels in future and that he still has confidence in him. Lamola added that minerals must be processed at home before export, and that South Africa will not take part in the G20 summit in Miami next week. Meyer and the US government had not commented publicly.</p><h2>Ntshavheni defends pausing intelligence probe</h2><p>Khumbudzo Ntshavheni, the Minister in the Presidency responsible for state security, testified on Friday before the Madlanga commission, which is investigating crime, political interference and corruption in the justice system.</p><p>She said she had asked Inspector-General of Intelligence Imtiaz Fazel to put his probe into an operation to clean up the criminal justice system on hold. “It was a deferment and not a refusal,” she said, IOL reported. She told the commission that the probe could have put operatives, witnesses and investigators at risk, Daily Maverick reported. Fazel was suspended by President Cyril Ramaphosa in October 2025 and is challenging that in court.</p><p>Ntshavheni also said a 2025 intelligence briefing linked senior political figures to criminal networks, without naming anyone, according to IOL. Police Minister Firoz Cachalia is due to testify on Tuesday, December 15. The commission's final report is due to Ramaphosa by January 25, 2027.</p><h2>Nigeria demands justice over police shooting</h2><p>Nigeria's High Commission in Pretoria has called the death of Nigerian citizen Peter Nonso Nnondu an extra-judicial killing and demanded justice. Nigeria's consul general, Ninikanwa Okey-Uche, told the BBC that he was arrested on December 8 on suspicion of drug possession, that no drugs were found, and that police shot him as he fled across a river. His body was later found in the river. South African police had not publicly responded.</p><p>The High Commission says more than 120 Nigerians have been killed in South Africa in four years. It urged Nigerians to stay calm. On Friday Lamola said he was taken aback by the High Commission's statements and would raise the matter with Abuja, The Citizen reported.</p><h2>Mining output falls 7.3%</h2><p>Statistics South Africa said mining production fell 7.3% in October compared with a year earlier, The National reported. Coal, down 9.8%, was the biggest drag. Output rose 4.2% from September. Real wholesale sales fell 3.7% year on year, IOL reported.</p><p>The rand was little changed at about 17.61 to the dollar on Friday morning, Reuters reported. November inflation figures are due on Tuesday, December 15.</p>",
+      "sources": [
+        {
+          "outlet": "IOL",
+          "title": "Roelf Meyer offered US R545 billion of SA's minerals without government approval says Lamola",
+          "url": "https://iol.co.za/news/south-africa/2026-12-11-roelf-meyer-offered-us-r545-billion-of-sas-minerals-without-government-approval-says-lamola/",
+          "date": "2026-12-11"
+        },
+        {
+          "outlet": "BusinessDay",
+          "title": "Roelf Meyer's minerals proposal to the US awaits Pretoria's approval",
+          "url": "https://www.businessday.co.za/news/2026-12-11-roelf-meyers-minerals-proposal-to-the-us-awaits-pretorias-approval/",
+          "date": "2026-12-11"
+        },
+        {
+          "outlet": "The Citizen",
+          "title": "SA keeps US talks open but rules out deals that compromise its sovereignty, Lamola says",
+          "url": "https://www.citizen.co.za/news/sa-keeps-us-talks-open-but-rules-out-deals-that-compromise-its-sovereignty-lamola-says/",
+          "date": "2026-12-11"
+        },
+        {
+          "outlet": "IOL",
+          "title": "Senior politicians linked to criminal underworld, Ntshavheni tells Madlanga inquiry",
+          "url": "https://iol.co.za/news/politics/2026-12-11-senior-politicians-linked-to-criminal-underworld-ntshavheni-tells-madlanga-inquiry/",
+          "date": "2026-12-11"
+        },
+        {
+          "outlet": "Daily Maverick",
+          "title": "Ntshavheni: Fazel probe could have put lives at risk",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-11-intelligence-watchdog-fazels-probe-couldve-negatively-affected-operatives-lives-ntshavheni/",
+          "date": "2026-12-11"
+        },
+        {
+          "outlet": "BBC via Yahoo News",
+          "title": "Nigeria demands justice after citizen is shot dead by South African police",
+          "url": "https://www.yahoo.com/news/world/articles/nigeria-demands-justice-citizen-shot-075229041.html",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "Vanguard",
+          "title": "Nigeria condemns killing of citizen by South African police, demands justice",
+          "url": "https://www.vanguardngr.com/2026/12/nigeria-condemns-killing-of-citizen-by-south-african-police-demands-justice/",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "The National",
+          "title": "Mining output falls 7.3% as coal weighs on South Africa's sector",
+          "url": "https://thenational.co.za/news/2026-12-11-mining-output-falls-7-3-as-coal-weighs/",
+          "date": "2026-12-11"
+        },
+        {
+          "outlet": "Reuters via CNBC Africa",
+          "title": "South African rand flat as focus shifts to domestic inflation readings next week",
+          "url": "https://www.cnbcafrica.com/2026/south-african-rand-flat-as-focus-shifts-to-domestic-inflation-readings-next-week",
+          "date": "2026-12-11"
+        }
+      ],
+      "date": "2026-12-11T13:49:50Z",
+      "id": "2026-12-11-south-africa-roundup-envoys-us-minerals-offer-had",
+      "image": "images/2026-12-11-south-africa-roundup-envoys-us-minerals-offer-had.jpg",
+      "image_alt": "KASS-mtv news graphic: South Africa roundup: Envoy's US minerals offer had no mandate, Lamola says"
+    },
+    {
+      "title": "Ontario bill to make June Kenyan Heritage Month clears second reading",
+      "slug": "ontario-kenyan-heritage-month-bill",
+      "category": "Community",
+      "tags": [
+        "Ontario",
+        "Canada",
+        "Kenyan Heritage Month",
+        "Mohamed Firin",
+        "Kenyan Canadian Association"
+      ],
+      "key_points": [
+        "Ontario's Bill 151 would make June Kenyan Heritage Month, linked to Madaraka Day.",
+        "The bill passed second reading on December 3 and went to a legislative committee.",
+        "It also sets heritage months for Congolese, Eritrean, Gambian, Ghanaian, Moroccan and Nigerian communities.",
+        "It still needs committee review, a third reading and Royal Assent before it becomes law."
+      ],
+      "content": "<p>A bill that would make June Kenyan Heritage Month in the Canadian province of Ontario has passed its second reading in the provincial legislature. The vote took place on Thursday, December 3, and the bill was sent to the Standing Committee on Heritage, Infrastructure and Cultural Policy, according to the Legislative Assembly of Ontario.</p><p>Bill 151, the Celebrating Various African Communities Act, 2026, was introduced by Mohamed Firin, the Member of Provincial Parliament for York South-Weston in Toronto. It had its first reading on November 17.</p><p>The Standard and Diaspora Messenger, which reported the vote on December 6, said the bill had support from all parties. Neither gave a vote count.</p><h2>Why June</h2><p>The bill ties Kenyan Heritage Month to Madaraka Day, June 1, the day in 1963 when Kenya gained internal self-government. The Standard noted that June 1 is also Ontario Day.</p><p>The same bill names heritage months for six other African communities in the province:</p><ul><li>Congolese (DR Congo): June</li><li>Gambian: August</li><li>Eritrean: September</li><li>Ghanaian: September</li><li>Nigerian: October</li><li>Moroccan: November</li></ul><h2>Who backed it</h2><p>Community leaders who followed the bill included Abdi Mohamed, vice-president of the Kenyan Canadian Association, Terry Ortlieb, the association's seniors outreach director, and Osman Shariff, chairman of the Salama Community Association, according to The Standard and Diaspora Messenger.</p><p>Members from across the legislature spoke in support, among them Tom Rakocevic of the New Democratic Party and Lee Fairclough of the Ontario Liberals. Charmaine Williams, a Progressive Conservative associate minister, spoke about young people from these communities. “Young people deserve to see themselves reflected in the history they learn,” she said, The Standard reported.</p><h2>What the month would bring</h2><p>The Standard reported that the community plans cultural festivals, educational exhibitions, business and trade forums, mentorship for young people, and sports and arts events during the month if the bill becomes law.</p><p>Because the month would be set in provincial law, it would be marked every year without the need for a new proclamation.</p><h2>What happens next</h2><p>The bill now goes to committee, where members can study it and propose changes. It must then pass a third reading and receive Royal Assent. It takes effect on Royal Assent. No date has been set for the committee hearing.</p>",
+      "sources": [
+        {
+          "outlet": "Legislative Assembly of Ontario",
+          "title": "Bill 151, Celebrating Various African Communities Act, 2026",
+          "url": "https://www.ola.org/en/legislative-business/bills/parliament-44/session-1/bill-151",
+          "date": "2026-12-03"
+        },
+        {
+          "outlet": "The Standard",
+          "title": "Ontario legislators advance bill to make June Kenyan Heritage Month",
+          "url": "https://www.standardmedia.co.ke/nairobi/article/2001563760/ontario-legislators-advance-bill-to-make-june-kenyan-heritage-month",
+          "date": "2026-12-06"
+        },
+        {
+          "outlet": "Diaspora Messenger",
+          "title": "Ontario Moves to Recognize June as Kenyan Heritage Month",
+          "url": "https://diasporamessenger.com/2026/12/ontario-moves-to-recognize-june-as-kenyan-heritage-month/",
+          "date": "2026-12-06"
+        }
+      ],
+      "date": "2026-12-11T13:49:49Z",
+      "id": "2026-12-11-ontario-bill-to-make-june-kenyan-heritage-month",
+      "image": "images/2026-12-11-ontario-bill-to-make-june-kenyan-heritage-month.jpg",
+      "image_alt": "KASS-mtv news graphic: Ontario bill to make June Kenyan Heritage Month clears second reading"
+    },
+    {
+      "title": "Judge orders State Department to clear 44,000 frozen immigrant visas by March 19",
+      "slug": "judge-orders-review-of-44000-frozen-visas",
+      "category": "Immigration",
+      "tags": [
+        "State Department",
+        "Immigrant visas",
+        "Judge Jeannette Vargas",
+        "CLINIC",
+        "Africa"
+      ],
+      "key_points": [
+        "A federal judge in New York ordered the State Department to finish reviewing visas refused under the 75-country pause by March 19, 2027.",
+        "About 44,274 immigrant visa applications were refused only because of the pause; about 38,000 still await review.",
+        "26 of the 75 countries are African, including Tanzania, Uganda, Ethiopia, Somalia, South Sudan and Rwanda. Kenya is not on the list.",
+        "The order does not guarantee approval. Consular officers still decide each case."
+      ],
+      "content": "<p>A federal judge in New York has ordered the State Department to finish reviewing about 44,000 immigrant visa applications that were refused under the Trump administration's 75-country visa pause, and to do it by March 19, 2027.</p><p>Judge Jeannette A. Vargas of the US District Court for the Southern District of New York issued the order on Wednesday, December 9. She ordered the department to take all reasonable steps to decide every application that was refused only because of the pause. She also found that the government was not making good-faith efforts to carry out her earlier judgment, OSV News reported.</p><p>“Tens of thousands of individuals' lives remain in limbo as a result of an unlawful Policy,” Vargas wrote, as quoted by OSV News and Newsweek.</p><h2>The numbers</h2><p>Government figures as of December 3, cited by Envoy Global and Yen.com.gh, show:</p><ul><li>44,274 applications were refused solely under the pause</li><li>6,106 have been reconsidered so far</li><li>3,932 of those were approved and 2,174 refused</li><li>About 38,000 are still waiting</li></ul><p>At the current pace the review would take closer to two years, the judge said, according to Yen.com.gh. From December 21 the department must file weekly reports showing how many cases it has reconsidered, approved and refused.</p><h2>Who is affected</h2><p>The pause covers immigrant visas, the visas that lead to a green card, for nationals of 75 countries. It started on January 21, 2026. The State Department cited concerns that applicants could rely on public benefits. Student, visitor and other temporary visas were not covered.</p><p>Twenty-six of the 75 countries are in Africa, according to a list published by The Standard in January. They include Kenya's neighbours Tanzania, Uganda, Ethiopia, Somalia and South Sudan, as well as Nigeria, Ghana, Rwanda, the Democratic Republic of Congo, Sudan, Egypt and Senegal. Kenya is not on the list, so Kenyan applicants are not directly affected. Many Kenyan families in the US, however, include relatives from neighbouring countries who are.</p><p>The order does not require the department to approve anyone. Consular officers still decide whether each applicant qualifies. Some applicants may be asked for a new interview, a new medical exam or a fresh public-charge review, Yen.com.gh reported, citing a Ghanaian law firm.</p><h2>How the case got here</h2><p>The Catholic Legal Immigration Network (CLINIC) and several individual applicants sued in February. On August 21 Vargas ruled that the policy was contrary to law and beyond the department's legal powers.</p><p>The government appealed in September. On October 19 the Second Circuit Court of Appeals put part of her judgment on hold, the part that overturned individual visa refusals. Her finding that the wider policy is invalid still stands, Newsweek and OSV News reported.</p><p>Adriana Coppola of CLINIC said the new order gives thousands of applicants “a clear path forward.” Newsweek asked the State Department for comment and published no reply.</p><h2>What comes next</h2><p>The first weekly report is due on December 21. The appeal at the Second Circuit is still pending. Families with a case refused under the pause should check their own situation with an immigration lawyer or an accredited representative, since each case is different.</p>",
+      "sources": [
+        {
+          "outlet": "OSV News",
+          "title": "Catholic advocates praise judge's order on immigration visas blocked by Trump ban",
+          "url": "https://www.osvnews.com/catholic-advocates-praise-judges-order-on-immigration-visas-blocked-by-trump-ban/",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "Newsweek",
+          "title": "Judge orders review of visas for 75 countries after Trump ban struck down",
+          "url": "https://newsweek.com/judge-orders-review-of-visas-for-75-countries-after-trump-ban-struck-down-12810154",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "Envoy Global",
+          "title": "U.S. Court Orders State Department to Reprocess Immigrant Visa Applications Affected by 75-Country Visa Suspension",
+          "url": "https://www.envoyglobal.com/news-alert/us-court-orders-state-department-to-reprocess-immigrant-visa-applications-affected-by-75-country-visa-suspension/",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "Yen.com.gh",
+          "title": "US Court Orders State Department to Clear 75-Country Visa Backlog by March 2027",
+          "url": "https://yen.com.gh/world/317195-1-judge-orders-state-department-clear-75-country-visa-backlog-by-march-2027/",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "The Standard",
+          "title": "List: Countries facing new US immigrant visa restrictions",
+          "url": "https://www.standardmedia.co.ke/africa/article/2001538581/list-countries-facing-new-us-immigrant-visa-restrictions",
+          "date": "2026-01-15"
+        }
+      ],
+      "date": "2026-12-11T13:49:49Z",
+      "id": "2026-12-11-judge-orders-state-department-to-clear-44000-frozen",
+      "image": "images/2026-12-11-judge-orders-state-department-to-clear-44000-frozen.jpg",
+      "image_alt": "KASS-mtv news graphic: Judge orders State Department to clear 44,000 frozen immigrant visas by March 19"
+    },
+    {
+      "title": "Sports roundup: Kenya to stage own AFCON 2027 opener, Bournemouth beaten at home",
+      "slug": "sports-roundup-kenya-afcon-opening-ceremony",
+      "category": "Sports",
+      "tags": [
+        "AFCON 2027",
+        "Harambee Stars",
+        "Bayern Munich",
+        "Europa League",
+        "Premier League"
+      ],
+      "key_points": [
+        "CAF says Kenya, Uganda and Tanzania will each hold an official AFCON 2027 opening ceremony.",
+        "The government will set up fan zones for Bayern Munich v Ajax in Nairobi on January 5.",
+        "Bournemouth lost 3-2 at home to Viktoria Plzen; Milan beat Sunderland 3-0 in the Europa League.",
+        "Man City host Chelsea on Saturday at 9:30am Pacific, 8:30pm Kenya time."
+      ],
+      "content": "<h2>Three opening ceremonies for AFCON 2027</h2><p>Kenya, Uganda and Tanzania will each stage an official opening ceremony for the 2027 Africa Cup of Nations, the Confederation of African Football (CAF) announced on Friday, December 11. The plan runs under the theme “One AFCON, Three Opening Ceremonies”, k24 and Citizen Digital reported.</p><p>The 24-team tournament runs from June 19 to July 17, 2027. It is the first AFCON with three hosts and the first in East Africa since Ethiopia hosted in 1976, according to Citizen Digital. CAF has not yet said which cities will host the opening match and the final. Its secretary-general, Samson Adamu, said earlier this month that the decision will most likely come in January.</p><p>Citizen Digital named the 60,000-seat Raila Odinga International Stadium in Nairobi, the Benjamin Mkapa Stadium in Dar es Salaam and the Mandela National Stadium in Kampala as the likely ceremony venues.</p><h2>Fan zones for Bayern v Ajax in Nairobi</h2><p>The government will set up fan zones in Nairobi and the counties for the friendly between Bayern Munich and Ajax on January 5, 2027, Sports Principal Secretary Elijah Mwangi said on Thursday at Talanta Plaza. Proposed Nairobi sites include Kibera, Lang'ata, Uhuru Park and Githurai, The Eastleigh Voice and k24 reported.</p><p>The match will officially open the Raila Odinga International Stadium, formerly known as Talanta, with President William Ruto expected to attend. Interior PS Raymond Omollo said only fans with genuine tickets will be let in.</p><h2>Harambee Stars still waiting for a coach</h2><p>Football Kenya Federation has not yet unveiled a new Harambee Stars coach, ten days after it parted ways with Benni McCarthy on December 1. Belgian Tom Saintfiet, who took Mali to the AFCON 2025 quarter-finals, is widely reported to be the front-runner, but FKF has not confirmed a shortlist or a date.</p><h2>FKF Premier League table</h2><p>KCB lead the league with 26 points from 11 matches. Gor Mahia are one point behind with a game in hand after beating AFC Leopards 1-0 in last Sunday's Mashemeji Derby, Citizen Digital reported.</p><h2>Europa League and Conference League</h2><p>English clubs had a poor Thursday night in Europe. The results, confirmed by UEFA:</p><ul><li>AC Milan 3-0 Sunderland. Goncalo Ramos, Ardon Jashari and Francesco Camarda scored.</li><li>Bournemouth 2-3 Viktoria Plzen. Tobias Paliscak scored the winner, and Bournemouth dropped from first to fourth.</li><li>Jagiellonia 2-2 Crystal Palace. Eddie Nketiah headed Palace's second.</li><li>Hapoel Beer-Sheva 1-5 Juventus. Juventus went top of the table.</li><li>Bayer Leverkusen 4-0 Besiktas, with two goals from Jarell Quansah.</li><li>Conference League: Brighton 2-2 Monaco. Ghana's Ibrahim Osman scored for Brighton; Edan Diop scored twice for Monaco.</li><li>Conference League: Trabzonspor 2-0 Jablonec, with Nigeria striker Paul Onuachu among the scorers.</li></ul><h2>Premier League this weekend</h2><p>Arsenal lead on 31 points but have drawn four league games in a row. Manchester City are second on 27, World in Sport reported. Kick-off times, US Pacific and Kenya:</p><ul><li>Saturday: Fulham v Brentford, Ipswich v Newcastle, Liverpool v Leeds, 7:00am Pacific, 6:00pm Kenya</li><li>Saturday: Man City v Chelsea, 9:30am Pacific, 8:30pm Kenya</li><li>Sunday: Arsenal v Bournemouth, Brighton v Everton, Sunderland v Nottingham Forest, 6:00am Pacific, 5:00pm Kenya</li><li>Sunday: Coventry v Aston Villa, 8:30am Pacific, 7:30pm Kenya</li><li>Sunday: Crystal Palace v Man United, 11:00am Pacific, 10:00pm Kenya</li><li>Monday: Hull City v Tottenham, 12:00pm Pacific, 11:00pm Kenya</li></ul>",
+      "sources": [
+        {
+          "outlet": "k24",
+          "title": "Kenya, Tanzania and Uganda to host AFCON 2027 opening ceremonies separately",
+          "url": "https://k24.digital/sports/afcon/kenya-tanzania-and-uganda-to-host-afcon-2027-opening-ceremonies-separately",
+          "date": "2026-12-11"
+        },
+        {
+          "outlet": "Citizen Digital",
+          "title": "AFCON 2027: Kenya, Tanzania and Uganda to each host an opening ceremony",
+          "url": "https://citizen.digital/article/afcon-2027-kenya-tanzania-and-uganda-to-each-host-an-opening-ceremony-n395486",
+          "date": "2026-12-11"
+        },
+        {
+          "outlet": "The Eastleigh Voice",
+          "title": "Government to set up fan zones across Kenya for Bayern Munich vs Ajax clash at Raila Odinga Stadium",
+          "url": "https://eastleighvoice.co.ke/sports/433736/government-to-set-up-fan-zones-across-kenya-for-bayern-munich-vs-ajax-clash-at-raila-odinga-stadium",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "Citizen Digital",
+          "title": "Gor Mahia edge AFC Leopards to close in on KPL leaders KCB",
+          "url": "https://citizen.digital/article/gor-mahia-edge-afc-leopards-to-close-in-on-kpl-leaders-kcb-n395184",
+          "date": "2026-12-06"
+        },
+        {
+          "outlet": "UEFA",
+          "title": "Europa League Matchday 6 highlights and round-up: Milan outclass Sunderland, Benfica roar past OFI Crete",
+          "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-2246bd430f71-2699961b9122-1000--europa-league-matchday-6-highlights-and-round-up-milan-ou/",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "UEFA",
+          "title": "Conference League Matchday 5 highlights and round-up: Monaco hold Brighton, Sint-Truidense shock Ajax",
+          "url": "https://www.uefa.com/uefaconferenceleague/news/02ac-2246ba8db3f8-6e71141c9200-1000--uefa-conference-league-matchday-5-highlights-and-round-up-m/",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "IOL",
+          "title": "Bournemouth made to wait for Europa League last-16 place, Milan cruise",
+          "url": "https://iol.co.za/sport/soccer/2026-12-11-bournemouth-made-to-wait-for-europa-league-last-16-place-milan-cruise/",
+          "date": "2026-12-11"
+        },
+        {
+          "outlet": "World in Sport",
+          "title": "Premier League Preview: Man City Host Chelsea",
+          "url": "https://worldinsport.com/premier-league-weekend-preview-12-14-december-2026/",
+          "date": "2026-12-10"
+        }
+      ],
+      "date": "2026-12-11T13:49:49Z",
+      "id": "2026-12-11-sports-roundup-kenya-to-stage-own-afcon-2027",
+      "image": "images/2026-12-11-sports-roundup-kenya-to-stage-own-afcon-2027.jpg",
+      "image_alt": "KASS-mtv news graphic: Sports roundup: Kenya to stage own AFCON 2027 opener, Bournemouth beaten at home"
+    },
+    {
+      "title": "World roundup: House votes to end Iran war, oil falls, Ebola cases top 13,000",
+      "slug": "world-roundup-house-votes-to-end-iran-war",
+      "category": "News",
+      "tags": [
+        "Iran",
+        "US Congress",
+        "Ebola",
+        "DR Congo",
+        "Climate"
+      ],
+      "key_points": [
+        "The US House voted 213-208 to direct President Trump to pull US forces out of the war with Iran.",
+        "Brent crude fell about 5% on Friday to around $85 a barrel.",
+        "The Senate plans a Friday evening vote on a stopgap bill to keep the US government open until March 19.",
+        "Congo's Ebola outbreak has passed 13,000 confirmed cases and 6,495 deaths."
+      ],
+      "content": "<h2>House votes to pull US forces out of Iran war</h2><p>The US House of Representatives voted 213-208 on Thursday, December 10, for a resolution directing President Donald Trump to remove US forces from hostilities with Iran unless Congress declares war or authorises the use of force, CBS News and Stars and Stripes reported.</p><p>Four Republicans joined Democrats: Thomas Massie, who sponsored the measure, Warren Davidson, Brian Fitzpatrick and Nancy Mace. It is the fourth time the House has voted to rein in the war. The Senate rejected the last House-passed resolution in November, and it is not clear whether it will take up this one before the year ends.</p><p>The administration argues that the 1973 War Powers Resolution is unconstitutional. Trump wrote on Truth Social that the US is winning the war. The war began on February 28. The Pentagon lists 25 US service members killed and more than 850 injured, according to Stars and Stripes.</p><h2>Oil prices drop</h2><p>Oil fell sharply on Friday. By 11:15 GMT, Brent crude was down $4.90, or 5.4%, at $85.28 a barrel, and US crude was down 5.5% at $77.41, Reuters reported. Both were about 7% lower on the week. Traders pointed to the House vote and to Gadi Eisenkot replacing Benjamin Netanyahu as Israel's prime minister, which analysts see as lowering the risk of a unilateral Israeli strike on Iran.</p><p>For Kenyans: the Iran war added Sh145.7 billion to Kenya's fuel import bill in the six months to September, pushing it to Sh586.6 billion, Business Daily reported, using Energy and Petroleum Regulatory Authority data.</p><h2>Senate set to vote before shutdown deadline</h2><p>US government funding runs out at midnight on Friday, December 11, Washington time. The House passed a short-term funding bill 344-74 on Wednesday. It keeps most agencies running at current levels until March 19, and gives full-year funding to Veterans Affairs, military construction and Congress itself.</p><p>Senate Majority Leader John Thune dropped a larger package, which also carried defence, farm and Iran war money, after it failed a procedural vote on Wednesday night. He scheduled a vote on the House bill for Friday evening, and Senate Democrats have signalled support, The New York Times reported. When this story was written, the Senate had not yet voted.</p><h2>Congo's Ebola outbreak passes 13,000 cases</h2><p>The Ebola outbreak in the Democratic Republic of Congo has reached 13,037 confirmed cases and 6,495 deaths, according to government figures released on Thursday and reported by Reuters and Xinhua. It is the second-largest Ebola outbreak on record, after West Africa in 2014-2016.</p><p>The outbreak, declared in mid-May in Ituri province, is caused by the Bundibugyo species, for which there is no approved vaccine or treatment. It has spread to eight of Congo's 26 provinces. Ituri and North Kivu account for more than 94% of infections. Fighting in Ituri cut off seven health zones for about two weeks, leaving about 1,000 contacts untraced, Reuters reported.</p><p>For Kenyans: Kenya confirmed its first case on October 6. The patient, a Kenyan who had lived in Congo, travelled by road to Kampala, flew to Nairobi and died there, Al Jazeera reported.</p><h2>November was the first month above 2°C</h2><p>The EU's Copernicus Climate Change Service confirmed that November 2026 was 2.05°C warmer than the 1850-1900 average. It is the first month on record to pass 2°C. November was the warmest November ever measured, 0.30°C above the previous record set in 2023. Copernicus said 2026 is virtually certain to end more than 1.5°C above pre-industrial levels, and has a better than 70% chance of being at least as warm as 2024, the hottest year so far.</p>",
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "title": "Another measure to end Iran war clears the House after 4 Republicans vote to constrain Trump",
+          "url": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "Stars and Stripes",
+          "title": "House approves another resolution to stop Iran war",
+          "url": "https://www.stripes.com/theaters/us/2026-12-10/house-passes-war-powers-resolution-23724676.html",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "Reuters via MarineLink",
+          "title": "Oil Prices Tumble as US Moves to Curb Iran War, Netanyahu Ousted",
+          "url": "https://www.marinelink.com/news/oil-prices-tumble-us-moves-curb-iran-war-544981",
+          "date": "2026-12-11"
+        },
+        {
+          "outlet": "Business Daily",
+          "title": "Iran war hits Kenyans with extra Sh146bn fuel bill in six months",
+          "url": "https://www.businessdailyafrica.com/bd/corporate/industry/iran-war-hits-kenya-with-extra-sh146bn-fuel-bill-in-six-months--11243952",
+          "date": "2026-12-08"
+        },
+        {
+          "outlet": "The New York Times via GV Wire",
+          "title": "Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill",
+          "url": "https://gvwire.com/2026/12/10/shutdown-threat-dims-as-senate-plans-vote-on-stopgap-spending-bill/",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "Reuters via Daily Maverick",
+          "title": "Congo's Ebola cases exceed 13,000 as insecurity hampers the response",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-11-congos-ebola-cases-exceed-13000-as-insecurity-hampers-the-response/",
+          "date": "2026-12-11"
+        },
+        {
+          "outlet": "Xinhua",
+          "title": "DR Congo's Ebola cases top 13,000 amid access concerns",
+          "url": "https://english.news.cn/20261211/6d70682b3a3a48228e900bf488238431/c.html",
+          "date": "2026-12-11"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Kenya confirms first Ebola case as man dies in Nairobi after DRC return",
+          "url": "https://www.aljazeera.com/news/2026/10/6/kenya-confirms-first-ebola-case-after-patient-from-dr-congo-dies-in-nairobi",
+          "date": "2026-10-06"
+        },
+        {
+          "outlet": "EU Reporter",
+          "title": "Copernicus: November 2026 is the first month on record to exceed 2°C above pre-industrial levels",
+          "url": "https://www.eureporter.co/environment/2026/12/11/copernicus-november-2026-is-the-first-month-on-record-to-exceed-2c-above-pre-industrial-levels/",
+          "date": "2026-12-11"
+        }
+      ],
+      "date": "2026-12-11T13:49:49Z",
+      "id": "2026-12-11-world-roundup-house-votes-to-end-iran-war",
+      "image": "images/2026-12-11-world-roundup-house-votes-to-end-iran-war.jpg",
+      "image_alt": "KASS-mtv news graphic: World roundup: House votes to end Iran war, oil falls, Ebola cases top 13,000"
+    },
+    {
+      "title": "Spain's embassy stops accepting Kenya's e-signed documents, demands ink signature",
+      "slug": "spain-embassy-rejects-kenya-e-signed-documents",
+      "category": "Diaspora",
+      "tags": [
+        "Spain",
+        "eCitizen",
+        "Ministry of Foreign and Diaspora Affairs",
+        "Apostille Convention",
+        "Nairobi"
+      ],
+      "key_points": [
+        "From December 10, Spain's embassy in Nairobi legalises Kenyan documents only after a handwritten signature from Kenya's Foreign Affairs ministry.",
+        "Documents authenticated electronically through eCitizen are no longer enough.",
+        "The rule covers certificates, police clearances, court papers and powers of attorney.",
+        "Kenya is not a member of the Hague Apostille Convention, so its documents need extra checks abroad."
+      ],
+      "content": "<p>Kenyans who need documents legalised for use in Spain must now first get a handwritten signature from Kenya's Ministry of Foreign and Diaspora Affairs. The Consular Section of the Spanish Embassy in Nairobi announced the change on Wednesday, December 9, and it took effect the next day.</p><p>The embassy will legalise a Kenyan document only after checking the ink signature of an authorised ministry official against the specimen signatures it keeps. Documents authenticated electronically through eCitizen, carrying only a digital signature or a verification code, will not pass. “We advise to first obtain the handwritten signature from the MFA Kenya,” the notice said, as quoted by People Daily.</p><h2>Documents covered</h2><ul><li>Academic certificates</li><li>Birth, death and marriage certificates</li><li>Police clearance certificates</li><li>Court orders and court records</li><li>Driving licences</li><li>Powers of attorney and notarised records</li></ul><p>Only originals, or authentic copies from the office that issued them, are accepted. Photocopies and laminated papers are refused, People Daily and The Eastleigh Voice reported.</p><p>The rule affects Kenyans going to Spain to study, work, join family or settle, including those who already live outside Kenya. The Eastleigh Voice reported that it applies wherever the applicant is based, naming Kampala and London as examples.</p><h2>Three steps instead of one</h2><p>First, the body that issued the document must verify it. For a police clearance certificate that is the Directorate of Criminal Investigations. Second, the Foreign Affairs ministry authenticates it with an ink signature. Third, Spanish consular staff compare that signature with their records.</p><p>The ministry step takes about five working days and is charged per document, according to Streamline Feed, which cited Tuko. The outlets did not give the fee.</p><h2>Why Kenyan papers face extra checks</h2><p>Kenya moved document authentication online through eCitizen on December 18, 2023. Applicants receive a digital notice and print their own certificates at home.</p><p>The difficulty is that Kenya has not joined the 1961 Hague Apostille Convention. Its 130 member states accept each other's public documents with a single certificate, called an apostille. Spain has been a member since 1978. Because Kenya is outside the system, its documents must go through a longer chain of checks before they can be used in Spain.</p><p>Spain is not the first mission to raise the problem. In January 2024 Poland's embassy in Nairobi said it could not legalise documents produced under Kenya's electronic model, Streamline Feed reported.</p><p>Mwakilishi reported that no formal step by Kenya to join the convention appears in the public record. Joining would require ratification at home, naming an office to issue apostilles and lodging the papers with the Dutch government, which keeps the treaty.</p><h2>No reply from Nairobi yet</h2><p>On social media, some Kenyans asked why ink signatures are needed when the government is moving its services online. The Ministry of Foreign and Diaspora Affairs had not responded publicly by Friday, according to the outlets that reported the notice.</p><p>The embassy notice does not say what happens to applications already filed, or to documents that were authenticated online before December 10. People Daily expects the requirement to stay until Kenya joins the apostille system or another way of verifying documents is agreed.</p>",
+      "sources": [
+        {
+          "outlet": "Mwakilishi",
+          "title": "Spain Rejects Digitally Authenticated Kenyan Documents Under New Rules",
+          "url": "https://mwakilishi.com/news/2026-12-10/spain-rejects-digitally-authenticated-kenyan-documents-under-new-rules",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "People Daily",
+          "title": "Spain Embassy's handwritten signature rule: What Kenyans must do when legalising documents",
+          "url": "https://peopledaily.digital/news/spain-embassys-handwritten-signature-rule-what-kenyans-must-do-when-legalising-documents",
+          "date": "2026-12-11"
+        },
+        {
+          "outlet": "The Eastleigh Voice",
+          "title": "Explainer: Why Spain's embassy requires handwritten signatures on Kenyan documents",
+          "url": "https://eastleighvoice.co.ke/national/433559/explainer-why-spains-embassy-requires-handwritten-signatures-on-kenyan-documents",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "Streamline Feed",
+          "title": "Spain Embassy Nairobi Restricts Legalisation to Wet-Ink Kenyan Documents",
+          "url": "https://streamlinefeed.co.ke/news/spain-embassy-nairobi-restricts-legalisation-to-wet-ink-kenyan-documents",
+          "date": "2026-12-10"
+        }
+      ],
+      "date": "2026-12-11T13:49:49Z",
+      "id": "2026-12-11-spains-embassy-stops-accepting-kenyas-e-signed-documents-demands",
+      "image": "images/2026-12-11-spains-embassy-stops-accepting-kenyas-e-signed-documents-demands.jpg",
+      "image_alt": "KASS-mtv news graphic: Spain's embassy stops accepting Kenya's e-signed documents, demands ink signature"
+    },
+    {
+      "title": "Gachagua visits Uhuru at Ichaweri as Ruto tours Mt Kenya",
+      "slug": "gachagua-visits-uhuru-at-ichaweri",
+      "category": "Politics",
+      "tags": [
+        "Rigathi Gachagua",
+        "Uhuru Kenyatta",
+        "William Ruto",
+        "Mt Kenya",
+        "Kiambu"
+      ],
+      "key_points": [
+        "Rigathi Gachagua visited Uhuru Kenyatta at his Ichaweri home in Gatundu South on Thursday, December 10.",
+        "Uhuru's office called it a courtesy visit. Neither side said what was discussed and no pact was announced.",
+        "On the same day, President Ruto toured Tharaka Nithi, Embu and Meru and told crowds his rivals have no agenda.",
+        "Kenya's next general election is on August 10, 2027."
+      ],
+      "content": "<p>Former Deputy President Rigathi Gachagua visited retired President Uhuru Kenyatta at his Ichaweri home in Gatundu South, Kiambu County, on Thursday, December 10. The meeting took place on the same day President William Ruto was touring Tharaka Nithi, Embu and Meru counties.</p><p>The Office of the Fourth President confirmed the meeting in a short statement that described it as a courtesy visit. It also released photos of the two men seated together. Neither side said what they discussed, and no agreement was announced. The Standard described the details of the meeting as scanty.</p><p>Gachagua was impeached in October 2024 and now leads the Democracy for the Citizens Party (DCP). Uhuru is linked to Jubilee, which has picked former Interior Cabinet Secretary Fred Matiang'i as its 2027 presidential candidate, according to People Daily.</p><h2>Rivals in 2022, allies now</h2><p>The two men were on opposite sides in the 2022 election. Uhuru backed Raila Odinga's Azimio coalition, while Gachagua was Ruto's running mate. In recent months Gachagua has defended Uhuru against attacks from leaders allied to the government, The Star reported.</p><p>They met in public on November 11 at a memorial service in Lang'ata, Nairobi, for Uhuru's cousin Beatrice Wambui Muturi, People Daily reported. Days later Uhuru said he would visit Gachagua at his Wamunyoro home in Nyeri, joking that he wanted back the money Gachagua received for his 2017 campaign. No date has been set for that visit.</p><p>Gachagua has turned down calls by some Mt Kenya elders to mediate between him and the former President, saying the two already meet and share meals. He told the elders to focus on uniting the region instead. “President Uhuru Kenyatta and I are one team. We work together,” he said before Thursday's visit, according to The Standard.</p><h2>Ruto's message in Meru</h2><p>While the Ichaweri meeting was going on, Ruto and Deputy President Kithure Kindiki were addressing crowds in eastern Mt Kenya. At Tigania East in Meru, Ruto said his rivals had no development plan for the region. “Don't allow people without an agenda to come and play games with your lives,” he said, The Star reported.</p><p>Ruto also spoke of a man moving around the country with pride and show, a remark The Star read as aimed at Gachagua. Kindiki listed government work on roads, coffee, electricity and markets, and said residents would back Ruto for a second term.</p><p>The tour followed Ruto's stop at Sagana State Lodge in Nyeri earlier this week, where he hosted residents from Gachagua's home area of Wamunyoro.</p><p>No direct comment from State House on the Ichaweri meeting had been reported by Friday afternoon.</p><h2>What comes next</h2><p>Neither Gachagua nor Uhuru has announced a follow-up meeting. The only promised next step is Uhuru's visit to Wamunyoro, which has no date. Kenyans vote in the general election on August 10, 2027.</p>",
+      "sources": [
+        {
+          "outlet": "The Star",
+          "title": "Gachagua visits Uhuru at Ichaweri home amid 2027 political realignments",
+          "url": "https://www.the-star.co.ke/news/2026-12-10-gachagua-visits-uhuru-at-ichaweri-home",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "The Standard",
+          "title": "Gachagua visits Uhuru at Ichaweri amid calls for Mt Kenya unity",
+          "url": "https://www.standardmedia.co.ke/article/2001564045/gachagua-visits-uhuru-at-ichaweri-amid-calls-for-mt-kenya-unity",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "People Daily",
+          "title": "Gachagua visits Uhuru Kenyatta at Ichaweri residence in surprise political meeting",
+          "url": "https://peopledaily.digital/inside-politics/gachagua-visits-uhuru-kenyatta-at-ichaweri-residence-in-surprise-political-meeting",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "The Star",
+          "title": "You failed as DP, Ruto tells Rigathi in sustained attacks",
+          "url": "https://www.the-star.co.ke/news/2026-12-11-you-failed-as-dp-ruto-tells-rigathi-in-sustained-attacks",
+          "date": "2026-12-11"
+        }
+      ],
+      "date": "2026-12-11T13:49:49Z",
+      "id": "2026-12-11-gachagua-visits-uhuru-at-ichaweri-as-ruto-tours",
+      "image": "images/2026-12-11-gachagua-visits-uhuru-at-ichaweri-as-ruto-tours.jpg",
+      "image_alt": "KASS-mtv news graphic: Gachagua visits Uhuru at Ichaweri as Ruto tours Mt Kenya"
+    },
+    {
       "title": "Eisenkot sworn in as Israel's prime minister, ending Netanyahu's rule",
       "slug": "eisenkot-sworn-in-israel-prime-minister-netanyahu",
       "category": "News",
@@ -1995,390 +2422,7 @@
       "id": "2026-12-06-immigration-court-appeal-deadline-drops-from-30-days",
       "image": "images/2026-12-06-immigration-court-appeal-deadline-drops-from-30-days.jpg",
       "image_alt": "KASS-mtv news graphic: Immigration court appeal deadline drops from 30 days to 10 on December 17"
-    },
-    {
-      "title": "World roundup: US jet lost near Hormuz, allies press Russia, drones kill 35 in Sudan",
-      "slug": "world-roundup-hormuz-f16-ukraine-talks-sudan-gambia",
-      "category": "News",
-      "tags": [
-        "Strait of Hormuz",
-        "Iran",
-        "Ukraine",
-        "Sudan",
-        "Gambia"
-      ],
-      "key_points": [
-        "A US F-16 crashed near the Strait of Hormuz; the pilot was rescued and the cause is under investigation. Iran says it was friendly fire.",
-        "Ukraine, the EU, NATO and five European powers called on Russia to agree a date for peace talks as Kyiv was hit for a fifth day.",
-        "Local officials in Sudan's West Kordofan say two drone strikes killed at least 35 civilians.",
-        "Gambians are waiting for official results after Saturday's presidential vote."
-      ],
-      "content": "<h2>US F-16 lost near the Strait of Hormuz</h2>\n<p>A US Air Force F-16 went down near the Strait of Hormuz on Friday while flying a mission, and its pilot was pulled from the sea. US Central Command said the pilot ejected near the coast of Oman, \"remains in good condition\", and that the cause is under investigation. Two sources told CNN an unmanned US boat reached the pilot first before a rescue team took over.</p>\n<p>The Washington Post reported that the Pentagon believes an Iranian surface-to-air missile hit the jet. President Donald Trump told reporters in California that the plane could have been hit or could have had a mechanical problem. Iran's military command gave a third version on state television on Saturday, claiming the jet was shot down by another US F-16 by mistake. None of the accounts has been confirmed. Al Jazeera noted that the US has lost several aircraft in its war with Iran, including an F-15E shot down over Iran in April.</p>\n<h2>Allies tell Russia to set a date for peace talks</h2>\n<p>Ukraine, the European Union, NATO and the national security advisers of Britain, France, Germany, Italy and Poland said on Friday that they were \"fully prepared for peace talks with Russia\" and called on Moscow to agree a date. The joint statement, reported by AFP, followed a video meeting that came after talks with President Trump's envoys Jared Kushner and Steve Witkoff. The top US military commander in Europe, General Alexus Grynkewich, also took part.</p>\n<p>The Kyiv Post reported no reply from Moscow. Russian forces fired ballistic missiles at Kyiv early on Saturday for the fifth day in a row. Mayor Vitali Klitschko said five people were injured overnight. Two people were killed in attacks on the capital on Friday, the Kyiv Post reported.</p>\n<h2>Drone strikes kill 35 civilians in Sudan's West Kordofan</h2>\n<p>At least 35 civilians, among them women and children, were killed on Friday when drones struck two towns in Sudan's West Kordofan state, local officials told Radio Tamazuj and Darfur24. Both towns, Al-Nuhud and Al-Dibbab, are held by the paramilitary Rapid Support Forces (RSF).</p>\n<p>In Al-Nuhud, a drone hit a group of tea sellers near the main hospital, killing 14, said local executive director Moneim Hamid Mansour. In Al-Dibbab, a drone struck a vehicle carrying families home from a wedding and killed 21, according to local executive director Hussein Mukhtar. The officials blamed the Sudanese army. Radio Tamazuj said it could not reach the army for comment, and the claims have not been independently confirmed.</p>\n<h2>Gambia waits for presidential results</h2>\n<p>Gambia's Independent Electoral Commission had not declared a winner by early Sunday after Saturday's presidential election, in which President Adama Barrow, 61, is seeking a third five-year term. Commission chairman Joseph Colley said voting went smoothly apart from complaints from voters missing from the register, and that results were due on Sunday.</p>\n<p>Barrow's main challengers include Ousainou Darboe of the United Democratic Party and Talib Ahmed Bensouda. Provisional figures from Banjul's three constituencies, reported by local media, put Barrow at about 38 percent in the capital, well below the 62 percent he won there in 2021. Banjul is one of the smallest parts of the country, and more than 1.1 million people were registered to vote nationwide.</p>",
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz 'in good shape'",
-          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape",
-          "date": "2026-12-05"
-        },
-        {
-          "outlet": "Military Times",
-          "title": "US F-16 goes down near Iran, pilot rescued by drone boat",
-          "url": "https://www.militarytimes.com/news/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/",
-          "date": "2026-12-04"
-        },
-        {
-          "outlet": "Kyiv Post",
-          "title": "Russia Pounds Kyiv for Fifth Straight Day as Allies Press Moscow for Peace Talks",
-          "url": "https://www.kyivpost.com/post/92126",
-          "date": "2026-12-05"
-        },
-        {
-          "outlet": "Radio Tamazuj",
-          "title": "Drone strikes kill 35 civilians in West Kordofan",
-          "url": "https://www.radiotamazuj.org/en/news/article/drone-strikes-kill-35-civilians-in-west-kordofan",
-          "date": "2026-12-05"
-        },
-        {
-          "outlet": "Darfur24",
-          "title": "Over 30 Civilians Killed in West Kordofan Drone Strikes",
-          "url": "https://darfur24.com/en/2026/12/05/over-30-civilians-killed-in-west-kordofan-drone-strikes/",
-          "date": "2026-12-05"
-        },
-        {
-          "outlet": "AFREEQUE",
-          "title": "Gambia election: Barrow falls to 38.6% in Banjul",
-          "url": "https://afreeque.com/en/news/gambia-election-barrow-falls-to-38-6-in-banjul",
-          "date": "2026-12-06"
-        },
-        {
-          "outlet": "US News / Reuters",
-          "title": "Incumbent Barrow Seeks Third Term as Gambia Votes for President",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-05/incumbent-barrow-seeks-third-term-as-gambia-votes-for-president",
-          "date": "2026-12-05"
-        }
-      ],
-      "date": "2026-12-06T04:49:56Z",
-      "id": "2026-12-06-world-roundup-us-jet-lost-near-hormuz-allies",
-      "image": "images/2026-12-06-world-roundup-us-jet-lost-near-hormuz-allies.jpg",
-      "image_alt": "KASS-mtv news graphic: World roundup: US jet lost near Hormuz, allies press Russia, drones kill 35 in Sudan"
-    },
-    {
-      "title": "Trump invites Kenya to the G20 summit in Miami, leaving out South Africa",
-      "slug": "trump-invites-kenya-g20-summit-miami",
-      "category": "Diaspora",
-      "tags": [
-        "G20",
-        "Miami",
-        "William Ruto",
-        "Donald Trump",
-        "Nigeria"
-      ],
-      "key_points": [
-        "Kenya and Nigeria are among 15 guest countries invited to the G20 leaders' summit in Miami on December 14–15.",
-        "The summit will be held at Trump National Doral, in Doral, Florida.",
-        "South Africa, a full G20 member, was not invited by the US host.",
-        "Kenyan reports say President Ruto is expected to push for trade, investment and debt relief."
-      ],
-      "content": "<p>Kenya has been invited to the G20 leaders' summit that the United States will host in Miami, Florida, on December 14 and 15, one of only two African countries on the guest list.</p>\n<p>The list of 15 guest countries, published on the official website of the US G20 presidency, includes Kenya and Nigeria, Citizen Digital reported on Saturday. The Nation, The Star and Mwakilishi also reported the invitations to President William Ruto and Nigeria's President Bola Tinubu. The meeting will take place at Trump National Doral, a golf resort owned by President Donald Trump's family in Doral, near Miami.</p>\n<p>The US presidency said the summit would focus on economic growth, innovation and partnerships, under the banner of \"returning the G20 to its core mission\". According to Mwakilishi, Washington has set three priorities for its year in charge: growth through cutting regulation, secure and affordable energy supply chains, and artificial intelligence and new technology.</p>\n<h2>South Africa left out</h2>\n<p>The G20 brings together 19 of the world's largest economies, the European Union and the African Union, which became a full member in 2023. South Africa is the only African country that is a member in its own right, and it hosted the last summit in Johannesburg in 2025.</p>\n<p>Trump boycotted that meeting and announced in November 2025 that South Africa would not be invited to the US summit. He cited his government's claims about the treatment of white Afrikaners, which Pretoria rejects, and a dispute over the handover of the G20 chair at the end of the Johannesburg summit. Mwakilishi reported that South Africa has formally protested its exclusion and that President Cyril Ramaphosa insists his country remains a founding member.</p>\n<h2>What Kenya wants from Miami</h2>\n<p>Kenya sent only a junior diplomat to the Johannesburg summit, according to Mwakilishi. This time Ruto is expected to use the meeting to press the big economies on trade, investment, financing for development, debt and reform of global lenders, Citizen Digital and Mwakilishi reported. Kenya has been among the loudest African voices calling for cheaper loans and changes at the World Bank and the International Monetary Fund.</p>\n<p>The reports did not include a statement from State House on who will lead Kenya's delegation. Ruto attended the G7 summit in France this year as a guest of President Emmanuel Macron, Mwakilishi noted.</p>\n<h2>Kenya and Washington</h2>\n<p>The invitation comes as Kenya–US ties enter a new phase. Henry Wooster, the new US ambassador to Kenya, met Kenya's envoy in Washington last week before taking up his post in Nairobi, where the embassy has gone two years without a confirmed ambassador.</p>\n<p>Nigeria attended the 2023 G20 summit in India and the 2025 meeting in South Africa as a guest. The Miami summit is the 21st meeting of G20 leaders and the first hosted by the United States since Pittsburgh in 2009.</p>",
-      "sources": [
-        {
-          "outlet": "Citizen Digital",
-          "title": "G20 Summit: Donald Trump invites Kenya, Nigeria to the US",
-          "url": "https://citizen.digital/article/g20-summit-trump-invites-kenya-to-the-us-n395109",
-          "date": "2026-12-05"
-        },
-        {
-          "outlet": "Nation",
-          "title": "Trump invites Ruto, Tinubu to 2026 G20 summit in Miami",
-          "url": "https://nation.africa/kenya/news/africa/trump-invites-ruto-tinubu-to-2026-g20-summit-in-miami-11240344",
-          "date": "2026-12-05"
-        },
-        {
-          "outlet": "The Star",
-          "title": "Kenya among partner countries invited to 2026 G20 Summit",
-          "url": "https://www.the-star.co.ke/news/2026-12-05-kenya-among-partner-countries-invited-to-2026-g20-summit",
-          "date": "2026-12-05"
-        },
-        {
-          "outlet": "Mwakilishi",
-          "title": "Kenya Joins Nigeria as Only African Nations Invited to Trump's 2026 G20 Summit",
-          "url": "https://mwakilishi.com/news/2026-12-05/kenya-joins-nigeria-as-only-african-nations-invited-to-trumps-2026-g20-summit",
-          "date": "2026-12-05"
-        },
-        {
-          "outlet": "Mwakilishi",
-          "title": "Henry Wooster Prepares to Take Over US Embassy in Nairobi After Two-Year Gap",
-          "url": "https://mwakilishi.com/news/2026-12-04/henry-wooster-prepares-to-take-over-us-embassy-in-nairobi-after-two-year-gap",
-          "date": "2026-12-04"
-        }
-      ],
-      "date": "2026-12-06T04:49:56Z",
-      "id": "2026-12-06-trump-invites-kenya-to-the-g20-summit-in",
-      "image": "images/2026-12-06-trump-invites-kenya-to-the-g20-summit-in.jpg",
-      "image_alt": "KASS-mtv news graphic: Trump invites Kenya to the G20 summit in Miami, leaving out South Africa"
-    },
-    {
-      "title": "Ruto puts Mudavadi in charge of the Executive Office of the President",
-      "slug": "ruto-puts-mudavadi-in-charge-of-executive-office-of-the-president",
-      "category": "Politics",
-      "tags": [
-        "Musalia Mudavadi",
-        "William Ruto",
-        "Kithure Kindiki",
-        "State House",
-        "Nairobi"
-      ],
-      "key_points": [
-        "A gazette notice dated December 4 names Prime Cabinet Secretary Musalia Mudavadi as the Cabinet Secretary responsible for the Executive Office of the President.",
-        "He will answer to Parliament for the office and take its bills and policy papers to Cabinet.",
-        "State House says the move does not change the order of power in the Executive.",
-        "Mudavadi keeps his posts as Prime Cabinet Secretary and Foreign and Diaspora Affairs CS."
-      ],
-      "content": "<p>President William Ruto has made Prime Cabinet Secretary Musalia Mudavadi the Cabinet Secretary responsible for the Executive Office of the President, adding a third title to a man who already runs Kenya's foreign policy and coordinates the work of all ministries.</p>\n<p>The appointment is set out in a gazette notice dated Friday, December 4, and signed by the President, Citizen Digital reported. Ruto used his powers under Article 132(3)(c) of the Constitution, which allows the President to assign duties to Cabinet Secretaries. Mudavadi keeps his posts as Prime Cabinet Secretary and as Cabinet Secretary for Foreign and Diaspora Affairs.</p>\n<h2>What Mudavadi will now do</h2>\n<p>According to The Standard, the new role gives Mudavadi three jobs for the Executive Office of the President:</p>\n<ul>\n<li>appearing before parliamentary committees to answer questions about the office;</li>\n<li>presenting the office's Cabinet papers, draft bills and policy proposals to the Cabinet, its committees and the National Security Council;</li>\n<li>signing legal instruments, such as regulations and guidelines, that the law says must be made by the Cabinet Secretary in charge.</li>\n</ul>\n<h2>State House explanation</h2>\n<p>State House spokesperson Hussein Mohamed said the step was a legal necessity. In a statement reported by The Standard, he pointed to Articles 131(2)(d) and 147(3) of the Constitution, which bar the President and the Deputy President from holding any other state or public office. Because of that, he said, someone at Cabinet level had to carry out the statutory and ministerial work of the Executive Office.</p>\n<p>He said the new duties do not change the constitutional hierarchy or \"the existing architecture of the Executive\". Under Article 147, the Deputy President, currently Kithure Kindiki, remains the President's principal assistant.</p>\n<h2>A growing portfolio</h2>\n<p>Mudavadi, a former Vice-President, has been Prime Cabinet Secretary since October 2022. The office was created for him by executive order after Ruto took power. In that role he helps the President and Deputy President supervise ministries and state departments and steers the government's legislative agenda. He later took over the Foreign and Diaspora Affairs ministry from Alfred Mutua, who moved to Labour.</p>\n<p>The appointment has drawn political comment because it comes as Ruto prepares for the August 2027 general election. Mwakilishi described Mudavadi as being seen in some political circles as an unofficial second-in-command. Kindiki, who became Deputy President in November 2024 after Rigathi Gachagua was impeached, said this week that he expects to be Ruto's running mate again in 2027, according to Mwakilishi.</p>\n<h2>What comes next</h2>\n<p>From now on, when parliamentary committees want answers about the Executive Office of the President, it is Mudavadi who will be called to appear. Cabinet papers and draft laws from the office will also go to Cabinet in his name.</p>",
-      "sources": [
-        {
-          "outlet": "Citizen Digital",
-          "title": "Ruto assigns Mudavadi new role in Executive Office of the President",
-          "url": "https://citizen.digital/article/ruto-assigns-mudavadi-new-role-in-executive-office-of-the-president-n395117",
-          "date": "2026-12-05"
-        },
-        {
-          "outlet": "The Standard",
-          "title": "Ruto gives Mudavadi new roles at Executive Office of the President",
-          "url": "https://www.standardmedia.co.ke/national/article/2001563702/ruto-gives-mudavadi-new-roles-at-executive-office-of-the-president",
-          "date": "2026-12-05"
-        },
-        {
-          "outlet": "Mwakilishi",
-          "title": "Mudavadi Becomes Unofficial Second-in-Command as Kindiki's Standing Slips",
-          "url": "https://mwakilishi.com/news/2026-12-05/mudavadi-becomes-unofficial-second-in-command-as-kindikis-standing-slips-in-rutos",
-          "date": "2026-12-05"
-        },
-        {
-          "outlet": "Mwakilishi",
-          "title": "'It's Ruto and I in 2027': Kindiki Declares Joint Ticket with President Ruto",
-          "url": "https://mwakilishi.com/news/2026-12-04/its-ruto-and-i-in-2027-kindiki-declares-joint-ticket-with-president-ruto",
-          "date": "2026-12-04"
-        }
-      ],
-      "date": "2026-12-06T04:49:55Z",
-      "id": "2026-12-06-ruto-puts-mudavadi-in-charge-of-the-executive",
-      "image": "images/2026-12-06-ruto-puts-mudavadi-in-charge-of-the-executive.jpg",
-      "image_alt": "KASS-mtv news graphic: Ruto puts Mudavadi in charge of the Executive Office of the President"
-    },
-    {
-      "id": "2026-12-05-five-kenyans-arrested-in-kenya-over-alleged-18",
-      "date": "2026-12-05T09:03:16Z",
-      "title": "Five Kenyans arrested over alleged $1.8 million US student aid fraud",
-      "slug": "five-kenyans-arrested-alleged-us-ghost-student-aid-fraud",
-      "category": "Diaspora",
-      "tags": [
-        "DCI",
-        "FBI",
-        "Operation Ghostbusters",
-        "US student aid",
-        "Meru"
-      ],
-      "key_points": [
-        "DCI detectives, working with the FBI, arrested five Kenyans in Nairobi, Meru and Maua.",
-        "They are suspected of taking part in a scheme that used stolen American identities to claim US college aid.",
-        "Kenyan media put the money that reached the suspects at about $1.8 million (KSh234 million).",
-        "No charges have been filed in Kenya yet. A sixth suspect is being sought."
-      ],
-      "content": "<p>Five Kenyans have been arrested in Nairobi, Meru and Maua on suspicion of taking part in a scheme that drained US government aid meant for college students. Detectives from the Directorate of Criminal Investigations (DCI) made the arrests with support from FBI officers based at the US Embassy in Nairobi, Citizen Digital reported on Saturday.</p>\n<p>The five were taken to Milimani Law Courts, where detectives asked for more time to hold them while they complete investigations, Kenyans.co.ke reported. They have not been charged in Kenya and are presumed innocent. A sixth suspect is still being sought.</p>\n<p>Police seized more than 30 phones and computers, three vehicles and about KSh2 million in cash.</p>\n<h2>The 'ghost student' scheme</h2>\n<p>American investigators call it a \"ghost student\" fraud. According to the US Department of Justice, people used stolen American identities to apply for federal student aid and enrol at community colleges and universities. The students never existed and never attended class. Once the colleges took their fees, the remaining aid was paid into bank accounts opened in other people's names, then sent abroad, in some cases as cryptocurrency, and spent on cars, land and houses.</p>\n<p>Kenyan media say about $1.8 million, or KSh234 million, reached the five suspects between January 2022 and June 2025. The Justice Department has not published that figure.</p>\n<h2>Charges in the United States</h2>\n<p>The arrests follow charges announced in October under a US operation called Operation Ghostbusters. The Justice Department said then that the wider fraud could be worth \"well over $200 million\" and was linked to a network in Kenya.</p>\n<p>In Nebraska, a Kenyan man who came to the US on a Diversity Visa in 2024 was indicted on charges of theft of government money and aggravated identity theft. In New Jersey, three people were charged with moving money for the network, and a fourth person was indicted in Virginia. US prosecutors also seized more than $750,000 in cryptocurrency. All of them are presumed innocent unless proven guilty in court.</p>\n<p>The US Assistant Attorney General, Colin McDonald, said the operation \"is taking the fight against fraud across borders,\" Kenyans.co.ke reported.</p>\n<h2>Warning to Kenyans in the US</h2>\n<p>US prosecutors say networks like this depend on people in America who let their bank accounts be used to receive and pass on money. Doing so, even as a favour to a friend or relative, can lead to criminal charges. Anyone who finds a student loan or college account opened in their name can report it to the US Education Department's Office of Inspector General at oig.ed.gov.</p>\n<p>The suspects in Nairobi are expected back in court once detectives finish their investigations.</p>",
-      "sources": [
-        {
-          "outlet": "Citizen Digital",
-          "title": "Five Kenyans arrested over multimillion-shilling US student aid fraud",
-          "url": "https://citizen.digital/article/five-kenyans-arrested-over-multimillion-shilling-us-student-aid-fraud-n395106",
-          "date": "2026-12-05"
-        },
-        {
-          "outlet": "Kenyans.co.ke",
-          "title": "DCI, U.S. Authorities Arrest Five Kenyans Over Alleged Ksh234 Million Student Aid Fraud",
-          "url": "https://www.kenyans.co.ke/news/130024-dci-us-authorities-arrest-five-kenyans-over-alleged-ksh234-million-student-aid-fraud",
-          "date": "2026-12-05"
-        },
-        {
-          "outlet": "Nation",
-          "title": "How five Kenyans were arrested in Sh234m US student aid fraud probe",
-          "url": "https://nation.africa/kenya/news/how-five-kenyans-were-arrested-in-sh234m-us-student-aid-fraud-probe-11240064",
-          "date": "2026-12-05"
-        },
-        {
-          "outlet": "US Department of Justice",
-          "title": "Justice Department unveils indictments in nationwide ghost student fraud scam linked to Kenyan network",
-          "url": "https://www.justice.gov/opa/pr/justice-department-unveils-indictments-nationwide-ghost-student-fraud-scam-linked-kenyan",
-          "date": "2026-10-29"
-        }
-      ],
-      "image": "images/2026-12-05-five-kenyans-arrested-in-kenya-over-alleged-18.jpg",
-      "image_alt": "KASS-mtv news graphic: Five Kenyans arrested over alleged $1.8 million US student aid fraud"
-    },
-    {
-      "title": "Sports roundup: Ngetich makes marathon debut in Valencia, McCarthy opens new case against FKF, Chelsea host Liverpool",
-      "slug": "sports-roundup-ngetich-valencia-mccarthy-fkf-chelsea-liverpool",
-      "category": "Sports",
-      "tags": [
-        "Agnes Ngetich",
-        "Valencia Marathon",
-        "Benni McCarthy",
-        "FKF",
-        "Premier League"
-      ],
-      "key_points": [
-        "Kenya's Agnes Ngetich runs her first marathon in Valencia on Sunday, December 6, in a race chasing the women's world record.",
-        "Former Harambee Stars coach Benni McCarthy has started a second case against FKF over money he says he is owed, South Africa's SABC Sport reported.",
-        "Leaders Arsenal visit Tottenham on Sunday; Chelsea host Liverpool on Saturday."
-      ],
-      "content": "<p>Kenyan runners are back in the spotlight this weekend, while the fight between Football Kenya Federation (FKF) and its former national team coach moves to a new stage.</p>\n<h2>Valencia Marathon: Ngetich debuts, Jepkosgei defends</h2>\n<p>The Valencia Marathon in Spain is on Sunday, December 6. The elite race starts at 8:15am Spanish time, which is 10:15am in Kenya and 2:15am on the US East Coast.</p>\n<ul>\n<li><strong>Agnes Ngetich</strong>, 25, runs her first full marathon. She holds the women's 10km road world record, 28:46, set in Valencia in 2024. She is also the world cross country champion.</li>\n<li><strong>Joyciline Jepkosgei</strong> of Kenya is the defending champion. She won last year in 2:14:00.</li>\n<li>Ethiopia's <strong>Fotyen Tesfay</strong> ran 2:10:51 on her debut in Barcelona in March. She is the main threat.</li>\n<li>Organisers have offered a bonus of 1 million euros to any woman who breaks the world record of 2:09:56, held by Kenya's Ruth Chepngetich, according to World-Track.</li>\n</ul>\n<p>In the men's race, defending champion <strong>John Korir</strong> of Kenya pulled out with an injury, organisers said last month. Kenyans Alexander Mutiso and Vincent Ngetich are among the fastest in the field. Ethiopian great Kenenisa Bekele also runs.</p>\n<h2>McCarthy opens a second case against FKF</h2>\n<p>Benni McCarthy, the South African coach sacked by FKF on Tuesday, December 1, has started a second legal case against the federation. The case is about termination money he says he is owed, according to SABC Sport, as reported by K24 Digital. K24 said the details had not been confirmed by either side.</p>\n<p>McCarthy had already complained to FIFA about unpaid salary, prize money and bonuses. Speaking at the CAF awards in Lagos this week, he said his side of the story would come out \"when it's time to talk about it,\" Capital FM reported.</p>\n<p>McCarthy was hired in March 2025 on a two-year deal meant to run through AFCON 2027, which Kenya co-hosts with Tanzania and Uganda. He led Kenya to the CHAN quarter-finals.</p>\n<h2>Premier League: big weekend at the top</h2>\n<p>Arsenal lead the table with 30 points after 13 games. Manchester City have 26 and Liverpool 25.</p>\n<ul>\n<li><strong>Saturday:</strong> Chelsea v Liverpool (3:30pm Kenya time), Manchester United v Coventry, and Brentford v Manchester City late in the evening.</li>\n<li><strong>Sunday:</strong> Tottenham v Arsenal in the north London derby (7:30pm Kenya time), and Newcastle v Sunderland.</li>\n</ul>\n<p>In midweek, Arsenal were held 1-1 at Brentford, while Liverpool beat Sunderland 2-1 with a 95th-minute winner and Chelsea beat Crystal Palace 2-1. Manchester United, beaten 2-1 at Newcastle, sit near the bottom with 8 points.</p>",
-      "sources": [
-        {
-          "outlet": "World-Track",
-          "title": "Valencia Marathon 2026: Tesfay and Ngetich chase the women's world record as Bekele leads the men",
-          "url": "https://world-track.org/2026/11/valencia-marathon-2026-preview-how-to-watch/",
-          "date": "2026-11-26"
-        },
-        {
-          "outlet": "myKhel",
-          "title": "Valencia Marathon 2026: Agnes Ngetich's Debut Headlines Star-Studded Women's Field",
-          "url": "https://www.mykhel.com/more-sports/valencia-marathon-2026-agnes-ngetichs-debut-headlines-star-studded-womens-field-460801.html",
-          "date": "2026-12-04"
-        },
-        {
-          "outlet": "Canadian Running Magazine",
-          "title": "Reigning champion John Korir withdraws from Valencia Marathon",
-          "url": "https://runningmagazine.ca/the-scene/reigning-champion-john-korir-withdraws-from-valencia-marathon/",
-          "date": "2026-11-23"
-        },
-        {
-          "outlet": "K24 Digital",
-          "title": "McCarthy escalates legal battle with FKF as ex-Harambee Stars coach initiates another case",
-          "url": "https://k24.digital/sports/mccarthy-escalates-legal-battle-with-fkf-as-ex-harambee-stars-coach-initiates-another-case-reports",
-          "date": "2026-12-04"
-        },
-        {
-          "outlet": "Capital FM",
-          "title": "Ex-Harambee Stars coach McCarthy headed for another round of bout with FKF",
-          "url": "https://capitalfm.africa/ex-harambee-stars-coach-mccarthy-headed-for-another-round-of-bout-with-fkf/",
-          "date": "2026-12-03"
-        },
-        {
-          "outlet": "Sport News Africa",
-          "title": "Premier League 2026-27 fixtures, table and results",
-          "url": "https://sportnewsafrica.com/en/fixtures/premier-league/",
-          "date": "2026-12-04"
-        }
-      ],
-      "date": "2026-12-05T04:47:40Z",
-      "id": "2026-12-05-sports-roundup-ngetich-makes-marathon-debut-in-valencia",
-      "image": "images/2026-12-05-sports-roundup-ngetich-makes-marathon-debut-in-valencia.jpg",
-      "image_alt": "KASS-mtv news graphic: Sports roundup: Ngetich makes marathon debut in Valencia, McCarthy opens new case against FKF, Chelsea host Liverpool"
-    },
-    {
-      "title": "World roundup: Ethiopia votes to make Abiy president, Gambia goes to the polls, Rubio doubts Russia wants peace",
-      "slug": "world-roundup-ethiopia-abiy-president-gambia-votes-rubio-russia",
-      "category": "News",
-      "tags": [
-        "Ethiopia",
-        "Abiy Ahmed",
-        "Gambia",
-        "Adama Barrow",
-        "Ukraine"
-      ],
-      "key_points": [
-        "Ethiopia's lawmakers approved changes that replace the prime minister's post with an executive president, a role Abiy Ahmed is expected to take.",
-        "Gambians vote on Saturday, December 5, as President Adama Barrow seeks a third term against six challengers.",
-        "US Secretary of State Marco Rubio privately told NATO allies that Russia has not been serious about a Ukraine peace deal, Reuters and the Wall Street Journal reported."
-      ],
-      "content": "<p>Here are the main world stories from the last day, with a focus on what matters to Africans and Kenyans abroad.</p>\n<h2>Ethiopia: lawmakers vote to make Abiy president</h2>\n<p>Ethiopia's parliament approved changes to the constitution on Thursday, December 3. The changes replace the parliamentary system with a presidential one, the Associated Press reported. The posts of prime minister and president are merged into one \"executive president.\"</p>\n<ul>\n<li>Prime Minister Abiy Ahmed, in office since 2018, is widely expected to take the new post.</li>\n<li>A president will serve six-year terms, with a limit of two terms. That means up to 12 years.</li>\n<li>The changes also loosen rules on land ownership and raise the number of official working languages from one to five.</li>\n<li>Reports differ on when the new system starts. Some accounts point to April 2027.</li>\n</ul>\n<p>Abiy said on X that Ethiopia had seen \"rapid and diverse changes\" since the 1995 constitution, and that a constitution must keep up with people's needs. AP noted that his government has been accused of rights abuses against critics and journalists, and that the June election his party won was marked by a crackdown on dissent.</p>\n<p><strong>What this means for Kenyans:</strong> Ethiopia is Kenya's big northern neighbour and a key partner on trade, security and the Lamu port corridor. Changes in how it is governed are closely watched across the region.</p>\n<h2>Gambia: President Barrow seeks a third term</h2>\n<p>Voters in The Gambia go to the polls on Saturday, December 5. President Adama Barrow, who came to power in 2017 after long-time ruler Yahya Jammeh left, is seeking a third term. He faces six challengers, Reuters reported in a piece carried by the Nation.</p>\n<p>Barrow says a vote for him means more roads and better services. His critics say he broke a 2016 promise to serve a short term and has failed to pass limits on presidential terms. Plans to add term limits did not get enough votes in parliament in 2020 and 2025, according to the Africa Center for Strategic Studies. A candidate needs more than half the votes to avoid a runoff.</p>\n<p>In September, thousands protested in Gambia over power blackouts and rising prices. Results are expected in the coming days.</p>\n<h2>Ukraine: Rubio tells allies Russia is \"not serious\"</h2>\n<p>US Secretary of State Marco Rubio told NATO foreign ministers in Brussels on Wednesday that Russia has not been serious about a deal to end the war in Ukraine. Reuters reported this, citing four people familiar with the meeting. The Wall Street Journal first reported his remarks.</p>\n<p>Rubio reportedly said Ukraine needs continued support to strengthen its hand in talks. The White House said President Trump has full confidence in his team, including envoy Steve Witkoff.</p>\n<p>On Thursday, a Russian strike on a shopping centre in Kyiv killed four people, according to Reuters.</p>\n<p><strong>What this means for Kenyans:</strong> The war affects world prices of wheat, fuel and fertiliser. Slow peace talks mean these prices may stay unsettled into 2027.</p>",
-      "sources": [
-        {
-          "outlet": "Associated Press via ABC News",
-          "title": "Ethiopian lawmakers approve constitutional changes that will see prime minister become president",
-          "url": "https://abcnews.com/International/wireStory/ethiopian-lawmakers-approve-constitutional-prime-minister-become-president-138645330",
-          "date": "2026-12-03"
-        },
-        {
-          "outlet": "Political.org",
-          "title": "Ethiopian Lawmakers Approve Constitutional Overhaul Creating Presidency for Prime Minister Abiy Ahmed",
-          "url": "https://political.org/2026/12/04/ethiopian-lawmakers-approve-constitutional-overhaul-creating-presidency-for-prime-minister-abiy-ahmed/",
-          "date": "2026-12-04"
-        },
-        {
-          "outlet": "Nation (Reuters)",
-          "title": "Gambia's Barrow, security guard turned president, seeks third term",
-          "url": "https://nation.africa/kenya/news/africa/gambia-s-barrow-security-guard-turned-president-seeks-third-term-5690332",
-          "date": "2026-12-01"
-        },
-        {
-          "outlet": "Africa Center for Strategic Studies",
-          "title": "Gambia: Presidential Elections, December 5",
-          "url": "https://africacenter.org/spotlight/en-elections-2026/gambia/",
-          "date": "2026-12"
-        },
-        {
-          "outlet": "Daily Maverick (Reuters)",
-          "title": "Rubio says Russia not serious about Ukraine peace deal, sources say",
-          "url": "https://www.dailymaverick.co.za/article/2026-12-04-rubio-says-russia-not-serious-about-ukraine-peace-deal-sources-say/",
-          "date": "2026-12-04"
-        },
-        {
-          "outlet": "Meduza",
-          "title": "Rubio privately told NATO allies he doubts Putin wants to end the war, WSJ reports",
-          "url": "https://meduza.io/en/news/2026/12/04/u-s-secretary-of-state-rubio-privately-told-nato-allies-he-doubts-putin-wants-to-end-the-war-wsj-reports",
-          "date": "2026-12-04"
-        }
-      ],
-      "date": "2026-12-05T04:47:40Z",
-      "id": "2026-12-05-world-roundup-ethiopia-votes-to-make-abiy-president",
-      "image": "images/2026-12-05-world-roundup-ethiopia-votes-to-make-abiy-president.jpg",
-      "image_alt": "KASS-mtv news graphic: World roundup: Ethiopia votes to make Abiy president, Gambia goes to the polls, Rubio doubts Russia wants peace"
-    },
-    {
-      "title": "New US ambassador to Kenya meets Kenya's envoy in Washington before taking up his Nairobi post. What Kenyans in America should know",
-      "slug": "new-us-ambassador-wooster-meets-kenya-envoy-washington",
-      "category": "Diaspora",
-      "tags": [
-        "Henry Wooster",
-        "David Kerich",
-        "US Embassy Nairobi",
-        "Washington",
-        "Kenya-US relations"
-      ],
-      "key_points": [
-        "Henry Wooster, the new US ambassador to Kenya, met Kenya's ambassador to the US, David Kerich, in Washington on Thursday, December 4.",
-        "He will be the first full US ambassador in Nairobi since Meg Whitman left in November 2024.",
-        "At his Senate hearing, Wooster named security, trade and investment as his main areas of work.",
-        "A new ambassador does not change US visa or immigration rules. Those are set in Washington."
-      ],
-      "content": "<p>The United States will soon have a full ambassador in Nairobi again for the first time in about two years. Henry Wooster, the new US ambassador to Kenya, paid a courtesy call on Kenya's ambassador in Washington on Thursday, December 4, before he leaves for his new post.</p>\n<h2>What happened in Washington</h2>\n<p>Wooster met David Kerich, Kenya's Ambassador to the United States, at the Kenyan Embassy in Washington, The Star and Mwakilishi reported. Kerich congratulated him and wished him a successful term. The two deputy heads of mission, Christopher Kirigua and Zena Nzibo, also attended.</p>\n<p>The Kenyan Embassy said the meeting reaffirmed the long friendship and partnership between the two countries, according to The Star. No date has been announced for Wooster's arrival in Nairobi.</p>\n<h2>Who is Henry Wooster?</h2>\n<ul>\n<li>He is a career US diplomat. He was US ambassador to Jordan from 2020 to 2023 and most recently led the US embassy in Haiti as chargé d'affaires.</li>\n<li>President Donald Trump nominated him on June 1, 2026. The US Senate confirmed him later in the year.</li>\n<li>The last full US ambassador in Nairobi was Meg Whitman, who resigned in November 2024. Since then, the embassy has been run by a chargé d'affaires (a stand-in head).</li>\n</ul>\n<h2>What he has said about Kenya</h2>\n<p>At his Senate hearing on September 16, Wooster named security, trade and investment as his main areas of work. He also mentioned fighting terrorism and cross-border crime, and Kenya's role in the Haiti security mission. He called Kenya <strong>\"a cornerstone of American engagement in Africa\"</strong>, as reported by The Star and Mwakilishi.</p>\n<p>On Kenya's 2027 election, he told senators the US would not take sides and that its interest is stability, Citizen Digital reported. He also said he would put the safety of American citizens in Kenya first.</p>\n<h2>What this means for Kenyans in the US</h2>\n<p>An ambassador leads the embassy and speaks for the US government in Kenya. A full ambassador usually has more access to senior leaders than a stand-in. But the ambassador does not write US visa or immigration rules. Those come from Washington, through the State Department and the Department of Homeland Security. Nothing about visas, green cards or travel changes because of this appointment.</p>\n<h2>What you can do</h2>\n<ul>\n<li><strong>Family visiting from Kenya?</strong> Visa interviews are booked through the US Embassy in Nairobi. Check its official website for current wait times and steps. Do not pay agents who promise faster appointments.</li>\n<li><strong>Need a Kenyan passport or other papers?</strong> The Kenyan Embassy in Washington and the consulate in Los Angeles handle these. Most applications start on Kenya's eCitizen portal.</li>\n<li><strong>Follow official accounts.</strong> Both embassies post updates on their websites and social media. Use those, not forwarded messages, for any change in rules.</li>\n</ul>",
-      "sources": [
-        {
-          "outlet": "The Star",
-          "title": "New US ambassador Wooster meets Kenyan envoy in Washington ahead of arrival in Nairobi",
-          "url": "https://www.the-star.co.ke/news/2026-12-04-new-us-ambassador-wooster-meets-kenyan-envoy-in-washington",
-          "date": "2026-12-04"
-        },
-        {
-          "outlet": "Mwakilishi",
-          "title": "Henry Wooster Prepares to Take Over US Embassy in Nairobi After Two-Year Gap",
-          "url": "https://mwakilishi.com/news/2026-12-04/henry-wooster-prepares-to-take-over-us-embassy-in-nairobi-after-two-year-gap",
-          "date": "2026-12-04"
-        },
-        {
-          "outlet": "Citizen Digital",
-          "title": "US Senate unanimously confirms Henry Wooster as US ambassador to Kenya",
-          "url": "https://citizen.digital/article/us-senate-unanimously-confirms-henry-wooster-as-us-ambassador-to-kenya-n391281",
-          "date": "2026-10-02"
-        }
-      ],
-      "date": "2026-12-05T04:47:40Z",
-      "id": "2026-12-05-new-us-ambassador-to-kenya-meets-kenyas-envoy",
-      "image": "images/2026-12-05-new-us-ambassador-to-kenya-meets-kenyas-envoy.jpg",
-      "image_alt": "KASS-mtv news graphic: New US ambassador to Kenya meets Kenya's envoy in Washington before taking up his Nairobi post. What Kenyans in America should know"
     }
   ],
-  "updated": "2026-12-11T10:53:58Z"
+  "updated": "2026-12-11T13:49:50Z"
 }
