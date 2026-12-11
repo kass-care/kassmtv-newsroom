@@ -252,8 +252,9 @@ function kassmtv_autopilot_import( $story, $s, $base ) {
 		'post_category' => array( kassmtv_autopilot_category( isset( $story['category'] ) ? (string) $story['category'] : '' ) ),
 		'meta_input'    => array(
 			'_kassmtv_feed_id' => $id,
-			'_kassmtv_byline'  => KASSMTV_NEWSROOM_BYLINE,
-			'_kassmtv_ai'      => 1,
+			'_kassmtv_byline'  => ! empty( $story['byline'] ) ? sanitize_text_field( (string) $story['byline'] ) : KASSMTV_NEWSROOM_BYLINE,
+			'_kassmtv_byline_title' => ! empty( $story['byline_title'] ) ? sanitize_text_field( (string) $story['byline_title'] ) : '',
+			'_kassmtv_ai'      => empty( $story['byline'] ) ? 1 : 0,
 		),
 	);
 

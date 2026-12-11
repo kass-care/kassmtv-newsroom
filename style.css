@@ -4,7 +4,7 @@ Theme URI: https://kassmtvusa.com
 Author: KASS MTV USA
 Author URI: https://kassmtvusa.com
 Description: The KASS-mtv Diaspora News theme. News first, with ad spaces (your own ads and Google AdSense), the KASS platforms, services, video and contact — built for phones and computers.
-Version: 1.5.2
+Version: 1.5.3
 Requires at least: 6.0
 Tested up to: 6.8
 Requires PHP: 7.4
@@ -3972,4 +3972,66 @@ a.k-ad-item:hover .k-ad-img {
 	.k-topbar-tag {
 		display: none;
 	}
+}
+
+/* ===== 1.5.3: Diaspora Voice column ===== */
+.k-column .k-tag,
+.k-light .k-column .k-tag,
+a.k-tag[href*="/diaspora-voice"] {
+	background: #facc15;
+	color: #1a1400;
+}
+
+.k-column .k-tag:hover,
+a.k-tag[href*="/diaspora-voice"]:hover {
+	background: #eab308;
+	color: #1a1400;
+}
+
+.k-byline-initials {
+	display: inline-flex;
+	width: 48px;
+	height: 48px;
+	border-radius: 999px;
+	flex: none;
+	align-items: center;
+	justify-content: center;
+	background: var(--k-surface-2);
+	border: 2px solid #facc15;
+	color: #facc15;
+	font-family: var(--k-head);
+	font-size: 16px;
+	font-weight: 900;
+}
+
+.k-column-about {
+	margin: 0 0 22px;
+	padding: 12px 14px;
+	border-left: 4px solid #facc15;
+	border-radius: 6px;
+	background: #fffbea;
+	color: #4a4220;
+	font-size: 15px;
+	line-height: 1.5;
+}
+
+.k-column .k-prose blockquote {
+	margin: 8px 0 24px;
+	padding: 12px 0;
+	border-left: 0;
+	border-top: 3px solid #facc15;
+	border-bottom: 3px solid #facc15;
+	font-family: var(--k-serif);
+	font-style: italic;
+	font-weight: 600;
+	color: var(--k-dark);
+}
+
+.k-column-note {
+	margin-top: 26px;
+	padding-top: 14px;
+	border-top: 1px solid var(--k-card-line);
+	color: var(--k-grey);
+	font-size: 14px;
+	font-style: italic;
 }

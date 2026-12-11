@@ -52,3 +52,11 @@ then the latest stories. Give every post a featured image and a category.
 == 1.5.2: Kass Church removed ==
 * The Kass Church platform no longer appears on the homepage, the About
   section or the footer.
+
+== 1.5.3: Diaspora Voice column ==
+* New section "Diaspora Voice" for the CEO's own column (category slug
+  diaspora-voice). It joins the top menu once the first column is live.
+* Column pages show the writer's name from the newsroom file ("byline",
+  for example "G Ngigi"), a round badge with their initials, an optional
+  title ("byline_title"), a short box about the column, yellow pull quotes
+  and a closing line that the views are the writer's own.

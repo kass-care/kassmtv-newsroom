@@ -476,6 +476,7 @@ function kassmtv_menu_sections() {
 		array(
 			'politics'    => __( 'Politics', 'kassmtv' ),
 			'diaspora'    => __( 'Diaspora', 'kassmtv' ),
+			'diaspora-voice' => __( 'Diaspora Voice', 'kassmtv' ),
 			'immigration' => __( 'Immigration', 'kassmtv' ),
 			'community'   => __( 'Community', 'kassmtv' ),
 			'news'        => __( 'World', 'kassmtv' ),
@@ -865,12 +866,17 @@ function kassmtv_share_meta() {
 
 		$schema = array(
 			'@context'         => 'https://schema.org',
-			'@type'            => 'NewsArticle',
+			'@type'            => kassmtv_is_column( $post->ID ) ? 'OpinionNewsArticle' : 'NewsArticle',
 			'headline'         => wp_strip_all_tags( get_the_title( $post ) ),
 			'datePublished'    => get_post_time( 'c', true, $post ),
 			'dateModified'     => get_post_modified_time( 'c', true, $post ),
 			'mainEntityOfPage' => get_permalink( $post ),
-			'author'           => kassmtv_newsroom_byline( $post )
+			'author'           => kassmtv_newsroom_byline( $post ) && kassmtv_is_column( $post->ID )
+				? array(
+					'@type' => 'Person',
+					'name'  => kassmtv_newsroom_byline( $post ),
+				)
+				: ( kassmtv_newsroom_byline( $post )
 				? array(
 					'@type' => 'NewsMediaOrganization',
 					'name'  => kassmtv_newsroom_byline( $post ),
@@ -879,7 +885,7 @@ function kassmtv_share_meta() {
 				: array(
 					'@type' => 'Person',
 					'name'  => get_the_author_meta( 'display_name', $post->post_author ),
-				),
+				) ),
 			'publisher'        => array(
 				'@type' => 'NewsMediaOrganization',
 				'name'  => 'KASS-mtv Diaspora News',
@@ -1019,3 +1025,37 @@ function kassmtv_whatsapp_cta( $where = 'story' ) {
 		esc_html__( 'Follow the channel', 'kassmtv' )
 	);
 }
+
+/**
+ * Diaspora Voice: the CEO's own column (category slug "diaspora-voice").
+ */
+function kassmtv_is_column( $post_id = null ) {
+	return has_category( 'diaspora-voice', $post_id );
+}
+
+/**
+ * Initials for a column byline, e.g. "G Ngigi" -> "GN".
+ */
+function kassmtv_initials( $name ) {
+	$letters = '';
+
+	foreach ( preg_split( '/\s+/', trim( (string) $name ) ) as $part ) {
+		if ( '' !== $part ) {
+			$letters .= function_exists( 'mb_substr' ) ? mb_strtoupper( mb_substr( $part, 0, 1 ) ) : strtoupper( substr( $part, 0, 1 ) );
+		}
+	}
+
+	return substr( $letters, 0, 3 );
+}
+
+/**
+ * Yellow "Diaspora Voice" tag on story cards and section pages.
+ */
+function kassmtv_column_body_class( $classes ) {
+	if ( is_single() && kassmtv_is_column() ) {
+		$classes[] = 'k-is-column';
+	}
+
+	return $classes;
+}
+add_filter( 'body_class', 'kassmtv_column_body_class' );

@@ -18,9 +18,11 @@ while ( have_posts() ) :
 	$kassmtv_updated = ( get_post_modified_time( 'U', true ) - get_post_time( 'U', true ) ) > HOUR_IN_SECONDS;
 	$kassmtv_author  = (int) get_the_author_meta( 'ID' );
 	$kassmtv_byline  = kassmtv_newsroom_byline();
+	$kassmtv_column  = kassmtv_is_column();
+	$kassmtv_role    = (string) get_post_meta( get_the_ID(), '_kassmtv_byline_title', true );
 	?>
 
-	<article <?php post_class( 'k-story' ); ?>>
+	<article <?php post_class( $kassmtv_column ? 'k-story k-column' : 'k-story' ); ?>>
 		<header class="k-container k-article-head">
 			<?php if ( $kassmtv_cat ) : ?>
 				<a class="k-tag" href="<?php echo esc_url( $kassmtv_cat[1] ); ?>"><?php echo esc_html( $kassmtv_cat[0] ); ?></a>
@@ -28,7 +30,9 @@ while ( have_posts() ) :
 			<h1 class="k-story-title"><?php echo esc_html( get_the_title() ); ?></h1>
 
 			<div class="k-byline">
-				<?php if ( $kassmtv_byline ) : ?>
+				<?php if ( $kassmtv_column && $kassmtv_byline ) : ?>
+					<span class="k-byline-photo k-byline-initials" aria-hidden="true"><?php echo esc_html( kassmtv_initials( $kassmtv_byline ) ); ?></span>
+				<?php elseif ( $kassmtv_byline ) : ?>
 					<span class="k-byline-photo k-byline-badge" aria-hidden="true"><svg width="26" height="26" viewBox="136 4 68 70"><path d="M185 22.3 L152 8 Q141 3.3 140.6 15 L138.3 63 Q137.8 73.8 148 68.6 L197 43.6 Q206 39 199 31.3" fill="none" stroke="#E0262B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
 				<?php else : ?>
 					<span class="k-byline-photo"><?php echo get_avatar( $kassmtv_author, 48, '', '' ); ?></span>
@@ -43,6 +47,9 @@ while ( have_posts() ) :
 						<?php endif; ?>
 					</span>
 					<span class="k-byline-meta">
+						<?php if ( $kassmtv_column && $kassmtv_role ) : ?>
+							<?php echo esc_html( $kassmtv_role ); ?> ·
+						<?php endif; ?>
 						<time datetime="<?php echo esc_attr( get_the_date( 'c' ) ); ?>"><?php echo esc_html( get_the_date() ); ?></time>
 						<?php if ( $kassmtv_updated ) : ?>
 							· <?php esc_html_e( 'Updated', 'kassmtv' ); ?> <time datetime="<?php echo esc_attr( get_the_modified_date( 'c' ) ); ?>"><?php echo esc_html( kassmtv_time_ago( null, true ) ); ?></time>
@@ -85,6 +92,9 @@ while ( have_posts() ) :
 					</aside>
 
 					<div class="k-story-main">
+						<?php if ( $kassmtv_column ) : ?>
+							<p class="k-column-about"><strong><?php esc_html_e( 'Diaspora Voice', 'kassmtv' ); ?></strong> <?php echo esc_html( $kassmtv_byline ? sprintf( __( 'is a column by %s on the issues that touch Kenyans living abroad.', 'kassmtv' ), $kassmtv_byline ) : __( 'is a column on the issues that touch Kenyans living abroad.', 'kassmtv' ) ); ?></p>
+						<?php endif; ?>
 						<?php if ( $kassmtv_points ) : ?>
 							<section class="k-keypoints" aria-label="<?php esc_attr_e( 'Key points', 'kassmtv' ); ?>">
 								<h2><?php echo count( $kassmtv_points ) > 1 ? esc_html__( 'Key points', 'kassmtv' ) : esc_html__( 'In brief', 'kassmtv' ); ?></h2>
@@ -103,6 +113,10 @@ while ( have_posts() ) :
 						<div class="k-prose">
 							<?php
 							the_content();
+
+							if ( $kassmtv_column ) {
+								echo '<p class="k-column-note">' . esc_html__( 'The views in this column are the writer\'s own.', 'kassmtv' ) . '</p>';
+							}
 
 							wp_link_pages(
 								array(
