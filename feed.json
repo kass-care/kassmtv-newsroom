@@ -2,6 +2,50 @@
   "version": 1,
   "stories": [
     {
+      "title": "Eisenkot sworn in as Israel's prime minister, ending Netanyahu's rule",
+      "slug": "eisenkot-sworn-in-israel-prime-minister-netanyahu",
+      "category": "News",
+      "tags": [
+        "Israel",
+        "Gadi Eisenkot",
+        "Benjamin Netanyahu",
+        "Knesset",
+        "Jerusalem"
+      ],
+      "breaking": true,
+      "key_points": [
+        "Israel's parliament approved Gadi Eisenkot's government on Thursday, December 10, by 58 votes to 50, with 11 abstentions.",
+        "Eisenkot, 66, a former army chief who leads the Yashar party, was sworn in straight after the vote.",
+        "Benjamin Netanyahu, Israel's longest-serving prime minister, moves to the opposition.",
+        "Eisenkot leads a minority coalition and has promised an inquiry into the October 7, 2023 attack."
+      ],
+      "content": "<p>Gadi Eisenkot was sworn in as Israel's prime minister on Thursday, December 10, after the Knesset, Israel's parliament, approved his government by 58 votes to 50. Eleven members abstained and one was absent. The vote ends Benjamin Netanyahu's time in office.</p><p>Eisenkot, 66, is a former chief of the Israeli army and leads the Yashar party. He is new to politics. His son Gal was killed fighting in Gaza, and Axios reported that this pushed him to run. His parents came to Israel from Morocco, and he is the first Mizrahi Jew to become prime minister, according to Axios.</p><h2>A government without a majority</h2><p>The Knesset has 120 seats, so Eisenkot did not reach the usual 61-vote majority. He won because the 11 members of the Arab-led Joint List abstained instead of voting against him, Al Jazeera reported. Yahoo News, citing the New York Times, said no Israeli government had been sworn in with less than half the Knesset's votes before.</p><p>No bloc won a majority in the October 27 election. Netanyahu's bloc took 53 seats, Eisenkot's bloc 48, with 21 for Yashar, and Arab-led parties 19. Eisenkot turned down Netanyahu's offer of a unity government on November 30 and formed a minority coalition instead. On Wednesday his party signed a deal with the ultra-Orthodox United Torah Judaism, which had long backed Netanyahu. The Arab party Ra'am voted for the new government. Naftali Bennett, who broke away from Eisenkot's bloc last week, voted against it.</p><p>Eisenkot told parliament that Yair Lapid would be foreign minister, Avigdor Lieberman defence minister and Yair Golan national security minister, Al Jazeera reported. Eisenkot will also be interior minister.</p><h2>Netanyahu goes into opposition</h2><p>Netanyahu, Israel's longest-serving prime minister, led the country for 19 years in total. He now becomes leader of the opposition. He called the new coalition a <em>\"fraud and cheat government\"</em> and promised to bring it down, Axios reported. Netanyahu is on trial on charges of fraud, bribery and breach of trust in three cases. He denies the charges.</p><h2>Eisenkot's first promises</h2><p>In his first speech as prime minister, Eisenkot called for unity in Israeli society. He said the country's goals in Gaza had not yet been met and that he would carry out US President Donald Trump's Gaza peace plan. He promised a national commission of inquiry into the Hamas attack of October 7, 2023 within days, and said Israel would work with Washington to stop Iran from getting a nuclear weapon.</p><p>Trump told reporters, <em>\"I think he'll do a great job,\"</em> according to Yahoo News. French President Emmanuel Macron also welcomed the new government. Hamas said the change of leader did not change the nature of the Israeli state, Al Jazeera reported.</p>",
+      "sources": [
+        {
+          "outlet": "Yahoo News",
+          "title": "Gadi Eisenkot sworn in as Israeli prime minister after parliamentary vote to replace Netanyahu",
+          "url": "https://www.yahoo.com/news/world/article/gadi-eisenkot-sworn-in-as-israeli-prime-minister-after-parliamentary-vote-to-replace-netanyahu-204813100.html",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu",
+          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "Axios",
+          "title": "Eisenkot unseats Netanyahu to become Israeli prime minister",
+          "url": "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in",
+          "date": "2026-12-10"
+        }
+      ],
+      "date": "2026-12-11T10:53:58Z",
+      "id": "2026-12-11-eisenkot-sworn-in-as-israels-prime-minister-ending",
+      "image": "images/2026-12-11-eisenkot-sworn-in-as-israels-prime-minister-ending.jpg",
+      "image_alt": "KASS-mtv news graphic: Eisenkot sworn in as Israel's prime minister, ending Netanyahu's rule"
+    },
+    {
       "title": "Foreign hackers broke into two US Cyber Command networks, NBC reports",
       "slug": "us-cyber-command-networks-hacked-nbc-report",
       "category": "News",
@@ -2334,62 +2378,7 @@
       "id": "2026-12-05-new-us-ambassador-to-kenya-meets-kenyas-envoy",
       "image": "images/2026-12-05-new-us-ambassador-to-kenya-meets-kenyas-envoy.jpg",
       "image_alt": "KASS-mtv news graphic: New US ambassador to Kenya meets Kenya's envoy in Washington before taking up his Nairobi post. What Kenyans in America should know"
-    },
-    {
-      "title": "Ruto starts 10-day Mt Kenya tour with title deeds and roads as Kindiki ties his re-election to a 2032 bid",
-      "slug": "ruto-starts-10-day-mt-kenya-tour-kindiki-2032",
-      "category": "Politics",
-      "tags": [
-        "William Ruto",
-        "Kithure Kindiki",
-        "Mt Kenya",
-        "Rigathi Gachagua",
-        "Meru"
-      ],
-      "key_points": [
-        "President William Ruto begins a 10-day development tour of nine Mt Kenya counties on Saturday, December 5.",
-        "The plan includes 36,279 title deeds in Meru, 27 road projects, more than 30 electricity projects and coffee debt cheques.",
-        "On Friday, Deputy President Kithure Kindiki told Nyeri voters that backing Ruto in 2027 is the region's best path to the presidency in 2032.",
-        "Opposition leader Rigathi Gachagua says the region has already turned away from Ruto."
-      ],
-      "content": "<p>President William Ruto starts a 10-day tour of the Mt Kenya region on Saturday, December 5. The region gave him a large share of his votes in 2022. It is also the home base of his main rival today, former Deputy President Rigathi Gachagua.</p>\n<h2>Where the President is going</h2>\n<p>The tour covers nine counties: Meru, Tharaka Nithi, Embu, Murang'a, Nyeri, Kirinyaga, Nyandarua, Kiambu and Nakuru. It runs in two parts, from December 5 to 11 and from December 16 to 18, according to Citizen Digital and The Star.</p>\n<p>The government calls it a development tour. The plan, as reported by both outlets, includes:</p>\n<ul>\n<li><strong>36,279 title deeds</strong> for land owners in Meru County, most of them in Igembe.</li>\n<li><strong>27 road projects</strong>, including the Nithi Bridge on the Makutano-Embu-Meru road and the Meru Town dual carriageway.</li>\n<li><strong>More than 30 electricity projects</strong> under the Last Mile connection programme.</li>\n<li><strong>Cheques to clear coffee farmers' debts</strong> in towns such as Chogoria, Kenol, Embu and Karatina.</li>\n<li>13 markets, 12 affordable housing projects and 10 student hostels.</li>\n<li>Health projects, including a second phase for Meru Teaching and Referral Hospital and a cancer research centre in Mwea, Kirinyaga.</li>\n</ul>\n<p>In Nyeri, Mathira MP Eric Wamumbi said the President will inspect a road in Mathira on Saturday, The Star reported. Mathira is Gachagua's home constituency.</p>\n<h2>Kindiki: back Ruto now, aim for 2032</h2>\n<p>Deputy President Kithure Kindiki toured Nyeri ahead of the President. On Friday, December 4, at Kahuru in Mathira, he urged Mt Kenya voters to re-elect Ruto in 2027. He said a second Ruto term was the region's surest route to the presidency in 2032, The Standard and The Rio Times reported.</p>\n<p>Kenya's Constitution allows a president only two terms, so a second term would be Ruto's last. Kindiki warned that moving to the opposition would weaken the region's voice in government. He also said he would spend the next eight months in the region.</p>\n<p>Kindiki said in July that he will remain Ruto's running mate in 2027, The Standard reported at the time.</p>\n<h2>The opposition view</h2>\n<p>Gachagua, who now leads the opposition DCP party, says the region has already decided against Ruto. He has said that even a popular running mate cannot save the President in Mt Kenya, Citizen Digital reported last month. Neither side has pointed to an independent poll of the region to back its claim.</p>\n<h2>What comes next</h2>\n<p>The general election is set for Tuesday, August 10, 2027. Official campaigns can only begin after candidates are cleared by the IEBC, in late May 2027. Until then, leaders on both sides are using development tours and rallies to win support in Mt Kenya, which has more than five million registered voters.</p>",
-      "sources": [
-        {
-          "outlet": "Citizen Digital",
-          "title": "Ruto to begin 10-day Mount Kenya development tour on December 5",
-          "url": "https://citizen.digital/article/ruto-to-begin-10-day-mount-kenya-development-tour-on-december-5-n395001",
-          "date": "2026-12-03"
-        },
-        {
-          "outlet": "The Star",
-          "title": "Ruto Mt Kenya tour to issue 36,279 title deeds in Meru",
-          "url": "https://www.the-star.co.ke/news/2026-12-03-ruto-mt-kenya-tour-to-issue-36279-title-deeds-in-meru",
-          "date": "2026-12-03"
-        },
-        {
-          "outlet": "The Standard",
-          "title": "Kindiki links Ruto's re-election to Mt Kenya's 2032 presidential ambitions",
-          "url": "https://www.standardmedia.co.ke/politics/article/2001563657/kindiki-links-rutos-re-election-to-mt-kenyas-2032-presidential-ambitions",
-          "date": "2026-12-04"
-        },
-        {
-          "outlet": "The Rio Times",
-          "title": "Kenya's Deputy Leader Ties Ruto Vote to 2032",
-          "url": "https://www.riotimesonline.com/kenya-deputy-president-kindiki-mt-kenya-ruto-2032/",
-          "date": "2026-12-04"
-        },
-        {
-          "outlet": "Citizen Digital",
-          "title": "Gachagua: Not even a popular running mate can save Ruto in Mt Kenya",
-          "url": "https://citizen.digital/article/gachagua-not-even-a-popular-running-mate-can-save-ruto-in-mt-kenya-n394084",
-          "date": "2026-11-17"
-        }
-      ],
-      "date": "2026-12-05T04:47:39Z",
-      "id": "2026-12-05-ruto-starts-10-day-mt-kenya-tour-with-title",
-      "image": "images/2026-12-05-ruto-starts-10-day-mt-kenya-tour-with-title.jpg",
-      "image_alt": "KASS-mtv news graphic: Ruto starts 10-day Mt Kenya tour with title deeds and roads as Kindiki ties his re-election to a 2032 bid"
     }
   ],
-  "updated": "2026-12-10T21:23:55Z"
+  "updated": "2026-12-11T10:53:58Z"
 }
