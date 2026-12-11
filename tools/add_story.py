@@ -21,6 +21,9 @@ Story file fields:
   sources      List of {"outlet", "title", "url", "date"} (at least 1, required)
   image_alt    Optional. Words that describe the picture.
   tags         Optional. List of short tags.
+  byline       Optional. Writer's name for a Diaspora Voice column, e.g. "G Ngigi".
+               Leave out for news (shows "KASS-mtv Newsroom").
+  byline_title Optional. Writer's title, e.g. "CEO, KASS MTV USA".
   breaking     Optional. true only for real breaking news (shows in the red strip).
   id           Optional. Made from the date and headline if missing.
   date         Optional. ISO time. Now (UTC) if missing.
