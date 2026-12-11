@@ -27,7 +27,7 @@ from make_card import CATEGORY_COLOURS, NAVY, NAVY_2, RED, SOFT, WHITE, font, lo
 
 W, H = 1080, 1350
 PAD = 80
-ICONS = {"politics": "POLITICS", "diaspora": "DIASPORA", "immigration": "IMMIGRATION", "community": "COMMUNITY", "news": "WORLD", "sports": "SPORTS", "opinion": "OPINION"}
+ICONS = {"politics": "POLITICS", "diaspora": "DIASPORA", "immigration": "IMMIGRATION", "community": "COMMUNITY", "news": "WORLD", "sports": "SPORTS", "opinion": "OPINION", "diaspora voice": "DIASPORA VOICE"}
 MAX = 7
 
 
@@ -38,7 +38,7 @@ def is_sa(s):
 def pick(stories, day):
     todays = [s for s in stories if str(s.get("id", "")).startswith(day)]
     chosen = todays if todays else stories
-    order = ["opinion", "politics", "diaspora", "immigration", "community", "southafrica", "news", "sports"]
+    order = ["diaspora voice", "opinion", "politics", "diaspora", "immigration", "community", "southafrica", "news", "sports"]
 
     def key(s):
         cat = "southafrica" if is_sa(s) else s.get("category", "").lower()

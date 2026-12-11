@@ -15,7 +15,7 @@ publishes new stories by itself.
 Story file fields:
   title        Headline (required)
   category     Politics, Diaspora, Immigration, Community, Business, Development,
-               Sports, Technology, News, Opinion (the CEO's own column)
+               Sports, Technology, News, Diaspora Voice (the CEO's own column)
   key_points   List of 2-5 short lines (required)
   content      Story in simple HTML: <p>, <h2>, <ul>/<ol>/<li>, <strong>, <em>, <a>
   sources      List of {"outlet", "title", "url", "date"} (at least 1, required)
@@ -40,7 +40,7 @@ sys.path.insert(0, HERE)
 from make_card import make  # noqa: E402
 
 ALLOWED_TAGS = {"p", "h2", "h3", "ul", "ol", "li", "strong", "em", "b", "i", "a", "blockquote", "br"}
-CATEGORIES = {"opinion", "politics", "diaspora", "immigration", "community", "business", "development", "sports", "technology", "news"}
+CATEGORIES = {"diaspora voice", "opinion", "politics", "diaspora", "immigration", "community", "business", "development", "sports", "technology", "news"}
 
 
 def fail(msg):
@@ -59,7 +59,7 @@ def check(story):
     cat = (story.get("category") or "").strip()
     if cat.lower() not in CATEGORIES:
         fail("category must be one of: " + ", ".join(sorted(CATEGORIES)))
-    story["category"] = cat[:1].upper() + cat[1:].lower()
+    story["category"] = "Diaspora Voice" if cat.lower() == "diaspora voice" else cat[:1].upper() + cat[1:].lower()
     pts = [p.strip() for p in story.get("key_points") or [] if p and p.strip()]
     if not 2 <= len(pts) <= 5:
         fail("key_points must have 2-5 lines")
