@@ -38,6 +38,7 @@ CATEGORY_COLOURS = {
     "technology": ((168, 85, 247), WHITE),
     "immigration": ((249, 115, 22), (26, 10, 0)),
     "community": ((236, 72, 153), WHITE),
+    "opinion": ((250, 204, 21), (26, 20, 0)),
 }
 
 

@@ -15,7 +15,7 @@ publishes new stories by itself.
 Story file fields:
   title        Headline (required)
   category     Politics, Diaspora, Immigration, Community, Business, Development,
-               Sports, Technology, News
+               Sports, Technology, News, Opinion (the CEO's own column)
   key_points   List of 2-5 short lines (required)
   content      Story in simple HTML: <p>, <h2>, <ul>/<ol>/<li>, <strong>, <em>, <a>
   sources      List of {"outlet", "title", "url", "date"} (at least 1, required)
@@ -40,7 +40,7 @@ sys.path.insert(0, HERE)
 from make_card import make  # noqa: E402
 
 ALLOWED_TAGS = {"p", "h2", "h3", "ul", "ol", "li", "strong", "em", "b", "i", "a", "blockquote", "br"}
-CATEGORIES = {"politics", "diaspora", "immigration", "community", "business", "development", "sports", "technology", "news"}
+CATEGORIES = {"opinion", "politics", "diaspora", "immigration", "community", "business", "development", "sports", "technology", "news"}
 
 
 def fail(msg):
