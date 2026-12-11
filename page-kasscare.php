@@ -29,7 +29,7 @@ get_header();
 </nav>
 <div style="display:flex;gap:12px;align-items:center">
 <a href="https://app.kasscarehealth.com" style="font-weight:600;font-size:15px;text-decoration:none;padding:12px 4px">Sign in</a>
-<a href="https://app.kasscarehealth.com/register-facility" style="background:#14213D;color:#FAF7F0;text-decoration:none;font-weight:600;font-size:15px;padding:12px 22px;border-radius:2px">Register Your Facility</a>
+<a href="https://app.kasscarehealth.com/register-facility" style="background:#14213D;color:#FAF7F0;text-decoration:none;font-weight:600;font-size:15px;padding:12px 22px;border-radius:2px">Start Free Trial</a>
 </div>
 </div>
 </div>
@@ -39,12 +39,12 @@ get_header();
 <div class="kc-wrap kc-grid2">
 <div>
 <div style="display:flex;align-items:center;gap:14px;color:#7A5C1E;font-size:13px;font-weight:700;letter-spacing:3px;text-transform:uppercase">
-<span style="width:40px;height:1px;background:#A8863B;display:inline-block"></span>Healthcare Operations, Done Properly
+<span style="width:40px;height:1px;background:#A8863B;display:inline-block"></span>30 days free · No card needed
 </div>
 <h1 class="kc-serif kc-hero-h" style="font-size:66px;line-height:1.05;font-weight:600;color:#14213D;margin:22px 0 24px">The healthcare operations platform for providers, facilities <em style="font-style:italic;color:#7A5C1E">and caregivers.</em></h1>
-<p style="font-size:19px;max-width:520px;margin:0 0 36px;color:#444">KassCare brings care documentation, facility workflows, caregiver coordination, provider intelligence, compliance tracking and patient visibility into one calm, trusted place.</p>
+<p style="font-size:19px;max-width:520px;margin:0 0 36px;color:#444">Residents, caregivers, medications, care plans, visits and billing in one calm, trusted place. Caregivers work from their phone. Owners see everything. Providers bill in a few clicks.</p>
 <div style="display:flex;gap:16px;flex-wrap:wrap">
-<a href="https://app.kasscarehealth.com/register-facility" style="background:#14213D;color:#FAF7F0;text-decoration:none;font-weight:600;padding:16px 30px;border-radius:2px">Register Your Facility</a>
+<a href="https://app.kasscarehealth.com/register-facility" style="background:#14213D;color:#FAF7F0;text-decoration:none;font-weight:600;padding:16px 30px;border-radius:2px">Start Your Free Trial</a>
 <a href="#kc-features" style="border:1px solid #14213D;color:#14213D;text-decoration:none;font-weight:600;padding:15px 30px;border-radius:2px">See the Features</a>
 </div>
 </div>
@@ -164,25 +164,37 @@ get_header();
 <a href="#kc-contact" style="color:#14213D;font-weight:700;text-decoration:none;border-bottom:1px solid #A8863B;padding-bottom:4px">Book a walkthrough →</a>
 </div>
 <div style="display:flex;flex-direction:column">
-<div style="display:flex;gap:22px;padding:24px 0;border-top:1px solid #DDD3BD">
-<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#7A5C1E" stroke-width="1.5" aria-hidden="true" style="flex-shrink:0;margin-top:4px"><rect x="3" y="4" width="18" height="17" rx="1"></rect><path d="M3 9h18M8 2v4M16 2v4"></path></svg>
-<div><h3 class="kc-serif" style="font-size:25px;color:#14213D;margin:0 0 4px;font-weight:600">Visits &amp; Caregiver Coordination</h3><p style="margin:0;color:#444">Plan visits, assign caregivers and keep the whole team in step.</p></div>
+<div style="display:flex;gap:22px;padding:22px 0;border-top:1px solid #DDD3BD">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#7A5C1E" stroke-width="1.5" aria-hidden="true" style="flex-shrink:0;margin-top:4px"><rect x="6" y="2" width="12" height="20" rx="2"></rect><path d="M11 18h2"></path></svg>
+<div><h3 class="kc-serif" style="font-size:25px;color:#14213D;margin:0 0 4px;font-weight:600">Caregiver Phone App</h3><p style="margin:0;color:#444">Caregivers see their day, check in and out, write care logs and report incidents from their phone. Each check-in is checked against the home's location.</p></div>
 </div>
-<div style="display:flex;gap:22px;padding:24px 0;border-top:1px solid #DDD3BD">
+<div style="display:flex;gap:22px;padding:22px 0;border-top:1px solid #DDD3BD">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#7A5C1E" stroke-width="1.5" aria-hidden="true" style="flex-shrink:0;margin-top:4px"><path d="M10.5 20.5 3.5 13.5a4.95 4.95 0 1 1 7-7l7 7a4.95 4.95 0 1 1-7 7z"></path><path d="m8.5 8.5 7 7"></path></svg>
+<div><h3 class="kc-serif" style="font-size:25px;color:#14213D;margin:0 0 4px;font-weight:600">Electronic Medication Records (eMAR)</h3><p style="margin:0;color:#444">Every dose given, refused or held is signed and timed. Owners see the full medication record at a glance.</p></div>
+</div>
+<div style="display:flex;gap:22px;padding:22px 0;border-top:1px solid #DDD3BD">
 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#7A5C1E" stroke-width="1.5" aria-hidden="true" style="flex-shrink:0;margin-top:4px"><path d="M6 3h9l4 4v14H6z"></path><path d="M9 12h7M9 16h7M9 8h3"></path></svg>
-<div><h3 class="kc-serif" style="font-size:25px;color:#14213D;margin:0 0 4px;font-weight:600">Care Documentation &amp; Charting</h3><p style="margin:0;color:#444">Care logs and charting saved as you go, so the next person on shift always knows.</p></div>
+<div><h3 class="kc-serif" style="font-size:25px;color:#14213D;margin:0 0 4px;font-weight:600">Negotiated Care Plans</h3><p style="margin:0;color:#444">Build each resident's care plan area by area, sign it with the resident or family, and get reminded before reviews are due. Caregivers see the plan on their phone.</p></div>
 </div>
-<div style="display:flex;gap:22px;padding:24px 0;border-top:1px solid #DDD3BD">
-<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#7A5C1E" stroke-width="1.5" aria-hidden="true" style="flex-shrink:0;margin-top:4px"><path d="M4 5h16v11H8l-4 4z"></path></svg>
-<div><h3 class="kc-serif" style="font-size:25px;color:#14213D;margin:0 0 4px;font-weight:600">Facility Messaging</h3><p style="margin:0;color:#444">Talk to your caregivers and staff inside KassCare, right where the work is.</p></div>
+<div style="display:flex;gap:22px;padding:22px 0;border-top:1px solid #DDD3BD">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#7A5C1E" stroke-width="1.5" aria-hidden="true" style="flex-shrink:0;margin-top:4px"><rect x="3" y="4" width="18" height="17" rx="1"></rect><path d="M3 9h18M8 2v4M16 2v4"></path></svg>
+<div><h3 class="kc-serif" style="font-size:25px;color:#14213D;margin:0 0 4px;font-weight:600">Visits, Shifts &amp; Provider Rounds</h3><p style="margin:0;color:#444">Schedule visits and shifts, assign caregivers, and track 60-day provider rounds so nothing slips.</p></div>
 </div>
-<div style="display:flex;gap:22px;padding:24px 0;border-top:1px solid #DDD3BD">
+<div style="display:flex;gap:22px;padding:22px 0;border-top:1px solid #DDD3BD">
 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#7A5C1E" stroke-width="1.5" aria-hidden="true" style="flex-shrink:0;margin-top:4px"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg>
-<div><h3 class="kc-serif" style="font-size:25px;color:#14213D;margin:0 0 4px;font-weight:600">Compliance Tracking</h3><p style="margin:0;color:#444">Keep an eye on what is due and what is done, before an inspection asks.</p></div>
+<div><h3 class="kc-serif" style="font-size:25px;color:#14213D;margin:0 0 4px;font-weight:600">Compliance &amp; Inspection Readiness</h3><p style="margin:0;color:#444">Incidents, staff credentials, admission packets and compliance documents kept together, before an inspector asks.</p></div>
 </div>
-<div style="display:flex;gap:22px;padding:24px 0;border-top:1px solid #DDD3BD;border-bottom:1px solid #DDD3BD">
+<div style="display:flex;gap:22px;padding:22px 0;border-top:1px solid #DDD3BD">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#7A5C1E" stroke-width="1.5" aria-hidden="true" style="flex-shrink:0;margin-top:4px"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"></path></svg>
+<div><h3 class="kc-serif" style="font-size:25px;color:#14213D;margin:0 0 4px;font-weight:600">Family Portal</h3><p style="margin:0;color:#444">Invite family members to see updates about their loved one, so fewer phone calls and more peace of mind.</p></div>
+</div>
+<div style="display:flex;gap:22px;padding:22px 0;border-top:1px solid #DDD3BD">
 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#7A5C1E" stroke-width="1.5" aria-hidden="true" style="flex-shrink:0;margin-top:4px"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg>
-<div><h3 class="kc-serif" style="font-size:25px;color:#14213D;margin:0 0 4px;font-weight:600">Provider Intelligence &amp; Patient Visibility</h3><p style="margin:0;color:#444">A clear facility dashboard showing every patient, visit and record in one view.</p></div>
+<div><h3 class="kc-serif" style="font-size:25px;color:#14213D;margin:0 0 4px;font-weight:600">Provider Notes &amp; Billing</h3><p style="margin:0;color:#444">Providers write and sign visit notes, then turn them into clean insurance claims with a built-in claim health check.</p></div>
+</div>
+<div style="display:flex;gap:22px;padding:22px 0;border-top:1px solid #DDD3BD;border-bottom:1px solid #DDD3BD">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#7A5C1E" stroke-width="1.5" aria-hidden="true" style="flex-shrink:0;margin-top:4px"><rect x="4" y="10" width="16" height="11" rx="2"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3"></path></svg>
+<div><h3 class="kc-serif" style="font-size:25px;color:#14213D;margin:0 0 4px;font-weight:600">HIPAA-Ready Security</h3><p style="margin:0;color:#444">Two-step sign-in, automatic sign-out, a log of who opened each record, encrypted backups, and a signed Business Associate Agreement.</p></div>
 </div>
 </div>
 </div>
@@ -208,17 +220,17 @@ get_header();
 <div style="padding:0 12px">
 <div class="kc-serif" style="width:72px;height:72px;border:1px solid #A8863B;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 22px;font-size:32px;color:#14213D;font-weight:600">1</div>
 <h3 class="kc-serif" style="font-size:27px;color:#14213D;margin:0 0 8px;font-weight:600">Register your facility</h3>
-<p style="margin:0;color:#444">Your facility profile and admin account are created, and you are signed in straight away.</p>
+<p style="margin:0;color:#444">Your free 30-day trial starts straight away. No card needed.</p>
 </div>
 <div style="padding:0 12px">
 <div class="kc-serif" style="width:72px;height:72px;border:1px solid #A8863B;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 22px;font-size:32px;color:#14213D;font-weight:600">2</div>
-<h3 class="kc-serif" style="font-size:27px;color:#14213D;margin:0 0 8px;font-weight:600">Activate your plan</h3>
-<p style="margin:0;color:#444">Start the Facility plan in billing and unlock guided onboarding.</p>
+<h3 class="kc-serif" style="font-size:27px;color:#14213D;margin:0 0 8px;font-weight:600">Invite your caregivers</h3>
+<p style="margin:0;color:#444">Each caregiver gets an email, chooses a password and is ready on their phone in minutes.</p>
 </div>
 <div style="padding:0 12px">
 <div class="kc-serif" style="width:72px;height:72px;border:1px solid #A8863B;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 22px;font-size:32px;color:#14213D;font-weight:600">3</div>
 <h3 class="kc-serif" style="font-size:27px;color:#14213D;margin:0 0 8px;font-weight:600">Add your first resident</h3>
-<p style="margin:0;color:#444">With our help, set up your first resident, caregiver and provider workflow.</p>
+<p style="margin:0;color:#444">Add residents, medications and care plans. We are happy to walk you through it.</p>
 </div>
 </div>
 </div>
@@ -235,9 +247,9 @@ get_header();
 <div style="background:#14213D;color:#FAF7F0;padding:48px 44px;display:flex;flex-direction:column;gap:18px;border:1px solid #A8863B;outline:1px solid #A8863B;outline-offset:6px">
 <div style="font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#D8C9A0;font-weight:700">For Facilities</div>
 <div class="kc-serif" style="font-size:34px;font-weight:600">Facility Plan</div>
-<div><span class="kc-serif" style="font-size:64px;font-weight:600;line-height:1">$79</span><span style="color:#D9D2C0"> / month</span></div>
-<p style="margin:0;color:#E2DCCB">Includes clients, caregivers, visits, care logs, messaging and the facility dashboard — plus guided onboarding for your first resident, caregiver and provider workflow.</p>
-<a href="https://app.kasscarehealth.com/register-facility" style="margin-top:auto;background:#FAF7F0;color:#14213D;text-decoration:none;font-weight:700;padding:16px;text-align:center;border-radius:2px">Register Your Facility</a>
+<div><span class="kc-serif" style="font-size:64px;font-weight:600;line-height:1">$79</span><span style="color:#D9D2C0"> / month</span><div style="color:#D8C9A0;font-weight:700;margin-top:6px">First 30 days free</div></div>
+<p style="margin:0;color:#E2DCCB">Residents, caregivers with the phone app, visits and shifts, eMAR, care plans, incidents, family portal, compliance tools and the facility dashboard. Guided onboarding included.</p>
+<a href="https://app.kasscarehealth.com/register-facility" style="margin-top:auto;background:#FAF7F0;color:#14213D;text-decoration:none;font-weight:700;padding:16px;text-align:center;border-radius:2px">Start Free Trial</a>
 </div>
 <div style="background:#FFFFFF;padding:48px 40px;display:flex;flex-direction:column;gap:18px;border:1px solid #DDD3BD">
 <div style="font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#7A5C1E;font-weight:700">For Independent Providers</div>
@@ -268,6 +280,7 @@ get_header();
 <a href="https://app.kasscarehealth.com/register-provider?plan=provider_pro" style="margin-top:auto;background:#14213D;color:#FAF7F0;text-decoration:none;font-weight:700;padding:16px;text-align:center;border-radius:2px">Start Free Trial</a>
 </div>
 </div>
+<p style="text-align:center;margin:40px 0 0;color:#555">Every plan includes a signed <a href="https://app.kasscarehealth.com/baa" style="color:#14213D">HIPAA Business Associate Agreement</a>. See our <a href="https://app.kasscarehealth.com/privacy" style="color:#14213D">Privacy Policy</a>.</p>
 </div>
 </section>
 
@@ -287,7 +300,7 @@ get_header();
 <div style="border:1px solid #DDD3BD;background:#FAF7F0;padding:40px;display:flex;flex-direction:column;gap:16px">
 <h3 class="kc-serif" style="font-size:30px;color:#14213D;margin:0;font-weight:600">Ready to begin?</h3>
 <p style="margin:0;color:#444">Facilities can register online in minutes. Providers can start a 30-day free trial. Or write to us and we will walk you through it.</p>
-<a href="https://app.kasscarehealth.com/register-facility" style="background:#14213D;color:#FAF7F0;text-decoration:none;font-weight:700;padding:16px;text-align:center;border-radius:2px">Register Your Facility</a>
+<a href="https://app.kasscarehealth.com/register-facility" style="background:#14213D;color:#FAF7F0;text-decoration:none;font-weight:700;padding:16px;text-align:center;border-radius:2px">Start Your Facility's Free Trial</a>
 <a href="https://app.kasscarehealth.com/register-provider" style="border:1px solid #14213D;color:#14213D;text-decoration:none;font-weight:700;padding:15px;text-align:center;border-radius:2px">Join as a Provider</a>
 <a href="mailto:janebell@kasscarehealth.com?subject=KassCare%20demo" style="color:#14213D;font-weight:700;text-align:center;padding:10px">Email us for a demo</a>
 </div>
