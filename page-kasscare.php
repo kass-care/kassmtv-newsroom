@@ -243,41 +243,34 @@ get_header();
 <div style="color:#7A5C1E;font-size:13px;font-weight:700;letter-spacing:3px;text-transform:uppercase">Pricing</div>
 <h2 class="kc-serif" style="font-size:46px;font-weight:600;color:#14213D;margin:14px 0 0">Simple, honest plans</h2>
 </div>
-<div class="kc-grid3" style="align-items:stretch;gap:28px">
-<div style="background:#14213D;color:#FAF7F0;padding:48px 44px;display:flex;flex-direction:column;gap:18px;border:1px solid #A8863B;outline:1px solid #A8863B;outline-offset:6px">
-<div style="font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#D8C9A0;font-weight:700">For Facilities</div>
-<div class="kc-serif" style="font-size:34px;font-weight:600">Facility Plan</div>
-<div><span class="kc-serif" style="font-size:64px;font-weight:600;line-height:1">$79</span><span style="color:#D9D2C0"> / month</span><div style="color:#D8C9A0;font-weight:700;margin-top:6px">First 30 days free</div></div>
-<p style="margin:0;color:#E2DCCB">Residents, caregivers with the phone app, visits and shifts, eMAR, care plans, incidents, family portal, compliance tools and the facility dashboard. Guided onboarding included.</p>
-<a href="https://app.kasscarehealth.com/register-facility" style="margin-top:auto;background:#FAF7F0;color:#14213D;text-decoration:none;font-weight:700;padding:16px;text-align:center;border-radius:2px">Start Free Trial</a>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px;align-items:stretch">
+<div style="background:#14213D;color:#FAF7F0;padding:40px 34px;display:flex;flex-direction:column;gap:16px;border:1px solid #A8863B;outline:1px solid #A8863B;outline-offset:6px">
+<div style="font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#D8C9A0;font-weight:700">Care homes &amp; agencies</div>
+<div class="kc-serif" style="font-size:32px;font-weight:600;color:#FAF7F0">Facility</div>
+<div><span class="kc-serif" style="font-size:60px;font-weight:600;line-height:1;color:#FAF7F0">$79</span><span style="color:#D9D2C0"> / month</span></div>
+<ul style="margin:0;padding-left:20px;color:#E2DCCB;display:flex;flex-direction:column;gap:6px"><li>Up to 3 homes</li><li>Caregiver phone app, visits and shifts</li><li>eMAR, care plans and incidents</li><li>Family portal and compliance tools</li><li>Timesheets and EVV export for agencies</li><li>First 30 days free</li></ul>
+<a href="https://app.kasscarehealth.com/register-facility" style="margin-top:auto;background:#FAF7F0;color:#14213D;text-decoration:none;font-weight:700;padding:15px;text-align:center;border-radius:2px">Start Free Trial</a>
 </div>
-<div style="background:#FFFFFF;padding:48px 40px;display:flex;flex-direction:column;gap:18px;border:1px solid #DDD3BD">
-<div style="font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#7A5C1E;font-weight:700">For Independent Providers</div>
-<div class="kc-serif" style="font-size:34px;font-weight:600;color:#14213D">Provider Solo</div>
-<div><span class="kc-serif" style="font-size:64px;font-weight:600;line-height:1;color:#14213D">$99</span><span style="color:#555"> / month</span></div>
-<ul style="margin:0;padding-left:20px;color:#444;display:flex;flex-direction:column;gap:6px">
-<li>1 connected facility</li>
-<li>Provider notes and dashboard</li>
-<li>Clinical coding assistant</li>
-<li>View claims</li>
-<li>Messaging with facilities</li>
-<li>30-day free trial</li>
-</ul>
-<a href="https://app.kasscarehealth.com/register-provider?plan=provider_solo" style="margin-top:auto;border:1px solid #14213D;color:#14213D;text-decoration:none;font-weight:700;padding:15px;text-align:center;border-radius:2px">Start Free Trial</a>
+<div style="background:#FFFFFF;color:#14213D;padding:40px 34px;display:flex;flex-direction:column;gap:16px;border:1px solid #DDD3BD">
+<div style="font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#7A5C1E;font-weight:700">Growing groups</div>
+<div class="kc-serif" style="font-size:32px;font-weight:600;color:#14213D">Facility Unlimited</div>
+<div><span class="kc-serif" style="font-size:60px;font-weight:600;line-height:1;color:#14213D">$199</span><span style="color:#555"> / month</span></div>
+<ul style="margin:0;padding-left:20px;color:#444;display:flex;flex-direction:column;gap:6px"><li>Unlimited homes</li><li>Everything in Facility</li><li>One login for all your homes</li><li>Priority onboarding help</li><li>First 30 days free</li></ul>
+<a href="https://app.kasscarehealth.com/register-facility" style="margin-top:auto;background:#14213D;color:#FAF7F0;text-decoration:none;font-weight:700;padding:15px;text-align:center;border-radius:2px">Start Free Trial</a>
 </div>
-<div style="background:#FFFFFF;padding:48px 40px;display:flex;flex-direction:column;gap:18px;border:1px solid #DDD3BD">
-<div style="font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#7A5C1E;font-weight:700">For Growing Practices</div>
-<div class="kc-serif" style="font-size:34px;font-weight:600;color:#14213D">Provider Pro</div>
-<div><span class="kc-serif" style="font-size:64px;font-weight:600;line-height:1;color:#14213D">$199</span><span style="color:#555"> / month</span></div>
-<ul style="margin:0;padding-left:20px;color:#444;display:flex;flex-direction:column;gap:6px">
-<li>Everything in Provider Solo</li>
-<li>Up to 10 connected facilities</li>
-<li>Create and submit claims</li>
-<li>Claims intelligence and revenue dashboard</li>
-<li>Multi-facility provider workflow</li>
-<li>30-day free trial</li>
-</ul>
-<a href="https://app.kasscarehealth.com/register-provider?plan=provider_pro" style="margin-top:auto;background:#14213D;color:#FAF7F0;text-decoration:none;font-weight:700;padding:16px;text-align:center;border-radius:2px">Start Free Trial</a>
+<div style="background:#FFFFFF;color:#14213D;padding:40px 34px;display:flex;flex-direction:column;gap:16px;border:1px solid #DDD3BD">
+<div style="font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#7A5C1E;font-weight:700">Independent providers</div>
+<div class="kc-serif" style="font-size:32px;font-weight:600;color:#14213D">Provider Solo</div>
+<div><span class="kc-serif" style="font-size:60px;font-weight:600;line-height:1;color:#14213D">$99</span><span style="color:#555"> / month</span></div>
+<ul style="margin:0;padding-left:20px;color:#444;display:flex;flex-direction:column;gap:6px"><li>1 connected home</li><li>Visit notes and dashboard</li><li>Clinical coding assistant</li><li>View claims</li><li>Messaging with homes</li><li>30-day free trial</li></ul>
+<a href="https://app.kasscarehealth.com/register-provider?plan=provider_solo" style="margin-top:auto;background:#14213D;color:#FAF7F0;text-decoration:none;font-weight:700;padding:15px;text-align:center;border-radius:2px">Start Free Trial</a>
+</div>
+<div style="background:#FFFFFF;color:#14213D;padding:40px 34px;display:flex;flex-direction:column;gap:16px;border:1px solid #DDD3BD">
+<div style="font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#7A5C1E;font-weight:700">Busy practices</div>
+<div class="kc-serif" style="font-size:32px;font-weight:600;color:#14213D">Provider Pro</div>
+<div><span class="kc-serif" style="font-size:60px;font-weight:600;line-height:1;color:#14213D">$199</span><span style="color:#555"> / month</span></div>
+<ul style="margin:0;padding-left:20px;color:#444;display:flex;flex-direction:column;gap:6px"><li>Everything in Provider Solo</li><li>Unlimited connected homes</li><li>Create and send claims</li><li>Revenue dashboard</li><li>Multi-home rounds</li><li>30-day free trial</li></ul>
+<a href="https://app.kasscarehealth.com/register-provider?plan=provider_pro" style="margin-top:auto;background:#14213D;color:#FAF7F0;text-decoration:none;font-weight:700;padding:15px;text-align:center;border-radius:2px">Start Free Trial</a>
 </div>
 </div>
 <p style="text-align:center;margin:40px 0 0;color:#555">Every plan includes a signed <a href="https://app.kasscarehealth.com/baa" style="color:#14213D">HIPAA Business Associate Agreement</a>. See our <a href="https://app.kasscarehealth.com/privacy" style="color:#14213D">Privacy Policy</a>.</p>
