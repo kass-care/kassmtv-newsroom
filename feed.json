@@ -2,6 +2,541 @@
   "version": 1,
   "stories": [
     {
+      "title": "Ruto doubles cash transfers, health promoters' pay in final Jamhuri address before polls",
+      "slug": "ruto-jamhuri-day-2026-cash-transfers-internships",
+      "category": "Politics",
+      "tags": [
+        "William Ruto",
+        "Jamhuri Day",
+        "Nyayo Stadium",
+        "2027 election",
+        "Rigathi Gachagua"
+      ],
+      "key_points": [
+        "Monthly cash transfers for 1.7 million vulnerable Kenyans rise from Sh2,000 to Sh4,000 from March 1, 2027.",
+        "National share of stipends for 107,000 community health promoters doubles to Sh5,000 a month.",
+        "Public service internships to grow from 8,000 to 100,000 a year from January 2027.",
+        "Ruto urged politicians to campaign on ideas, not ethnicity, ahead of the 2027 election."
+      ],
+      "content": "<p>President William Ruto on Saturday doubled monthly cash payments to 1.7 million vulnerable Kenyans and the government's share of stipends for community health promoters, using his last Jamhuri Day address before the 2027 General Election to also tell politicians to campaign on policies rather than ethnicity.</p>\n<p>Speaking at Nyayo National Stadium in Nairobi during the 63rd Jamhuri Day celebrations, Ruto said social protection transfers will rise from Sh2,000 to Sh4,000 a month, a sum he said will include the beneficiaries' Social Health Authority (SHA) cover. The national government's contribution to the monthly stipend of 107,000 community health promoters will go from Sh2,500 to Sh5,000. Both increases take effect on March 1, 2027, and he directed the National Treasury and the ministries of Health and Labour and Social Protection to implement them.</p>\n<p>Counties pay a further Sh2,500 to the health promoters, which is unchanged, bringing their total monthly pay to Sh7,500, according to Kenyans.co.ke. No outlet reported what the increases will cost.</p>\n<h2>Internships and college funding</h2>\n<p>Ruto said the Public Service Internship Programme will grow from 8,000 to 100,000 placements a year from January 2027, run through the Public Service Commission. In October, at Mashujaa Day in Eldoret, he had proposed 50,000 places, The Star reported.</p>\n<p>He also announced a one-year paid placement scheme for 20,000 Kenya Medical Training College (KMTC) graduates a year to support health promoters. Capital FM reported that stipend amounts and how the internship slots will be shared out have not yet been set.</p>\n<p>\"For too long, young Kenyans have been told they need experience to get a job, and a job to get experience,\" Ruto said, as quoted by Capital FM.</p>\n<p>Students at public universities, technical (TVET) institutions, teacher training colleges and KMTC will be funded through the Tertiary Education Funding Authority from January 2027, he said.</p>\n<h2>Economic record ahead of the polls</h2>\n<p>Much of the speech defended his government's economic record. Ruto said inflation stood at 9.6 per cent when he took office in 2022 and averaged about 6 per cent in 2026. He said the shilling, which weakened past 160 to the dollar by January 2024, has held at about 129 for two years, and that foreign exchange reserves have more than doubled to $15.3 billion.</p>\n<p>He put foreign direct investment at a record $3.2 billion in 2025, said a bag of subsidised fertiliser has fallen from Sh7,500 to Sh2,000, and said maize output has reached 71 million bags. He said 34 million Kenyans are now registered with SHA, against about 8 million under the defunct NHIF in 2022. These are the President's figures; the outlets that reported them did not independently check them.</p>\n<p>Ruto also said compensation has been set up for civilians and police officers hurt in the 2024 and 2025 demonstrations, though payment would not replace justice, Nairobi News reported.</p>\n<h2>Call for issue-based campaigns</h2>\n<p>Ruto described Kenya's democracy as \"a work in progress\" and said criticism of his administration was proof that the system works, not a weakness.</p>\n<p>He urged leaders to stop mobilising voters along ethnic and regional lines. \"Ethnicity cannot pay school fees,\" he said, according to The Standard. He called for campaigns built on track records and plans, and asked Kenyans to \"debate fiercely, differ honestly and campaign peacefully.\"</p>\n<p>Citizen Digital said the remarks on ethnicity appeared aimed at former Deputy President Rigathi Gachagua, whom Ruto has previously accused of tribal politics. Ruto did not name him. Gachagua, who now leads the Democracy for the Citizens Party, said on December 6 that the opposition would march to the electoral commission's offices in January over the proposed use of Miru Systems technology in the 2027 vote. Interior Cabinet Secretary Kipchumba Murkomen has warned the opposition against the protests.</p>\n<p>The Standard noted the appeal follows violence at the Ol Kalou by-election, where several people were injured. No opposition response to the speech had been reported by Saturday afternoon.</p>\n<h2>Rain cuts speeches short</h2>\n<p>Heavy rain fell on the stadium during the ceremony, whose theme was \"Infrastructure and Innovation.\" Nairobi Governor Johnson Sakaja and Deputy President Kithure Kindiki shortened their remarks before inviting Ruto to speak, The Star reported. The military parade went ahead.</p>\n",
+      "sources": [
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "Ruto Raises Health Workers' Stipends, Doubles Cash Transfers for Vulnerable Citizens",
+          "url": "https://www.kenyans.co.ke/news/130227-ruto-raises-health-workers-stipends-doubles-cash-transfers-vulnerable-citizens",
+          "date": "2026-12-12"
+        },
+        {
+          "outlet": "The Standard",
+          "title": "Let's campaign peacefully, Ruto's call on Jamhuri",
+          "url": "https://www.standardmedia.co.ke/politics/article/2001564140/lets-campaign-peacefully-rutos-call-on-jamhuri",
+          "date": "2026-12-12"
+        },
+        {
+          "outlet": "Citizen Digital",
+          "title": "Jamhuri Day: Ruto defends Kenya's democracy as work in progress",
+          "url": "https://citizen.digital/article/jamhuri-day-ruto-defends-kenyas-democracy-as-work-in-progress-n395525",
+          "date": "2026-12-12"
+        },
+        {
+          "outlet": "The Star",
+          "title": "Ruto: We will expand public service internships from 8,000 to 100,000 placements a year",
+          "url": "https://www.the-star.co.ke/news/2026-12-12-ruto-well-expand-public-service-internships-to-100000-placements",
+          "date": "2026-12-12"
+        },
+        {
+          "outlet": "Capital FM",
+          "title": "Ruto expands government internship slots to 100,000; announces 20,000 KMTC placements",
+          "url": "https://capitalfm.africa/ruto-expands-government-internship-slots-to-100000-announces-20000-kmtc-placements/",
+          "date": "2026-12-12"
+        },
+        {
+          "outlet": "The Star",
+          "title": "Umbrellas dot Nyayo Stadium as rain disrupts Jamhuri Day speeches",
+          "url": "https://www.the-star.co.ke/news/2026-12-12-umbrellas-dot-nyayo-stadium-as-rain-cuts-short-sakaja-kindiki-speeches",
+          "date": "2026-12-12"
+        },
+        {
+          "outlet": "Nairobi News",
+          "title": "Ruto announces cash transfer, health stipend increases in Jamhuri Day address",
+          "url": "https://nairobinews.co.ke/ruto-announces-cash-transfer-health-stipend-increases-in-jamhuri-day-address",
+          "date": "2026-12-12"
+        },
+        {
+          "outlet": "People Daily",
+          "title": "Jamhuri Day: Ruto explains how stable shilling affects fuel, food and medicine prices",
+          "url": "https://peopledaily.digital/news/jamhuri-day-ruto-explains-how-stable-shilling-affects-fuel-food-and-medicine-prices",
+          "date": "2026-12-12"
+        },
+        {
+          "outlet": "The Eastleigh Voice",
+          "title": "Ruto defends economic record, cites stable shilling and lower fertiliser prices",
+          "url": "https://eastleighvoice.co.ke/business/434346/ruto-defends-economic-record-cites-stable-shilling-and-lower-fertiliser-prices",
+          "date": "2026-12-12"
+        },
+        {
+          "outlet": "The Standard",
+          "title": "Gachagua vows January protests over proposed 2027 elections technology",
+          "url": "https://www.standardmedia.co.ke/article/2001563759/gachagua-vows-january-protests-over-proposed-2027-elections-technology",
+          "date": "2026-12-06"
+        }
+      ],
+      "date": "2026-12-12T13:48:06Z",
+      "id": "2026-12-12-ruto-doubles-cash-transfers-health-promoters-pay-in",
+      "image": "images/2026-12-12-ruto-doubles-cash-transfers-health-promoters-pay-in.jpg",
+      "image_alt": "KASS-mtv news graphic: Ruto doubles cash transfers, health promoters' pay in final Jamhuri address before polls"
+    },
+    {
+      "title": "CBK says slower remittances are widening Kenya's external gap as US share falls",
+      "slug": "cbk-remittances-decline-us-share",
+      "category": "Diaspora",
+      "tags": [
+        "Central Bank of Kenya",
+        "Kamau Thugge",
+        "Remittances",
+        "United States",
+        "Kenyan shilling"
+      ],
+      "key_points": [
+        "CBK's rate-setting committee said on December 9 that remittances fell 1.1% in the 12 months to October 2026.",
+        "Kenya is on course for its first full-year fall in remittances since 2009 unless November and December are strong.",
+        "US inflows fell about 14% in January to October, and the US share of remittances dropped below half.",
+        "The shilling has traded above Sh130 to the dollar since late November."
+      ],
+      "content": "<p>Slower money transfers from Kenyans abroad are now widening the country's external deficit, the Central Bank of Kenya (CBK) said this week, as inflows head for their first full-year fall since 2009 and the United States loses ground as the main source.</p>\n<p>The CBK's Monetary Policy Committee, which met in Nairobi on Wednesday, December 9, said diaspora remittances fell 1.1 percent in the 12 months to October 2026. In its statement, the committee said the current account deficit would be 3.5 percent of GDP in 2026 and 2027, mainly because imports are growing faster and remittances more slowly. The committee held its benchmark lending rate at 8.75 percent.</p>\n<h2>Inflows behind last year's pace</h2>\n<p>CBK data show Kenyans abroad sent home $5.023 billion in the 12 months to October, down from $5.082 billion a year earlier. October alone brought in $430.5 million, compared with $438.8 million in October 2025, a drop of 1.9 percent.</p>\n<p>In the first ten months of the year, formal inflows came to Sh545.8 billion, Sh1.8 billion less than in the same period of 2025, the Daily Nation and Capital FM reported. Kenya last recorded a full-year decline in 2009, when inflows slipped from $611 million to $609 million.</p>\n<p>The Nation reported that the CBK still expects a small gain for 2026, a total of $5.073 billion. To reach that, Kenyans abroad would need to send about $437 million in each of November and December, a level reached in only three months so far this year. Remittances hit a record $5.04 billion in 2025.</p>\n<h2>The US slowdown</h2>\n<p>Money from the United States has driven much of the decline. US inflows fell to about $1.96 billion in January to October, from $2.29 billion a year earlier, a drop of roughly 14 percent, according to CBK figures reported by the Nation and the payments research firm FXC Intelligence.</p>\n<p>According to FXC Intelligence, US transfers in October were down 28 percent from a year earlier, at $178 million. The firm said America's share of Kenya's remittances fell to 47 percent from 54 percent, the first time it has dropped below half since the CBK began publishing country data in 2019.</p>\n<p>CBK Governor Kamau Thugge said last month that reduced flows from the US and Saudi Arabia had slowed remittances. Inflows from Saudi Arabia have roughly halved this year, to about $133 million, after the kingdom moved to a skills-based work permit system and added VAT on transfer fees. Transfers from the United Kingdom, the United Arab Emirates and Canada have grown.</p>\n<p>Since January 1, the US has charged a 1 percent tax on cash-funded transfers abroad. FXC Intelligence noted that the decline continued through the year and said the tax may not be the main cause.</p>\n<h2>Shilling crosses 130</h2>\n<p>For families receiving dollars, the exchange rate has moved slightly in their favour. The shilling has traded above Sh130 to the dollar since late November. CBK quoted it at 130.13 on December 10, almost unchanged from a week earlier.</p>\n<p>At a briefing on December 10, Dr Thugge blamed seasonal demand and a strong US dollar, The Kenya Times reported. He said the shilling had \"lost relatively less value\" than other currencies.</p>\n<p>Foreign exchange reserves have also dropped. They stood at $13.54 billion on December 10, or 5.3 months of import cover, down from $14.70 billion in early November. That is still above the four-month minimum the CBK aims to keep.</p>\n<p>November remittance figures are due in a CBK weekly bulletin in the coming weeks. They will show whether holiday-season transfers can keep 2026 from ending in a decline. The committee's next meeting is in February 2027.</p>",
+      "sources": [
+        {
+          "outlet": "Central Bank of Kenya",
+          "title": "MPC Press Release: Meeting of December 9, 2026",
+          "url": "https://centralbank.go.ke/wp-content/uploads/comm_12749/MPC-Press-Release-Meeting-of-December-9-2026-1.pdf",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "Central Bank of Kenya",
+          "title": "Weekly Bulletin, Week Ending November 13, 2026",
+          "url": "https://www.centralbank.go.ke/uploads/weekly_bulletin/816739182_Weekly%20Bulletin%20Week%20Ending%20November%2013,%202026.pdf",
+          "date": "2026-11-13"
+        },
+        {
+          "outlet": "Daily Nation",
+          "title": "Annual diaspora remittances to drop for first time in 17 years",
+          "url": "https://nation.africa/kenya/business/annual-diaspora-remittances-to-drop-for-first-time-in-17-years-11219072",
+          "date": "2026-12-07"
+        },
+        {
+          "outlet": "Capital FM via allAfrica",
+          "title": "Kenya: Forex Reserves Fall Sh29.4bn Amid Remittance Decline",
+          "url": "https://allafrica.com/stories/202612070279.html",
+          "date": "2026-12-07"
+        },
+        {
+          "outlet": "FXC Intelligence",
+          "title": "Kenya sees US remittances dip in 2026",
+          "url": "https://www.fxcintel.com/research/analysis/kenya-us-remittances-dip-2026",
+          "date": "2026-11-27"
+        },
+        {
+          "outlet": "The Kenya Times",
+          "title": "CBK Explains Why Kenyan Shilling Crossed Ksh130 Mark Against US Dollar",
+          "url": "https://thekenyatimes.com/business/cbk-explains-why-kenyan-shilling-crossed-ksh130-mark-against-us-dollar/",
+          "date": "2026-12-11"
+        },
+        {
+          "outlet": "People Daily",
+          "title": "Kenya's forex reserves hit Ksh1.76T as shilling holds steady against US dollar",
+          "url": "https://peopledaily.digital/business/kenyas-forex-reserves-hit-ksh1-76t-as-shilling-holds-steady-against-us-dollar",
+          "date": "2026-12-12"
+        },
+        {
+          "outlet": "Eastleigh Voice",
+          "title": "Kenya's forex reserves shed Sh148 billion in a month, shrinking external shock cushion",
+          "url": "https://eastleighvoice.co.ke/business/432832/kenyas-forex-reserves-shed-sh148-billion-in-a-month-shrinking-external-shock-cushion",
+          "date": "2026-12-08"
+        }
+      ],
+      "date": "2026-12-12T13:48:06Z",
+      "id": "2026-12-12-cbk-says-slower-remittances-are-widening-kenyas-external",
+      "image": "images/2026-12-12-cbk-says-slower-remittances-are-widening-kenyas-external.jpg",
+      "image_alt": "KASS-mtv news graphic: CBK says slower remittances are widening Kenya's external gap as US share falls"
+    },
+    {
+      "title": "World roundup: Russia, Ukraine accept holiday truces; US Senate averts shutdown",
+      "slug": "world-roundup-holiday-truce-senate-stopgap",
+      "category": "News",
+      "tags": [
+        "Ukraine",
+        "Russia",
+        "US Congress",
+        "Yemen",
+        "Somalia"
+      ],
+      "key_points": [
+        "Russia and Ukraine agreed to ceasefires from Dec 31 to Jan 2 and Jan 6 to Jan 8.",
+        "The US Senate voted 82-14 to fund the government until March 19.",
+        "The Saudi-led coalition said it shot down two Houthi missiles fired at Riyadh.",
+        "A Somali army aircraft crashed after leaving Baidoa, killing all 13 on board."
+      ],
+      "content": "<p>Russia and Ukraine have agreed to two short holiday ceasefires brokered by US President Donald Trump. In Washington, the US Senate passed a stopgap spending bill late on Friday, hours before federal funding was due to run out. Elsewhere, Houthi rebels in Yemen fired ballistic missiles at the Saudi capital, and a Somali army aircraft crashed with 13 people on board.</p>\n\n<h2>Russia and Ukraine agree to stop fighting over New Year and Orthodox Christmas</h2>\n<p>Trump said on Friday that Russian President Vladimir Putin had agreed to a \"Holiday Ceasefire\" from December 31 to January 2 and again from January 6 to January 8. Each pause starts at one minute past midnight, CBS News and Al Jazeera reported. Orthodox Christmas falls on January 7.</p>\n<p>The deal followed Trump's back-to-back calls with Putin and Ukrainian President Volodymyr Zelenskyy. Zelenskyy said Kyiv supports the truce but that details still have to be finalised. The Kremlin presented the plan as its own. Putin's foreign policy aide Yury Ushakov said Putin proposed it during a 45-minute call and that Trump \"immediately supported\" it.</p>\n<p>Trump said he had also asked for a pause from December 24 to 26, which both sides are still considering. He said negotiators had finalised an exchange of 3,404 prisoners, 1,702 from each side, after US-mediated talks in Abu Dhabi. Ushakov said it could take place on December 15 and 16, according to Al Jazeera.</p>\n\n<h2>US Senate votes 82-14 to keep the government open until March 19</h2>\n<p>The Senate voted 82-14 on Friday night to approve the House stopgap bill, about four hours before the midnight deadline, according to ABC News and the New York Post. The vote averted a federal government shutdown. The bill now goes to Trump, who has indicated he will sign it, the Associated Press reported.</p>\n<p>Most agencies will keep running at current spending levels until March 19. The bill also gives full-year funding, through September 30, 2027, to the Department of Veterans Affairs, military construction and Congress itself.</p>\n<p>The bill sets no limits on the war with Iran. Democratic Senator Tammy Duckworth tried to force a vote on language barring money for \"offensive military operations against Iran.\" Republican Senator John Barrasso objected and the amendment was blocked. Democrats now plan to push for those limits in the annual defence bill. Congress must pass the remaining 10 spending bills, or another stopgap, before March 19.</p>\n\n<h2>Houthis fire missiles at Riyadh as Yemen's war spreads</h2>\n<p>The Saudi-led coalition in Yemen said its air defences intercepted and destroyed two ballistic missiles fired at Riyadh by the Iran-aligned Houthis, Al Jazeera and AFP reported. The Houthis had earlier warned people to leave Riyadh's financial district and the port of Jeddah.</p>\n<p>Saudi air strikes on Friday killed more than 50 people in Sanaa, Saada and Hodeida, according to local authorities and Houthi media quoted by AFP. The Houthi health ministry said 41 people died in a strike on a correctional facility in Saada and warned the toll was likely to rise. More than 100 fighters on both sides were killed around the city of Taiz, which the Houthis are trying to take, AFP reported, citing sources on both sides.</p>\n<p>A four-year truce in Yemen collapsed in July. The fighting has become another front in the regional war that began with US and Israeli strikes on Iran in late February.</p>\n\n<h2>Somali army aircraft crashes near Baidoa, killing all 13 on board</h2>\n<p>Thirteen people died on Friday when a Somali National Army aircraft crashed in southern Somalia, the Defence Ministry said. Reuters and Al Jazeera reported that the aircraft had carried military supplies from Mogadishu to Baidoa and crashed on the way back. The ministry gave no cause and did not say whether the dead were soldiers or civilians.</p>\n<p>Government troops are fighting forces loyal to Abdiaziz Hassan Mohamed Laftagareen, the former leader of South West state, who seized Baidoa this week. Reuters said those clashes killed at least 40 people. Al Jazeera, citing military and medical sources, put the toll as high as 100 since fighting began on Sunday. Laftagareen cut ties with the federal government in March.</p>",
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "title": "Trump says Putin agreed to holiday ceasefire and prisoner swap with Ukraine",
+          "url": "https://cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap",
+          "date": "2026-12-11"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
+          "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
+          "date": "2026-12-12"
+        },
+        {
+          "outlet": "AP (via Spectrum News)",
+          "title": "Senate passes stopgap bill to avert shutdown, sending it to Trump's desk",
+          "url": "https://spectrumlocalnews.com/nc/charlotte/politics/2026/12/11/senate-vote-government-funding-shutdown",
+          "date": "2026-12-11"
+        },
+        {
+          "outlet": "AP (via Yahoo News)",
+          "title": "Senate passes stopgap bill to avoid government shutdown",
+          "url": "https://www.yahoo.com/news/politics/articles/senate-passes-stopgap-bill-avoid-020234966.html",
+          "date": "2026-12-12"
+        },
+        {
+          "outlet": "ABC News (via AOL)",
+          "title": "Senate passes funding bill to avert shutdown, sending measure to Trump",
+          "url": "https://www.aol.com/articles/senate-tees-friday-test-vote-144411000.html",
+          "date": "2026-12-12"
+        },
+        {
+          "outlet": "AFP (via Al-Monitor)",
+          "title": "Saudi-led coalition intercepts two Houthi missiles fired at Riyadh",
+          "url": "https://www.al-monitor.com/originals/2026/12/saudi-led-coalition-intercepts-two-houthi-missiles-fired-riyadh",
+          "date": "2026-12-12"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Iran war live: Yemen's Aden hit by missiles amid fierce battles around Taiz",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates",
+          "date": "2026-12-12"
+        },
+        {
+          "outlet": "Reuters (via Yahoo News)",
+          "title": "Thirteen people die in Somalia after helicopter crash, defence ministry says",
+          "url": "https://ca.news.yahoo.com/thirteen-people-die-somalia-helicopter-172409813.html",
+          "date": "2026-12-11"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Somali military helicopter crash kills 13",
+          "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13",
+          "date": "2026-12-12"
+        }
+      ],
+      "date": "2026-12-12T13:48:06Z",
+      "id": "2026-12-12-world-roundup-russia-ukraine-accept-holiday-truces-us",
+      "image": "images/2026-12-12-world-roundup-russia-ukraine-accept-holiday-truces-us.jpg",
+      "image_alt": "KASS-mtv news graphic: World roundup: Russia, Ukraine accept holiday truces; US Senate averts shutdown"
+    },
+    {
+      "title": "Sports roundup: Kenya still waits on Saintfiet as Man City host Chelsea",
+      "slug": "sports-roundup-saintfiet-man-city-chelsea",
+      "category": "Sports",
+      "tags": [
+        "Harambee Stars",
+        "Tom Saintfiet",
+        "FKF Premier League",
+        "Manchester City",
+        "Chelsea"
+      ],
+      "key_points": [
+        "Belgian Tom Saintfiet is reported to be FKF's choice as Harambee Stars coach, but no official unveiling had been reported by Saturday.",
+        "Kenya Police drew 1-1 with Tusker on Friday; Nairobi United beat Mathare United 3-1 on Saturday.",
+        "Manchester City host Chelsea at 9:30am Pacific (8:30pm Kenya) on Saturday.",
+        "Mathew Kipkoech and Edinah Jebitok won the senior 10km races at a cross-country meet in Kisii on Friday."
+      ],
+      "content": "<p>Kenya's search for a new Harambee Stars coach was still waiting for its official ending on Saturday, eleven days after the Football Kenya Federation (FKF) sacked Benni McCarthy and his technical staff. Belgian coach Tom Saintfiet has been widely reported as the federation's choice, but no formal announcement had been reported by Saturday afternoon Nairobi time.</p><p>Swahili daily Taifa Leo reported on Tuesday that FKF president Hussein Mohamed confirmed Saintfiet was expected in Kenya this week to be introduced and start work, with the rest of the technical bench to be named at the same time. No contract terms have been made public.</p><h2>Saintfiet's record in Africa</h2><p>Saintfiet, 53, has coached Namibia, Zimbabwe, Ethiopia, Malawi, Togo and Tanzanian club Young Africans. He took Gambia to their first Africa Cup of Nations in 2021, where they reached the quarter-finals, and led Mali to the last eight of the 2025 tournament before leaving the job this year. Whoever takes over will have about six months to prepare Kenya for AFCON 2027, which Kenya co-hosts with Uganda and Tanzania from June 19 to July 17.</p><h2>FKF Premier League</h2><p>Matchweek 12 began on Friday. Results confirmed so far:</p><ul><li><strong>Friday:</strong> Kenya Police 1-1 Tusker. Victor Mbaoma scored for Tusker before going off injured, and Yves Koutiama levelled with a bicycle kick just before half-time, according to Eastleigh Voice.</li><li><strong>Friday:</strong> 3K FC 3-1 Mombasa United, at Mbaraki (Eastleigh Voice)</li><li><strong>Friday:</strong> Posta Rangers 1-0 Kakamega Homeboyz, Brian Bunge scoring (Eastleigh Voice)</li><li><strong>Saturday:</strong> Mathare United 1-3 Nairobi United, in Embu</li></ul><p>Leaders KCB, on 26 points from 11 games under Robert Matano, faced Ulinzi Stars on Saturday, while second-placed Gor Mahia, on 25 points from 10 games under coach Charles Akonnor, visited Mara Sugar at William Ole Ntimama Stadium in Narok. Those results had not been confirmed at the time of writing. Mombasa United remain bottom with 3 points and no league win in 12 games. On Sunday, AFC Leopards host APS Bomet and Shabana play Bandari.</p><h2>Cross-country in Kisii</h2><p>Mathew Kipkoech won the senior men's 10km in 30 minutes 1.59 seconds at a cross-country meet at Cardinal Otunga High School in Mosocho, Kisii, on Friday, one second ahead of Charles Katul Lokir, Citizen Digital reported. Edinah Jebitok won the senior women's 10km in 34:05.28. The county championships follow on January 16 and the national championships, which double as trials, are set for Eldoret on February 13.</p><h2>Premier League: City v Chelsea</h2><p>The headline match in England is Manchester City against Chelsea at the Etihad Stadium on Saturday. Enzo Maresca's City started the weekend second on 27 points, four behind leaders Arsenal. Xabi Alonso's Chelsea were seventh on 22 points and arrive on the back of two straight league wins. There was no Premier League match on Friday.</p><p>This weekend's fixtures (Pacific / Kenya time):</p><ul><li><strong>Saturday:</strong> Fulham v Brentford, Ipswich Town v Newcastle United, Liverpool v Leeds United, 7am / 6pm</li><li><strong>Saturday:</strong> Manchester City v Chelsea, 9:30am / 8:30pm</li><li><strong>Sunday:</strong> Arsenal v Bournemouth, Brighton v Everton, Sunderland v Nottingham Forest, 6am / 5pm</li><li><strong>Sunday:</strong> Coventry City v Aston Villa, 8:30am / 7:30pm</li><li><strong>Sunday:</strong> Crystal Palace v Manchester United, 11am / 10pm</li><li><strong>Monday:</strong> Hull City v Tottenham Hotspur, noon / 11pm</li></ul><p>At the other end of the table, Manchester United began the weekend 19th on 11 points, three ahead of bottom side Crystal Palace, whom they visit on Sunday night.</p>",
+      "sources": [
+        {
+          "outlet": "Taifa Leo",
+          "title": "Kocha Mbelgiji Tom Saintfiet kupokezwa mikoba ya Harambee Stars wiki hii",
+          "url": "https://taifaleo.nation.co.ke/dimba/kocha-mbelgiji-tom-saintfiet-kupokezwa-mikoba-ya-harambee-stars-wiki-hii/",
+          "date": "2026-12-08"
+        },
+        {
+          "outlet": "Citizen Digital",
+          "title": "Benni McCarthy sacked as Harambee Stars head coach",
+          "url": "https://citizen.digital/article/benni-mccarthy-sacked-as-harambee-stars-head-coach-1-n394877",
+          "date": "2026-12-01"
+        },
+        {
+          "outlet": "Eastleigh Voice",
+          "title": "Kenya Police held by Tusker as 3K FC end winless run in FKFPL",
+          "url": "https://eastleighvoice.co.ke/football/434130/kenya-police-held-by-tusker-as-3k-fc-end-winless-run-in-fkfpl",
+          "date": "2026-12-11"
+        },
+        {
+          "outlet": "Eastleigh Voice",
+          "title": "KCB seek to hold summit as Gor Mahia face Mara Sugar in FKFPL Matchweek 12",
+          "url": "https://eastleighvoice.co.ke/football/434284/kcb-seek-to-hold-summit-as-gor-mahia-face-mara-sugar-in-fkfpl-matchweek-12",
+          "date": "2026-12-12"
+        },
+        {
+          "outlet": "The Standard",
+          "title": "Gor Mahia chase top spot as they tackle Mara as KCB battle Ulinzi",
+          "url": "https://www.standardmedia.co.ke/sports/football/article/2001564133/gor-mahia-chase-top-spot-as-they-tackle-mara-as-kcb-battle-ulinzi",
+          "date": "2026-12-12"
+        },
+        {
+          "outlet": "GhanaSoccernet",
+          "title": "Nairobi United beat Mathare United 3-1 to move clear in FKF Premier League Round 12",
+          "url": "https://ghanasoccernet.com/nairobi-united-beat-mathare-united-3-1-to-move-clear-in-fkf-premier-league-round-12",
+          "date": "2026-12-12"
+        },
+        {
+          "outlet": "Citizen Digital",
+          "title": "Kipkoech, Jebitok strike Kisii Cross Country victories",
+          "url": "https://citizen.digital/article/kipkoech-jebitok-strike-kisii-cross-country-victories-n395491",
+          "date": "2026-12-11"
+        },
+        {
+          "outlet": "Manchester City",
+          "title": "City v Chelsea: Match preview",
+          "url": "https://www.mancity.com/news/mens/city-v-chelsea-match-preview-pl-12-dec-63932350",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "ESPN",
+          "title": "Premier League schedule",
+          "url": "https://www.espn.com/soccer/schedule/_/league/eng.1",
+          "date": "2026-12-12"
+        },
+        {
+          "outlet": "Sport News Africa",
+          "title": "Premier League fixtures: weekend schedule and kick-off times (12-14 December 2026)",
+          "url": "https://sportnewsafrica.com/en/news/premier-league-fixtures-weekend-schedule-and-kick-off-times-12-14-december-2026/",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "VAVEL",
+          "title": "Premier League standings 2026-27",
+          "url": "https://www.vavel.com/en/data/premier-league/standings/",
+          "date": "2026-12-06"
+        }
+      ],
+      "date": "2026-12-12T13:48:05Z",
+      "id": "2026-12-12-sports-roundup-kenya-still-waits-on-saintfiet-as",
+      "image": "images/2026-12-12-sports-roundup-kenya-still-waits-on-saintfiet-as.jpg",
+      "image_alt": "KASS-mtv news graphic: Sports roundup: Kenya still waits on Saintfiet as Man City host Chelsea"
+    },
+    {
+      "title": "Trump orders visa officers to weigh applicants' 'hostility' toward Americans",
+      "slug": "trump-order-visa-screening-hostility",
+      "category": "Immigration",
+      "tags": [
+        "Donald Trump",
+        "USCIS",
+        "State Department",
+        "Kenya",
+        "H-1B"
+      ],
+      "key_points": [
+        "A Trump executive order released Dec. 10 tells visa officers to weigh hostility toward Americans, fraud and views on government benefits.",
+        "It applies to all visa types; immigrant visa applicants also face an 'animus' test, and USCIS must revise green card guidance.",
+        "USCIS says most non-citizens must report a move within 10 days, under guidance effective Jan. 8, 2027.",
+        "A Labor Department rule raises H-1B and PERM wage floors for filings from Feb. 9, 2027."
+      ],
+      "content": "<p>US consular officers deciding visa applications must now consider whether an applicant has shown hostility toward Americans or believes people in the United States are entitled to government financial support regardless of their immigration status, under an executive order President Donald Trump signed this week.</p>\n<p>The order, titled \"Protecting Americans from Foreign Extremism,\" is dated December 9 and was released by the White House on Thursday, December 10. It covers every type of visa, from tourist and student visas to immigrant visas for people moving to the US permanently. It also tells US Citizenship and Immigration Services (USCIS) to revise its guidance for green card applicants already living in the country.</p>\n<p>The order does not name Kenya or any other country, and it does not ban anyone outright. It adds factors that officers must weigh when they decide a case.</p>\n<h2>What visa officers must now consider</h2>\n<p>Under the text published on the White House website, officers must look at whether an applicant has engaged in, incited or supported any of the following:</p>\n<ul>\n<li>sex crimes against women or children, or violence against women</li>\n<li>human or sex trafficking</li>\n<li>violence against police or other public officials</li>\n<li>false statements made to obtain government benefits or to defraud the government or taxpayers</li>\n<li>the belief that people in the US, whatever their legal status, are entitled to government financial support</li>\n<li>hostility toward Americans as a group or nationality</li>\n<li>what the order calls \"chemical or surgical mutilation of children\"</li>\n</ul>\n<p>For immigrant visa applicants only, officers must also consider whether the person bears animus toward US citizens, American culture, the government, its institutions or the country's founding principles.</p>\n<p>The order lets the Secretary of State issue rules to carry it out. USCIS must adjust its guidance on adjustment of status, the process for getting a green card from inside the US, \"to the extent consistent with applicable law.\"</p>\n<h2>The White House case for the order</h2>\n<p>White House spokeswoman Lauren Bis told Fox News Digital, which first reported the order, that the previous administration \"allowed criminals, fraudsters, and terrorists to pour into our country.\" The White House cited a Philippine H-1B worker who later pleaded guilty to child sexual exploitation charges, and the Saudi officer who killed three US sailors in Pensacola, Florida, in 2019.</p>\n<h2>Unanswered questions for applicants</h2>\n<p>The order sets no start date and no deadline for the agencies. Its practical effect will depend on instructions from the State Department and USCIS. New York immigration lawyer Alena Shautsova wrote that, as of December 11, neither agency had published such guidance and interviews were going ahead. She noted that the order does not define \"support,\" \"hostility\" or \"animus,\" and does not say any factor requires a denial.</p>\n<p>No court challenge had been reported by Saturday. Kenyans with a pending visa, green card or citizenship case who are unsure how the new factors could affect them should check with an immigration lawyer or a DOJ-accredited representative.</p>\n<h2>Other changes announced this week</h2>\n<p><strong>Address reporting.</strong> USCIS said on December 9 that most non-citizens must report a move directly to the agency within 10 days, whether or not they have a pending application. Updating an address with the US Postal Service does not count. The updated guidance takes effect on January 8, 2027. Failing to report is a misdemeanour carrying a fine of up to $5,000, up to 30 days in jail, or both, and can make a person deportable.</p>\n<p><strong>H-1B and green card wages.</strong> The Labor Department published a final rule on December 11 that raises the minimum \"prevailing wage\" employers must pay workers sponsored for H-1B visas and employment-based green cards through the PERM process. The entry-level floor moves from the 17th to the 34th percentile of local wages for the job. The rule applies to wage requests and labour applications filed on or after February 9, 2027. Approvals already granted are not affected.</p>\n",
+      "sources": [
+        {
+          "outlet": "The White House",
+          "title": "Protecting Americans from Foreign Extremism",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "The White House",
+          "title": "Fact Sheet: President Donald J. Trump Protects Americans from Foreign Extremism Entering Our Country",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-americans-from-foreign-extremism-entering-our-country/",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "Fox News",
+          "title": "Trump executive order tightens visa vetting for foreign nationals",
+          "url": "https://www.foxnews.com/politics/exclusive-trump-orders-tougher-vetting-us-visa-applicants-targeting-extremism-fraud",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "ABC News 4 (The National News Desk)",
+          "title": "Report: Trump order expands screening of foreign visa applicants",
+          "url": "https://abcnews4.com/news/nation-world/report-trump-order-expands-screening-of-foreign-visa-applicants",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "The Kenya Times",
+          "title": "Kenyans Seeking US Visas Face New Checks Under Trump's Latest Order",
+          "url": "https://thekenyatimes.com/latest-kenya-times-news/kenyans-seeking-us-visas-face-new-checks-under-trumps-latest-order/",
+          "date": "2026-12-11"
+        },
+        {
+          "outlet": "Law Office of Alena Shautsova",
+          "title": "Immigration Ban Executive Order 2026: The New Visa Screening Rules Explained",
+          "url": "https://shautsova.com/2026/12/12/immigration-ban-executive-order-2026/",
+          "date": "2026-12-12"
+        },
+        {
+          "outlet": "USCIS",
+          "title": "USCIS Updated Guidance on Address Reporting Requirements",
+          "url": "https://content.govdelivery.com/accounts/USDHSCIS/bulletins/435b6e7",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "Murthy Law Firm",
+          "title": "USCIS Updates Policy Manual on Change-of-Address Requirements and Penalties",
+          "url": "https://www.murthy.com/2026/12/09/newsflash-uscis-updates-policy-manual-on-change-of-address-requirements-and-penalties/",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "Murthy Law Firm",
+          "title": "DOL Issues Final Rule Increasing Prevailing Wage Levels for H1B, H1B1, E-3, and PERM",
+          "url": "https://www.murthy.com/2026/12/11/newsflash-dol-issues-final-rule-increasing-prevailing-wage-levels-for-h1b-h1b1-e-3-and-perm/",
+          "date": "2026-12-11"
+        },
+        {
+          "outlet": "Alma",
+          "title": "DOL Final Rule Raises H-1B and PERM Prevailing Wages",
+          "url": "https://www.tryalma.com/learn/dol-finalizes-higher-prevailing-wages-h-1b-perm",
+          "date": "2026-12-11"
+        }
+      ],
+      "date": "2026-12-12T13:48:05Z",
+      "id": "2026-12-12-trump-orders-visa-officers-to-weigh-applicants-hostility",
+      "image": "images/2026-12-12-trump-orders-visa-officers-to-weigh-applicants-hostility.jpg",
+      "image_alt": "KASS-mtv news graphic: Trump orders visa officers to weigh applicants' 'hostility' toward Americans"
+    },
+    {
+      "title": "Bay Area Kenyans vow to keep funding Sifuna after 17-day US tour",
+      "slug": "bay-area-kenyans-back-sifuna-after-us-tour",
+      "category": "Community",
+      "tags": [
+        "Edwin Sifuna",
+        "Oakland",
+        "Kenyan diaspora",
+        "Linda Mwananchi Movement",
+        "California"
+      ],
+      "key_points": [
+        "Kenyans in Northern California say they will keep sending small donations and organising for Nairobi Senator Edwin Sifuna.",
+        "Sifuna's US tour ran from November 21 to early December and covered six states and Washington, D.C.",
+        "Diaspora members used the town halls to complain about slow ID services and understaffed Kenyan missions in the US.",
+        "Critics questioned the size of the delegation and said the tour looked like fundraising for the 2027 election."
+      ],
+      "content": "<p>Kenyans in Northern California say they will keep sending money and organising for Nairobi Senator Edwin Sifuna, days after his 17-day tour of the United States ended in the Bay Area, Minnesota-based diaspora newspaper Mshale reported on Thursday, December 11.</p><p>The pledges came out of a town hall and fundraising dinner in Oakland on Saturday, December 5. Kenyans from across Northern California attended. According to Mshale, town hall tickets started at $100. Dinner seats cost $300, and some tickets went for as much as $1,000.</p><p>Sifuna is seen as a possible challenger to President William Ruto in the August 2027 General Election. He fronts the Linda Mwananchi Movement (LMM). Mshale reported that the movement won formal recognition as a political party on December 4, the day before the Oakland event.</p><h2>The organisers in California</h2><p>Mshale named King'ori G. Kanyi as one of the people behind the Bay Area visit. He chairs the Kenya Public Action Committee (KENPAC), a California-based group. Kanyi told the paper that people were giving small amounts because they were tired of politics paid for with ill-gotten money.</p><p>Dr. Wanjiru wa Kimani, who works in finance, and Dr. Kimani Kamau also worked to bring the senator to the region. Wanjiru wa Kimani told Mshale it was the first time she and her husband could say they backed the same politician.</p><p>Kelly Walubengo, a businessman, offered office space for an LMM chapter in Sacramento, according to the paper.</p><p>Sifuna urged donors to use their influence back home and press relatives to register as voters. \"People tend to listen to people who send them money,\" he told Mshale.</p><h2>Six states and the capital</h2><p>The tour opened in New Jersey on November 21, where an LMM office was opened in Hackettstown, Mwakilishi reported. It went on to a town hall in Allentown, Pennsylvania, then to Maryland and Washington, D.C.</p><p>In Texas, the delegation held a Thanksgiving dinner in Dallas and a town hall in Houston. It then moved to the Seattle area, including a gala in Renton on December 3 and 4, before ending in California. Mwakilishi said the last event was a dinner for Kenyan professionals in Silicon Valley on December 7.</p><p>Sifuna had told Radio Citizen he planned to spend about 10 days in the US. On December 8 he posted on social media: \"Thank you, America. Twende home sasa.\" Citizen Digital reported that he would take his campaign to Eldoret next.</p><h2>Complaints about embassy services</h2><p>Kenyans at several stops used the meetings to raise problems with government services abroad, Mwakilishi reported. They spoke of understaffed missions, long waits for identity documents and poor service at the embassy in Washington and the consulates in New York and Los Angeles.</p><p>Others asked about Kenyans caught up in the Russia-Ukraine war, the Social Health Authority (SHA) and the high cost of sending money home. Some said politicians treat the diaspora as a source of cash at election time and ignore its everyday problems.</p><p>Not everyone welcomed the tour. Mwakilishi said some commentators questioned its timing, the size of the delegation and its value given how few Kenyans abroad are registered to vote. Some observers said the pledges collected showed it was a fundraising trip, which his supporters denied. Sifuna said the tour was organised by Kenyans in the US and that they have a right to engage their leaders.</p><p>Kenyans abroad are on course to send home more than $5 billion this year, nearly half of it from the United States, according to Mshale.</p><p>Sifuna apologised to supporters in states he did not visit, including Minnesota, Mshale reported. He said he would prioritise those places if he returns to the US as a candidate.</p>",
+      "sources": [
+        {
+          "outlet": "Mshale",
+          "title": "Kenyans in the United States vow to keep Sen. Edwin Sifuna's flame burning",
+          "url": "https://mshale.com/2026/12/11/edwin-sifuna-kenyan-diaspora-support/",
+          "date": "2026-12-11"
+        },
+        {
+          "outlet": "Mwakilishi",
+          "title": "Sifuna Returns to Kenya After 17-Day US Tour, Heads to Eldoret",
+          "url": "https://mwakilishi.com/news/2026-12-08/sifuna-returns-to-kenya-after-17-day-us-tour-heads-to-eldoret",
+          "date": "2026-12-08"
+        },
+        {
+          "outlet": "Citizen Digital",
+          "title": "Sifuna concludes 17-day U.S tour",
+          "url": "https://citizen.digital/article/sifuna-concludes-17-day-us-tour-n395269",
+          "date": "2026-12-08"
+        },
+        {
+          "outlet": "Mwakilishi",
+          "title": "Kenyans in US Demand Better Embassy Services During Sifuna Tour",
+          "url": "https://mwakilishi.com/news/2026-12-06/kenyans-in-us-demand-better-embassy-services-during-sifuna-tour",
+          "date": "2026-12-06"
+        }
+      ],
+      "date": "2026-12-12T13:48:05Z",
+      "id": "2026-12-12-bay-area-kenyans-vow-to-keep-funding-sifuna",
+      "image": "images/2026-12-12-bay-area-kenyans-vow-to-keep-funding-sifuna.jpg",
+      "image_alt": "KASS-mtv news graphic: Bay Area Kenyans vow to keep funding Sifuna after 17-day US tour"
+    },
+    {
+      "title": "South Africa roundup: Phala Phala probe revived, fuel outlook unclear, KZN captain held",
+      "slug": "south-africa-roundup-phala-phala-fuel-kzn-captain",
+      "category": "News",
+      "tags": [
+        "South Africa",
+        "Cyril Ramaphosa",
+        "Phala Phala",
+        "KwaZulu-Natal",
+        "Fuel prices"
+      ],
+      "key_points": [
+        "Parliament's Phala Phala impeachment committee can keep working while the MK party and UAT appeal to the Constitutional Court.",
+        "A temporary fuel levy cut ends on 5 January, adding R1 a litre to petrol and R1.50 to diesel from 6 January.",
+        "Early forecasts for January pump prices disagree, from a further petrol cut to a small increase.",
+        "A 54-year-old police captain in Madadeni, KwaZulu-Natal, was arrested over the 2021 murder of a taxi boss."
+      ],
+      "content": "<h2>Phala Phala impeachment committee gets a second life</h2><p>Parliament's committee looking into whether President Cyril Ramaphosa should be removed from office over the Phala Phala affair is back at work. Its counsel told members on Thursday, 10 December, that a pending appeal keeps the committee alive.</p><p>On 25 November the Western Cape High Court set aside the report of the independent Section 89 panel. That panel had found Ramaphosa had a case to answer over the theft of US$580,000 in foreign currency from his Phala Phala farm in Limpopo in February 2020. Ramaphosa has denied wrongdoing. The ruling would have ended the impeachment process.</p><p>The MK party and the United Africans Transformation (UAT) have since asked the Constitutional Court for leave to appeal directly. Advocate Kameel Premhid, the committee's counsel, said the applications suspend the High Court ruling until they are decided, The Citizen and TimesLIVE reported. He told members the committee \"can continue as a body\".</p><p>Premhid also warned against calling witnesses or holding public hearings for now. He said that could push Ramaphosa to seek urgent relief in court. The committee, chaired by Rise Mzansi MP Makashule Gana, will instead finish its terms of reference.</p><p>It will not appoint an evidence leader yet. The African Legal Professionals' Association (ALPA) is appealing a separate ruling on the committee's decision to withdraw advocate Madonsela SC from that role. The committee voted 12 to 2 to oppose ALPA's appeal. ANC, DA, IFP and ACDP members voted in favour, the two EFF members voted against and MK and UAT abstained, according to TimesLIVE. The Constitutional Court has not said when it will rule.</p><h2>Fuel levy relief ends as January price forecasts split</h2><p>Motorists face the end of a temporary cut to the general fuel levy on 5 January. From 6 January the levy goes back up by R1 a litre for petrol and R1.50 for diesel, ending relief the National Treasury introduced in November. Petrol fell by R3.52 a litre in December.</p><p>Forecasts for January differ widely. Eyewitness News reported on 8 December that early Central Energy Fund figures pointed to a petrol cut of up to R2.79 a litre before the levy returns. It said 95 unleaded could end up about R1.79 cheaper. Cars.co.za, using data up to 7 December, put forward a scenario in which petrol rises by 29 to 39 cents once the levy is added back, while wholesale diesel falls by 27 to 44 cents. Both outlets said their numbers were not official. The Department of Mineral and Petroleum Resources normally confirms the adjustment shortly before the new prices take effect.</p><p>The rand was trading at about R17.48 to the US dollar on Saturday, according to BusinessTech, citing Reuters. Stats SA will release November consumer inflation figures on Tuesday, 15 December, and producer inflation on Thursday, 17 December.</p><h2>KwaZulu-Natal police captain arrested over taxi boss murder</h2><p>A 54-year-old police captain from Madadeni, near Newcastle in KwaZulu-Natal, has been arrested in connection with the 2021 murder of a taxi boss, eNCA and SABC News reported on Saturday. Police have not named the officer or the victim.</p><p>According to eNCA, the arrest came during a joint operation led by the National Cash-In-Transit Task Team. Investigators found evidence linked to the murder case at the captain's home, although he was not assigned to the investigation, eNCA said. Police also said he had been registering criminal cases from his home instead of at a police station.</p><p>The captain will also face a charge of defeating the ends of justice. He is expected to appear in the Madadeni Magistrate's Court on Monday, 14 December. He has not yet pleaded and is presumed innocent.</p>",
+      "sources": [
+        {
+          "outlet": "TimesLIVE",
+          "title": "Phala Phala impeachment committee now back at work",
+          "url": "https://www.timeslive.co.za/news/2026-12-10-phala-phala-impeachment-committee-now-back-at-work/",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "The Citizen",
+          "title": "Ramaphosa's Phala Phala saga not dead yet as parties appeal to ConCourt",
+          "url": "https://www.citizen.co.za/news/ramaphosa-phala-phala-report-appeal-oncourt/",
+          "date": "2026-12-11"
+        },
+        {
+          "outlet": "IOL",
+          "title": "Phala Phala inquiry: Why Parliament is opposing one appeal and preparing for another",
+          "url": "https://iol.co.za/news/politics/2026-12-11-phala-phala-inquiry-why-parliament-is-opposing-one-appeal-and-preparing-for-another/",
+          "date": "2026-12-11"
+        },
+        {
+          "outlet": "EWN",
+          "title": "Petrol and diesel prices could drop again in January",
+          "url": "https://www.ewn.co.za/petrol-and-diesel-prices-could-drop-again-in-january/",
+          "date": "2026-12-08"
+        },
+        {
+          "outlet": "Cars.co.za",
+          "title": "January 2027 fuel price: Why petrol may become more expensive",
+          "url": "https://www.cars.co.za/motoring-news/january-2027-fuel-price-why-petrol-may-become-more-expensive/367663/",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "BusinessTech",
+          "title": "Warning for motorists in South Africa, and South African ambassador to the United States in hot water",
+          "url": "https://businesstech.co.za/news/5-things/888731/warning-for-motorists-in-south-africa-and-south-african-ambassador-to-the-united-states-in-hot-water/",
+          "date": "2026-12-12"
+        },
+        {
+          "outlet": "eNCA",
+          "title": "Madadeni police officer arrested for 2021 murder",
+          "url": "https://www.enca.com/news-top-stories/madadeni-police-officer-arrested-2021-murder",
+          "date": "2026-12-12"
+        },
+        {
+          "outlet": "SABC News",
+          "title": "KZN police captain arrested over murder of Madadeni taxi boss",
+          "url": "https://www.sabcnews.com/sabcnews/kzn-police-captain-arrested-over-murder-of-madadeni-taxi-boss/",
+          "date": "2026-12-12"
+        }
+      ],
+      "date": "2026-12-12T13:48:05Z",
+      "id": "2026-12-12-south-africa-roundup-phala-phala-probe-revived-fuel",
+      "image": "images/2026-12-12-south-africa-roundup-phala-phala-probe-revived-fuel.jpg",
+      "image_alt": "KASS-mtv news graphic: South Africa roundup: Phala Phala probe revived, fuel outlook unclear, KZN captain held"
+    },
+    {
       "title": "South Africa roundup: Envoy's US minerals offer had no mandate, Lamola says",
       "slug": "south-africa-roundup-envoy-us-minerals-offer",
       "category": "News",
@@ -2030,399 +2565,7 @@
       "id": "2026-12-07-sports-roundup-gor-mahia-win-100th-mashemeji-derby",
       "image": "images/2026-12-07-sports-roundup-gor-mahia-win-100th-mashemeji-derby.jpg",
       "image_alt": "KASS-mtv news graphic: Sports roundup: Gor Mahia win 100th Mashemeji Derby, Kenyans sweep Macao, Tele wins Shanghai"
-    },
-    {
-      "title": "World roundup: Barrow wins third term, Eisenkot moves to oust Netanyahu, Plateau toll hits 98",
-      "slug": "world-roundup-barrow-third-term-eisenkot-plateau",
-      "category": "News",
-      "tags": [
-        "Gambia",
-        "Israel",
-        "Strait of Hormuz",
-        "Nigeria",
-        "Ukraine"
-      ],
-      "key_points": [
-        "Gambia's electoral commission declared Adama Barrow re-elected with 39.25% of the vote against Ousainou Darboe's 34.5%.",
-        "Gadi Eisenkot told Israel's president he has formed a government that would end Benjamin Netanyahu's time in office if it wins a Knesset vote.",
-        "US Central Command says the F-16 lost near Hormuz was most likely hit by another US aircraft.",
-        "A youth group in Nigeria's Plateau State says at least 98 people were killed in attacks on villages last week."
-      ],
-      "content": "<h2>Barrow declared winner in Gambia</h2>\n<p>Gambia's Independent Electoral Commission declared President Adama Barrow the winner of Saturday's presidential election on Sunday, giving him a third term. Commission chairman Joseph Colley said Barrow, of the National People's Party, won 309,774 votes, or 39.25 per cent. Ousainou Darboe of the United Democratic Party came second with 272,222 votes, or 34.5 per cent. Turnout was about 69 per cent of 1.15 million registered voters.</p>\n<p>A spokesman for Barrow's party said Darboe had called the president to congratulate him, AFP reported. Darboe's party had not issued its own statement by Sunday night. ECOWAS observers described the vote as calm and peaceful. Barrow first took office in 2017 after promising to serve a single term.</p>\n<h2>Eisenkot says he has a government to replace Netanyahu</h2>\n<p>Gadi Eisenkot, a former army chief who leads the Yashar party, told President Isaac Herzog late on Sunday that he had formed an emergency government, Al Jazeera and the Jerusalem Post reported. Benjamin Netanyahu's bloc won 53 of the 120 seats in the October 27 election, short of the 61 needed to govern. Eisenkot's bloc holds 48 seats, so his government is likely to depend on smaller parties to survive. It must win a confidence vote in the Knesset before taking office. Finance Minister Bezalel Smotrich attacked the deal. Netanyahu, who remains caretaker prime minister, had not responded publicly.</p>\n<h2>US says F-16 near Hormuz was hit by its own side</h2>\n<p>US Central Command said on Sunday that a first review found the F-16 lost near the Strait of Hormuz on Friday was brought down by \"incorrect targeting by another US aircraft\", CBS News reported. The pilot was rescued and is in good condition. Iran had first claimed it shot the jet down.</p>\n<p>Iran's Revolutionary Guards separately claimed on state television that five tankers exploded on a Hormuz route Tehran has banned. They named no ships, and AP could not confirm the claim. In Saudi Arabia, a Houthi drone hit Riyadh's Faisaliah Tower on Sunday. A Saudi-led coalition spokesman said damage was minor and no one was hurt.</p>\n<p>For Kenyans: Kenya imports its fuel through the Gulf, and the Energy and Petroleum Regulatory Authority's next monthly pump price review is due on December 14.</p>\n<h2>Plateau attacks: death toll rises to 98</h2>\n<p>At least 98 people were killed in attacks on mainly Berom villages in Barkin Ladi, in Nigeria's Plateau State, on Thursday and Friday, a local youth leader said late on Sunday. Local authorities had earlier given a toll of at least 80. Eleven people are missing. The victims were buried in a mass grave. Governor Caleb Mutfwang said the attackers came from neighbouring states and imposed an evening curfew on motorcycles. No group has said it carried out the attacks.</p>\n<h2>Kremlin cool on European talks push</h2>\n<p>Kremlin spokesman Dmitry Peskov said on Saturday that Europe should clarify its position before any change to the format of Ukraine peace talks, and that talks with many parties could be pointless, Reuters reported. This came a day after Ukraine, the EU and NATO urged Moscow to name a date. Overnight into Sunday, Russian strikes on Zaporizhzhia injured at least 24 people, Ukraine's emergency service said.</p>",
-      "sources": [
-        {
-          "outlet": "AFP via Kuwait Times",
-          "title": "Gambia's Barrow wins third term as president",
-          "url": "https://kuwaittimes.com/article/55104/world/gambias-barrow-wins-third-term-as-president/",
-          "date": "2026-12-07"
-        },
-        {
-          "outlet": "Xinhua",
-          "title": "Gambian President Adama Barrow wins re-election for third term",
-          "url": "https://english.news.cn/africa/20261207/6131a572c74745a1b2cc1cee39694030/c.html",
-          "date": "2026-12-07"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
-          "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel",
-          "date": "2026-12-06"
-        },
-        {
-          "outlet": "CBS News",
-          "title": "Downing of U.S. F-16 fighter jet near Strait of Hormuz confirmed as friendly fire, CENTCOM says",
-          "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/",
-          "date": "2026-12-06"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Houthi drone strikes iconic Riyadh tower",
-          "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower",
-          "date": "2026-12-06"
-        },
-        {
-          "outlet": "New Telegraph",
-          "title": "Plateau Attacks – Death Toll Rises To 98, Nine Members Of One Family Killed",
-          "url": "https://newtelegraphng.com/plateau-attacks-death-toll-rises-to-98-nine-members-of-one-family-killed/",
-          "date": "2026-12-06"
-        },
-        {
-          "outlet": "Reuters via Dawn",
-          "title": "Kremlin says it wants Europe to clarify its position on Ukraine talks",
-          "url": "https://www.dawn.com/news/2049368/kremlin-says-it-wants-europe-to-clarify-its-position-on-ukraine-talks",
-          "date": "2026-12-06"
-        }
-      ],
-      "date": "2026-12-07T04:49:04Z",
-      "id": "2026-12-07-world-roundup-barrow-wins-third-term-eisenkot-moves",
-      "image": "images/2026-12-07-world-roundup-barrow-wins-third-term-eisenkot-moves.jpg",
-      "image_alt": "KASS-mtv news graphic: World roundup: Barrow wins third term, Eisenkot moves to oust Netanyahu, Plateau toll hits 98"
-    },
-    {
-      "title": "Sifuna ends US tour in Silicon Valley as Kenyans press for better embassy services",
-      "slug": "sifuna-ends-us-tour-kenyans-embassy-services",
-      "category": "Diaspora",
-      "tags": [
-        "Edwin Sifuna",
-        "Linda Mwananchi",
-        "Kenyan Embassy Washington",
-        "Seattle",
-        "Silicon Valley"
-      ],
-      "key_points": [
-        "Nairobi Senator Edwin Sifuna's Linda Mwananchi tour of the US ends on Monday, December 7, with a dinner in Silicon Valley.",
-        "Kenyans at town halls complained about slow ID and passport services at the Washington embassy and the New York and Los Angeles consulates.",
-        "Two US-based backers pledged up to Sh400 million for his 2027 bid, part of it conditional, Pulse reported.",
-        "Sifuna is expected back in Nairobi on Wednesday, December 9."
-      ],
-      "content": "<p>Nairobi Senator Edwin Sifuna winds up his tour of the United States on Monday, December 7, with a dinner for Kenyans in Silicon Valley, California, after more than two weeks of town halls, church services and fundraising events from New Jersey to the West Coast.</p>\n<p>Sifuna, who leads the Linda Mwananchi Movement and wants to run for president in 2027, arrived in late November. He travelled with Vihiga Senator Godfrey Osotsi, Kisii Senator Richard Onyonka, Kabuchai MP Majimbo Kalasinga and former Meru Governor Kawira Mwangaza, according to the Nation.</p>\n<h2>The stops</h2>\n<p>The published itinerary took the team through:</p>\n<ul>\n<li>Hackettstown, New Jersey, where the movement opened its first office abroad on November 21</li>\n<li>Allentown, Pennsylvania, for a town hall on November 22</li>\n<li>Maryland and Washington, DC, from November 23 to 25</li>\n<li>Dallas and Houston, Texas, on November 27 and 29</li>\n<li>The Seattle area on December 3 and 4</li>\n<li>San Francisco and Oakland on December 5</li>\n</ul>\n<h2>Complaints about consular services</h2>\n<p>At several meetings, Kenyans used the open sessions to raise problems with the Kenyan embassy in Washington and the consulates in New York and Los Angeles, Mwakilishi reported. They spoke of too few staff, long waits for national IDs and other documents, and poor customer service. Some also raised the case of Kenyans caught up in the Russia-Ukraine war, the Social Health Authority (SHA) and the place of the diaspora in government. Some attendees complained that politicians treat Kenyans abroad as a source of cash at election time.</p>\n<p>In New Jersey on November 22, Sifuna claimed the Washington embassy had only one legal counsellor and said consular staff should be placed where large numbers of Kenyans live, Capital FM reported. No response from the embassy, the consulates or the government to the complaints had been reported by Sunday.</p>\n<p>In Seattle, The Star reported, Sifuna denied claims that he had said he wanted to rule for 24 years, and accused opponents of twisting his words.</p>\n<h2>The money question</h2>\n<p>US filings under the Foreign Agents Registration Act, reported by the Nation, list fundraising from Kenyans in the US among the aims of the visit. The filings were made by New Jersey-based lobbyist Gilbert Shanga.</p>\n<p>According to Pulse, North Carolina businessman George Njue pledged to raise up to Sh100 million, while Alex Karundu, who chairs a Texas diaspora group, pledged Sh300 million on condition that the opposition names Sifuna its presidential candidate. How much money has actually been raised has not been made public.</p>\n<p>Critics at home have questioned the value of the trip, pointing out that only a small number of Kenyans abroad are registered to vote. The Nation reported that the movement's rallies in Kenya were paused while he was away.</p>\n<h2>Back home</h2>\n<p>Supporters are planning a reception for Sifuna when he lands in Nairobi on Wednesday, December 9, according to Pulse. He has said his first rally after the trip will be in Eldoret, but no date has been set.</p>",
-      "sources": [
-        {
-          "outlet": "Mwakilishi",
-          "title": "Kenyans in US Demand Better Embassy Services During Sifuna Tour",
-          "url": "https://mwakilishi.com/news/2026-12-06/kenyans-in-us-demand-better-embassy-services-during-sifuna-tour",
-          "date": "2026-12-06"
-        },
-        {
-          "outlet": "Citizen Digital",
-          "title": "Sifuna unveils itinerary for Linda Mwananchi U.S tour",
-          "url": "https://citizen.digital/article/sifuna-unveils-itinerary-for-linda-mwananchi-us-tour-n394087",
-          "date": "2026-11-18"
-        },
-        {
-          "outlet": "Nation",
-          "title": "US filings reveal Sifuna's diaspora fundraising plan",
-          "url": "https://nation.africa/kenya/news/politics/us-filings-reveal-sifuna-diaspora-fundraising-plan-5681640",
-          "date": "2026-11"
-        },
-        {
-          "outlet": "The Star",
-          "title": "Sifuna denies saying he wants to rule for 24 years",
-          "url": "https://www.the-star.co.ke/news/2026-12-04-sifuna-denies-saying-he-wants-to-rule-for-24-years",
-          "date": "2026-12-04"
-        },
-        {
-          "outlet": "Pulse Kenya",
-          "title": "Sifuna's supporters set the stage for hero's welcome as plans for grand reception take shape",
-          "url": "https://www.pulse.co.ke/story/sifunas-supporters-set-the-stage-for-heros-welcome-as-plans-for-grand-reception-take-shape-2026120611090803156",
-          "date": "2026-12-06"
-        }
-      ],
-      "date": "2026-12-07T04:49:04Z",
-      "id": "2026-12-07-sifuna-ends-us-tour-in-silicon-valley-as",
-      "image": "images/2026-12-07-sifuna-ends-us-tour-in-silicon-valley-as.jpg",
-      "image_alt": "KASS-mtv news graphic: Sifuna ends US tour in Silicon Valley as Kenyans press for better embassy services"
-    },
-    {
-      "title": "Gachagua plans January protests over IEBC's Sh14bn poll tech deal as Murkomen dares him",
-      "slug": "gachagua-january-protests-iebc-miru-tender-murkomen",
-      "category": "Politics",
-      "tags": [
-        "Rigathi Gachagua",
-        "Kipchumba Murkomen",
-        "IEBC",
-        "Miru Systems",
-        "2027 election"
-      ],
-      "key_points": [
-        "Rigathi Gachagua says opposition leaders will pick a January date to march to IEBC offices over the Miru Systems tender.",
-        "Interior CS Kipchumba Murkomen dared him to go ahead and warned he would deal with him as he has with bandits.",
-        "IEBC named South Korea's Miru Systems the intended winner of a tender worth about Sh14 billion on November 30.",
-        "A High Court petition to stop the contract being signed comes up for mention on December 15."
-      ],
-      "content": "<p>Former Deputy President Rigathi Gachagua said on Sunday that opposition leaders will meet to set a date in January for street protests against the electoral commission's choice of a South Korean firm to supply technology for the 2027 General Election.</p>\n<p>Speaking at a church service at PCEA Tumaini in Witeithie, Thika, the Democracy for Citizens Party (DCP) leader said Kenyans would be asked to march to the offices of the Independent Electoral and Boundaries Commission (IEBC) to demand that Miru Systems be dropped. He claimed, without giving proof, that the company's equipment had been used to rig elections in other countries and was being prepared for the same purpose in Kenya. The Standard reported that he said \"millions\" would turn out.</p>\n<p>Gachagua also claimed that 95 per cent of police officers do not support the government and that officers had told him they would not use force against protesters. The figure is his own and has not been verified. He told President William Ruto to stop defending IEBC officials.</p>\n<h2>Murkomen's reply</h2>\n<p>Interior Cabinet Secretary Kipchumba Murkomen answered the same day at a fundraiser for Nyajanja Secondary School in Rangwe, Homa Bay County. He dared Gachagua to hold the protests, said the former DP had no reason to mislead the country, and told him not to use young people for selfish political gain. \"I have dealt with bandits, I will deal with you in the same measure,\" Murkomen said, according to Citizen Digital.</p>\n<p>ODM national chairperson and Homa Bay Governor Gladys Wanga, who was at the same event, warned that protests could destabilise the country.</p>\n<p>Kiharu MP Ndindi Nyoro, according to The Mount Kenya Times, said on the same day that the IEBC's technology purchase must be clean and that results must be streamed live from polling centres.</p>\n<h2>The tender at the centre of the row</h2>\n<p>The tender is for an integrated election system covering voter registration, voter identification and the sending of results. The commission notified bidders on November 30 that Miru Systems was the intended winner, with a bid of about Sh14 billion. The Star reported that rival bids included Laxton at about Sh10.37 billion and Smartmatic at about Sh17.65 billion.</p>\n<p>The Standard has reported that IEBC commissioners are divided over the choice, and that a meeting called by chairperson Erastus Ethekon to explain it failed to raise a quorum. Wiper leader Kalonzo Musyoka had earlier joined Gachagua in calling for the award to be suspended. The IEBC has said its specifications were based on performance and did not favour any firm. It had not responded publicly to the protest call by Sunday night.</p>\n<p>The commission needs new kits because the ones used in past elections are near the end of their life. The next General Election is set for August 10, 2027.</p>\n<h2>What comes next</h2>\n<p>A petition filed in the High Court to stop the contract from being signed was certified urgent on December 1 and is due for mention on December 15. The opposition has not yet announced a protest date.</p>",
-      "sources": [
-        {
-          "outlet": "The Standard",
-          "title": "Gachagua vows January protests over proposed 2027 elections technology",
-          "url": "https://www.standardmedia.co.ke/article/2001563759/gachagua-vows-january-protests-over-proposed-2027-elections-technology",
-          "date": "2026-12-06"
-        },
-        {
-          "outlet": "Citizen Digital",
-          "title": "Murkomen dares Gachagua to hold protests against IEBC in 2027",
-          "url": "https://citizen.digital/article/murkomen-dares-gachagua-to-hold-protests-against-iebc-in-2027-n395168",
-          "date": "2026-12-06"
-        },
-        {
-          "outlet": "The Star",
-          "title": "IEBC under siege as controversy rocks technology tender",
-          "url": "https://www.the-star.co.ke/news/2026-12-03-iebc-under-siege-as-controversy-rocks-technology-tender",
-          "date": "2026-12-03"
-        },
-        {
-          "outlet": "Techweez",
-          "title": "Fact-Check and Technology Check: Kenya's IEBC 2027 Election Technology Dispute",
-          "url": "https://techweez.com/2026/12/04/fact-check-and-technology-check-kenyas-iebc-2027-election-technology-dispute/",
-          "date": "2026-12-04"
-        }
-      ],
-      "date": "2026-12-07T04:49:04Z",
-      "id": "2026-12-07-gachagua-plans-january-protests-over-iebcs-sh14bn-poll",
-      "image": "images/2026-12-07-gachagua-plans-january-protests-over-iebcs-sh14bn-poll.jpg",
-      "image_alt": "KASS-mtv news graphic: Gachagua plans January protests over IEBC's Sh14bn poll tech deal as Murkomen dares him"
-    },
-    {
-      "title": "Eight Agape Gospel Band members killed in road crash in Tanzania on way to Arusha",
-      "slug": "agape-gospel-band-members-killed-road-crash-tanzania",
-      "category": "News",
-      "breaking": true,
-      "tags": [
-        "Agape Gospel Band",
-        "Tanzania",
-        "Mwanga",
-        "Kilimanjaro",
-        "Arusha"
-      ],
-      "key_points": [
-        "Eight members of Tanzania's Agape Gospel Band died on Sunday afternoon when their vehicle hit a lorry in Mwanga District, Kilimanjaro Region.",
-        "Nine band members were in the vehicle. One survived with serious injuries and is receiving treatment.",
-        "The band was travelling to Arusha for ministry after performing in Dar es Salaam on Saturday night.",
-        "Police say the band's vehicle veered into the path of the oncoming lorry. Investigations continue."
-      ],
-      "content": "<p>Eight members of Tanzania's Agape Gospel Band were killed on Sunday afternoon when the vehicle carrying them collided head-on with a lorry in Mwanga District, Kilimanjaro Region, as they travelled to Arusha to minister.</p>\n<p>Nine band members were in the Toyota Alphard. Eight died at the scene, Kilimanjaro Regional Police Commander Simon Maigwa said, according to Pulse. The ninth, named by the band as Daniel Bahizil, survived with serious injuries and is receiving treatment.</p>\n<p>The band confirmed the deaths in a statement on social media on Sunday evening. Its management said it was with \"profound sadness\" that it announced \"the passing of eight of our colleagues\". In a video shared the same evening, a band representative said: \"Out of those nine, eight have passed away,\" K24 and KBC reported.</p>\n<h2>How the crash happened</h2>\n<p>The group had performed at a church event in Dar es Salaam on Saturday night and were on the road north to Arusha for another, police said, according to Citizen Digital and TV47.</p>\n<p>Commander Maigwa said the Alphard swerved to the right into the path of a Rwanda-registered lorry that was heading to Tanga to collect cement, Pulse reported. Other reports, citing police, said the driver of the band's vehicle lost control. Police have not given a reason for the swerve, and the crash is under investigation.</p>\n<p>The lorry driver, who was alone in his cab, was also injured. Pulse reported that the two injured men were taken to Kisangara Health Centre in Mwanga District. Other outlets said the surviving band member was in intensive care.</p>\n<h2>Those who died</h2>\n<p>In its social media post, the band named the eight members who died as John Peter Kazire (JP), Ben Benjamin Kazire (Ben Solo), Daniel Lusekelo, Dorcus Daniel, Gabriel Yongo, William Sumbu, Victor Kakoma and Gabriel Moshi, known as Dokta, Pulse reported. Police said seven of the dead were men and one a woman. Police have not released the names.</p>\n<p>News of the deaths spread quickly in Kenya,. Kenyan gospel singer Mercy Masika was among those who sent condolences on Sunday.</p>\n<h2>What comes next</h2>\n<p>The band has not yet announced funeral or burial arrangements. It said the surviving member is under medical care and supervision.</p>",
-      "sources": [
-        {
-          "outlet": "Citizen Digital",
-          "title": "Eight members of Tanzania's Agape Gospel Band die in road accident",
-          "url": "https://citizen.digital/article/eight-members-of-tanzanias-agape-gospel-band-die-in-road-accident-n395181",
-          "date": "2026-12-06"
-        },
-        {
-          "outlet": "Pulse Kenya",
-          "title": "Victor Kakoma, JP, Ben Solo Among 8 Agape Gospel Band Members Who Perished in Tanzania Road Accident",
-          "url": "https://www.pulse.co.ke/story/agape-gospel-band-members-tanzania-road-accident-2026120618590239067",
-          "date": "2026-12-06"
-        },
-        {
-          "outlet": "KBC",
-          "title": "Eight Agape gospel band members killed in Tanzania road crash",
-          "url": "https://www.kbc.co.ke/eight-agape-gospel-band-members-killed-in-tanzania-road-crash/",
-          "date": "2026-12-06"
-        },
-        {
-          "outlet": "K24",
-          "title": "8 Agape Gospel Band members die in road crash during Arusha trip",
-          "url": "https://k24.digital/entertainment/celebrity/8-agape-gospel-band-members-die-in-road-crash-during-arusha-trip",
-          "date": "2026-12-06"
-        },
-        {
-          "outlet": "TV47",
-          "title": "Eight Agape Gospel Band members die in Tanzania road accident",
-          "url": "https://www.tv47.digital/eight-agape-gospel-band-members-die-in-tanzania-road-accident-171314/",
-          "date": "2026-12-06"
-        }
-      ],
-      "date": "2026-12-06T21:58:19Z",
-      "id": "2026-12-06-eight-agape-gospel-band-members-killed-in-road",
-      "image": "images/2026-12-06-eight-agape-gospel-band-members-killed-in-road.jpg",
-      "image_alt": "KASS-mtv news graphic: Eight Agape Gospel Band members killed in road crash in Tanzania on way to Arusha"
-    },
-    {
-      "title": "Sports roundup: Agnes Ngetich wins Valencia on marathon debut, Chelsea beat Liverpool 3-0",
-      "slug": "sports-roundup-agnes-ngetich-wins-valencia-marathon-debut-chelsea-liverpool",
-      "category": "Sports",
-      "tags": [
-        "Agnes Ngetich",
-        "Valencia Marathon",
-        "Geofry Toroitich",
-        "Chelsea",
-        "Liverpool"
-      ],
-      "key_points": [
-        "Agnes Ngetich won the Valencia Marathon in 2:15:31 on her debut, the second-fastest women's debut on record.",
-        "Kenyans Gladys Kwamboka, Lilian Kasait and Winnie Jepkosgei finished fourth, sixth and seventh.",
-        "Ethiopia's Tesfaye Deriba won the men's race in 2:03:11; Geofry Toroitich was the top Kenyan in fifth.",
-        "Chelsea beat 10-man Liverpool 3-0 at Stamford Bridge; Brentford drew 1-1 with Manchester City."
-      ],
-      "content": "<p>Agnes Ngetich won the Valencia Marathon in Spain on Sunday in 2:15:31, taking victory in her first race over the full distance and running the second-fastest women's marathon debut on record.</p>\n<p>The 25-year-old Kenyan, who holds the world 10km road record, beat Tanzania's Magdalena Shauri by 46 seconds, Marathon Handbook reported. Shauri's 2:16:17 is a Tanzanian national record. Ethiopia's Sutume Kebede was third in 2:16:27.</p>\n<p>The leaders went through halfway in about 1:04:55, inside world record pace, with a €1 million bonus on offer for a new world record. The pace dropped in the second half, which Ngetich ran in 1:10:35, and Ruth Chepngetich's world record of 2:09:56 was never under threat. Only Ethiopia's Fotyen Tesfay, who ran 2:10:51 in Barcelona in March, has made a faster debut. Tesfay finished fifth on Sunday in 2:18:09.</p>\n<p>According to K24, the winner's prize for a time under 2:19:00 is €80,000.</p>\n<h2>How the Kenyan women finished</h2>\n<ul>\n<li>1. Agnes Ngetich, 2:15:31</li>\n<li>4. Gladys Kwamboka, 2:17:06</li>\n<li>6. Lilian Kasait Rengeruk, 2:18:39</li>\n<li>7. Winnie Jepkosgei, 2:19:50</li>\n</ul>\n<p>Defending champion Joyciline Jepkosgei, who set the course record of 2:14:00 in Valencia last year, finished outside the top 10 in 2:23:02.</p>\n<h2>Deriba wins the men's race</h2>\n<p>Ethiopia's Tesfaye Deriba won the men's race in 2:03:11. Yaseen Abdalla of Sudan was second in 2:03:30, a Sudanese national record, and Ethiopia's Nibret Melak third in 2:03:40.</p>\n<p>Geofry Toroitich was the best-placed Kenyan, fifth in 2:05:54. Alexander Mutiso lost contact with the leaders around halfway and Vincent Ngetich was dropped before 25km, Marathon Handbook reported. Defending champion John Korir had pulled out before the race with an injury.</p>\n<h2>Chelsea beat 10-man Liverpool</h2>\n<p>In the English Premier League on Saturday, Chelsea beat Liverpool 3-0 at Stamford Bridge. Moisés Caicedo scored from a set piece in the 17th minute. Liverpool's Bradley Barcola was sent off on the hour for a second yellow card, and Chelsea added late goals through Emmanuel Emegha in the 82nd minute, his fourth goal in four games, and Estêvão in the 87th, according to ESPN and PA.</p>\n<p>The win lifted Chelsea to 22 points. Liverpool stayed third on 25 points.</p>\n<p>Later on Saturday, Brentford held second-placed Manchester City to a 1-1 draw, ESPN reported.</p>",
-      "sources": [
-        {
-          "outlet": "Marathon Handbook",
-          "title": "Agnes Ngetich Wins Valencia Marathon Debut in 2:15:31",
-          "url": "https://marathonhandbook.com/valencia-marathon-womens-results-ngetich/",
-          "date": "2026-12-06"
-        },
-        {
-          "outlet": "Marathon Handbook",
-          "title": "Tesfaye Deriba Wins Valencia Marathon in 2:03:11",
-          "url": "https://marathonhandbook.com/valencia-marathon-mens-results-deriba/",
-          "date": "2026-12-06"
-        },
-        {
-          "outlet": "K24",
-          "title": "Agnes Ngetich wins 2026 Valencia Marathon: How much she is set to earn",
-          "url": "https://k24.digital/sports/athletics/agnes-ngetich-wins-2026-valencia-marathon-how-much-she-is-set-to-earn",
-          "date": "2026-12-06"
-        },
-        {
-          "outlet": "Olympics.com",
-          "title": "Valencia Marathon 2026: All results as Agnes Ngetich wins debut and Deriba claims first win",
-          "url": "https://www.olympics.com/en/news/valencia-marathon-2026-all-results",
-          "date": "2026-12-06"
-        },
-        {
-          "outlet": "ESPN",
-          "title": "Chelsea 3-0 Liverpool (5 Dec, 2026) Game Analysis",
-          "url": "https://africa.espn.com/football/report/_/gameId/401879213",
-          "date": "2026-12-05"
-        },
-        {
-          "outlet": "ESPN",
-          "title": "Brentford 1-1 Man City (5 Dec, 2026) Final Score",
-          "url": "https://global.espn.com/football/match/_/gameId/401879214/manchester-city-brentford",
-          "date": "2026-12-05"
-        }
-      ],
-      "date": "2026-12-06T10:07:00Z",
-      "id": "2026-12-06-sports-roundup-agnes-ngetich-wins-valencia-on-marathon",
-      "image": "images/2026-12-06-sports-roundup-agnes-ngetich-wins-valencia-on-marathon.jpg",
-      "image_alt": "KASS-mtv news graphic: Sports roundup: Agnes Ngetich wins Valencia on marathon debut, Chelsea beat Liverpool 3-0"
-    },
-    {
-      "title": "Kenyan family in Alabama raises funds after son, 23, is found in Logan Martin Lake",
-      "slug": "kenyan-family-alabama-john-anyiko-logan-martin-lake",
-      "category": "Community",
-      "tags": [
-        "John Anyiko",
-        "Birmingham",
-        "Alabama",
-        "Logan Martin Lake",
-        "ALEA"
-      ],
-      "key_points": [
-        "John O. Anyiko, 23, of Birmingham, Alabama, fell from a pontoon boat on Logan Martin Lake early on November 21.",
-        "Alabama state troopers recovered his body on November 29 near where he went into the water.",
-        "Police say the investigation is continuing and have released no cause of death.",
-        "His Kenyan family is raising money for the funeral and an independent autopsy and is planning a memorial service."
-      ],
-      "content": "<p>The family of John O. Anyiko, a 23-year-old Kenyan living in Birmingham, Alabama, has started a public appeal for funds to pay for his funeral and an independent autopsy, after his body was recovered from Logan Martin Lake following an eight-day search.</p>\n<p>Anyiko fell from a 22-foot pontoon boat near Clear Creek on the lake, in Talladega County east of Birmingham, in the early hours of Saturday, November 21, according to the Alabama Law Enforcement Agency (ALEA). He did not resurface. ALEA's Marine Patrol was told of a missing boater at about 4:16 a.m. and joined a search led by the Talladega County Sheriff's Office.</p>\n<p>Pell City Fire Chief Jerry Dailey told WBRC that crews had been sent to the area near Pier 59 at about 3:45 a.m. after a report that a man had fallen out of a boat while out with friends.</p>\n<h2>The search and recovery</h2>\n<p>ALEA took over the investigation on Monday, November 23. Dive teams and rescue units from several agencies searched the lake over the following days. Troopers recovered Anyiko's body at about 6:57 a.m. on Sunday, November 29, near the spot where he went into the water, ALEA said, as reported by WBRC and The Trussville Tribune.</p>\n<p>The agency has not said what caused him to fall or how he died. \"Nothing further is available as ALEA Marine Patrol Troopers continue to investigate,\" it said in a statement.</p>\n<h2>The family's appeal</h2>\n<p>Mwakilishi reported on December 3 that a GoFundMe page has been set up for the family. The money will go to funeral costs, an independent autopsy and private investigation expenses. The family is preparing a memorial service. Organisers say gifts of any size are welcome.</p>\n<p>Anyiko was a former student of Homewood High School, in a suburb of Birmingham, Mwakilishi reported.</p>\n<p>Another Kenyan family in the US is making a similar appeal. In Baltimore, Maryland, colleagues and relatives of Kenyan-born nurse Nelson Kuru are raising money to fly his body home after he was found dead in his apartment, Mwakilishi reported. Police have not released a cause of death in that case either.</p>\n<p>The report did not give a date for Anyiko's memorial service or say where he will be buried.</p>",
-      "sources": [
-        {
-          "outlet": "Mwakilishi",
-          "title": "Kenyan Family Seeks Funds for Autopsy After Son's Body Is Found in Alabama Lake",
-          "url": "https://mwakilishi.com/news/2026-12-03/kenyan-family-seeks-funds-for-autopsy-after-sons-body-is-found-in-alabama-lake",
-          "date": "2026-12-03"
-        },
-        {
-          "outlet": "WBRC",
-          "title": "ALEA: Man recovered from Logan Martin Lake after falling from boat",
-          "url": "https://www.wbrc.com/2026/11/29/alea-man-recovered-logan-martin-lake-after-falling-boat/",
-          "date": "2026-11-29"
-        },
-        {
-          "outlet": "The Trussville Tribune",
-          "title": "23-year-old man recovered from Logan Martin Lake after falling from pontoon boat",
-          "url": "https://www.trussvilletribune.com/2026/11/29/23-year-old-man-recovered-from-logan-martin-lake-after-falling-from-pontoon-boat/",
-          "date": "2026-11-29"
-        },
-        {
-          "outlet": "Mwakilishi",
-          "title": "Kenyan-Born Nurse Nelson Kuru Found Dead in His Baltimore, MD Apartment",
-          "url": "https://mwakilishi.com/news/2026-12-03/kenyan-nurse-found-dead-in-his-baltimore-md-apartment-days-after-going-missing",
-          "date": "2026-12-03"
-        }
-      ],
-      "date": "2026-12-06T04:49:56Z",
-      "id": "2026-12-06-kenyan-family-in-alabama-raises-funds-after-son",
-      "image": "images/2026-12-06-kenyan-family-in-alabama-raises-funds-after-son.jpg",
-      "image_alt": "KASS-mtv news graphic: Kenyan family in Alabama raises funds after son, 23, is found in Logan Martin Lake"
-    },
-    {
-      "title": "Immigration court appeal deadline drops from 30 days to 10 on December 17",
-      "slug": "immigration-court-appeal-deadline-10-days-december-17",
-      "category": "Immigration",
-      "tags": [
-        "Board of Immigration Appeals",
-        "Justice Department",
-        "EOIR",
-        "deportation",
-        "asylum"
-      ],
-      "key_points": [
-        "From December 17, most people who lose before a US immigration judge will have 10 days, not 30, to appeal.",
-        "Thirty days remain only for some asylum cases decided on their merits.",
-        "Any issue not listed on the appeal form will be treated as given up.",
-        "Most appeals can be dismissed by one Board member within 15 days unless a majority votes to hear them."
-      ],
-      "content": "<p>People who lose their cases in US immigration court will have just 10 days to appeal from Thursday, December 17, down from 30 days, under a Justice Department rule that takes effect in 11 days.</p>\n<p>The final rule, \"Appellate Procedures for the Board of Immigration Appeals\", was published in the Federal Register on November 17 (91 FR 73876). It applies to decisions by immigration judges issued on or after December 17. Appeals already filed, and decisions issued before that date, stay under the old 30-day deadline.</p>\n<p>The Board of Immigration Appeals (BIA) is the appeals body inside the Justice Department's Executive Office for Immigration Review (EOIR). It hears challenges to immigration judges' rulings, most often deportation orders. Its rulings decide whether people facing deportation, Kenyans among them, can stay in the country.</p>\n<h2>Who keeps 30 days</h2>\n<p>The 30-day window survives only where a judge decided an asylum claim on its merits. If the judge applied any of three bars, the one-year filing deadline, a safe-third-country agreement or a previous asylum denial, the whole appeal falls under the 10-day limit, according to analyses by Immigration Analytics and GSM Global News. Appeals in withholding-only and Convention Against Torture-only cases can also face 10 days, VisaVerge reported, citing the Catholic Legal Immigration Network.</p>\n<h2>Other changes in the rule</h2>\n<ul>\n<li>Every issue must be listed on the notice of appeal (Form EOIR-26). Anything left out is treated as waived.</li>\n<li>Most appeals will be summarily dismissed by a single Board member within 15 days unless a majority of the Board's permanent members votes to accept the case. Bond and custody appeals are among the exceptions.</li>\n<li>Where an appeal goes ahead, both sides file briefs at the same time within 20 days. Reply briefs are no longer allowed and extensions are limited.</li>\n</ul>\n<h2>Why the government made the change, and the objections</h2>\n<p>The Justice Department says the Board's backlog has grown from about 35,800 pending cases in 2017 to more than 325,000 in 2026, and that electronic filing removes the mail delays that once justified 30 days. It first tried the changes in an interim rule in February. A federal court in Washington set parts of that rule aside in March, finding the government had skipped public comment. The department says the final rule, issued after more than 1,600 comments, fixes that problem.</p>\n<p>Immigrant rights lawyers say the rule will leave many people unable to appeal at all, especially those without a lawyer. Victoria Neilson of the National Immigration Project told VisaVerge it would let the Board \"rubber-stamp removal orders from immigration judges\". Immigration Analytics reported on December 1 that an emergency request had been made to a court to put the rule on hold before it starts. KASS-mtv could not confirm the status of that request.</p>\n<h2>Other dates this month</h2>\n<p>US Citizenship and Immigration Services (USCIS) changed where several family-based forms, including the I-130 and I-485, must be mailed on December 1. Packages sent to the old address are accepted if postmarked by January 4, 2027. From December 21, USCIS will only accept the 04/22/26 edition of Form I-131, the travel document application, and will reject older versions.</p>\n<p>Anyone with a case in immigration court should check their own deadlines now with an immigration lawyer or an accredited representative. The EOIR website lists free legal service providers by state.</p>",
-      "sources": [
-        {
-          "outlet": "Immigration Analytics",
-          "title": "BIA Appeal Final Rule Explained: 10-Day Deadline, Summary Dismissal",
-          "url": "https://immigration-analytics.com/2026/11/17/bia-appeal-final-rule-explained/",
-          "date": "2026-11-28"
-        },
-        {
-          "outlet": "VisaVerge",
-          "title": "DOJ finalizes Board of Immigration Appeals rule with 10-day filing deadline",
-          "url": "https://www.visaverge.com/uscis/doj-finalizes-board-of-immigration-appeals-rule-with-10-day-filing-deadline/",
-          "date": "2026-11-18"
-        },
-        {
-          "outlet": "GSM Global News",
-          "title": "US Immigration Appeal Deadline Cut to 10 Days From December 17",
-          "url": "https://gsmglobalnews.com/article/d20261127-sub7420-biaappeal1.html",
-          "date": "2026-11-27"
-        },
-        {
-          "outlet": "Federal Register",
-          "title": "Appellate Procedures for the Board of Immigration Appeals (2026-23320)",
-          "url": "https://www.federalregister.gov/d/2026-23320",
-          "date": "2026-11-17"
-        },
-        {
-          "outlet": "CitizenPath",
-          "title": "Weekly Immigration News: USCIS changed the address for family-based forms",
-          "url": "https://citizenpath.com/immigration-news/",
-          "date": "2026-12-04"
-        }
-      ],
-      "date": "2026-12-06T04:49:56Z",
-      "id": "2026-12-06-immigration-court-appeal-deadline-drops-from-30-days",
-      "image": "images/2026-12-06-immigration-court-appeal-deadline-drops-from-30-days.jpg",
-      "image_alt": "KASS-mtv news graphic: Immigration court appeal deadline drops from 30 days to 10 on December 17"
     }
   ],
-  "updated": "2026-12-11T13:49:50Z"
+  "updated": "2026-12-12T13:48:06Z"
 }
