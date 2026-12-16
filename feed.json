@@ -2,6 +2,492 @@
   "version": 1,
   "stories": [
     {
+      "title": "South Africa roundup: Cachalia warns of criminalised politics; ConCourt closes rape loophole",
+      "slug": "south-africa-roundup-cachalia-madlanga-concourt-rape-loophole",
+      "category": "News",
+      "tags": [
+        "South Africa",
+        "Madlanga Commission",
+        "Constitutional Court",
+        "Wally Serote",
+        "Thando Mngomeni"
+      ],
+      "key_points": [
+        "Acting Police Minister Firoz Cachalia told the Madlanga Commission that criminal infiltration could soon be irreversible.",
+        "The Constitutional Court struck down the 'unreasonable belief in consent' defence in rape cases and gave Parliament 24 months to fix the law.",
+        "Poet laureate and ANC veteran Mongane Wally Serote has died aged 82.",
+        "A Johannesburg court stopped the cremation of murdered ex-Bafana player Thando Mngomeni."
+      ],
+      "content": "<h2>Cachalia: police infiltration could soon be beyond repair</h2><p>Acting Police Minister Firoz Cachalia told the Madlanga Commission on Tuesday, December 15, that criminal syndicates appear to be targeting political parties, and that infiltration of the police could soon become impossible to reverse. He was testifying at the Brigitte Mabandla Justice College in Pretoria.</p><p>“Failure is not an option,” Cachalia said, according to EWN. He proposed turning the Hawks into an FBI-style agency against organised crime, digitising firearm records by the end of 2027, appointing officers on merit, and laws to seize crime bosses' unexplained wealth. Daily Maverick reported that the police's detection rate for murder fell from 31 per cent in 2012 to 9.5 per cent in 2025.</p><p>The commission is investigating alleged infiltration of the justice system by a cartel known as the “Big Five”. Public hearings resume on January 13, and the report is due to President Cyril Ramaphosa by January 25, 2027, Daily Maverick reported.</p><h2>Constitutional Court closes rape-law loophole</h2><p>The Constitutional Court ruled on Tuesday that parts of the Sexual Offences Act are unconstitutional because they allow an accused person to escape a rape conviction if he genuinely, but unreasonably, believed the victim consented. Justice Leona Theron wrote the main judgment, saying the law “cannot shrug its shoulders” at such survivors, Daily Maverick reported.</p><p>The case was brought by rape survivor Inge Holzträger, who says she froze during an assault in 2018, and the non-profit The Embrace Project. The court suspended its declaration of invalidity for 24 months so Parliament can amend the law. It did not confirm a wider 2024 High Court order on other sections of the Act.</p><h2>Poet laureate Wally Serote dies at 82</h2><p>Mongane Wally Serote, South Africa's national poet laureate and a veteran of the ANC's armed wing uMkhonto weSizwe, has died aged 82. The ANC announced his death on Tuesday and said he died peacefully, TimesLIVE reported.</p><p>Born in Sophiatown in 1944 and raised in Alexandra, Serote was held for nine months without trial under the Terrorism Act in 1969. In exile he co-founded the Medu Art Ensemble in Botswana. His books include <em>Yakhal'inkomo</em> (1972) and <em>Third World Express</em>, which won the Noma Award. After 1994 he served as an ANC MP and chaired Parliament's arts, culture, science and technology committee. He was named poet laureate in 2018. Speaker Thoko Didiza and NCOP chair Refilwe Mtshweni-Tsipane paid tribute.</p><h2>Court stops cremation of ex-Bafana player Mngomeni</h2><p>The Johannesburg High Court on Tuesday ordered that the body of former Bafana Bafana midfielder Thando Mngomeni, 43, must not be cremated. His family had gone to court against his wife, saying cremation goes against their customs, and wants to bury him in Cape Town. The matter was stood down so the two sides can keep talking, with a final ruling to follow, IOL and eNCA reported.</p><p>Mngomeni was found dead with stab wounds near Malibongwe Drive in Randburg on December 7. Police have opened a murder case and say they have identified a person of interest. No arrest has been reported.</p>",
+      "sources": [
+        {
+          "outlet": "Daily Maverick",
+          "title": "Infiltration 'beyond remedy' and criminalised politics — protect SA now, warns Cachalia",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-15-cachalia-warns-criminal-infiltration-of-sa-policing-may-soon-be-beyond-remedy/",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "EWN",
+          "title": "Cachalia warns of criminal syndicate infiltration within political parties",
+          "url": "https://www.ewn.co.za/cachalia-warns-of-criminal-syndicate-infiltration-within-political-parties",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "Daily Maverick",
+          "title": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-15-concourt-rules-parts-of-sexual-offences-act-unconstitutional-in-landmark-rape-laws-case/",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "TimesLIVE",
+          "title": "ConCourt closes loophole that shielded accused from rape charges",
+          "url": "https://www.timeslive.co.za/news/south-africa/2026-12-15-concourt-closes-loophole-that-shielded-accused-from-rape-charges/",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "TimesLIVE",
+          "title": "ANC mourns liberation stalwart and celebrated poet Wally Serote",
+          "url": "https://www.timeslive.co.za/politics/2026-12-15-anc-mourns-liberation-stalwart-and-celebrated-poet-wally-serote/",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "Parliament of RSA (via Africa Newsroom)",
+          "title": "Parliament's Presiding Officers pay tribute to Prof Mongane Wally Serote",
+          "url": "https://www.africa-newsroom.com/press/parliaments-presiding-officers-pay-tribute-to-prof-mongane-wally-serote?lang=en",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "IOL",
+          "title": "High Court stops cremation of late Bafana Bafana star Thando Mngomeni",
+          "url": "https://iol.co.za/news/crime-and-courts/2026-12-15-just-in-high-court-stops-cremation-of-late-bafana-bafana-star-thando-mngomeni/",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "eNCA",
+          "title": "Court rules Thando Mngomeni cannot be cremated",
+          "url": "https://www.enca.com/news-top-stories/update-court-rules-thando-mngomeni-cannot-be-cremated",
+          "date": "2026-12-15"
+        }
+      ],
+      "date": "2026-12-16T00:20:29Z",
+      "id": "2026-12-16-south-africa-roundup-cachalia-warns-of-criminalised-politics",
+      "image": "images/2026-12-16-south-africa-roundup-cachalia-warns-of-criminalised-politics.jpg",
+      "image_alt": "KASS-mtv news graphic: South Africa roundup: Cachalia warns of criminalised politics; ConCourt closes rape loophole"
+    },
+    {
+      "title": "Kenyans in Bedford mark Jamhuri Day with call for colonial-era justice",
+      "slug": "kenyans-bedford-jamhuri-day-colonial-justice",
+      "category": "Community",
+      "tags": [
+        "Bedford",
+        "Jamhuri Day",
+        "Kenyans in the UK",
+        "Mau Mau"
+      ],
+      "key_points": [
+        "Kenyans in Bedford, England, held a free Jamhuri Day festival at the Harpur Suite on December 12.",
+        "Community representative Clement Njenga called for recognition of the Mau Mau struggle and accountability for colonial injustices.",
+        "Local MP Mohammad Yasin and Bedford Mayor Tom Wootton were among the guests.",
+        "The day closed the Back to Our Roots heritage project, funded by the Harpur Trust and the National Lottery."
+      ],
+      "content": "<p>Kenyans living in Bedford, England, raised the national flag, sang the anthem and prayed together on Saturday, December 12, at a free Jamhuri Day festival in the town centre.</p><p>The event ran from midday at the Harpur Suite and was organised by the Queen's Park Community Organisation (QPCO), a local community group, with the town's Kenyan community. The Bedford Independent reported that Bishop Abel was to lead the opening prayer. Jamhuri Day marks Kenya's independence from Britain in 1963.</p><h2>A call to remember the Mau Mau</h2><p>Clement Njenga, a representative of the Kenyan community, gave the main speech. According to Mwakilishi, he called for wider recognition of Kenya's fight for independence, including the Mau Mau resistance to British rule, and for accountability for historical injustices. He urged Kenyans at home and abroad to build stronger community networks and to pass accurate history on to young people.</p><p>June Kuria-Low of QPCO, who coordinated the day, spoke about people of Indian heritage who moved to Britain from Kenya and who, she said, sometimes feel displaced. She encouraged Kenyans abroad to join community associations and unions. Mwakilishi reported that she first put the idea to the Kenyan community's chairman in late September, to give the community something bigger than the barbecues and informal meetups it had held before.</p><h2>Orchestra, choir and children's dance</h2><p>The programme included community stalls, children's activities and traditional dance by children, as well as a short film shown by Clement Njenga and Boni Chuma. Performers included the Philharmonia Orchestra, the Roxtonnette Christmas Choir, the M4M Tibbs Dementia Foundation with action songs, and DJ Gaad.</p><p>Guests included Bedford and Kempston MP Mohammad Yasin, Bedford Mayor Tom Wootton, Deputy Lieutenant Bavesh Shah, High Sheriff of Bedfordshire Ismail Anilmis, Police and Crime Commissioner John Tizard and former High Sheriff Kuldip Singh Rupra, according to Mwakilishi.</p><h2>Last event of the Back to Our Roots project</h2><p>The festival was the third and final showcase of QPCO's Back to Our Roots heritage project, funded by the Harpur Trust and The National Lottery Community Fund. Three free workshops came first: a DJ session for women on November 14, a drumming workshop on November 21 and an Afro dance class on December 5.</p><p>Before the event, a QPCO representative told the Bedford Independent the day was a chance to “honour Kenyan independence and culture”.</p><p>The organising committee was made up of Shahida Ahmed, Clement Njenga, Peter Githeiya, Boni Chuma, Naomi Mwaura, Joram Donga, Lucy Karera and George Njambi. No attendance figure was given. Bedford's celebration came on the same weekend as Jamhuri Day events held by Kenyan communities in other countries, including Canada.</p>",
+      "sources": [
+        {
+          "outlet": "Mwakilishi",
+          "title": "Kenyan Diaspora Leader Calls for Colonial-era Justice at Bedford Independence Event",
+          "url": "https://mwakilishi.com/news/2026-12-15/kenyan-diaspora-leader-calls-for-colonial-era-justice-at-bedford-independence-event",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "Bedford Independent",
+          "title": "Bedford celebrates Kenyan Jamhuri Day with free family festival this weekend",
+          "url": "https://www.bedfordindependent.co.uk/bedford-celebrates-kenyan-jamhuri-day-with-free-family-festival-this-weekend/",
+          "date": "2026-12-08"
+        }
+      ],
+      "date": "2026-12-16T00:20:28Z",
+      "id": "2026-12-16-kenyans-in-bedford-mark-jamhuri-day-with-call",
+      "image": "images/2026-12-16-kenyans-in-bedford-mark-jamhuri-day-with-call.jpg",
+      "image_alt": "KASS-mtv news graphic: Kenyans in Bedford mark Jamhuri Day with call for colonial-era justice"
+    },
+    {
+      "title": "Judge orders US to open 2027 green card lottery by December 31",
+      "slug": "judge-orders-us-open-2027-green-card-lottery",
+      "category": "Immigration",
+      "tags": [
+        "Diversity Visa",
+        "DV-2027",
+        "Green card lottery",
+        "State Department",
+        "Federal courts"
+      ],
+      "key_points": [
+        "Judge Jinsook Ohta in San Diego ordered the State Department to open DV-2027 registration by December 31, 2026.",
+        "Registration must stay open 30 days, with the draw and notifications by February 13, 2027.",
+        "The government can ask the Ninth Circuit for an emergency stay, as it did successfully in October.",
+        "Entries are only valid at dvprogram.state.gov; the list of eligible countries has not yet been published."
+      ],
+      "content": "<p>A federal judge in San Diego has ordered the State Department to open registration for the 2027 Diversity Visa lottery by December 31, after the government let the usual autumn entry period pass without opening it.</p><p>Judge Jinsook Ohta of the US District Court for the Southern District of California granted a preliminary injunction on Monday, December 14, in <em>Kuznetsova v. Rubio</em>. The case was brought by three immigrants living in the US who want to enter the lottery. They argue the department broke the Administrative Procedure Act by not running the program, which Congress created to give up to 55,000 green cards a year to people from countries with low immigration to the US.</p><h2>The deadlines in the order</h2><p>According to Courthouse News, Immigration Analytics and Pulse Kenya, the order sets these deadlines, each at midnight US Eastern time:</p><ul><li>By December 28, 2026: publish the registration dates, entry website and eligibility rules on the State Department's website and in the Federal Register.</li><li>By December 31, 2026: open registration, which must stay open for 30 days.</li><li>By February 6, 2027: finish screening entries.</li><li>By February 13, 2027: hold the random draw and notify those selected.</li></ul><p>Cases of those selected must then be processed until the 2027 visas run out or until September 30, 2027, the end of the US fiscal year, whichever comes first.</p><h2>Arguments in court</h2><p>Courthouse News reported that Ohta accused the government of “dragging its feet”. Justice Department lawyer Ian Pike argued that the plaintiffs lacked standing and asked for a 150-day delay. He also suggested a draw for just the three plaintiffs, which the judge said would give them about a one-in-200,000 chance. Curtis Morrison of Red Eagle Law, who represents the plaintiffs, said the government's strategy was to delay until the deadline passed.</p><p>The State Department had not commented on the ruling by Tuesday, and nothing about it had appeared on travel.state.gov. In October a department spokesman declined to comment on earlier litigation because it was pending, Newsweek reported.</p><h2>Second order after October setback</h2><p>This is the second time Ohta has ordered the lottery to go ahead. On October 14, in a case brought by the law firm Red Eagle Law, she ordered the department to restart it. On October 29 the Ninth Circuit Court of Appeals put that order on hold, finding that a law firm was probably not the kind of party the law is meant to protect. It did not rule on whether halting the lottery was lawful. The new case was filed by would-be entrants themselves to get around that problem.</p><p>The government can still ask the Ninth Circuit for an emergency stay of the new order. Reports differ on whether it has already done so. If a stay is granted, the December deadlines would be paused while the appeal goes on.</p><p>The State Department said in November 2025 that it would set DV-2027 dates “as soon as practicable”, according to Immigration Analytics, but it never did. Separately, visa issuance in the program was paused after the December 2025 shootings at Brown University and MIT; Newsweek reported that pause was lifted in August 2026.</p><h2>What entrants should check</h2><p>Kenya has been eligible for the lottery in past years. The list of eligible countries for DV-2027 has not been published yet and is due with the official instructions by December 28.</p><p>If registration opens, entries can be made only on the official site, dvprogram.state.gov. Pulse Kenya notes that the State Department now charges a $1 registration fee. Entrants need at least a high school education or two years of qualifying work experience. Be careful with websites, agents and social media pages that charge to enter or promise a win: the draw is random. Anyone with questions about their own case should speak to an immigration lawyer or accredited representative.</p>",
+      "sources": [
+        {
+          "outlet": "Courthouse News",
+          "title": "Judge renews orders for Trump administration to restart 2027 green card lottery",
+          "url": "https://www.courthousenews.com/judge-renews-orders-for-trump-administration-to-restart-2027-green-card-lottery/",
+          "date": "2026-12-14"
+        },
+        {
+          "outlet": "Immigration Analytics",
+          "title": "DV-2027 Lottery: Judge Orders Registration by Dec. 31",
+          "url": "https://immigration-analytics.com/2026/12/14/dv-2027-lottery-kuznetsova-injunction/",
+          "date": "2026-12-14"
+        },
+        {
+          "outlet": "Pulse Kenya",
+          "title": "2027 Green Card Lottery: US Court orders 30-day entry window from December 31",
+          "url": "https://www.pulse.co.ke/story/2027-green-card-lottery-us-court-orders-30-day-entry-window-from-december-31-2026121518101184132",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "Ahluwalia Law",
+          "title": "DV-2027 Lottery Update: Where the Diversity Visa Litigation Stands",
+          "url": "https://www.ahluwalialaw.com/dv-2027-lottery-update/",
+          "date": "2026-12-06"
+        },
+        {
+          "outlet": "Newsweek",
+          "title": "2027 green card lottery cancellation faces appeal",
+          "url": "https://www.newsweek.com/2027-green-card-lottery-cancellation-faces-appeal-12598052",
+          "date": "2026-10-21"
+        }
+      ],
+      "date": "2026-12-16T00:20:28Z",
+      "id": "2026-12-16-judge-orders-us-to-open-2027-green-card",
+      "image": "images/2026-12-16-judge-orders-us-to-open-2027-green-card.jpg",
+      "image_alt": "KASS-mtv news graphic: Judge orders US to open 2027 green card lottery by December 31"
+    },
+    {
+      "title": "Sports roundup: Man City hit Bradford for five; KCB held 2-2 by Police",
+      "slug": "sports-roundup-man-city-bradford-kcb-police-draw",
+      "category": "Sports",
+      "tags": [
+        "KCB",
+        "Kenya Police FC",
+        "Manchester City",
+        "Carabao Cup",
+        "Elche Marathon"
+      ],
+      "key_points": [
+        "KCB came from 2-0 down to draw 2-2 with Kenya Police, ending their six-match home winning run.",
+        "Manchester City beat 10-man Bradford City 5-0 to reach the Carabao Cup semi-finals.",
+        "Kenya's Dickson Simba Nyakundi and Caroline Jeptoo Kiprop won the Elche-Alicante Marathon in Spain.",
+        "Liverpool, Crystal Palace and Everton play their Carabao Cup quarter-finals on Wednesday and Thursday."
+      ],
+      "content": "<p>Kenya Police ended leaders KCB's winning run at home on Tuesday, while Manchester City cruised into the Carabao Cup semi-finals.</p><h2>KCB fight back against Police</h2><p>League leaders KCB came from 2-0 down to draw 2-2 with Kenya Police in round 13 of the FKF Premier League on Tuesday, December 15. Police went ahead early when a Brian Chonjo cross was turned into his own net by KCB's Batshi Mambote, and Kalifa Traore doubled the lead three minutes before half-time.</p><p>Paul Kinyanjui pulled one back with a free-kick soon after the break. KCB levelled late from a Jimmy Owili cross. The SportPesa blog credited the goal to Joshua Onyango, but some reports listed it as an own goal.</p><p>The draw ended KCB's run of six straight home wins. By KASS-mtv's count, KCB now have 30 points from 13 games. Gor Mahia, on 28 points, have a game in hand and can go top with a win.</p><h2>City through to the semi-finals</h2><p>Manchester City beat 10-man Bradford City 5-0 at the Etihad Stadium in the Carabao Cup quarter-final on Tuesday. Bradford defender Matthew Pennington was sent off early, in the seventh minute according to most reports, for pulling down Antoine Semenyo.</p><p>Nico O'Reilly headed City in front from a Rayan Cherki corner inside the first five minutes. Rico Lewis added the second on 33 minutes. After the break Rayan Ait-Nouri scored from a free-kick, Cherki curled in the fourth, and Semenyo's shot deflected in off Macaulay Gillesphey for the fifth, which was credited as an own goal.</p><h2>Kenyans win both races in Elche</h2><p>Dickson Simba Nyakundi won the men's Elche-Alicante Marathon in Spain on Sunday, December 13, in 2:07:26, according to results published by World Track. Fellow Kenyan Daniel Kipkemboi Kiptoo was second in 2:12:10. Caroline Jeptoo Kiprop won the women's race in 2:34:21, almost 13 minutes ahead of Sweden's Nicole Pelin. The race had been moved from November 29.</p><h2>McCarthy's former staff speak out</h2><p>Two weeks after the Football Kenya Federation sacked Harambee Stars coach Benni McCarthy and his technical bench on December 1, a former member of his staff has defended him. The former trainer told Kenyan media this week that the players loved McCarthy, and spoke about a players' strike during his time in charge, Capital FM and Pulse reported. FKF has not named a new coach.</p><p>Kenya co-hosts AFCON 2027 with Tanzania and Uganda. CAF said last week that each of the three countries will stage its own opening ceremony.</p><h2>Coming up</h2><ul><li>Wednesday, Dec 16: Crystal Palace v Sunderland, Carabao Cup quarter-final – 11:30am Pacific / 10:30pm Kenya</li><li>Wednesday, Dec 16: Liverpool v Bournemouth, Carabao Cup quarter-final – 12:00pm Pacific / 11:00pm Kenya</li><li>Thursday, Dec 17: Fleetwood Town v Everton, Carabao Cup quarter-final – 12:00pm Pacific / 11:00pm Kenya</li></ul><p>In the Premier League, Arsenal lead on 34 points after 15 games, six ahead of Manchester City.</p>",
+      "sources": [
+        {
+          "outlet": "SportPesa blog",
+          "title": "Onyango salvages a draw as KCB FC stumble, handing Gor Mahia a chance to go top",
+          "url": "https://blog.ke.sportpesa.com/2026/12/15/onyango-salvages-a-draw-as-kcb-fc-stumble-handing-gor-mahia-a-chance-to-go-top/",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "Afreeque",
+          "title": "KCB v Kenya Police",
+          "url": "https://afreeque.com/en/football/match/kcb-kenya-police-2026-12-15",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "Yahoo Sports",
+          "title": "Match Report & Player Ratings: Manchester City 5-0 Bradford City",
+          "url": "https://sports.yahoo.com/soccer/articles/match-report-player-ratings-manchester-215958575.html",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "CityXtra",
+          "title": "Match Report & Player Ratings: Man City 5-0 Bradford City (Carabao Cup QF)",
+          "url": "https://cityxtra.co.uk/match-coverage/match-report-player-ratings-manchester-city-5-0-bradford-city-carabao-cup-quarter-final",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "World Track",
+          "title": "Elche-Alicante Marathon 2026 Results",
+          "url": "https://world-track.org/2026/12/elche-alicante-marathon-2026-results-dickson-simba-caroline-jeptoo-kiprop-win/",
+          "date": "2026-12-13"
+        },
+        {
+          "outlet": "Capital FM",
+          "title": "Ex-Harambee Stars trainer reveals why players loved former head coach Benni McCarthy",
+          "url": "https://capitalfm.africa/ex-harambee-stars-trainer-reveals-why-players-loved-former-head-coach-benni-mccarthy/",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "Pulse Kenya",
+          "title": "Benni McCarthy's assistant reveals how he led Harambee Stars players strike",
+          "url": "https://www.pulse.co.ke/story/they-were-used-to-puppet-coaches-benni-mccarthys-assistant-reveals-how-he-led-harambee-stars-players-strike-2026121505322432831",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "CAF",
+          "title": "Kenya, Tanzania and Uganda to each host an Opening Ceremony at AFCON Pamoja 2027",
+          "url": "https://www.cafonline.com/afcon/news/kenya-tanzania-and-uganda-to-each-host-an-opening-ceremony-at-the-historic-totalenergies-caf-afcon-pamoja-2027/",
+          "date": "2026-12-11"
+        },
+        {
+          "outlet": "Carabao Cup Fixtures",
+          "title": "Carabao Cup Quarter-finals Fixtures 2026/27",
+          "url": "https://www.carabaocupfixtures.com/rounds/quarter-finals",
+          "date": "2026-12-15"
+        }
+      ],
+      "date": "2026-12-16T00:20:28Z",
+      "id": "2026-12-16-sports-roundup-man-city-hit-bradford-for-five",
+      "image": "images/2026-12-16-sports-roundup-man-city-hit-bradford-for-five.jpg",
+      "image_alt": "KASS-mtv news graphic: Sports roundup: Man City hit Bradford for five; KCB held 2-2 by Police"
+    },
+    {
+      "title": "World roundup: G20 ends without Ukraine in text as Hormuz attacks go on",
+      "slug": "world-roundup-g20-ends-doral-declaration-hormuz-attacks",
+      "category": "News",
+      "tags": [
+        "G20",
+        "Strait of Hormuz",
+        "Sudan",
+        "South Sudan",
+        "Oil prices"
+      ],
+      "key_points": [
+        "The G20 in Miami ended with a 'Doral Declaration' that does not directly mention the Ukraine war or climate change.",
+        "A Qatari LNG carrier was hit in the Strait of Hormuz, yet Brent crude fell to about $83 a barrel.",
+        "Sudan accused Ethiopia of backing an RSF build-up on its eastern border; Ethiopia rejected the claim.",
+        "UN agencies warn nearly 8.7 million South Sudanese could face acute hunger next year."
+      ],
+      "content": "<h2>G20 closes with the Doral Declaration</h2><p>The G20 leaders' summit hosted by US President Donald Trump ended on Tuesday, December 15, at his Doral resort near Miami, with leaders endorsing what was called the Doral Declaration. Al Jazeera reported that the text does not directly mention the Russia–Ukraine war, climate change, the US-Israel war with Iran or tariffs. It calls free passage through the Strait of Hormuz, the Bab al-Mandeb and the Black Sea essential. Brazil declined to sign, according to Al Jazeera.</p><p>Trump called the summit “historically successful” and said the declaration backs deregulation and all forms of energy. He claimed $625 billion in investment and purchases were linked to the meeting, a figure not independently confirmed.</p><p>Ukraine still dominated the final day. Russian Foreign Minister Sergey Lavrov, attending in person, called Ukraine's government a “Nazi regime”, CBS News reported. British Prime Minister Andy Burnham, who takes over the G20 presidency for 2027, called the speech insulting propaganda. Lavrov said the US had rejected Ukraine-focused wording in the declaration. Trump also cut short a session on energy and artificial intelligence, leaving leaders of eight countries, among them South Korea and Indonesia, without a chance to speak, the Seoul Economic Daily reported.</p><h2>More ships hit in the Strait of Hormuz</h2><p>Qatar's shipping company Nakilat said its LNG carrier Al Kharsaah was struck by an unidentified object while crossing the Strait of Hormuz on Monday. No crew were hurt. The UK Maritime Trade Operations centre counted four confirmed attacks in the strait that day, ABC News reported, including one that set off an engine-room fire on an outbound gas tanker about 11 nautical miles west of Khasab, Oman. A dhow with 11 Indian crew was also attacked near Khasab; three were injured and two are missing, gCaptain and Gulf News reported.</p><p>Iran's armed forces claimed eight tankers had hit mines in the strait in one day. That claim has not been verified, and the US says the waterway is safe. The Pentagon puts the number of US service members killed in the war with Iran at 25.</p><p>Oil prices fell despite the attacks. Brent crude traded at about $83 a barrel on Tuesday, down nearly 2 per cent on the day and about 10 per cent over the past month, as Gulf loadings resumed and traders expected supply to outrun demand.</p><p>For Kenyans: Kenya imports most of its petrol and diesel from Gulf suppliers, so shipping through Hormuz and the Brent price feed into pump prices at home.</p><h2>Sudan accuses Ethiopia over border build-up</h2><p>Sudan's Foreign Ministry on Monday warned of a build-up of Rapid Support Forces (RSF) fighters near Gedaref State on its eastern border and accused Ethiopia of moving fighters and letting them use its land. It asked the African Union and the UN to press Addis Ababa. Sudan's army also said it shot down drones launched from Ethiopia that targeted Khartoum, including the airport. Getachew Reda, an adviser to Ethiopian Prime Minister Abiy Ahmed, rejected the claims and accused Egypt of stirring tension, Al Jazeera reported.</p><p>Egypt, Saudi Arabia, Qatar, Kuwait, Oman, Pakistan, Somalia and Turkey issued a joint statement of grave concern about fighting in Blue Nile State and the troop build-ups, without naming Ethiopia. The war has displaced more than 11 million people, according to the UN refugee agency.</p><h2>South Sudan faces deepening hunger</h2><p>UN agencies warned that nearly 8.7 million people in South Sudan could face acute hunger between April and July 2027, Al Jazeera reported. A food security analysis released on December 10 projects 2.8 million people at emergency level and 111,000 in catastrophic conditions. Parts of Akobo, Uror, Nyirol, Nasir and Ulang counties face a risk of famine in the worst case. About 2.2 million children under five face acute malnutrition, and UNICEF said treatment for the most severe cases is only about 20 per cent funded. A famine review finding for Nyirol is due on December 22.</p><p>For Kenyans: Kenya hosts large numbers of South Sudanese refugees, mainly at Kakuma camp in Turkana County.</p>",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
+          "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "CBS News",
+          "title": "Trump G20 press conference in Miami: live updates",
+          "url": "https://www.cbsnews.com/live-updates/trump-g20-press-conference-miami/",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "The Tribune (ANI)",
+          "title": "Trump hails 'historically successful' G20, Doral Declaration",
+          "url": "https://www.tribuneindia.com/news/usa-news/trump-hails-historically-successful-g20-doral-declaration-for-backing-deregulation-all-energy-forms-and-superintelligence",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "Seoul Economic Daily",
+          "title": "Trump Abruptly Ends G20 Session, Leaving Lee and Seven Others Unheard",
+          "url": "https://en.sedaily.com/politics/2026/12/16/trump-abruptly-ends-g20-session-leaving-lee-and-seven",
+          "date": "2026-12-16"
+        },
+        {
+          "outlet": "gCaptain",
+          "title": "Qatari LNG Tanker Damaged as Fresh Attacks Hit Hormuz Shipping",
+          "url": "https://gcaptain.com/qatari-lng-tanker-damaged-as-fresh-attacks-hit-hormuz-shipping/",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "ABC News",
+          "title": "Iran live updates: Several tankers attacked in Strait of Hormuz, UKMTO says",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "Gulf News",
+          "title": "Middle East conflict: Iran claims Kuwait attack as tanker hit off Oman",
+          "url": "https://gulfnews.com/world/gulf/middle-east-conflict-trump-threatens-fresh-iran-attacks-as-tanker-hit-off-oman-kuwait-intercepts-drones-1.500782639",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Iran war live: Vessels hit in Hormuz; Houthi missile downed near Riyadh",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "Trading Economics",
+          "title": "Brent crude oil",
+          "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Could Sudan's war spill into a wider conflict in the Horn of Africa?",
+          "url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "Radio Tamazuj",
+          "title": "Sudan warns of RSF military build-up along eastern border",
+          "url": "https://www.radiotamazuj.org/en/news/article/sudan-warns-of-rsf-military-build-up-along-eastern-border",
+          "date": "2026-12-14"
+        },
+        {
+          "outlet": "Manassa",
+          "title": "Eight countries, including Egypt, warn against escalation in Sudan",
+          "url": "https://manassa.news/en/news/35522",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Going days without food: Inside South Sudan's hunger crisis",
+          "url": "https://www.aljazeera.com/news/2026/12/15/going-days-without-food-inside-south-sudans-hunger-crisis",
+          "date": "2026-12-15"
+        }
+      ],
+      "date": "2026-12-16T00:20:28Z",
+      "id": "2026-12-16-world-roundup-g20-ends-without-ukraine-in-text",
+      "image": "images/2026-12-16-world-roundup-g20-ends-without-ukraine-in-text.jpg",
+      "image_alt": "KASS-mtv news graphic: World roundup: G20 ends without Ukraine in text as Hormuz attacks go on"
+    },
+    {
+      "title": "Kenya and US sign new framework on trade, minerals and jobs at G20",
+      "slug": "kenya-us-sign-framework-trade-minerals-jobs-g20",
+      "category": "Diaspora",
+      "tags": [
+        "Kenya-US relations",
+        "Musalia Mudavadi",
+        "Mrima Hill",
+        "G20",
+        "Remittances"
+      ],
+      "key_points": [
+        "Musalia Mudavadi and US Deputy Secretary of State Christopher Landau signed the framework at the G20 near Miami on December 14.",
+        "It covers trade, investment, skills, technology transfer and critical minerals, but no figures or projects have been published.",
+        "Earlier Nairobi talks agreed to keep working toward lower tariffs and US help mapping Kenya's minerals.",
+        "Remittances were $430.5 million in October, down 1.9% from a year earlier, CBK data show."
+      ],
+      "content": "<p>Kenya and the United States have signed a new agreement setting out what the two countries want from their relationship in the coming years, with trade, investment and critical minerals at the top of the list.</p><p>The 2026 US–Kenya Bilateral Strategic Dialogue Framework was signed on Monday, December 14, on the sidelines of the G20 leaders' summit at Trump National Doral near Miami, Florida. Prime Cabinet Secretary and Foreign and Diaspora Affairs Cabinet Secretary Musalia Mudavadi signed for Kenya and US Deputy Secretary of State Christopher Landau for Washington, according to Dawan Africa and The Kenya Times.</p><h2>What the framework covers</h2><p>Mudavadi announced the deal on X after talks with Landau. Capital FM, The Star and People Daily report that it focuses on five areas: trade, investment, skills development, technology transfer and critical minerals. The stated goals are industrial growth, wider market access for Kenyan businesses, and jobs.</p><p>A State Department summary of the meeting, as reported by GSM Global News, said the framework “sets concrete objectives for the bilateral relationship”. Landau thanked Kenya for its role in the region, and the two discussed peace and security in East Africa and the Horn of Africa.</p><p>The full text has not been made public. None of the reports so far list dollar amounts, job targets, named projects or financing in the framework itself.</p><h2>The Nairobi talks behind it</h2><p>The framework follows the fourth Kenya–US Bilateral Strategic Dialogue, held in Nairobi on December 10 and led by Foreign Affairs Principal Secretary Korir Sing'oei and US Assistant Secretary Frank Garcia. In a joint statement published by the US Embassy in Nairobi, both sides agreed to keep working on lower tariffs toward a reciprocal trade agreement and to deal with non-tariff barriers. Kenya said it would consider reviewing import duties on animal feed and some foods.</p><p>The statement also promised more investment from the US agencies DFC, USTDA and EXIM in energy, infrastructure, manufacturing and agribusiness. On minerals, the US said it would explore helping Kenya map its mineral resources and train mining workers. No timeline or budget was given.</p><h2>Mrima Hill and the minerals question</h2><p>Much of the interest centres on Mrima Hill in Kwale County, which holds rare earths and other minerals. In November, Kenya named the US-led Frontier Minerals Consortium, which includes Frontier Minerals LLC, Bunker Hill Mining, ReElement Technologies and American Resources Corp, as preferred bidder. The consortium still needs a prospecting licence.</p><p>Australian firm RareX says the consortium missed a submission deadline, according to Streamline Feed. The government says the tender was open and transparent. People Daily and Dawan Africa have raised questions the framework does not yet answer: whether minerals will be processed in Kenya or exported raw, how licences will be issued, and how Kwale communities will share the revenue. In October, Nairobi Senator Edwin Sifuna demanded that all mining contracts be made public.</p><h2>Jobs abroad and money sent home</h2><p>At the G20 on December 14, President William Ruto said 700,000 Kenyans had gone to work abroad over the past four years and called for structured labour agreements, People Daily reported.</p><p>Money sent home by Kenyans abroad remains one of the country's largest sources of dollars. Central Bank of Kenya data show remittances of $430.5 million (Sh55.95 billion) in October, down 1.9 per cent from a year earlier, and $5.02 billion over the 12 months to October. The CBK has not yet released November figures.</p><p>Follow-up agreements on mining, industry and technology transfer are expected next, People Daily and Dawan Africa reported, alongside the tariff talks.</p>",
+      "sources": [
+        {
+          "outlet": "Capital FM",
+          "title": "Kenya, US Sign 2026 Strategic Dialogue Framework to Boost Trade and Investment",
+          "url": "https://capitalfm.africa/kenya-us-sign-2026-strategic-dialogue-framework-to-boost-trade-and-investment/",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "The Star",
+          "title": "Kenya, US sign strategic dialogue framework at G20 summit",
+          "url": "https://www.the-star.co.ke/news/2026-12-15-kenya-us-sign-strategic-dialogue-framework-at-g20-summit",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "People Daily",
+          "title": "G20 Summit 2026: Kenya-US deal raises questions on jobs, investment and mineral wealth",
+          "url": "https://peopledaily.digital/news/g20-summit-2026-kenya-us-deal-raises-questions-on-jobs-investment-and-mineral-wealth",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "Dawan Africa",
+          "title": "Kenya, US Sign New Partnership Focused on Trade, Minerals and Jobs",
+          "url": "https://www.dawan.africa/news/kenya-us-sign-new-partnership-focused-on-trade-minerals-and-jobs",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "The Kenya Times",
+          "title": "Trump Administration Signs New US-Kenya Deal As Critical Minerals Take Centre Stage",
+          "url": "https://thekenyatimes.com/latest-kenya-times-news/trump-given-access-to-kenyas-critical-minerals-during-rutos-us-visit/",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "Streamline Feed",
+          "title": "US and Kenya Sign Strategic Framework With Minerals at Centre",
+          "url": "https://streamlinefeed.co.ke/news/us-and-kenya-sign-strategic-framework-with-minerals-at-centre",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "US Embassy Nairobi",
+          "title": "Joint Statement for the Fourth Session of the Kenya-US Bilateral Strategic Dialogue (BSD IV)",
+          "url": "https://ke.usembassy.gov/joint-statement-for-the-fourth-session-of-the-kenya-united-states-bilateral-strategic-dialogue-bsd-iv/",
+          "date": "2026-12-11"
+        },
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "Diaspora Remittances to Kenya Drop by Ksh1 Billion in October, CBK Data",
+          "url": "https://www.kenyans.co.ke/news/129372-diaspora-remittances-kenya-drop-ksh1-billion-october-cbk-data",
+          "date": "2026-11-14"
+        }
+      ],
+      "date": "2026-12-16T00:20:28Z",
+      "id": "2026-12-16-kenya-and-us-sign-new-framework-on-trade",
+      "image": "images/2026-12-16-kenya-and-us-sign-new-framework-on-trade.jpg",
+      "image_alt": "KASS-mtv news graphic: Kenya and US sign new framework on trade, minerals and jobs at G20"
+    },
+    {
+      "title": "Ruto leads new Politrack poll on 45% as Sifuna climbs to 25%",
+      "slug": "ruto-leads-politrack-poll-sifuna-climbs-to-25",
+      "category": "Politics",
+      "tags": [
+        "William Ruto",
+        "Edwin Sifuna",
+        "Rigathi Gachagua",
+        "Opinion polls",
+        "Election 2027"
+      ],
+      "key_points": [
+        "Politrack Africa's poll, released on December 15, puts President Ruto on 45.4% and Senator Edwin Sifuna on 25%.",
+        "Sifuna leads as the preferred single opposition candidate with 30%, ahead of Kalonzo Musyoka on 21.9%.",
+        "Rigathi Gachagua called it a 'fake' poll prepared by the NIS, but gave no evidence.",
+        "IEBC says 25.4 million voters were on the register as of December 8."
+      ],
+      "content": "<p>President William Ruto would win 45.4 per cent of the vote if the election were held today, according to a new Politrack Africa poll released on Tuesday, December 15. Nairobi Senator Edwin Sifuna of the Linda Mwananchi Movement (LMM) came second on 25 per cent, up from 19.6 per cent in the firm's previous survey.</p><p>Politrack said the poll was carried out from December 2 to 9 in all 47 counties using a text-message platform. It reached 32,374 respondents, and the results were weighted by each county's share of registered voters in 2022. The firm gives a margin of error of plus or minus 1.2 points.</p><h2>How the candidates scored</h2><ul><li>William Ruto (UDA): 45.4%</li><li>Edwin Sifuna (LMM): 25%</li><li>Kalonzo Musyoka (Wiper): 10.2%</li><li>Fred Matiang'i (Jubilee): 6.3%</li><li>Rigathi Gachagua (DCP): 5%</li><li>Ndindi Nyoro (PPK): 4%</li><li>Martha Karua (Narc Kenya): 0.7%</li><li>Undecided: 3.3%</li></ul><p>The share of undecided voters fell from 8.4 per cent in the last Politrack survey. Ruto's lead over Sifuna is 20.4 points, The Standard and Kenyans.co.ke reported. Karua's figure appears only in The Standard.</p><h2>Sifuna ahead in the opposition contest</h2><p>Respondents were also asked who should carry the opposition flag if the parties agree on one candidate. Sifuna led with 30 per cent. Former Vice President Kalonzo Musyoka had 21.9 per cent and former Interior Cabinet Secretary Fred Matiang'i 14.5 per cent. Gachagua scored 9.6 per cent, Nyoro 3.5 per cent and Karua 0.5 per cent. About one in five respondents had not made up their minds.</p><p>On party support, UDA polled 35.6 per cent and LMM 21.6 per cent, ahead of Gachagua's Democracy for Citizens Party (DCP) on 10.1 per cent and ODM on 6 per cent. Kenyans.co.ke noted that LMM has moved ahead of ODM only weeks after the Registrar of Political Parties recognised it.</p><h2>Gachagua rejects the numbers</h2><p>Former Deputy President Rigathi Gachagua, who leads the DCP, dismissed the poll as the figures came out. According to Dawan Africa, he claimed the National Intelligence Service had prepared “a fake poll showing William Ruto with 45% support” and that a hired firm would release it. He did not give evidence for the claim.</p><p>Gachagua also said a government-commissioned poll by an international firm showed the opposition far ahead, and told Kenyans to ignore opinion polls. That poll has not been published. KASS-mtv found no response from Politrack, the NIS or UDA to his claims by Tuesday night.</p><h2>Other polls show a closer race</h2><p>Politrack's figures give Ruto a wider lead than an Infotrak poll published on December 1. That survey of 5,000 people put Ruto on 37 per cent and Sifuna on 29 per cent, and had Sifuna on 43 per cent as the preferred opposition candidate.</p><p>The new poll lands as opposition leaders try to settle on one candidate to face Ruto. They made that pledge at Kasarani and again at the launch of Embakasi East MP Babu Owino's party, but have not named anyone. Former President Uhuru Kenyatta has backed Matiang'i, while Sifuna hosted a delegation from Gachagua's camp in Bungoma at the weekend.</p><h2>The register and the road to August</h2><p>Kenyans vote on August 10, 2027. The electoral commission, IEBC, said this week that 25,442,749 voters were on the register as of December 8, including 3.32 million new voters. That is just over half of its target of 6.3 million new voters. A second mass registration drive, held at ward level, runs from January 11 to February 9, 2027.</p>",
+      "sources": [
+        {
+          "outlet": "The Star",
+          "title": "Ruto maintains lead in presidential race",
+          "url": "https://www.the-star.co.ke/news/2026-12-15-ruto-maintains-lead-in-presidential-race-poll",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "The Star",
+          "title": "Sifuna leads Kalonzo in race for opposition flagbearer",
+          "url": "https://www.the-star.co.ke/news/2026-12-15-sifuna-leads-kalonzo-in-race-for-opposition-flagbearer-new-poll",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "The Standard",
+          "title": "Poll: Ruto leads as Sifuna gains ground in presidential race",
+          "url": "https://www.standardmedia.co.ke/article/2001564314/poll-ruto-leads-as-sifuna-gains-ground-in-presidential-race",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "Ruto Beats Sifuna Again in New Presidential Popularity Survey",
+          "url": "https://www.kenyans.co.ke/news/130285-ruto-beats-sifuna-again-new-presidential-popularity-survey",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "Dawan Africa",
+          "title": "Ruto Leads Politrack Poll at 45%, Sifuna Second as Gachagua Cries Foul",
+          "url": "https://www.dawan.africa/news/ruto-leads-politrack-poll-at-45percent-sifuna-second-as-gachagua-cries-foul",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "Citizen Digital",
+          "title": "Ruto leads presidential race with 37% as Sifuna trails at 29% - Infotrak",
+          "url": "https://citizen.digital/article/ruto-leads-presidential-race-with-37-as-sifuna-trails-at-29-infotrak-n394892",
+          "date": "2026-12-01"
+        },
+        {
+          "outlet": "People Daily",
+          "title": "IEBC announces number of Kenyans registered to vote as of December 2026",
+          "url": "https://peopledaily.digital/news/iebc-announces-number-of-kenyans-registered-to-vote-as-of-december-2026",
+          "date": "2026-12-15"
+        }
+      ],
+      "date": "2026-12-16T00:20:27Z",
+      "id": "2026-12-16-ruto-leads-new-politrack-poll-on-45-as",
+      "image": "images/2026-12-16-ruto-leads-new-politrack-poll-on-45-as.jpg",
+      "image_alt": "KASS-mtv news graphic: Ruto leads new Politrack poll on 45% as Sifuna climbs to 25%"
+    },
+    {
       "title": "South Africa roundup: Trump has 'no regrets' on G20 snub; NPA boss denies rogue unit",
       "slug": "south-africa-roundup-trump-no-regrets-g20-npa-rogue-unit",
       "category": "News",
@@ -2259,356 +2745,7 @@
       "id": "2026-12-11-world-roundup-house-votes-to-end-iran-war",
       "image": "images/2026-12-11-world-roundup-house-votes-to-end-iran-war.jpg",
       "image_alt": "KASS-mtv news graphic: World roundup: House votes to end Iran war, oil falls, Ebola cases top 13,000"
-    },
-    {
-      "title": "Spain's embassy stops accepting Kenya's e-signed documents, demands ink signature",
-      "slug": "spain-embassy-rejects-kenya-e-signed-documents",
-      "category": "Diaspora",
-      "tags": [
-        "Spain",
-        "eCitizen",
-        "Ministry of Foreign and Diaspora Affairs",
-        "Apostille Convention",
-        "Nairobi"
-      ],
-      "key_points": [
-        "From December 10, Spain's embassy in Nairobi legalises Kenyan documents only after a handwritten signature from Kenya's Foreign Affairs ministry.",
-        "Documents authenticated electronically through eCitizen are no longer enough.",
-        "The rule covers certificates, police clearances, court papers and powers of attorney.",
-        "Kenya is not a member of the Hague Apostille Convention, so its documents need extra checks abroad."
-      ],
-      "content": "<p>Kenyans who need documents legalised for use in Spain must now first get a handwritten signature from Kenya's Ministry of Foreign and Diaspora Affairs. The Consular Section of the Spanish Embassy in Nairobi announced the change on Wednesday, December 9, and it took effect the next day.</p><p>The embassy will legalise a Kenyan document only after checking the ink signature of an authorised ministry official against the specimen signatures it keeps. Documents authenticated electronically through eCitizen, carrying only a digital signature or a verification code, will not pass. “We advise to first obtain the handwritten signature from the MFA Kenya,” the notice said, as quoted by People Daily.</p><h2>Documents covered</h2><ul><li>Academic certificates</li><li>Birth, death and marriage certificates</li><li>Police clearance certificates</li><li>Court orders and court records</li><li>Driving licences</li><li>Powers of attorney and notarised records</li></ul><p>Only originals, or authentic copies from the office that issued them, are accepted. Photocopies and laminated papers are refused, People Daily and The Eastleigh Voice reported.</p><p>The rule affects Kenyans going to Spain to study, work, join family or settle, including those who already live outside Kenya. The Eastleigh Voice reported that it applies wherever the applicant is based, naming Kampala and London as examples.</p><h2>Three steps instead of one</h2><p>First, the body that issued the document must verify it. For a police clearance certificate that is the Directorate of Criminal Investigations. Second, the Foreign Affairs ministry authenticates it with an ink signature. Third, Spanish consular staff compare that signature with their records.</p><p>The ministry step takes about five working days and is charged per document, according to Streamline Feed, which cited Tuko. The outlets did not give the fee.</p><h2>Why Kenyan papers face extra checks</h2><p>Kenya moved document authentication online through eCitizen on December 18, 2023. Applicants receive a digital notice and print their own certificates at home.</p><p>The difficulty is that Kenya has not joined the 1961 Hague Apostille Convention. Its 130 member states accept each other's public documents with a single certificate, called an apostille. Spain has been a member since 1978. Because Kenya is outside the system, its documents must go through a longer chain of checks before they can be used in Spain.</p><p>Spain is not the first mission to raise the problem. In January 2024 Poland's embassy in Nairobi said it could not legalise documents produced under Kenya's electronic model, Streamline Feed reported.</p><p>Mwakilishi reported that no formal step by Kenya to join the convention appears in the public record. Joining would require ratification at home, naming an office to issue apostilles and lodging the papers with the Dutch government, which keeps the treaty.</p><h2>No reply from Nairobi yet</h2><p>On social media, some Kenyans asked why ink signatures are needed when the government is moving its services online. The Ministry of Foreign and Diaspora Affairs had not responded publicly by Friday, according to the outlets that reported the notice.</p><p>The embassy notice does not say what happens to applications already filed, or to documents that were authenticated online before December 10. People Daily expects the requirement to stay until Kenya joins the apostille system or another way of verifying documents is agreed.</p>",
-      "sources": [
-        {
-          "outlet": "Mwakilishi",
-          "title": "Spain Rejects Digitally Authenticated Kenyan Documents Under New Rules",
-          "url": "https://mwakilishi.com/news/2026-12-10/spain-rejects-digitally-authenticated-kenyan-documents-under-new-rules",
-          "date": "2026-12-10"
-        },
-        {
-          "outlet": "People Daily",
-          "title": "Spain Embassy's handwritten signature rule: What Kenyans must do when legalising documents",
-          "url": "https://peopledaily.digital/news/spain-embassys-handwritten-signature-rule-what-kenyans-must-do-when-legalising-documents",
-          "date": "2026-12-11"
-        },
-        {
-          "outlet": "The Eastleigh Voice",
-          "title": "Explainer: Why Spain's embassy requires handwritten signatures on Kenyan documents",
-          "url": "https://eastleighvoice.co.ke/national/433559/explainer-why-spains-embassy-requires-handwritten-signatures-on-kenyan-documents",
-          "date": "2026-12-10"
-        },
-        {
-          "outlet": "Streamline Feed",
-          "title": "Spain Embassy Nairobi Restricts Legalisation to Wet-Ink Kenyan Documents",
-          "url": "https://streamlinefeed.co.ke/news/spain-embassy-nairobi-restricts-legalisation-to-wet-ink-kenyan-documents",
-          "date": "2026-12-10"
-        }
-      ],
-      "date": "2026-12-11T13:49:49Z",
-      "id": "2026-12-11-spains-embassy-stops-accepting-kenyas-e-signed-documents-demands",
-      "image": "images/2026-12-11-spains-embassy-stops-accepting-kenyas-e-signed-documents-demands.jpg",
-      "image_alt": "KASS-mtv news graphic: Spain's embassy stops accepting Kenya's e-signed documents, demands ink signature"
-    },
-    {
-      "title": "Gachagua visits Uhuru at Ichaweri as Ruto tours Mt Kenya",
-      "slug": "gachagua-visits-uhuru-at-ichaweri",
-      "category": "Politics",
-      "tags": [
-        "Rigathi Gachagua",
-        "Uhuru Kenyatta",
-        "William Ruto",
-        "Mt Kenya",
-        "Kiambu"
-      ],
-      "key_points": [
-        "Rigathi Gachagua visited Uhuru Kenyatta at his Ichaweri home in Gatundu South on Thursday, December 10.",
-        "Uhuru's office called it a courtesy visit. Neither side said what was discussed and no pact was announced.",
-        "On the same day, President Ruto toured Tharaka Nithi, Embu and Meru and told crowds his rivals have no agenda.",
-        "Kenya's next general election is on August 10, 2027."
-      ],
-      "content": "<p>Former Deputy President Rigathi Gachagua visited retired President Uhuru Kenyatta at his Ichaweri home in Gatundu South, Kiambu County, on Thursday, December 10. The meeting took place on the same day President William Ruto was touring Tharaka Nithi, Embu and Meru counties.</p><p>The Office of the Fourth President confirmed the meeting in a short statement that described it as a courtesy visit. It also released photos of the two men seated together. Neither side said what they discussed, and no agreement was announced. The Standard described the details of the meeting as scanty.</p><p>Gachagua was impeached in October 2024 and now leads the Democracy for the Citizens Party (DCP). Uhuru is linked to Jubilee, which has picked former Interior Cabinet Secretary Fred Matiang'i as its 2027 presidential candidate, according to People Daily.</p><h2>Rivals in 2022, allies now</h2><p>The two men were on opposite sides in the 2022 election. Uhuru backed Raila Odinga's Azimio coalition, while Gachagua was Ruto's running mate. In recent months Gachagua has defended Uhuru against attacks from leaders allied to the government, The Star reported.</p><p>They met in public on November 11 at a memorial service in Lang'ata, Nairobi, for Uhuru's cousin Beatrice Wambui Muturi, People Daily reported. Days later Uhuru said he would visit Gachagua at his Wamunyoro home in Nyeri, joking that he wanted back the money Gachagua received for his 2017 campaign. No date has been set for that visit.</p><p>Gachagua has turned down calls by some Mt Kenya elders to mediate between him and the former President, saying the two already meet and share meals. He told the elders to focus on uniting the region instead. “President Uhuru Kenyatta and I are one team. We work together,” he said before Thursday's visit, according to The Standard.</p><h2>Ruto's message in Meru</h2><p>While the Ichaweri meeting was going on, Ruto and Deputy President Kithure Kindiki were addressing crowds in eastern Mt Kenya. At Tigania East in Meru, Ruto said his rivals had no development plan for the region. “Don't allow people without an agenda to come and play games with your lives,” he said, The Star reported.</p><p>Ruto also spoke of a man moving around the country with pride and show, a remark The Star read as aimed at Gachagua. Kindiki listed government work on roads, coffee, electricity and markets, and said residents would back Ruto for a second term.</p><p>The tour followed Ruto's stop at Sagana State Lodge in Nyeri earlier this week, where he hosted residents from Gachagua's home area of Wamunyoro.</p><p>No direct comment from State House on the Ichaweri meeting had been reported by Friday afternoon.</p><h2>What comes next</h2><p>Neither Gachagua nor Uhuru has announced a follow-up meeting. The only promised next step is Uhuru's visit to Wamunyoro, which has no date. Kenyans vote in the general election on August 10, 2027.</p>",
-      "sources": [
-        {
-          "outlet": "The Star",
-          "title": "Gachagua visits Uhuru at Ichaweri home amid 2027 political realignments",
-          "url": "https://www.the-star.co.ke/news/2026-12-10-gachagua-visits-uhuru-at-ichaweri-home",
-          "date": "2026-12-10"
-        },
-        {
-          "outlet": "The Standard",
-          "title": "Gachagua visits Uhuru at Ichaweri amid calls for Mt Kenya unity",
-          "url": "https://www.standardmedia.co.ke/article/2001564045/gachagua-visits-uhuru-at-ichaweri-amid-calls-for-mt-kenya-unity",
-          "date": "2026-12-10"
-        },
-        {
-          "outlet": "People Daily",
-          "title": "Gachagua visits Uhuru Kenyatta at Ichaweri residence in surprise political meeting",
-          "url": "https://peopledaily.digital/inside-politics/gachagua-visits-uhuru-kenyatta-at-ichaweri-residence-in-surprise-political-meeting",
-          "date": "2026-12-10"
-        },
-        {
-          "outlet": "The Star",
-          "title": "You failed as DP, Ruto tells Rigathi in sustained attacks",
-          "url": "https://www.the-star.co.ke/news/2026-12-11-you-failed-as-dp-ruto-tells-rigathi-in-sustained-attacks",
-          "date": "2026-12-11"
-        }
-      ],
-      "date": "2026-12-11T13:49:49Z",
-      "id": "2026-12-11-gachagua-visits-uhuru-at-ichaweri-as-ruto-tours",
-      "image": "images/2026-12-11-gachagua-visits-uhuru-at-ichaweri-as-ruto-tours.jpg",
-      "image_alt": "KASS-mtv news graphic: Gachagua visits Uhuru at Ichaweri as Ruto tours Mt Kenya"
-    },
-    {
-      "title": "Eisenkot sworn in as Israel's prime minister, ending Netanyahu's rule",
-      "slug": "eisenkot-sworn-in-israel-prime-minister-netanyahu",
-      "category": "News",
-      "tags": [
-        "Israel",
-        "Gadi Eisenkot",
-        "Benjamin Netanyahu",
-        "Knesset",
-        "Jerusalem"
-      ],
-      "breaking": true,
-      "key_points": [
-        "Israel's parliament approved Gadi Eisenkot's government on Thursday, December 10, by 58 votes to 50, with 11 abstentions.",
-        "Eisenkot, 66, a former army chief who leads the Yashar party, was sworn in straight after the vote.",
-        "Benjamin Netanyahu, Israel's longest-serving prime minister, moves to the opposition.",
-        "Eisenkot leads a minority coalition and has promised an inquiry into the October 7, 2023 attack."
-      ],
-      "content": "<p>Gadi Eisenkot was sworn in as Israel's prime minister on Thursday, December 10, after the Knesset, Israel's parliament, approved his government by 58 votes to 50. Eleven members abstained and one was absent. The vote ends Benjamin Netanyahu's time in office.</p><p>Eisenkot, 66, is a former chief of the Israeli army and leads the Yashar party. He is new to politics. His son Gal was killed fighting in Gaza, and Axios reported that this pushed him to run. His parents came to Israel from Morocco, and he is the first Mizrahi Jew to become prime minister, according to Axios.</p><h2>A government without a majority</h2><p>The Knesset has 120 seats, so Eisenkot did not reach the usual 61-vote majority. He won because the 11 members of the Arab-led Joint List abstained instead of voting against him, Al Jazeera reported. Yahoo News, citing the New York Times, said no Israeli government had been sworn in with less than half the Knesset's votes before.</p><p>No bloc won a majority in the October 27 election. Netanyahu's bloc took 53 seats, Eisenkot's bloc 48, with 21 for Yashar, and Arab-led parties 19. Eisenkot turned down Netanyahu's offer of a unity government on November 30 and formed a minority coalition instead. On Wednesday his party signed a deal with the ultra-Orthodox United Torah Judaism, which had long backed Netanyahu. The Arab party Ra'am voted for the new government. Naftali Bennett, who broke away from Eisenkot's bloc last week, voted against it.</p><p>Eisenkot told parliament that Yair Lapid would be foreign minister, Avigdor Lieberman defence minister and Yair Golan national security minister, Al Jazeera reported. Eisenkot will also be interior minister.</p><h2>Netanyahu goes into opposition</h2><p>Netanyahu, Israel's longest-serving prime minister, led the country for 19 years in total. He now becomes leader of the opposition. He called the new coalition a <em>\"fraud and cheat government\"</em> and promised to bring it down, Axios reported. Netanyahu is on trial on charges of fraud, bribery and breach of trust in three cases. He denies the charges.</p><h2>Eisenkot's first promises</h2><p>In his first speech as prime minister, Eisenkot called for unity in Israeli society. He said the country's goals in Gaza had not yet been met and that he would carry out US President Donald Trump's Gaza peace plan. He promised a national commission of inquiry into the Hamas attack of October 7, 2023 within days, and said Israel would work with Washington to stop Iran from getting a nuclear weapon.</p><p>Trump told reporters, <em>\"I think he'll do a great job,\"</em> according to Yahoo News. French President Emmanuel Macron also welcomed the new government. Hamas said the change of leader did not change the nature of the Israeli state, Al Jazeera reported.</p>",
-      "sources": [
-        {
-          "outlet": "Yahoo News",
-          "title": "Gadi Eisenkot sworn in as Israeli prime minister after parliamentary vote to replace Netanyahu",
-          "url": "https://www.yahoo.com/news/world/article/gadi-eisenkot-sworn-in-as-israeli-prime-minister-after-parliamentary-vote-to-replace-netanyahu-204813100.html",
-          "date": "2026-12-10"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu",
-          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
-          "date": "2026-12-10"
-        },
-        {
-          "outlet": "Axios",
-          "title": "Eisenkot unseats Netanyahu to become Israeli prime minister",
-          "url": "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in",
-          "date": "2026-12-10"
-        }
-      ],
-      "date": "2026-12-11T10:53:58Z",
-      "id": "2026-12-11-eisenkot-sworn-in-as-israels-prime-minister-ending",
-      "image": "images/2026-12-11-eisenkot-sworn-in-as-israels-prime-minister-ending.jpg",
-      "image_alt": "KASS-mtv news graphic: Eisenkot sworn in as Israel's prime minister, ending Netanyahu's rule"
-    },
-    {
-      "title": "Foreign hackers broke into two US Cyber Command networks, NBC reports",
-      "slug": "us-cyber-command-networks-hacked-nbc-report",
-      "category": "News",
-      "tags": [
-        "US Cyber Command",
-        "Pentagon",
-        "Cybersecurity",
-        "United States"
-      ],
-      "key_points": [
-        "A foreign adversary hacked two internal networks used by US Cyber Command, NBC News reported on Thursday, citing two unnamed sources.",
-        "The report did not name the country behind the attack or say how much damage was done.",
-        "Cyber Command did not comment directly; the Pentagon has not confirmed the breach.",
-        "It follows other recent intrusions into US government systems, including an Air Force cloud platform."
-      ],
-      "content": "<p>A foreign adversary has hacked two networks used by US Cyber Command, the military unit that defends Pentagon computer systems and carries out US cyber operations, NBC News reported on Thursday, December 10. The report, carried by Reuters, cited two people familiar with the matter who were not named.</p><p>According to the report, the two networks are used for Cyber Command's internal work. It did not say which country was behind the intrusion, when it was found, or whether any classified information was taken. It was not clear how much disruption the hack caused.</p><p>The breach has not been officially confirmed. Cyber Command did not respond to Reuters' request for comment. The Jerusalem Post, also citing NBC, said Cyber Command declined to discuss the intrusion and referred questions to the Pentagon.</p><h2>Pentagon software shutdown</h2><p>NBC also reported that the Pentagon found the threat while checking its own defences, after a commercial software supplier warned that unauthorised changes had been made to its source code. According to a former US official and a cybersecurity specialist quoted by NBC, the Defense Department ordered its software development operations shut down and isolated last Friday. It is not clear whether this is linked to the Cyber Command breach.</p><p>A Defense Department spokesperson told NBC the shutdowns had not affected critical missions, saying the department remains <em>\"mission-capable and fully operational.\"</em></p><h2>A run of attacks on US systems</h2><p>The report comes after several other intrusions into US government computers in recent weeks. Hackers got into the US Air Force's Cloud One computing platform earlier this year, Reuters reported on November 27. One person familiar with that incident told the Associated Press it did not affect mission-critical or classified systems.</p><p>Earlier NBC reporting said systems hit in the wider wave include an unclassified intelligence network shared by the CIA and the Office of the Director of National Intelligence, the FBI's National Crime Information Center, and a Department of Agriculture platform that pays farmers. A Western government official told NBC that hackers with suspected links to China were likely behind several of those incidents. China has not commented on the reports, and NBC did not establish whether China was involved in the Cyber Command breach.</p><p>No official statement on the Cyber Command networks had been released by Thursday afternoon US time.</p>",
-      "sources": [
-        {
-          "outlet": "Reuters (via Yahoo News)",
-          "title": "Foreign adversary hacked two US Cyber Command networks, NBC reports",
-          "url": "https://www.yahoo.com/news/us/articles/foreign-adversary-hacked-two-us-171123013.html",
-          "date": "2026-12-10"
-        },
-        {
-          "outlet": "The Jerusalem Post",
-          "title": "Foreign adversary hacks US Cyber Command amid wave of federal cyberattacks - report",
-          "url": "https://www.jpost.com/international/article-917816",
-          "date": "2026-12-10"
-        },
-        {
-          "outlet": "Associated Press (via ABC7)",
-          "title": "Hackers got into the Air Force cloud computing system but critical parts not impacted",
-          "url": "https://abc7.com/post/hackers-got-air-force-cloud-computing-system-critical-parts-not-impacted/20099159",
-          "date": "2026-11-29"
-        }
-      ],
-      "date": "2026-12-10T21:23:55Z",
-      "id": "2026-12-10-foreign-hackers-broke-into-two-us-cyber-command",
-      "image": "images/2026-12-10-foreign-hackers-broke-into-two-us-cyber-command.jpg",
-      "image_alt": "KASS-mtv news graphic: Foreign hackers broke into two US Cyber Command networks, NBC reports"
-    },
-    {
-      "title": "Kilifi team wins Special Olympics Kenya football title as Chile squad selection begins",
-      "slug": "kilifi-special-olympics-kenya-football-title-chile",
-      "category": "Sports",
-      "tags": [
-        "Special Olympics Kenya",
-        "Kilifi",
-        "Kikuyu",
-        "Santiago 2027",
-        "Chile"
-      ],
-      "key_points": [
-        "A Kilifi County team representing Coast beat Nairobi 2-0 to win the Special Olympics Kenya national football title on November 19.",
-        "About 400 athletes from eight regions competed at PCEA Kikuyu High School.",
-        "SOK will pick 78 athletes and 23 coaches for the World Games in Santiago, Chile, on October 16-24, 2027.",
-        "Kenya won 15 gold, four silver and six bronze medals at the last World Games in Berlin in 2023."
-      ],
-      "content": "<p>A team from Kilifi County, playing for Coast, won the Special Olympics Kenya (SOK) national football title at PCEA Kikuyu High School in Kiambu County on Thursday, November 19. They beat Nairobi 2-0 in the final. Stephen Kazungu and Amani Chengo scored the goals.</p><p>About 400 athletes from eight regions took part in the national games. Besides football, they competed in basketball, athletics, bocce, handball, badminton, beach volleyball and the standing jump.</p><h2>Volleyball results</h2><p>Rift Valley won the women's volleyball title. Western finished second and Coast third.</p><p>In the men's competition, Coast took the title. A Rift Valley team from Elgeyo Marakwet County was second, and Aldai Club from Nandi County, also in Rift Valley, finished third.</p><h2>Picking the team for Chile</h2><p>The national games were also used to pick Kenya's team for the Special Olympics World Games in Santiago, Chile, which run from October 16 to 24, 2027, according to Special Olympics International.</p><p>SOK Sports Manager Vincent Mungai said the federation will select 78 athletes and 23 coaches for the Games.</p><h2>Kenya's record in Berlin</h2><p>At the last World Games, held in Berlin, Germany, in June 2023, Kenya sent 66 athletes and 22 coaches. The team won 25 medals: 15 gold, four silver and six bronze, The Star and People Daily reported at the time.</p><p>The final Kenya squad for Santiago has not yet been announced.</p>",
-      "sources": [
-        {
-          "outlet": "KASS-mtv Diaspora News",
-          "title": "Special Olympics Kenya national games results, PCEA Kikuyu High School (own reporting)",
-          "url": "https://kassmtvusa.com",
-          "date": "2026-11-19"
-        },
-        {
-          "outlet": "Special Olympics",
-          "title": "The 500-day countdown begins for Special Olympics World Games Santiago 2027",
-          "url": "https://www.specialolympics.org/about/press-releases/the-500-day-countdown-begins-for-special-olympics-world-games-santiago-2027",
-          "date": "2026-06-09"
-        },
-        {
-          "outlet": "The Star",
-          "title": "Special Olympics team lauded with praise on return from Germany",
-          "url": "https://www.the-star.co.ke/sports/2023-06-29-special-olympics-team-lauded-with-praise-on-return-from-germany",
-          "date": "2023-06-29"
-        },
-        {
-          "outlet": "People Daily",
-          "title": "Champions feted",
-          "url": "https://peopledaily.digital/sports/champions-feted/amp",
-          "date": "2023-06-29"
-        }
-      ],
-      "date": "2026-12-10T14:40:01Z",
-      "id": "2026-12-10-kilifi-team-wins-special-olympics-kenya-football-title",
-      "image": "images/2026-12-10-kilifi-team-wins-special-olympics-kenya-football-title.jpg",
-      "image_alt": "KASS-mtv news graphic: Kilifi team wins Special Olympics Kenya football title as Chile squad selection begins"
-    },
-    {
-      "title": "South Africa roundup: Ramaphosa refuses to quit, Constitution turns 30, Batohi grilled",
-      "slug": "south-africa-roundup-ramaphosa-constitution-batohi",
-      "category": "News",
-      "tags": [
-        "South Africa",
-        "Cyril Ramaphosa",
-        "Madlanga Commission",
-        "Shamila Batohi",
-        "Durban"
-      ],
-      "key_points": [
-        "President Cyril Ramaphosa told the National Assembly on Wednesday he will not resign and said the GNU coalition is intact.",
-        "South Africa marks 30 years since Nelson Mandela signed the Constitution in Sharpeville on 10 December 1996, with a three-day event at Constitution Hill.",
-        "Former prosecutions chief Shamila Batohi told the Madlanga commission she was briefed in March 2025 on alleged links between prosecutor Andrew Chauke and the 'Big Five' cartel.",
-        "Two police officers were shot near Durban early on Thursday as jewellery robbers fled; the suspects are still at large."
-      ],
-      "content": "<p>President Cyril Ramaphosa has rejected a call from the MK Party to step down, telling MPs that his coalition government is holding together. In Pretoria, former national prosecutions head Shamila Batohi faced a second day of questions at the Madlanga commission, while the country on Thursday marked 30 years of its Constitution.</p><h2>Ramaphosa tells MPs he will not resign</h2><p>Ramaphosa answered oral questions in the National Assembly on Wednesday, December 9, his last session with MPs this year. MK Party MP Philasande Mkhize asked him to resign, pointing to falling voter turnout and struggling municipalities. Mkhize said only 41 of 257 municipalities received clean audits, BusinessDay reported.</p><p>Ramaphosa refused. \"The GNU is intact,\" he said, adding that the Government of National Unity was making steady progress. According to EWN, he also said the coalition partners together drew more than 70% of the vote, and pointed to Parliament's backing for the NHI and BELA laws.</p><p>ActionSA's Athol Trollip raised the 2022 theft of US dollars at Ramaphosa's Phala Phala farm, noting that the president had once offered to resign over a parliamentary panel's report. Ramaphosa said he would leave the matter to the courts and other institutions. EFF leader Julius Malema asked about outsourcing, and Ramaphosa said the government wants more accounting work brought back in-house.</p><h2>Constitution marks 30 years</h2><p>Nelson Mandela signed South Africa's Constitution into law in Sharpeville on 10 December 1996, International Human Rights Day. The town was chosen to honour the 69 people killed there on 21 March 1960 while protesting against pass laws.</p><p>Ramaphosa was due to give the keynote address at the Constitutional Court in Braamfontein, Johannesburg, on Thursday morning, the government said. The programme includes a ceremonial signing of the Bill of Rights with Chief Justice Mandisa Maya and the launch of a commemorative coin by the South African Reserve Bank. The events form part of a three-day festival at Constitution Hill running until December 12.</p><h2>Batohi questioned on Chauke and Idac</h2><p>Shamila Batohi, who retired as National Director of Public Prosecutions at the start of 2026, gave her first evidence to the Madlanga commission on Wednesday. The commission is investigating alleged criminality, political interference and corruption in the justice system.</p><p>Batohi said national police commissioner Fannie Masemola and Crime Intelligence head Dumisani Khumalo briefed her in March 2025 that Andrew Chauke, the Director of Public Prosecutions for South Gauteng, was allegedly linked to a criminal network known as the \"Big Five\". According to Daily Maverick and SABC News, the briefing also named Vusimuzi \"Cat\" Matlala and former deputy national police commissioner Shadrack Sibiya. Batohi said these were allegations, not proof. Chauke was cleared by a separate inquiry in July 2026, and Daily Maverick reported that his side has not yet been put to the commission.</p><p>Messages shown at the hearing suggested Batohi was uneasy about how Andrea Johnson, then head of the Investigating Directorate Against Corruption (Idac), pursued Khumalo, Daily Maverick reported. Johnson has since been charged with defeating the ends of justice and is presumed innocent.</p><p>Batohi's questioning continues on Thursday. The commission must give its final report to Ramaphosa by 25 January 2027.</p><h2>Police shot near England cricket team's Durban hotel</h2><p>Armed robbers hit a jewellery store in a shopping mall in Umhlanga, north of Durban, in the early hours of Thursday. Police chased them, and the suspects fired at officers, wounding two, who were taken to hospital. The robbers' car crashed into a parked vehicle and they ran off on foot. Police said a manhunt is under way.</p><p>The scene was about a mile from the hotel where England's cricket team is staying, Sky Sports and CricTracker reported. England's plans have not changed, but players were told to stay alert. The first Test against South Africa starts in Johannesburg on December 17.</p>",
-      "sources": [
-        {
-          "outlet": "BusinessDay",
-          "title": "'I will not step down': Ramaphosa rejects calls to resign",
-          "url": "https://www.businessday.co.za/politics/2026-12-09-i-will-not-step-down-ramaphosa-rejects-calls-to-resign/",
-          "date": "2026-12-09"
-        },
-        {
-          "outlet": "allAfrica (EWN, SABC News)",
-          "title": "South Africa Marks 30 Years of Its Constitution - South African News Briefs",
-          "url": "https://allafrica.com/stories/202612100135.html",
-          "date": "2026-12-10"
-        },
-        {
-          "outlet": "South African Government",
-          "title": "President Cyril Ramaphosa commemorates 30th anniversary of the signing of South Africa's Constitution",
-          "url": "https://www.gov.za/news/media-advisories/government-activities/president-cyril-ramaphosa-commemorates-30th-anniversary",
-          "date": "2026-12-09"
-        },
-        {
-          "outlet": "Daily Maverick",
-          "title": "'Case better be watertight': Messages reveal Batohi's fears about Johnson targeting Crime Intelligence",
-          "url": "https://www.dailymaverick.co.za/article/2026-12-09-case-better-be-watertight-messages-reveal-batohis-fears-about-johnson-targeting-crime-intelligence/",
-          "date": "2026-12-09"
-        },
-        {
-          "outlet": "EWN",
-          "title": "Madlanga Commission set to resume with further testimony relating to IDAC",
-          "url": "https://www.ewn.co.za/2026/12/09/madlanga-commission-set-to-resume-with-further-testimony-relating-to-idac",
-          "date": "2026-12-09"
-        },
-        {
-          "outlet": "Sky Sports",
-          "title": "England's cricketers told to remain on alert at all times after shooting incident close to their team hotel in South Africa",
-          "url": "https://www.skysports.com/cricket/news/13622240/englands-cricketers-told-to-remain-on-alert-at-all-times-after-shooting-incident-close-to-their-team-hotel-in-south-africa",
-          "date": "2026-12-10"
-        },
-        {
-          "outlet": "CricTracker",
-          "title": "England cricketers told to stay alert after shooting near their Umhlanga hotel",
-          "url": "https://www.crictracker.com/cricket-news/england-cricketers-told-to-stay-alert-after-shooting-near-their-umhlanga-hotel-9141/",
-          "date": "2026-12-10"
-        }
-      ],
-      "date": "2026-12-10T14:08:49Z",
-      "id": "2026-12-10-south-africa-roundup-ramaphosa-refuses-to-quit-constitution",
-      "image": "images/2026-12-10-south-africa-roundup-ramaphosa-refuses-to-quit-constitution.jpg",
-      "image_alt": "KASS-mtv news graphic: South Africa roundup: Ramaphosa refuses to quit, Constitution turns 30, Batohi grilled"
-    },
-    {
-      "title": "Orphaned at eight in Kenya, Emma Onsongo now runs her own law firm in Boston",
-      "slug": "emma-onsongo-boston-law-firm",
-      "category": "Community",
-      "tags": [
-        "Emma Nyabisi Onsongo",
-        "Boston",
-        "Massachusetts",
-        "Northeastern University",
-        "Starehe Girls' Centre"
-      ],
-      "key_points": [
-        "Kenyan lawyer Emma Nyabisi Onsongo runs Nyabisi Law LLC, a practice based in Boston, Massachusetts.",
-        "She came to the US in 2022 for a Master of Laws at Northeastern University School of Law.",
-        "Her name is on the New York Board of Law Examiners' list of candidates who passed the July 2025 bar exam.",
-        "She lost her mother, her only parent, in 2003 when she was eight, Diaspora Messenger reported."
-      ],
-      "content": "<p>A Kenyan woman who lost her only parent at the age of eight is now practising law in Massachusetts, where she has opened her own firm in Boston.</p><p>Emma Nyabisi Onsongo is the founder of Nyabisi Law LLC. Her story was told in a profile published on Wednesday, December 9, by Diaspora Messenger, a US-based Kenyan diaspora news site.</p><p>The firm's website describes it as a Massachusetts-based practice that also serves clients in Kenya. It lists four areas of work: family law and guardianship, care and protection cases, estate planning and civil litigation, and immigration.</p><h2>From boarding school to Starehe</h2><p>According to Diaspora Messenger, Onsongo's mother, who was raising the family alone, died in 2003. Onsongo was eight. She and her siblings were split up and sent to live with different relatives, and she was placed in a boarding school.</p><p>She went on to top her class and won a place at Starehe Girls' Centre in Nairobi. The profile credits several people with keeping her in school, among them the late Sr. Mary Mamwacha, Sr. Maryanne Nyamusi, who was headmistress of St. Mary's Nyabururu Boarding School, and Margaret Smart and her family.</p><p>She then studied law at the University of Nairobi with full funding from the Global Give Back Circle, Diaspora Messenger reported. After the Kenya School of Law she was admitted as an Advocate of the High Court of Kenya. In 2021 she co-founded a Kenyan firm, Magomere &amp; Nyabisi Co. Advocates.</p><h2>Northeastern and the New York bar</h2><p>In 2022 she moved to the US to take a Master of Laws (LLM) at Northeastern University School of Law in Boston. Diaspora Messenger said a full-tuition scholarship from the African Global Initiative paid for the course.</p><p>While at Northeastern she was one of three spring scholars named in December 2022 by the school's Program on Human Rights and the Global Economy. The law school said she would be placed with the Massachusetts Law Reform Institute in Boston, doing research and advocacy in its family law and domestic violence department.</p><p>Onsongo then sat the New York bar exam. Her name, \"Onsongo, Emma Nyabisi\", appears on the New York State Board of Law Examiners' list of candidates who passed the July 2025 exam. Diaspora Messenger said she passed at her first attempt and transferred her score to Massachusetts, where she was admitted to practise. It did not give the date of her admission there.</p><h2>Transferring the score</h2><p>New York uses the Uniform Bar Exam, whose scores can be carried over to other states that accept it, Massachusetts among them. That route lets a lawyer who passes in New York seek admission in Massachusetts without sitting a second exam.</p><p>Onsongo's firm says on its website that it offers \"practical, client-centered legal guidance\" to people in Massachusetts and Kenya.</p>",
-      "sources": [
-        {
-          "outlet": "Diaspora Messenger",
-          "title": "Emma Nyabisi Onsongo: From Orphan to Attorney in USA",
-          "url": "https://diasporamessenger.com/2026/12/emma-nyabisi-onsongo-from-orphan-to-attorney-in-usa/",
-          "date": "2026-12-09"
-        },
-        {
-          "outlet": "New York State Board of Law Examiners",
-          "title": "July 2025 bar exam pass list",
-          "url": "https://www.nybarexam.org/EXJ25/OR210.html",
-          "date": "2025"
-        },
-        {
-          "outlet": "Northeastern University School of Law",
-          "title": "PHRGE Announces Its Spring Scholars",
-          "url": "https://law.northeastern.edu/phrge-announces-its-spring-scholars/",
-          "date": "2022-12-16"
-        },
-        {
-          "outlet": "Nyabisi Law LLC",
-          "title": "Nyabisi Law LLC website",
-          "url": "https://nyabisilaw.com",
-          "date": "2026-08-26"
-        }
-      ],
-      "date": "2026-12-10T14:08:49Z",
-      "id": "2026-12-10-orphaned-at-eight-in-kenya-emma-onsongo-now",
-      "image": "images/2026-12-10-orphaned-at-eight-in-kenya-emma-onsongo-now.jpg",
-      "image_alt": "KASS-mtv news graphic: Orphaned at eight in Kenya, Emma Onsongo now runs her own law firm in Boston"
     }
   ],
-  "updated": "2026-12-15T00:22:22Z"
+  "updated": "2026-12-16T00:20:29Z"
 }
