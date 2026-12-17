@@ -2,6 +2,391 @@
   "version": 1,
   "stories": [
     {
+      "title": "South Africa roundup: Mashatile warns leaders on division; Zuma's MK turns three",
+      "slug": "south-africa-roundup-mashatile-reconciliation-day-mk-turns-three",
+      "category": "News",
+      "tags": [
+        "South Africa",
+        "Paul Mashatile",
+        "MK Party",
+        "Jacob Zuma",
+        "Danny Jordaan"
+      ],
+      "key_points": [
+        "Deputy President Paul Mashatile led Reconciliation Day in Robert Sobukwe Town and told leaders not to exploit racial and political differences.",
+        "Jacob Zuma used MK's third anniversary rally in Durban to call for unity among black-majority parties.",
+        "Early data point to a petrol and diesel price cut in January, but the temporary fuel levy relief ends on January 5.",
+        "A Johannesburg court dismissed SAFA president Danny Jordaan's bid to stop his fraud prosecution."
+      ],
+      "content": "<h2>Mashatile leads Reconciliation Day</h2><p>Deputy President Paul Mashatile led South Africa's national Day of Reconciliation event on Wednesday, December 16, in Robert Sobukwe Town in the Eastern Cape, the town formerly called Graaff-Reinet. The theme was “National Unity, Healing, Renewal and Trust”.</p><p>Mashatile said political leaders must not use racial, ethnic, cultural or political differences for their own ends. “Political leaders, in particular, have a responsibility to unite rather than divide our people,” he said, as quoted by IOL. He said reconciliation needs social and economic justice, and that poverty, unemployment, corruption, crime and poor services were wearing down public trust. Forgiveness, he said, cannot be demanded from victims.</p><p>He also condemned the vandalism of the grave of Robert Sobukwe, founder of the Pan Africanist Congress, and called for those responsible to be held to account. The Citizen reported the grave has been vandalised twice this year. The reports did not say why President Cyril Ramaphosa did not lead the event.</p><h2>Zuma calls for black unity at MK birthday</h2><p>Former president Jacob Zuma's uMkhonto weSizwe (MK) Party marked its third anniversary with a rally in Durban on Wednesday. The party was launched on December 16, 2023. IOL reported that thousands attended but gave no count.</p><p>Zuma urged parties backed mainly by black voters to work together. He said voters had elected MK to govern, not to sit in opposition. “We need to unite so that we can restore our ancestral land,” he said, according to IOL.</p><p>MK now shares power with the ANC in eThekwini (Durban), where MK's Mxolisi Phakathi was elected executive mayor on November 27, IOL reported. A proposed ANC, ActionSA, EFF and MK arrangement in Johannesburg would hold 138 of the council's 270 seats, just above the 136 needed for a majority.</p><p>Zuma also said MK second deputy president Tony Yengeni “is going nowhere”, The National reported, after speculation about his position following leadership changes that put Zuma's son Duduzane and daughter Thuthukile into senior posts. Political analyst Ntsikelelo Breakfast told The Citizen the party had won about 14 per cent of the vote in its first election, but criticised the frequent changes of secretaries-general and the lack of an elective conference.</p><h2>Fuel prices may fall, but levy relief ends</h2><p>Mid-month data from the Central Energy Fund point to lower fuel prices in January, Business News South Africa reported on Wednesday. As of December 14, the data showed petrol 95 about 61 cents a litre cheaper and diesel (50ppm) about R1.52 a litre cheaper. The expected cut has been shrinking since earlier forecasts.</p><p>The temporary fuel levy cut, currently R1 a litre on petrol and R1.50 on diesel, ends on January 5, 2027, and the full levy returns on January 6. Official January prices will be announced by the Department of Mineral and Petroleum Resources in early January.</p><h2>Jordaan loses bid to stop prosecution</h2><p>The Gauteng High Court in Johannesburg on Tuesday dismissed an application by South African Football Association president Danny Jordaan to halt his criminal prosecution, calling it an abuse of court processes, EWN reported. Jordaan faces charges of fraud, theft and conspiracy linked to more than R1 million in SAFA contracts and payments. SAFA's chief financial officer Gronie Hluyo is among his co-accused. Jordaan and his co-accused are presumed innocent until proven guilty. The pre-trial hearing is set for February 26, 2027.</p>",
+      "sources": [
+        {
+          "outlet": "EWN",
+          "title": "Mashatile leads Reconciliation Day commemoration at Robert Sobukwe Town",
+          "url": "https://ewn.co.za/2026/12/16/mashatile-leads-reconciliation-day-commemoration-at-robert-sobukwe-town",
+          "date": "2026-12-16"
+        },
+        {
+          "outlet": "IOL",
+          "title": "Reconciliation cannot replace justice: Mashatile",
+          "url": "https://iol.co.za/news/politics/2026-12-16-reconciliation-cannot-replace-justice-mashatile-confronts-south-africas-painful-past-and-present-inequalities",
+          "date": "2026-12-16"
+        },
+        {
+          "outlet": "The Citizen",
+          "title": "Mashatile urges politicians not to exploit South Africa's racial and cultural differences",
+          "url": "https://www.citizen.co.za/news/south-africa/politics/mashatile-urges-politicians-not-to-exploit-south-africas-racial-and-cultural-differences/",
+          "date": "2026-12-16"
+        },
+        {
+          "outlet": "IOL",
+          "title": "Jacob Zuma calls for black political unity as MK Party embraces ANC coalitions",
+          "url": "https://iol.co.za/news/politics/2026-12-16-jacob-zuma-calls-for-black-political-unity-as-mk-party-embraces-anc-coalitions/",
+          "date": "2026-12-16"
+        },
+        {
+          "outlet": "The Citizen",
+          "title": "'They have had moments of madness': MK Party celebrates 3rd birthday",
+          "url": "https://www.citizen.co.za/news/south-africa/politics/they-have-had-moments-of-madness-mk-party-celebrates-3rd-birthday/",
+          "date": "2026-12-16"
+        },
+        {
+          "outlet": "The National",
+          "title": "Zuma backs Yengeni, marks MKP's third anniversary",
+          "url": "https://thenational.co.za/news/2026-12-16-zuma-backs-yengeni-marks-mkp-s-third-anniversary/",
+          "date": "2026-12-16"
+        },
+        {
+          "outlet": "Business News South Africa",
+          "title": "January 2027 fuel price outlook: diesel cut, petrol shrinking, levy relief ends",
+          "url": "https://businessnewssouthafrica.co.za/energy-infrastructure/january-2027-fuel-price-outlook-diesel-cut-petrol-shrinking-levy-relief-ends/",
+          "date": "2026-12-16"
+        },
+        {
+          "outlet": "EWN",
+          "title": "Court rules against Danny Jordaan in bid to stop criminal prosecution",
+          "url": "https://www.ewn.co.za/2026/12/15/court-rules-against-danny-jordaan-in-bid-to-stop-criminal-prosecution",
+          "date": "2026-12-15"
+        }
+      ],
+      "date": "2026-12-17T00:16:49Z",
+      "id": "2026-12-17-south-africa-roundup-mashatile-warns-leaders-on-division",
+      "image": "images/2026-12-17-south-africa-roundup-mashatile-warns-leaders-on-division.jpg",
+      "image_alt": "KASS-mtv news graphic: South Africa roundup: Mashatile warns leaders on division; Zuma's MK turns three"
+    },
+    {
+      "title": "Kenyan-born London councillor says he will not run for Homa Bay Senate seat",
+      "slug": "kenyan-born-london-councillor-kwame-otiende-homa-bay-senate",
+      "category": "Community",
+      "tags": [
+        "Kwame Otiende",
+        "Hackney",
+        "London",
+        "Homa Bay",
+        "Green Party"
+      ],
+      "key_points": [
+        "Kwame Otiende, a Kenyan-born Green Party councillor in Hackney, east London, says he will not stand for the Homa Bay Senate seat in 2027.",
+        "UK newspapers reported on December 14 that he was campaigning for the seat; Labour and Conservative politicians criticised him.",
+        "He says he will serve his full council term to 2030; the Green Party says the coverage targeted him unfairly.",
+        "No formal action by the council has been reported."
+      ],
+      "content": "<p>A Kenyan-born councillor in east London has said he will not stand for the Homa Bay Senate seat in Kenya's 2027 election, after British newspapers reported that he was campaigning for it.</p><p>Kwame Otiende, a Green Party councillor for the London Fields ward on Hackney Council, said in a statement: “I do not intend to stand for the Homa Bay Senate seat in 2027.” He said he will serve his full term on the council, which runs to 2030, the Hackney Citizen reported on Tuesday, December 15.</p><p>Otiende was elected on May 8, 2026, and chairs the council's licensing committee, according to the Hackney Citizen and Mwakilishi. Mwakilishi reported that he is 43 and has lived in Britain for more than 20 years.</p><h2>How the reports started</h2><p>The Star in Kenya reported on November 23 that Otiende had addressed women's groups in Arembe village, Homa Bay County, and described himself as an aspirant for the Senate seat, the Hackney Citizen said.</p><p>On Monday, December 14, national UK newspapers, among them the Daily Mail, reported that he was running for the seat while sitting as a London councillor.</p><p>Hackney's Labour group leader, Anntoinette Bramble, criticised him, both outlets reported. Mwakilishi reported that Conservative shadow home secretary Chris Philp and Reform UK MP Lee Anderson called for him to step down.</p><h2>The councillor's answer</h2><p>Otiende called the reports factually inaccurate and baseless, according to Mwakilishi. He said he had attended 83 per cent of council meetings since his election, the Hackney Citizen reported.</p><p>In a statement reported by the Hackney Citizen, the Green Party said Otiende had considered running in Kenya in 2025 but dropped the idea after he was selected as a candidate in Hackney. It said campaign material made by supporters in Kenya did not reflect his current plans. The party also accused the Daily Mail of targeting a councillor from a Global Majority background.</p><h2>What happens next</h2><p>Neither outlet reported any formal step by Hackney Council or any electoral body. Kenya's general election is due in August 2027, and the Independent Electoral and Boundaries Commission will hold a second round of voter registration from January 11 to February 9, 2027, The Star reported.</p>",
+      "sources": [
+        {
+          "outlet": "Hackney Citizen",
+          "title": "Hackney councillor Kwame Otiende denies Kenya Senate bid in Homa Bay",
+          "url": "https://hackneycitizen.co.uk/2026/12/15/hackney-councillor-kwame-otiende-kenya-senate-homa-bay/",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "Mwakilishi",
+          "title": "Kenyan-born UK councillor denies 2027 Homa Bay Senate bid amid calls to resign",
+          "url": "https://mwakilishi.com/news/2026-12-15/kenyan-born-uk-councillor-denies-2027-homa-bay-senate-bid-amid-calls-to-resign-in",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "The Star",
+          "title": "IEBC sets dates for second phase of enhanced voter registration",
+          "url": "https://www.the-star.co.ke/news/2026-12-16-iebc-sets-dates-for-second-phase-of-enhanced-voter-registration",
+          "date": "2026-12-16"
+        }
+      ],
+      "date": "2026-12-17T00:16:49Z",
+      "id": "2026-12-17-kenyan-born-london-councillor-says-he-will-not-run",
+      "image": "images/2026-12-17-kenyan-born-london-councillor-says-he-will-not-run.jpg",
+      "image_alt": "KASS-mtv news graphic: Kenyan-born London councillor says he will not run for Homa Bay Senate seat"
+    },
+    {
+      "title": "Deportation appeal window shrinks to 10 days from today as judge weighs challenge",
+      "slug": "deportation-appeal-window-shrinks-to-10-days",
+      "category": "Immigration",
+      "tags": [
+        "Board of Immigration Appeals",
+        "EOIR",
+        "Immigration courts",
+        "Deportation",
+        "Judge Randolph Moss"
+      ],
+      "key_points": [
+        "Immigration judge decisions issued on or after December 17, 2026 must be appealed within 10 days instead of 30.",
+        "Decisions issued before December 17 keep the old 30-day deadline.",
+        "A federal judge who blocked a similar rule in March heard a new challenge on Monday but had not ruled by Wednesday.",
+        "In a separate decision on December 15, the appeals board ended open-ended 'pauses' of deportation cases."
+      ],
+      "content": "<p>People who lose their case before a US immigration judge from today, Thursday, December 17, will have 10 days to appeal instead of 30, under a Justice Department rule that takes effect even as a federal court considers blocking it.</p><p>The rule, called “Appellate Procedures for the Board of Immigration Appeals”, was published in the Federal Register on November 17 by the Executive Office for Immigration Review (EOIR), the Justice Department office that runs the immigration courts. It applies to people in detention and those who are not.</p><h2>Who is affected and from when</h2><p>The 10-day deadline applies to immigration judge decisions issued on or after December 17, 2026, in almost all types of cases. Decisions issued before that date keep the 30-day deadline, according to legal analyses by the Rio Times and Immigration Analytics. The Rio Times reported that asylum cases decided on their merits keep 30 days, though Kenyans with any case in immigration court should confirm their own deadline.</p><p>The rule also changes how appeals are handled:</p><ul><li>Any argument not listed in the notice of appeal is lost.</li><li>A single board member can dismiss most appeals unless a majority of the board agrees to take the case.</li><li>Briefs are due within 20 days.</li></ul><p>The rule comes as the board's backlog has grown sharply. Cases pending at the Board of Immigration Appeals rose from 35,837 in fiscal year 2017 to 325,774 in fiscal year 2026, Newsweek reported. Hunter Hammill of the American Immigration Lawyers Association told Newsweek the rule would make appeals “nearly impossible, even for people with attorneys”.</p><h2>The court challenge</h2><p>The rule is being challenged in <em>Amica Center for Immigrant Rights v. EOIR</em> in federal court in Washington, DC. Judge Randolph Moss struck down the same 10-day provisions in an earlier, interim version of the rule on March 8, 2026, Reuters reported at the time.</p><p>At a hearing on Monday, December 14, Judge Moss said he had “a number of problems” with the new version and suggested he could block it again, Immigration Analytics reported, citing Law360. No ruling had been reported by Wednesday evening, so the 10-day deadline applies unless the court acts.</p><h2>Board ends open-ended case pauses</h2><p>In a separate decision on Tuesday, December 15, the Board of Immigration Appeals overturned a 2012 precedent and limited the power of immigration judges to put deportation cases on hold, a practice known as administrative closure.</p><p>Under <em>Matter of Hernandez-Fuentes</em>, written by Deputy Chief Appellate Immigration Judge Gregory Radics, any pause must now have a fixed end date and the agreement of both the immigrant and the Department of Homeland Security. The board said pausing a case to wait for a USCIS I-601A waiver is inappropriate. Radics described open-ended holds as “a de facto non-statutory amnesty program”, Alaska News reported.</p><p>The board cited EOIR data showing about 379,000 cases had been closed this way since 1974. Cases already on hold are not automatically put back on the court calendar, Immigration Analytics reported.</p><p>The decision mainly affects people in deportation proceedings who are waiting for USCIS to decide a family petition or waiver.</p><p>Anyone with a case in immigration court should check their own deadlines with an immigration lawyer or an accredited representative straight away.</p>",
+      "sources": [
+        {
+          "outlet": "Newsweek",
+          "title": "Immigrants face 10-day deportation appeal deadline after court block",
+          "url": "https://www.newsweek.com/immigrants-10-day-deportation-appeal-deadline-after-court-block-12723646",
+          "date": "2026-11-16"
+        },
+        {
+          "outlet": "Rio Times",
+          "title": "US immigration appeal deadline cut to 10 days",
+          "url": "https://www.riotimesonline.com/us-immigration-appeal-deadline-10-days/",
+          "date": "2026-11-28"
+        },
+        {
+          "outlet": "Immigration Analytics",
+          "title": "BIA appeal rule hearing before Judge Moss",
+          "url": "https://immigration-analytics.com/2026/12/14/bia-appeal-rule-hearing-moss/",
+          "date": "2026-12-14"
+        },
+        {
+          "outlet": "Immigration Analytics",
+          "title": "Administrative closure: BIA overrules Avetisyan",
+          "url": "https://immigration-analytics.com/2026/12/15/administrative-closure-bia-overrules-avetisyan/",
+          "date": "2026-12-15"
+        },
+        {
+          "outlet": "US Department of Justice (EOIR)",
+          "title": "Matter of Hernandez-Fuentes, 30 I&N Dec. 332 (BIA 2026)",
+          "url": "https://www.justice.gov/eoir/media/1477701/dl?inline=",
+          "date": "2026-12-15"
+        }
+      ],
+      "date": "2026-12-17T00:16:49Z",
+      "id": "2026-12-17-deportation-appeal-window-shrinks-to-10-days-from",
+      "image": "images/2026-12-17-deportation-appeal-window-shrinks-to-10-days-from.jpg",
+      "image_alt": "KASS-mtv news graphic: Deportation appeal window shrinks to 10 days from today as judge weighs challenge"
+    },
+    {
+      "title": "Sports roundup: Nairobi United sink Leopards; Liverpool, Palace reach semis",
+      "slug": "sports-roundup-nairobi-united-sink-leopards-liverpool-palace-semis",
+      "category": "Sports",
+      "tags": [
+        "Nairobi United",
+        "AFC Leopards",
+        "Kenya Rugby Union",
+        "Liverpool",
+        "Crystal Palace"
+      ],
+      "key_points": [
+        "Nairobi United beat AFC Leopards 2-1 in Embu, handing Ingwe a third straight league defeat.",
+        "SportPesa signed a five-year Ksh650 million sponsorship deal with the Kenya Rugby Union.",
+        "Liverpool beat Bournemouth 4-2 and Crystal Palace beat Sunderland 1-0 to reach the Carabao Cup semi-finals.",
+        "Fleetwood host Everton in the last quarter-final on Thursday, followed by the semi-final draw."
+      ],
+      "content": "<h2>Nairobi United beat Leopards in Embu</h2><p>Nairobi United beat AFC Leopards 2-1 at Moi Stadium in Embu on Wednesday, December 16, in the FKF Premier League. It was Leopards' third league defeat in a row. Citizen Digital reported it was Nairobi United's first ever win over Ingwe.</p><p>Benson Omalla opened the scoring before half-time and Nairobi United added a second goal after the break. Sam Ssenyonjo pulled one back for Leopards in stoppage time. Outlets gave different accounts of who scored Nairobi United's second goal.</p><p>The win lifts Nairobi United to fourth place on 19 points, one point above sixth-placed Leopards, Capital FM reported.</p><p>Other FKF Premier League results on Wednesday:</p><ul><li>Murang'a SEAL 1-1 Kakamega Homeboyz</li><li>Posta Rangers 2-1 Migori Youth</li><li>Mathare United 1-0 Mombasa United</li></ul><h2>SportPesa signs Ksh650m deal with rugby union</h2><p>Betting firm SportPesa on Wednesday renewed its sponsorship of the Kenya Rugby Union in a deal worth Ksh650 million over five years, KBC and Pulse reported. The money is split as follows:</p><ul><li>Ksh410 million for the national sevens team, Shujaa, and the Morans</li><li>Ksh200 million for the men's and women's National Sevens Circuit</li><li>Ksh40 million to promote the HSBC SVNS 2 tournament in Nairobi on January 23–24, 2027, at Raila Odinga International Stadium</li></ul><p>SportPesa CEO Ronald Karauri and KRU chair Harriet Okatch spoke at the launch.</p><h2>Kenya keep EALA Games volleyball title</h2><p>Kenya's team kept the men's volleyball title at the East African Legislative Assembly Games, which ended this week, The Standard reported. Dan Wanyama was named the most valuable player. Kenya also won the men's darts team trophy, while Tanzania won the football.</p><h2>Liverpool and Palace into Carabao Cup semis</h2><p>Liverpool beat Bournemouth 4-2 at Anfield on Wednesday to reach the Carabao Cup semi-finals. James McConnell scored in the 36th minute, Víctor Muñoz scored twice, in the 40th and 50th minutes, and Trey Nyoni added a fourth in the 58th. Bafodé Diakité and Amine Adli scored for Bournemouth in the second half.</p><p>Crystal Palace beat Sunderland 1-0 at Selhurst Park. Quinten Timber scored his first Palace goal in the 42nd minute from an Eddie Nketiah pass. Sunderland's Jules Ahoka had a goal ruled out for offside. Palace manager Thomas Frank made nine changes and said it was the club's first semi-final in 15 years, Sky Sports reported.</p><p>Manchester City are already through after scoring five against Bradford City on Tuesday. The two-legged semi-finals are played in early 2027, and the final is at Wembley on Sunday, March 21.</p><h2>Coming up</h2><ul><li><strong>Thursday, Dec 17:</strong> Fleetwood Town v Everton, Carabao Cup quarter-final, 12pm Pacific / 11pm Kenya, followed by the semi-final draw</li><li><strong>Saturday, Dec 19:</strong> Brentford v Newcastle, 4:30am Pacific / 3:30pm Kenya</li><li><strong>Saturday, Dec 19:</strong> Manchester City v Hull, Bournemouth v Coventry, Leeds v Fulham, 7am Pacific / 6pm Kenya</li><li><strong>Saturday, Dec 19:</strong> Liverpool v Tottenham, 9:30am Pacific / 8:30pm Kenya</li></ul>",
+      "sources": [
+        {
+          "outlet": "Capital FM",
+          "title": "Nairobi United hand Leopards third straight defeat to climb to fourth",
+          "url": "https://capitalfm.africa/nairobi-united-hand-leopards-third-straight-defeat-to-climb-to-fourth/",
+          "date": "2026-12-16"
+        },
+        {
+          "outlet": "Citizen Digital",
+          "title": "Nairobi United deepen AFC Leopards slump as Posta rally to beat Migori",
+          "url": "https://citizen.digital/article/nairobi-united-deepen-afc-leopards-slump-as-posta-rally-to-beat-migori-n395747",
+          "date": "2026-12-16"
+        },
+        {
+          "outlet": "KBC",
+          "title": "SportPesa unveils Ksh 650 million 5-year sponsorship for KRU",
+          "url": "https://www.kbc.co.ke/sportpesa-unveils-ksh-650-million-5-year-sponsorship-for-kru/",
+          "date": "2026-12-16"
+        },
+        {
+          "outlet": "The Standard",
+          "title": "Kenya retains volleyball and darts crowns as EALA Games champions call for sustainable funding",
+          "url": "https://www.standardmedia.co.ke/sports/article/2001564426/kenya-retains-volleyball-and-darts-crowns-as-eala-games-champions-call-for-sustainable-funding",
+          "date": "2026-12-16"
+        },
+        {
+          "outlet": "Sky Sports",
+          "title": "Liverpool vs Bournemouth report",
+          "url": "https://www.skysports.com/football/liverpool-vs-bournemouth/report/579050",
+          "date": "2026-12-16"
+        },
+        {
+          "outlet": "ESPN",
+          "title": "Liverpool v Bournemouth match report",
+          "url": "https://www.espn.com/soccer/report/_/gameId/401932187",
+          "date": "2026-12-16"
+        },
+        {
+          "outlet": "Sky Sports",
+          "title": "Crystal Palace vs Sunderland report",
+          "url": "https://www.skysports.com/football/c-palace-vs-sunderland/report/579048",
+          "date": "2026-12-16"
+        }
+      ],
+      "date": "2026-12-17T00:16:49Z",
+      "id": "2026-12-17-sports-roundup-nairobi-united-sink-leopards-liverpool-palace",
+      "image": "images/2026-12-17-sports-roundup-nairobi-united-sink-leopards-liverpool-palace.jpg",
+      "image_alt": "KASS-mtv news graphic: Sports roundup: Nairobi United sink Leopards; Liverpool, Palace reach semis"
+    },
+    {
+      "title": "World roundup: Tanker sinks off Djibouti as oil jumps on new Hormuz claims",
+      "slug": "world-roundup-tanker-sinks-off-djibouti-oil-jumps",
+      "category": "News",
+      "tags": [
+        "Djibouti",
+        "Strait of Hormuz",
+        "Oil prices",
+        "Ukraine",
+        "Sudan"
+      ],
+      "key_points": [
+        "A tanker sank after being hit by a projectile off Djibouti on Wednesday; 19 crew were rescued and four are missing.",
+        "Iran's Revolutionary Guards claimed four tankers were on fire in Hormuz; Brent crude rose 3.6% to $86.18.",
+        "Russia and Ukraine swapped 1,000 more prisoners, taking the two-day exchange to about 2,000.",
+        "G7 countries urged restraint over a reported military build-up on the Sudan–Ethiopia border."
+      ],
+      "content": "<h2>Tanker sinks in the Gulf of Aden</h2><p>A tanker sank on Wednesday after it was struck by an unknown projectile about 33 nautical miles northeast of Djibouti, near the Bab al-Mandeb strait. The UK Maritime Trade Operations centre (UKMTO) reported the attack at 13:37 GMT and said there were multiple casualties.</p><p>Twenty-three crew were on board. A passing sailing yacht picked up 19 of them and four are missing, Al Jazeera and gCaptain reported, citing a security firm and a statement reported by AFP. UKMTO did not name the ship. Security firms identified it as the Dominica-flagged <em>Lilac</em>. Al Jazeera reported that it is owned by a Saudi company.</p><p>No group has claimed the attack. Analysts quoted by Al Jazeera said it matched the kind of ship Yemen's Houthis have targeted before, but that has not been confirmed. The last confirmed Houthi attack on a merchant ship was on August 24. Djibouti's coast guard is leading the search, and UKMTO has told ships to pass through the area with caution.</p><h2>Iran claims four tankers on fire</h2><p>Iran's Revolutionary Guards navy said on Wednesday that four oil tankers were burning in the Strait of Hormuz, two of them under US protection, and announced what it called a “new phase of management” of the waterway. Reuters said it could not verify the claim. The US Central Command has said the main shipping routes were cleared of mines by US forces earlier this year.</p><p>UKMTO separately reported a tanker attacked near Basra in Iraq, and Reuters reported a ship hit east of Saudi Arabia.</p><p>Oil prices rose a day after closing at four-month lows. Brent crude settled at $86.18 a barrel, up $3.01 or 3.6 per cent, and US crude settled at $78.34, according to Reuters. A surprise fall in US crude stocks also pushed prices up.</p><h2>Ukraine and Russia finish prisoner swap</h2><p>Russia and Ukraine exchanged 1,000 more prisoners on Wednesday at the Belarus–Ukraine border, bringing the two-day swap to about 2,000, Reuters reported. That is below the 3,404 figure US President Donald Trump had cited. US envoys Steve Witkoff and Jared Kushner attended, and the US and the United Arab Emirates helped broker the deal. Kushner called it “a great breakthrough”.</p><p>Ukrainian negotiator Davyd Arakhamia said a preliminary deal had been reached to swap about 700 more prisoners before the end of the year. Russia has announced three 48-hour truces over Christmas and New Year, which Kyiv supports, though the dates have not been set.</p><p>President Volodymyr Zelenskyy told Reuters he would step down if that would end the war. A day earlier Trump had accused him of not wanting peace.</p><h2>G7 warns over Sudan–Ethiopia border</h2><p>The G7 and partners including the European Union said on Wednesday they were concerned by reports of fighters and weapons gathering along the border between Sudan and Ethiopia. The statement, issued through the British embassy in Addis Ababa, urged all sides to “exercise maximum restraint”.</p><p>On Monday Sudan's foreign ministry said fighters of the Rapid Support Forces (RSF) were gathering inside Ethiopia, across from Sudan's Gedaref State. Three residents told Reuters RSF fighters were present. Ethiopia rejects the claim and accuses Khartoum of backing Ethiopian rebels, which Sudan denies. Neither government nor the RSF responded to Reuters.</p>",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Oil tanker sunk, four crew missing after attack off Djibouti",
+          "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti",
+          "date": "2026-12-16"
+        },
+        {
+          "outlet": "gCaptain",
+          "title": "Tanker sinks after attack off Djibouti, multiple casualties reported",
+          "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/",
+          "date": "2026-12-16"
+        },
+        {
+          "outlet": "MarineLink / Reuters",
+          "title": "Iran announces new phase of management, four tankers on fire",
+          "url": "https://www.marinelink.com/news/iran-announces-new-phase-management-four-545143",
+          "date": "2026-12-16"
+        },
+        {
+          "outlet": "Korea Times / Reuters",
+          "title": "Oil climbs over 3% on surprise US crude draw, Middle East tanker attacks",
+          "url": "https://www.koreatimes.co.kr/world/20261217/oil-climbs-over-3-on-surprise-us-crude-draw-middle-east-tanker-attacks",
+          "date": "2026-12-16"
+        },
+        {
+          "outlet": "Irish Times / Reuters",
+          "title": "Ukraine and Russia swap 1,000 more prisoners as US envoys claim diplomacy victory",
+          "url": "https://www.irishtimes.com/world/europe/2026/12/16/ukraine-and-russia-swap-1000-more-prisoners-as-us-envoys-claim-diplomacy-victory/",
+          "date": "2026-12-16"
+        },
+        {
+          "outlet": "Arab News / Reuters",
+          "title": "G7 countries concerned by reported military build-up along Sudan-Ethiopia border",
+          "url": "https://www.arabnews.com/world/g7-countries-concerned-by-reported-military-build-up-along-sudan-ethiopia-border-3016740",
+          "date": "2026-12-16"
+        },
+        {
+          "outlet": "The Star",
+          "title": "G7 raises concern over reported military build-up on Ethiopia-Sudan border",
+          "url": "https://www.the-star.co.ke/news/2026-12-16-g7-raises-concern-over-reported-military-build-up-on-ethiopia-sudan-border",
+          "date": "2026-12-16"
+        }
+      ],
+      "date": "2026-12-17T00:16:49Z",
+      "id": "2026-12-17-world-roundup-tanker-sinks-off-djibouti-as-oil",
+      "image": "images/2026-12-17-world-roundup-tanker-sinks-off-djibouti-as-oil.jpg",
+      "image_alt": "KASS-mtv news graphic: World roundup: Tanker sinks off Djibouti as oil jumps on new Hormuz claims"
+    },
+    {
+      "title": "JKIA opens self-service e-gates for Kenyans as diaspora heads home",
+      "slug": "jkia-opens-e-gates-for-kenyan-citizens",
+      "category": "Diaspora",
+      "tags": [
+        "JKIA",
+        "Kipchumba Murkomen",
+        "Davis Chirchir",
+        "Immigration",
+        "Nairobi"
+      ],
+      "key_points": [
+        "Ten automated e-gates were switched on at JKIA Terminal 1A on Wednesday, December 16.",
+        "The pilot is open only to eligible Kenyan citizens, who must first enrol their biometrics once at JKIA.",
+        "Officials say clearance takes under a minute; Capital FM reported about 30 seconds and Citizen Digital 17 seconds.",
+        "The government plans to extend the gates to other entry points later, without naming them yet."
+      ],
+      "content": "<p>Kenyans flying into or out of Nairobi this Christmas can now clear immigration at self-service gates at Jomo Kenyatta International Airport, after the government switched on 10 automated e-gates on Wednesday, December 16.</p><p>The gates were commissioned at Terminal 1A by Interior Cabinet Secretary Kipchumba Murkomen and Roads and Transport Cabinet Secretary Davis Chirchir. Immigration Principal Secretary Belio Kipsang also attended. The project was delivered by the Kenya Airports Authority and the Directorate of Immigration Services, Capital FM reported.</p><p>Five gates serve departing passengers and five serve arrivals, according to Capital FM. Two new 3D security screening machines were also installed.</p><h2>Who can use the gates</h2><p>For now the gates are a pilot open only to eligible Kenyan citizens, Citizen Digital and People Daily reported. Capital FM said the first phase covers citizens aged 16 to 60 who hold the chip-enabled e-passport.</p><p>A traveller must first enrol once at JKIA, where an immigration officer takes their biometric details. After that, they can use the gates on later trips without queuing at a counter.</p><p>People Daily noted that full eligibility rules had not yet been published. None of the reports said whether Kenyans who also hold a foreign passport, or travellers using a foreign passport, can enrol. Kenyans in the US who plan to use the gates should check with the Directorate of Immigration Services or at the JKIA enrolment desk.</p><h2>How fast it is</h2><p>Officials say the gates cut clearance to under a minute, but the outlets gave different figures. Capital FM reported about 30 seconds per traveller. Citizen Digital reported 17 seconds.</p><p>Murkomen said officers would only step in when something goes wrong. “There will be no human intervention unless there is a technical issue,” he said, as quoted by Citizen Digital.</p><p>Chirchir linked the gates to JKIA's bid to win more transit traffic. “Every minute we save a passenger strengthens the case for airlines to route through Nairobi,” he said, according to Capital FM.</p><h2>A crowded airport</h2><p>JKIA handled 8.8 million passengers in 2025, above its design capacity of 7.5 million, and expects more than 10 million this year, Capital FM reported. Kenya Airports Authority Managing Director Moses Wekesa was among the officials at the launch. A new terminal is expected by 2030, according to Capital FM.</p><p>The launch comes at the start of the festive season, when thousands of Kenyans living in the US, the UK and the Gulf travel home.</p><p>Citizen Digital reported that Kenya is joining eight other African countries that already use similar technology.</p><h2>What comes next</h2><p>The government says the gates will be rolled out to other airports and border points under the Integrated Border Management System. No dates or locations have been announced. Capital FM reported that the 100ml limit on liquids in hand luggage stays in place.</p>",
+      "sources": [
+        {
+          "outlet": "Capital FM",
+          "title": "JKIA introduces e-gates to cut immigration clearance to 30 seconds",
+          "url": "https://capitalfm.africa/jkia-introduces-e-gates-to-cut-immigration-clearance-to-30-seconds/",
+          "date": "2026-12-16"
+        },
+        {
+          "outlet": "Citizen Digital",
+          "title": "JKIA rolls out e-gates to cut immigration clearance time to 17 seconds",
+          "url": "https://citizen.digital/article/jkia-rolls-out-e-gates-to-cut-immigration-clearance-time-to-17-seconds-n395751",
+          "date": "2026-12-16"
+        },
+        {
+          "outlet": "People Daily",
+          "title": "JKIA e-gates: What Kenyans must do before using the new passport gates",
+          "url": "https://peopledaily.digital/news/jkia-e-gates-what-kenyans-must-do-before-using-the-new-passport-gates",
+          "date": "2026-12-16"
+        }
+      ],
+      "date": "2026-12-17T00:16:49Z",
+      "id": "2026-12-17-jkia-opens-self-service-e-gates-for-kenyans-as-diaspora",
+      "image": "images/2026-12-17-jkia-opens-self-service-e-gates-for-kenyans-as-diaspora.jpg",
+      "image_alt": "KASS-mtv news graphic: JKIA opens self-service e-gates for Kenyans as diaspora heads home"
+    },
+    {
+      "title": "Mbadi defends Sh39bn spending blocked by Controller of Budget",
+      "slug": "mbadi-defends-sh39bn-spending-blocked-by-controller-of-budget",
+      "category": "Politics",
+      "tags": [
+        "John Mbadi",
+        "Margaret Nyakang'o",
+        "Controller of Budget",
+        "National Treasury",
+        "Article 223"
+      ],
+      "key_points": [
+        "Treasury CS John Mbadi approved about Sh38.9 billion of spending outside the budget between July and September 2026.",
+        "Controller of Budget Margaret Nyakang'o has not authorised withdrawal of the money, saying it undermines budget credibility.",
+        "On Wednesday Mbadi said Article 223 of the Constitution gives him that power and challenged critics to name any abuse.",
+        "Under Article 223, Parliament must later approve such spending."
+      ],
+      "content": "<p>Treasury Cabinet Secretary John Mbadi on Wednesday defended his approval of about Sh39 billion in spending that was not in the budget, days after Controller of Budget Margaret Nyakang'o refused to release the money.</p><p>The dispute sets the Treasury against an independent constitutional office less than eight months before the August 2027 general election.</p><h2>What the Controller of Budget found</h2><p>Dr Nyakang'o's latest Budget Implementation Review Report, covering July to September 2026, shows Mbadi approved Sh38.90 billion under Article 223 of the Constitution, The Star reported on Sunday. Of that, Sh26.59 billion was for recurrent spending and Sh12.32 billion for development.</p><p>Article 223 allows the government to spend money not yet approved by Parliament in limited cases. Parliament must approve the spending afterwards.</p><p>The requests were approved in August and September. According to The Star, the report's column for withdrawals approved by the Controller is blank for every item. Kenyans.co.ke reported that the money was meant for 12 ministries and agencies, and that they had not answered the Controller's questions to her satisfaction by September 30.</p><p>The items listed by The Star include:</p><ul><li>Sh5.3 billion for drought relief under the State Department for Special Programmes</li><li>Sh3.13 billion for roads</li><li>Sh2.9 billion to settle a Kenya Airways loan, approved on September 29</li><li>Sh2.8 billion for the petroleum sector</li><li>Sh105.6 million for the campaign of a Supreme Court judge seeking a seat at the International Criminal Court</li></ul><p>In her report, Dr Nyakang'o said Article 223 should not be used for costs that could have been foreseen and planned for. She warned that the practice “undermines budget credibility”.</p><h2>Mbadi's response</h2><p>Speaking on Wednesday, Mbadi said the Constitution gives the Treasury CS the power to allocate money while waiting for Parliament's approval when a need comes up, Kenyans.co.ke reported.</p><p>He said ministries sometimes ask for extra money adding up to about a trillion shillings, and that he approves only around Sh50 billion to Sh60 billion of it. He told critics to point to a specific case of abuse. He also said a former Treasury CS had used the same provision to pay compensation for the Ruaraka land without facing similar criticism.</p><p>Mbadi said government officials should not fight in public, according to Kenyans.co.ke.</p><p>The Treasury had earlier said the spending was less than one per cent of the national budget and well within the 10 per cent limit set by Article 223, The Star reported.</p><h2>What happens next</h2><p>Under Article 223, the Treasury must seek Parliament's approval for the money, normally through a supplementary budget. No date for that has been reported, and none of the outlets reported a reply from Dr Nyakang'o to Mbadi's remarks by Wednesday night.</p>",
+      "sources": [
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "CS Mbadi fires back after Controller of Budget declines to approve Ksh39B spending",
+          "url": "https://www.kenyans.co.ke/news/130333-cs-mbadi-fires-back-after-controller-budget-declines-approve-ksh-39b-spending",
+          "date": "2026-12-16"
+        },
+        {
+          "outlet": "The Star",
+          "title": "Treasury approves Sh39bn extra spending without CoB clearance",
+          "url": "https://www.the-star.co.ke/news/2026-12-13-treasury-approves-sh39bn-extra-spending-without-cob-clearance",
+          "date": "2026-12-13"
+        }
+      ],
+      "date": "2026-12-17T00:16:49Z",
+      "id": "2026-12-17-mbadi-defends-sh39bn-spending-blocked-by-controller-of",
+      "image": "images/2026-12-17-mbadi-defends-sh39bn-spending-blocked-by-controller-of.jpg",
+      "image_alt": "KASS-mtv news graphic: Mbadi defends Sh39bn spending blocked by Controller of Budget"
+    },
+    {
       "title": "South Africa roundup: Cachalia warns of criminalised politics; ConCourt closes rape loophole",
       "slug": "south-africa-roundup-cachalia-madlanga-concourt-rape-loophole",
       "category": "News",
@@ -2294,458 +2679,7 @@
       "id": "2026-12-12-trump-orders-visa-officers-to-weigh-applicants-hostility",
       "image": "images/2026-12-12-trump-orders-visa-officers-to-weigh-applicants-hostility.jpg",
       "image_alt": "KASS-mtv news graphic: Trump orders visa officers to weigh applicants' 'hostility' toward Americans"
-    },
-    {
-      "title": "Bay Area Kenyans vow to keep funding Sifuna after 17-day US tour",
-      "slug": "bay-area-kenyans-back-sifuna-after-us-tour",
-      "category": "Community",
-      "tags": [
-        "Edwin Sifuna",
-        "Oakland",
-        "Kenyan diaspora",
-        "Linda Mwananchi Movement",
-        "California"
-      ],
-      "key_points": [
-        "Kenyans in Northern California say they will keep sending small donations and organising for Nairobi Senator Edwin Sifuna.",
-        "Sifuna's US tour ran from November 21 to early December and covered six states and Washington, D.C.",
-        "Diaspora members used the town halls to complain about slow ID services and understaffed Kenyan missions in the US.",
-        "Critics questioned the size of the delegation and said the tour looked like fundraising for the 2027 election."
-      ],
-      "content": "<p>Kenyans in Northern California say they will keep sending money and organising for Nairobi Senator Edwin Sifuna, days after his 17-day tour of the United States ended in the Bay Area, Minnesota-based diaspora newspaper Mshale reported on Thursday, December 11.</p><p>The pledges came out of a town hall and fundraising dinner in Oakland on Saturday, December 5. Kenyans from across Northern California attended. According to Mshale, town hall tickets started at $100. Dinner seats cost $300, and some tickets went for as much as $1,000.</p><p>Sifuna is seen as a possible challenger to President William Ruto in the August 2027 General Election. He fronts the Linda Mwananchi Movement (LMM). Mshale reported that the movement won formal recognition as a political party on December 4, the day before the Oakland event.</p><h2>The organisers in California</h2><p>Mshale named King'ori G. Kanyi as one of the people behind the Bay Area visit. He chairs the Kenya Public Action Committee (KENPAC), a California-based group. Kanyi told the paper that people were giving small amounts because they were tired of politics paid for with ill-gotten money.</p><p>Dr. Wanjiru wa Kimani, who works in finance, and Dr. Kimani Kamau also worked to bring the senator to the region. Wanjiru wa Kimani told Mshale it was the first time she and her husband could say they backed the same politician.</p><p>Kelly Walubengo, a businessman, offered office space for an LMM chapter in Sacramento, according to the paper.</p><p>Sifuna urged donors to use their influence back home and press relatives to register as voters. \"People tend to listen to people who send them money,\" he told Mshale.</p><h2>Six states and the capital</h2><p>The tour opened in New Jersey on November 21, where an LMM office was opened in Hackettstown, Mwakilishi reported. It went on to a town hall in Allentown, Pennsylvania, then to Maryland and Washington, D.C.</p><p>In Texas, the delegation held a Thanksgiving dinner in Dallas and a town hall in Houston. It then moved to the Seattle area, including a gala in Renton on December 3 and 4, before ending in California. Mwakilishi said the last event was a dinner for Kenyan professionals in Silicon Valley on December 7.</p><p>Sifuna had told Radio Citizen he planned to spend about 10 days in the US. On December 8 he posted on social media: \"Thank you, America. Twende home sasa.\" Citizen Digital reported that he would take his campaign to Eldoret next.</p><h2>Complaints about embassy services</h2><p>Kenyans at several stops used the meetings to raise problems with government services abroad, Mwakilishi reported. They spoke of understaffed missions, long waits for identity documents and poor service at the embassy in Washington and the consulates in New York and Los Angeles.</p><p>Others asked about Kenyans caught up in the Russia-Ukraine war, the Social Health Authority (SHA) and the high cost of sending money home. Some said politicians treat the diaspora as a source of cash at election time and ignore its everyday problems.</p><p>Not everyone welcomed the tour. Mwakilishi said some commentators questioned its timing, the size of the delegation and its value given how few Kenyans abroad are registered to vote. Some observers said the pledges collected showed it was a fundraising trip, which his supporters denied. Sifuna said the tour was organised by Kenyans in the US and that they have a right to engage their leaders.</p><p>Kenyans abroad are on course to send home more than $5 billion this year, nearly half of it from the United States, according to Mshale.</p><p>Sifuna apologised to supporters in states he did not visit, including Minnesota, Mshale reported. He said he would prioritise those places if he returns to the US as a candidate.</p>",
-      "sources": [
-        {
-          "outlet": "Mshale",
-          "title": "Kenyans in the United States vow to keep Sen. Edwin Sifuna's flame burning",
-          "url": "https://mshale.com/2026/12/11/edwin-sifuna-kenyan-diaspora-support/",
-          "date": "2026-12-11"
-        },
-        {
-          "outlet": "Mwakilishi",
-          "title": "Sifuna Returns to Kenya After 17-Day US Tour, Heads to Eldoret",
-          "url": "https://mwakilishi.com/news/2026-12-08/sifuna-returns-to-kenya-after-17-day-us-tour-heads-to-eldoret",
-          "date": "2026-12-08"
-        },
-        {
-          "outlet": "Citizen Digital",
-          "title": "Sifuna concludes 17-day U.S tour",
-          "url": "https://citizen.digital/article/sifuna-concludes-17-day-us-tour-n395269",
-          "date": "2026-12-08"
-        },
-        {
-          "outlet": "Mwakilishi",
-          "title": "Kenyans in US Demand Better Embassy Services During Sifuna Tour",
-          "url": "https://mwakilishi.com/news/2026-12-06/kenyans-in-us-demand-better-embassy-services-during-sifuna-tour",
-          "date": "2026-12-06"
-        }
-      ],
-      "date": "2026-12-12T13:48:05Z",
-      "id": "2026-12-12-bay-area-kenyans-vow-to-keep-funding-sifuna",
-      "image": "images/2026-12-12-bay-area-kenyans-vow-to-keep-funding-sifuna.jpg",
-      "image_alt": "KASS-mtv news graphic: Bay Area Kenyans vow to keep funding Sifuna after 17-day US tour"
-    },
-    {
-      "title": "South Africa roundup: Phala Phala probe revived, fuel outlook unclear, KZN captain held",
-      "slug": "south-africa-roundup-phala-phala-fuel-kzn-captain",
-      "category": "News",
-      "tags": [
-        "South Africa",
-        "Cyril Ramaphosa",
-        "Phala Phala",
-        "KwaZulu-Natal",
-        "Fuel prices"
-      ],
-      "key_points": [
-        "Parliament's Phala Phala impeachment committee can keep working while the MK party and UAT appeal to the Constitutional Court.",
-        "A temporary fuel levy cut ends on 5 January, adding R1 a litre to petrol and R1.50 to diesel from 6 January.",
-        "Early forecasts for January pump prices disagree, from a further petrol cut to a small increase.",
-        "A 54-year-old police captain in Madadeni, KwaZulu-Natal, was arrested over the 2021 murder of a taxi boss."
-      ],
-      "content": "<h2>Phala Phala impeachment committee gets a second life</h2><p>Parliament's committee looking into whether President Cyril Ramaphosa should be removed from office over the Phala Phala affair is back at work. Its counsel told members on Thursday, 10 December, that a pending appeal keeps the committee alive.</p><p>On 25 November the Western Cape High Court set aside the report of the independent Section 89 panel. That panel had found Ramaphosa had a case to answer over the theft of US$580,000 in foreign currency from his Phala Phala farm in Limpopo in February 2020. Ramaphosa has denied wrongdoing. The ruling would have ended the impeachment process.</p><p>The MK party and the United Africans Transformation (UAT) have since asked the Constitutional Court for leave to appeal directly. Advocate Kameel Premhid, the committee's counsel, said the applications suspend the High Court ruling until they are decided, The Citizen and TimesLIVE reported. He told members the committee \"can continue as a body\".</p><p>Premhid also warned against calling witnesses or holding public hearings for now. He said that could push Ramaphosa to seek urgent relief in court. The committee, chaired by Rise Mzansi MP Makashule Gana, will instead finish its terms of reference.</p><p>It will not appoint an evidence leader yet. The African Legal Professionals' Association (ALPA) is appealing a separate ruling on the committee's decision to withdraw advocate Madonsela SC from that role. The committee voted 12 to 2 to oppose ALPA's appeal. ANC, DA, IFP and ACDP members voted in favour, the two EFF members voted against and MK and UAT abstained, according to TimesLIVE. The Constitutional Court has not said when it will rule.</p><h2>Fuel levy relief ends as January price forecasts split</h2><p>Motorists face the end of a temporary cut to the general fuel levy on 5 January. From 6 January the levy goes back up by R1 a litre for petrol and R1.50 for diesel, ending relief the National Treasury introduced in November. Petrol fell by R3.52 a litre in December.</p><p>Forecasts for January differ widely. Eyewitness News reported on 8 December that early Central Energy Fund figures pointed to a petrol cut of up to R2.79 a litre before the levy returns. It said 95 unleaded could end up about R1.79 cheaper. Cars.co.za, using data up to 7 December, put forward a scenario in which petrol rises by 29 to 39 cents once the levy is added back, while wholesale diesel falls by 27 to 44 cents. Both outlets said their numbers were not official. The Department of Mineral and Petroleum Resources normally confirms the adjustment shortly before the new prices take effect.</p><p>The rand was trading at about R17.48 to the US dollar on Saturday, according to BusinessTech, citing Reuters. Stats SA will release November consumer inflation figures on Tuesday, 15 December, and producer inflation on Thursday, 17 December.</p><h2>KwaZulu-Natal police captain arrested over taxi boss murder</h2><p>A 54-year-old police captain from Madadeni, near Newcastle in KwaZulu-Natal, has been arrested in connection with the 2021 murder of a taxi boss, eNCA and SABC News reported on Saturday. Police have not named the officer or the victim.</p><p>According to eNCA, the arrest came during a joint operation led by the National Cash-In-Transit Task Team. Investigators found evidence linked to the murder case at the captain's home, although he was not assigned to the investigation, eNCA said. Police also said he had been registering criminal cases from his home instead of at a police station.</p><p>The captain will also face a charge of defeating the ends of justice. He is expected to appear in the Madadeni Magistrate's Court on Monday, 14 December. He has not yet pleaded and is presumed innocent.</p>",
-      "sources": [
-        {
-          "outlet": "TimesLIVE",
-          "title": "Phala Phala impeachment committee now back at work",
-          "url": "https://www.timeslive.co.za/news/2026-12-10-phala-phala-impeachment-committee-now-back-at-work/",
-          "date": "2026-12-10"
-        },
-        {
-          "outlet": "The Citizen",
-          "title": "Ramaphosa's Phala Phala saga not dead yet as parties appeal to ConCourt",
-          "url": "https://www.citizen.co.za/news/ramaphosa-phala-phala-report-appeal-oncourt/",
-          "date": "2026-12-11"
-        },
-        {
-          "outlet": "IOL",
-          "title": "Phala Phala inquiry: Why Parliament is opposing one appeal and preparing for another",
-          "url": "https://iol.co.za/news/politics/2026-12-11-phala-phala-inquiry-why-parliament-is-opposing-one-appeal-and-preparing-for-another/",
-          "date": "2026-12-11"
-        },
-        {
-          "outlet": "EWN",
-          "title": "Petrol and diesel prices could drop again in January",
-          "url": "https://www.ewn.co.za/petrol-and-diesel-prices-could-drop-again-in-january/",
-          "date": "2026-12-08"
-        },
-        {
-          "outlet": "Cars.co.za",
-          "title": "January 2027 fuel price: Why petrol may become more expensive",
-          "url": "https://www.cars.co.za/motoring-news/january-2027-fuel-price-why-petrol-may-become-more-expensive/367663/",
-          "date": "2026-12-09"
-        },
-        {
-          "outlet": "BusinessTech",
-          "title": "Warning for motorists in South Africa, and South African ambassador to the United States in hot water",
-          "url": "https://businesstech.co.za/news/5-things/888731/warning-for-motorists-in-south-africa-and-south-african-ambassador-to-the-united-states-in-hot-water/",
-          "date": "2026-12-12"
-        },
-        {
-          "outlet": "eNCA",
-          "title": "Madadeni police officer arrested for 2021 murder",
-          "url": "https://www.enca.com/news-top-stories/madadeni-police-officer-arrested-2021-murder",
-          "date": "2026-12-12"
-        },
-        {
-          "outlet": "SABC News",
-          "title": "KZN police captain arrested over murder of Madadeni taxi boss",
-          "url": "https://www.sabcnews.com/sabcnews/kzn-police-captain-arrested-over-murder-of-madadeni-taxi-boss/",
-          "date": "2026-12-12"
-        }
-      ],
-      "date": "2026-12-12T13:48:05Z",
-      "id": "2026-12-12-south-africa-roundup-phala-phala-probe-revived-fuel",
-      "image": "images/2026-12-12-south-africa-roundup-phala-phala-probe-revived-fuel.jpg",
-      "image_alt": "KASS-mtv news graphic: South Africa roundup: Phala Phala probe revived, fuel outlook unclear, KZN captain held"
-    },
-    {
-      "title": "South Africa roundup: Envoy's US minerals offer had no mandate, Lamola says",
-      "slug": "south-africa-roundup-envoy-us-minerals-offer",
-      "category": "News",
-      "tags": [
-        "South Africa",
-        "Ronald Lamola",
-        "Roelf Meyer",
-        "Madlanga Commission",
-        "Nigeria"
-      ],
-      "key_points": [
-        "Foreign minister Ronald Lamola said ambassador Roelf Meyer sent trade proposals to Washington without a government mandate.",
-        "Minister Khumbudzo Ntshavheni told the Madlanga commission she asked the intelligence watchdog to pause a probe, not drop it.",
-        "Nigeria demanded justice after its citizen Peter Nonso Nnondu was shot by South African police.",
-        "Mining output fell 7.3% year on year in October, led by coal."
-      ],
-      "content": "<h2>Ambassador's minerals offer to the US had no mandate</h2><p>South Africa's ambassador to the United States, Roelf Meyer, sent trade proposals to Washington that had not been approved by the government, Foreign Minister Ronald Lamola told reporters on Friday, December 11. The Financial Times first reported the proposals.</p><p>According to IOL and BusinessDay, the package offered the US first opportunity to bid for South African chrome, manganese, vanadium and platinum-group metals. South Africa would also buy up to 3 million tonnes a year of US liquefied natural gas for 20 years, worth about $31 billion. BusinessDay reported that it asked Washington to delay South Africa's removal from the AGOA duty-free trade programme, due on January 1, 2027, by six months.</p><p>“At this stage, all those issues have not yet been processed here at Dirco,” Lamola said, BusinessDay reported. He said Meyer had promised to use official channels in future and that he still has confidence in him. Lamola added that minerals must be processed at home before export, and that South Africa will not take part in the G20 summit in Miami next week. Meyer and the US government had not commented publicly.</p><h2>Ntshavheni defends pausing intelligence probe</h2><p>Khumbudzo Ntshavheni, the Minister in the Presidency responsible for state security, testified on Friday before the Madlanga commission, which is investigating crime, political interference and corruption in the justice system.</p><p>She said she had asked Inspector-General of Intelligence Imtiaz Fazel to put his probe into an operation to clean up the criminal justice system on hold. “It was a deferment and not a refusal,” she said, IOL reported. She told the commission that the probe could have put operatives, witnesses and investigators at risk, Daily Maverick reported. Fazel was suspended by President Cyril Ramaphosa in October 2025 and is challenging that in court.</p><p>Ntshavheni also said a 2025 intelligence briefing linked senior political figures to criminal networks, without naming anyone, according to IOL. Police Minister Firoz Cachalia is due to testify on Tuesday, December 15. The commission's final report is due to Ramaphosa by January 25, 2027.</p><h2>Nigeria demands justice over police shooting</h2><p>Nigeria's High Commission in Pretoria has called the death of Nigerian citizen Peter Nonso Nnondu an extra-judicial killing and demanded justice. Nigeria's consul general, Ninikanwa Okey-Uche, told the BBC that he was arrested on December 8 on suspicion of drug possession, that no drugs were found, and that police shot him as he fled across a river. His body was later found in the river. South African police had not publicly responded.</p><p>The High Commission says more than 120 Nigerians have been killed in South Africa in four years. It urged Nigerians to stay calm. On Friday Lamola said he was taken aback by the High Commission's statements and would raise the matter with Abuja, The Citizen reported.</p><h2>Mining output falls 7.3%</h2><p>Statistics South Africa said mining production fell 7.3% in October compared with a year earlier, The National reported. Coal, down 9.8%, was the biggest drag. Output rose 4.2% from September. Real wholesale sales fell 3.7% year on year, IOL reported.</p><p>The rand was little changed at about 17.61 to the dollar on Friday morning, Reuters reported. November inflation figures are due on Tuesday, December 15.</p>",
-      "sources": [
-        {
-          "outlet": "IOL",
-          "title": "Roelf Meyer offered US R545 billion of SA's minerals without government approval says Lamola",
-          "url": "https://iol.co.za/news/south-africa/2026-12-11-roelf-meyer-offered-us-r545-billion-of-sas-minerals-without-government-approval-says-lamola/",
-          "date": "2026-12-11"
-        },
-        {
-          "outlet": "BusinessDay",
-          "title": "Roelf Meyer's minerals proposal to the US awaits Pretoria's approval",
-          "url": "https://www.businessday.co.za/news/2026-12-11-roelf-meyers-minerals-proposal-to-the-us-awaits-pretorias-approval/",
-          "date": "2026-12-11"
-        },
-        {
-          "outlet": "The Citizen",
-          "title": "SA keeps US talks open but rules out deals that compromise its sovereignty, Lamola says",
-          "url": "https://www.citizen.co.za/news/sa-keeps-us-talks-open-but-rules-out-deals-that-compromise-its-sovereignty-lamola-says/",
-          "date": "2026-12-11"
-        },
-        {
-          "outlet": "IOL",
-          "title": "Senior politicians linked to criminal underworld, Ntshavheni tells Madlanga inquiry",
-          "url": "https://iol.co.za/news/politics/2026-12-11-senior-politicians-linked-to-criminal-underworld-ntshavheni-tells-madlanga-inquiry/",
-          "date": "2026-12-11"
-        },
-        {
-          "outlet": "Daily Maverick",
-          "title": "Ntshavheni: Fazel probe could have put lives at risk",
-          "url": "https://www.dailymaverick.co.za/article/2026-12-11-intelligence-watchdog-fazels-probe-couldve-negatively-affected-operatives-lives-ntshavheni/",
-          "date": "2026-12-11"
-        },
-        {
-          "outlet": "BBC via Yahoo News",
-          "title": "Nigeria demands justice after citizen is shot dead by South African police",
-          "url": "https://www.yahoo.com/news/world/articles/nigeria-demands-justice-citizen-shot-075229041.html",
-          "date": "2026-12-10"
-        },
-        {
-          "outlet": "Vanguard",
-          "title": "Nigeria condemns killing of citizen by South African police, demands justice",
-          "url": "https://www.vanguardngr.com/2026/12/nigeria-condemns-killing-of-citizen-by-south-african-police-demands-justice/",
-          "date": "2026-12-09"
-        },
-        {
-          "outlet": "The National",
-          "title": "Mining output falls 7.3% as coal weighs on South Africa's sector",
-          "url": "https://thenational.co.za/news/2026-12-11-mining-output-falls-7-3-as-coal-weighs/",
-          "date": "2026-12-11"
-        },
-        {
-          "outlet": "Reuters via CNBC Africa",
-          "title": "South African rand flat as focus shifts to domestic inflation readings next week",
-          "url": "https://www.cnbcafrica.com/2026/south-african-rand-flat-as-focus-shifts-to-domestic-inflation-readings-next-week",
-          "date": "2026-12-11"
-        }
-      ],
-      "date": "2026-12-11T13:49:50Z",
-      "id": "2026-12-11-south-africa-roundup-envoys-us-minerals-offer-had",
-      "image": "images/2026-12-11-south-africa-roundup-envoys-us-minerals-offer-had.jpg",
-      "image_alt": "KASS-mtv news graphic: South Africa roundup: Envoy's US minerals offer had no mandate, Lamola says"
-    },
-    {
-      "title": "Ontario bill to make June Kenyan Heritage Month clears second reading",
-      "slug": "ontario-kenyan-heritage-month-bill",
-      "category": "Community",
-      "tags": [
-        "Ontario",
-        "Canada",
-        "Kenyan Heritage Month",
-        "Mohamed Firin",
-        "Kenyan Canadian Association"
-      ],
-      "key_points": [
-        "Ontario's Bill 151 would make June Kenyan Heritage Month, linked to Madaraka Day.",
-        "The bill passed second reading on December 3 and went to a legislative committee.",
-        "It also sets heritage months for Congolese, Eritrean, Gambian, Ghanaian, Moroccan and Nigerian communities.",
-        "It still needs committee review, a third reading and Royal Assent before it becomes law."
-      ],
-      "content": "<p>A bill that would make June Kenyan Heritage Month in the Canadian province of Ontario has passed its second reading in the provincial legislature. The vote took place on Thursday, December 3, and the bill was sent to the Standing Committee on Heritage, Infrastructure and Cultural Policy, according to the Legislative Assembly of Ontario.</p><p>Bill 151, the Celebrating Various African Communities Act, 2026, was introduced by Mohamed Firin, the Member of Provincial Parliament for York South-Weston in Toronto. It had its first reading on November 17.</p><p>The Standard and Diaspora Messenger, which reported the vote on December 6, said the bill had support from all parties. Neither gave a vote count.</p><h2>Why June</h2><p>The bill ties Kenyan Heritage Month to Madaraka Day, June 1, the day in 1963 when Kenya gained internal self-government. The Standard noted that June 1 is also Ontario Day.</p><p>The same bill names heritage months for six other African communities in the province:</p><ul><li>Congolese (DR Congo): June</li><li>Gambian: August</li><li>Eritrean: September</li><li>Ghanaian: September</li><li>Nigerian: October</li><li>Moroccan: November</li></ul><h2>Who backed it</h2><p>Community leaders who followed the bill included Abdi Mohamed, vice-president of the Kenyan Canadian Association, Terry Ortlieb, the association's seniors outreach director, and Osman Shariff, chairman of the Salama Community Association, according to The Standard and Diaspora Messenger.</p><p>Members from across the legislature spoke in support, among them Tom Rakocevic of the New Democratic Party and Lee Fairclough of the Ontario Liberals. Charmaine Williams, a Progressive Conservative associate minister, spoke about young people from these communities. “Young people deserve to see themselves reflected in the history they learn,” she said, The Standard reported.</p><h2>What the month would bring</h2><p>The Standard reported that the community plans cultural festivals, educational exhibitions, business and trade forums, mentorship for young people, and sports and arts events during the month if the bill becomes law.</p><p>Because the month would be set in provincial law, it would be marked every year without the need for a new proclamation.</p><h2>What happens next</h2><p>The bill now goes to committee, where members can study it and propose changes. It must then pass a third reading and receive Royal Assent. It takes effect on Royal Assent. No date has been set for the committee hearing.</p>",
-      "sources": [
-        {
-          "outlet": "Legislative Assembly of Ontario",
-          "title": "Bill 151, Celebrating Various African Communities Act, 2026",
-          "url": "https://www.ola.org/en/legislative-business/bills/parliament-44/session-1/bill-151",
-          "date": "2026-12-03"
-        },
-        {
-          "outlet": "The Standard",
-          "title": "Ontario legislators advance bill to make June Kenyan Heritage Month",
-          "url": "https://www.standardmedia.co.ke/nairobi/article/2001563760/ontario-legislators-advance-bill-to-make-june-kenyan-heritage-month",
-          "date": "2026-12-06"
-        },
-        {
-          "outlet": "Diaspora Messenger",
-          "title": "Ontario Moves to Recognize June as Kenyan Heritage Month",
-          "url": "https://diasporamessenger.com/2026/12/ontario-moves-to-recognize-june-as-kenyan-heritage-month/",
-          "date": "2026-12-06"
-        }
-      ],
-      "date": "2026-12-11T13:49:49Z",
-      "id": "2026-12-11-ontario-bill-to-make-june-kenyan-heritage-month",
-      "image": "images/2026-12-11-ontario-bill-to-make-june-kenyan-heritage-month.jpg",
-      "image_alt": "KASS-mtv news graphic: Ontario bill to make June Kenyan Heritage Month clears second reading"
-    },
-    {
-      "title": "Judge orders State Department to clear 44,000 frozen immigrant visas by March 19",
-      "slug": "judge-orders-review-of-44000-frozen-visas",
-      "category": "Immigration",
-      "tags": [
-        "State Department",
-        "Immigrant visas",
-        "Judge Jeannette Vargas",
-        "CLINIC",
-        "Africa"
-      ],
-      "key_points": [
-        "A federal judge in New York ordered the State Department to finish reviewing visas refused under the 75-country pause by March 19, 2027.",
-        "About 44,274 immigrant visa applications were refused only because of the pause; about 38,000 still await review.",
-        "26 of the 75 countries are African, including Tanzania, Uganda, Ethiopia, Somalia, South Sudan and Rwanda. Kenya is not on the list.",
-        "The order does not guarantee approval. Consular officers still decide each case."
-      ],
-      "content": "<p>A federal judge in New York has ordered the State Department to finish reviewing about 44,000 immigrant visa applications that were refused under the Trump administration's 75-country visa pause, and to do it by March 19, 2027.</p><p>Judge Jeannette A. Vargas of the US District Court for the Southern District of New York issued the order on Wednesday, December 9. She ordered the department to take all reasonable steps to decide every application that was refused only because of the pause. She also found that the government was not making good-faith efforts to carry out her earlier judgment, OSV News reported.</p><p>“Tens of thousands of individuals' lives remain in limbo as a result of an unlawful Policy,” Vargas wrote, as quoted by OSV News and Newsweek.</p><h2>The numbers</h2><p>Government figures as of December 3, cited by Envoy Global and Yen.com.gh, show:</p><ul><li>44,274 applications were refused solely under the pause</li><li>6,106 have been reconsidered so far</li><li>3,932 of those were approved and 2,174 refused</li><li>About 38,000 are still waiting</li></ul><p>At the current pace the review would take closer to two years, the judge said, according to Yen.com.gh. From December 21 the department must file weekly reports showing how many cases it has reconsidered, approved and refused.</p><h2>Who is affected</h2><p>The pause covers immigrant visas, the visas that lead to a green card, for nationals of 75 countries. It started on January 21, 2026. The State Department cited concerns that applicants could rely on public benefits. Student, visitor and other temporary visas were not covered.</p><p>Twenty-six of the 75 countries are in Africa, according to a list published by The Standard in January. They include Kenya's neighbours Tanzania, Uganda, Ethiopia, Somalia and South Sudan, as well as Nigeria, Ghana, Rwanda, the Democratic Republic of Congo, Sudan, Egypt and Senegal. Kenya is not on the list, so Kenyan applicants are not directly affected. Many Kenyan families in the US, however, include relatives from neighbouring countries who are.</p><p>The order does not require the department to approve anyone. Consular officers still decide whether each applicant qualifies. Some applicants may be asked for a new interview, a new medical exam or a fresh public-charge review, Yen.com.gh reported, citing a Ghanaian law firm.</p><h2>How the case got here</h2><p>The Catholic Legal Immigration Network (CLINIC) and several individual applicants sued in February. On August 21 Vargas ruled that the policy was contrary to law and beyond the department's legal powers.</p><p>The government appealed in September. On October 19 the Second Circuit Court of Appeals put part of her judgment on hold, the part that overturned individual visa refusals. Her finding that the wider policy is invalid still stands, Newsweek and OSV News reported.</p><p>Adriana Coppola of CLINIC said the new order gives thousands of applicants “a clear path forward.” Newsweek asked the State Department for comment and published no reply.</p><h2>What comes next</h2><p>The first weekly report is due on December 21. The appeal at the Second Circuit is still pending. Families with a case refused under the pause should check their own situation with an immigration lawyer or an accredited representative, since each case is different.</p>",
-      "sources": [
-        {
-          "outlet": "OSV News",
-          "title": "Catholic advocates praise judge's order on immigration visas blocked by Trump ban",
-          "url": "https://www.osvnews.com/catholic-advocates-praise-judges-order-on-immigration-visas-blocked-by-trump-ban/",
-          "date": "2026-12-10"
-        },
-        {
-          "outlet": "Newsweek",
-          "title": "Judge orders review of visas for 75 countries after Trump ban struck down",
-          "url": "https://newsweek.com/judge-orders-review-of-visas-for-75-countries-after-trump-ban-struck-down-12810154",
-          "date": "2026-12-09"
-        },
-        {
-          "outlet": "Envoy Global",
-          "title": "U.S. Court Orders State Department to Reprocess Immigrant Visa Applications Affected by 75-Country Visa Suspension",
-          "url": "https://www.envoyglobal.com/news-alert/us-court-orders-state-department-to-reprocess-immigrant-visa-applications-affected-by-75-country-visa-suspension/",
-          "date": "2026-12-10"
-        },
-        {
-          "outlet": "Yen.com.gh",
-          "title": "US Court Orders State Department to Clear 75-Country Visa Backlog by March 2027",
-          "url": "https://yen.com.gh/world/317195-1-judge-orders-state-department-clear-75-country-visa-backlog-by-march-2027/",
-          "date": "2026-12-10"
-        },
-        {
-          "outlet": "The Standard",
-          "title": "List: Countries facing new US immigrant visa restrictions",
-          "url": "https://www.standardmedia.co.ke/africa/article/2001538581/list-countries-facing-new-us-immigrant-visa-restrictions",
-          "date": "2026-01-15"
-        }
-      ],
-      "date": "2026-12-11T13:49:49Z",
-      "id": "2026-12-11-judge-orders-state-department-to-clear-44000-frozen",
-      "image": "images/2026-12-11-judge-orders-state-department-to-clear-44000-frozen.jpg",
-      "image_alt": "KASS-mtv news graphic: Judge orders State Department to clear 44,000 frozen immigrant visas by March 19"
-    },
-    {
-      "title": "Sports roundup: Kenya to stage own AFCON 2027 opener, Bournemouth beaten at home",
-      "slug": "sports-roundup-kenya-afcon-opening-ceremony",
-      "category": "Sports",
-      "tags": [
-        "AFCON 2027",
-        "Harambee Stars",
-        "Bayern Munich",
-        "Europa League",
-        "Premier League"
-      ],
-      "key_points": [
-        "CAF says Kenya, Uganda and Tanzania will each hold an official AFCON 2027 opening ceremony.",
-        "The government will set up fan zones for Bayern Munich v Ajax in Nairobi on January 5.",
-        "Bournemouth lost 3-2 at home to Viktoria Plzen; Milan beat Sunderland 3-0 in the Europa League.",
-        "Man City host Chelsea on Saturday at 9:30am Pacific, 8:30pm Kenya time."
-      ],
-      "content": "<h2>Three opening ceremonies for AFCON 2027</h2><p>Kenya, Uganda and Tanzania will each stage an official opening ceremony for the 2027 Africa Cup of Nations, the Confederation of African Football (CAF) announced on Friday, December 11. The plan runs under the theme “One AFCON, Three Opening Ceremonies”, k24 and Citizen Digital reported.</p><p>The 24-team tournament runs from June 19 to July 17, 2027. It is the first AFCON with three hosts and the first in East Africa since Ethiopia hosted in 1976, according to Citizen Digital. CAF has not yet said which cities will host the opening match and the final. Its secretary-general, Samson Adamu, said earlier this month that the decision will most likely come in January.</p><p>Citizen Digital named the 60,000-seat Raila Odinga International Stadium in Nairobi, the Benjamin Mkapa Stadium in Dar es Salaam and the Mandela National Stadium in Kampala as the likely ceremony venues.</p><h2>Fan zones for Bayern v Ajax in Nairobi</h2><p>The government will set up fan zones in Nairobi and the counties for the friendly between Bayern Munich and Ajax on January 5, 2027, Sports Principal Secretary Elijah Mwangi said on Thursday at Talanta Plaza. Proposed Nairobi sites include Kibera, Lang'ata, Uhuru Park and Githurai, The Eastleigh Voice and k24 reported.</p><p>The match will officially open the Raila Odinga International Stadium, formerly known as Talanta, with President William Ruto expected to attend. Interior PS Raymond Omollo said only fans with genuine tickets will be let in.</p><h2>Harambee Stars still waiting for a coach</h2><p>Football Kenya Federation has not yet unveiled a new Harambee Stars coach, ten days after it parted ways with Benni McCarthy on December 1. Belgian Tom Saintfiet, who took Mali to the AFCON 2025 quarter-finals, is widely reported to be the front-runner, but FKF has not confirmed a shortlist or a date.</p><h2>FKF Premier League table</h2><p>KCB lead the league with 26 points from 11 matches. Gor Mahia are one point behind with a game in hand after beating AFC Leopards 1-0 in last Sunday's Mashemeji Derby, Citizen Digital reported.</p><h2>Europa League and Conference League</h2><p>English clubs had a poor Thursday night in Europe. The results, confirmed by UEFA:</p><ul><li>AC Milan 3-0 Sunderland. Goncalo Ramos, Ardon Jashari and Francesco Camarda scored.</li><li>Bournemouth 2-3 Viktoria Plzen. Tobias Paliscak scored the winner, and Bournemouth dropped from first to fourth.</li><li>Jagiellonia 2-2 Crystal Palace. Eddie Nketiah headed Palace's second.</li><li>Hapoel Beer-Sheva 1-5 Juventus. Juventus went top of the table.</li><li>Bayer Leverkusen 4-0 Besiktas, with two goals from Jarell Quansah.</li><li>Conference League: Brighton 2-2 Monaco. Ghana's Ibrahim Osman scored for Brighton; Edan Diop scored twice for Monaco.</li><li>Conference League: Trabzonspor 2-0 Jablonec, with Nigeria striker Paul Onuachu among the scorers.</li></ul><h2>Premier League this weekend</h2><p>Arsenal lead on 31 points but have drawn four league games in a row. Manchester City are second on 27, World in Sport reported. Kick-off times, US Pacific and Kenya:</p><ul><li>Saturday: Fulham v Brentford, Ipswich v Newcastle, Liverpool v Leeds, 7:00am Pacific, 6:00pm Kenya</li><li>Saturday: Man City v Chelsea, 9:30am Pacific, 8:30pm Kenya</li><li>Sunday: Arsenal v Bournemouth, Brighton v Everton, Sunderland v Nottingham Forest, 6:00am Pacific, 5:00pm Kenya</li><li>Sunday: Coventry v Aston Villa, 8:30am Pacific, 7:30pm Kenya</li><li>Sunday: Crystal Palace v Man United, 11:00am Pacific, 10:00pm Kenya</li><li>Monday: Hull City v Tottenham, 12:00pm Pacific, 11:00pm Kenya</li></ul>",
-      "sources": [
-        {
-          "outlet": "k24",
-          "title": "Kenya, Tanzania and Uganda to host AFCON 2027 opening ceremonies separately",
-          "url": "https://k24.digital/sports/afcon/kenya-tanzania-and-uganda-to-host-afcon-2027-opening-ceremonies-separately",
-          "date": "2026-12-11"
-        },
-        {
-          "outlet": "Citizen Digital",
-          "title": "AFCON 2027: Kenya, Tanzania and Uganda to each host an opening ceremony",
-          "url": "https://citizen.digital/article/afcon-2027-kenya-tanzania-and-uganda-to-each-host-an-opening-ceremony-n395486",
-          "date": "2026-12-11"
-        },
-        {
-          "outlet": "The Eastleigh Voice",
-          "title": "Government to set up fan zones across Kenya for Bayern Munich vs Ajax clash at Raila Odinga Stadium",
-          "url": "https://eastleighvoice.co.ke/sports/433736/government-to-set-up-fan-zones-across-kenya-for-bayern-munich-vs-ajax-clash-at-raila-odinga-stadium",
-          "date": "2026-12-10"
-        },
-        {
-          "outlet": "Citizen Digital",
-          "title": "Gor Mahia edge AFC Leopards to close in on KPL leaders KCB",
-          "url": "https://citizen.digital/article/gor-mahia-edge-afc-leopards-to-close-in-on-kpl-leaders-kcb-n395184",
-          "date": "2026-12-06"
-        },
-        {
-          "outlet": "UEFA",
-          "title": "Europa League Matchday 6 highlights and round-up: Milan outclass Sunderland, Benfica roar past OFI Crete",
-          "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-2246bd430f71-2699961b9122-1000--europa-league-matchday-6-highlights-and-round-up-milan-ou/",
-          "date": "2026-12-10"
-        },
-        {
-          "outlet": "UEFA",
-          "title": "Conference League Matchday 5 highlights and round-up: Monaco hold Brighton, Sint-Truidense shock Ajax",
-          "url": "https://www.uefa.com/uefaconferenceleague/news/02ac-2246ba8db3f8-6e71141c9200-1000--uefa-conference-league-matchday-5-highlights-and-round-up-m/",
-          "date": "2026-12-10"
-        },
-        {
-          "outlet": "IOL",
-          "title": "Bournemouth made to wait for Europa League last-16 place, Milan cruise",
-          "url": "https://iol.co.za/sport/soccer/2026-12-11-bournemouth-made-to-wait-for-europa-league-last-16-place-milan-cruise/",
-          "date": "2026-12-11"
-        },
-        {
-          "outlet": "World in Sport",
-          "title": "Premier League Preview: Man City Host Chelsea",
-          "url": "https://worldinsport.com/premier-league-weekend-preview-12-14-december-2026/",
-          "date": "2026-12-10"
-        }
-      ],
-      "date": "2026-12-11T13:49:49Z",
-      "id": "2026-12-11-sports-roundup-kenya-to-stage-own-afcon-2027",
-      "image": "images/2026-12-11-sports-roundup-kenya-to-stage-own-afcon-2027.jpg",
-      "image_alt": "KASS-mtv news graphic: Sports roundup: Kenya to stage own AFCON 2027 opener, Bournemouth beaten at home"
-    },
-    {
-      "title": "World roundup: House votes to end Iran war, oil falls, Ebola cases top 13,000",
-      "slug": "world-roundup-house-votes-to-end-iran-war",
-      "category": "News",
-      "tags": [
-        "Iran",
-        "US Congress",
-        "Ebola",
-        "DR Congo",
-        "Climate"
-      ],
-      "key_points": [
-        "The US House voted 213-208 to direct President Trump to pull US forces out of the war with Iran.",
-        "Brent crude fell about 5% on Friday to around $85 a barrel.",
-        "The Senate plans a Friday evening vote on a stopgap bill to keep the US government open until March 19.",
-        "Congo's Ebola outbreak has passed 13,000 confirmed cases and 6,495 deaths."
-      ],
-      "content": "<h2>House votes to pull US forces out of Iran war</h2><p>The US House of Representatives voted 213-208 on Thursday, December 10, for a resolution directing President Donald Trump to remove US forces from hostilities with Iran unless Congress declares war or authorises the use of force, CBS News and Stars and Stripes reported.</p><p>Four Republicans joined Democrats: Thomas Massie, who sponsored the measure, Warren Davidson, Brian Fitzpatrick and Nancy Mace. It is the fourth time the House has voted to rein in the war. The Senate rejected the last House-passed resolution in November, and it is not clear whether it will take up this one before the year ends.</p><p>The administration argues that the 1973 War Powers Resolution is unconstitutional. Trump wrote on Truth Social that the US is winning the war. The war began on February 28. The Pentagon lists 25 US service members killed and more than 850 injured, according to Stars and Stripes.</p><h2>Oil prices drop</h2><p>Oil fell sharply on Friday. By 11:15 GMT, Brent crude was down $4.90, or 5.4%, at $85.28 a barrel, and US crude was down 5.5% at $77.41, Reuters reported. Both were about 7% lower on the week. Traders pointed to the House vote and to Gadi Eisenkot replacing Benjamin Netanyahu as Israel's prime minister, which analysts see as lowering the risk of a unilateral Israeli strike on Iran.</p><p>For Kenyans: the Iran war added Sh145.7 billion to Kenya's fuel import bill in the six months to September, pushing it to Sh586.6 billion, Business Daily reported, using Energy and Petroleum Regulatory Authority data.</p><h2>Senate set to vote before shutdown deadline</h2><p>US government funding runs out at midnight on Friday, December 11, Washington time. The House passed a short-term funding bill 344-74 on Wednesday. It keeps most agencies running at current levels until March 19, and gives full-year funding to Veterans Affairs, military construction and Congress itself.</p><p>Senate Majority Leader John Thune dropped a larger package, which also carried defence, farm and Iran war money, after it failed a procedural vote on Wednesday night. He scheduled a vote on the House bill for Friday evening, and Senate Democrats have signalled support, The New York Times reported. When this story was written, the Senate had not yet voted.</p><h2>Congo's Ebola outbreak passes 13,000 cases</h2><p>The Ebola outbreak in the Democratic Republic of Congo has reached 13,037 confirmed cases and 6,495 deaths, according to government figures released on Thursday and reported by Reuters and Xinhua. It is the second-largest Ebola outbreak on record, after West Africa in 2014-2016.</p><p>The outbreak, declared in mid-May in Ituri province, is caused by the Bundibugyo species, for which there is no approved vaccine or treatment. It has spread to eight of Congo's 26 provinces. Ituri and North Kivu account for more than 94% of infections. Fighting in Ituri cut off seven health zones for about two weeks, leaving about 1,000 contacts untraced, Reuters reported.</p><p>For Kenyans: Kenya confirmed its first case on October 6. The patient, a Kenyan who had lived in Congo, travelled by road to Kampala, flew to Nairobi and died there, Al Jazeera reported.</p><h2>November was the first month above 2°C</h2><p>The EU's Copernicus Climate Change Service confirmed that November 2026 was 2.05°C warmer than the 1850-1900 average. It is the first month on record to pass 2°C. November was the warmest November ever measured, 0.30°C above the previous record set in 2023. Copernicus said 2026 is virtually certain to end more than 1.5°C above pre-industrial levels, and has a better than 70% chance of being at least as warm as 2024, the hottest year so far.</p>",
-      "sources": [
-        {
-          "outlet": "CBS News",
-          "title": "Another measure to end Iran war clears the House after 4 Republicans vote to constrain Trump",
-          "url": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/",
-          "date": "2026-12-10"
-        },
-        {
-          "outlet": "Stars and Stripes",
-          "title": "House approves another resolution to stop Iran war",
-          "url": "https://www.stripes.com/theaters/us/2026-12-10/house-passes-war-powers-resolution-23724676.html",
-          "date": "2026-12-10"
-        },
-        {
-          "outlet": "Reuters via MarineLink",
-          "title": "Oil Prices Tumble as US Moves to Curb Iran War, Netanyahu Ousted",
-          "url": "https://www.marinelink.com/news/oil-prices-tumble-us-moves-curb-iran-war-544981",
-          "date": "2026-12-11"
-        },
-        {
-          "outlet": "Business Daily",
-          "title": "Iran war hits Kenyans with extra Sh146bn fuel bill in six months",
-          "url": "https://www.businessdailyafrica.com/bd/corporate/industry/iran-war-hits-kenya-with-extra-sh146bn-fuel-bill-in-six-months--11243952",
-          "date": "2026-12-08"
-        },
-        {
-          "outlet": "The New York Times via GV Wire",
-          "title": "Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill",
-          "url": "https://gvwire.com/2026/12/10/shutdown-threat-dims-as-senate-plans-vote-on-stopgap-spending-bill/",
-          "date": "2026-12-10"
-        },
-        {
-          "outlet": "Reuters via Daily Maverick",
-          "title": "Congo's Ebola cases exceed 13,000 as insecurity hampers the response",
-          "url": "https://www.dailymaverick.co.za/article/2026-12-11-congos-ebola-cases-exceed-13000-as-insecurity-hampers-the-response/",
-          "date": "2026-12-11"
-        },
-        {
-          "outlet": "Xinhua",
-          "title": "DR Congo's Ebola cases top 13,000 amid access concerns",
-          "url": "https://english.news.cn/20261211/6d70682b3a3a48228e900bf488238431/c.html",
-          "date": "2026-12-11"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Kenya confirms first Ebola case as man dies in Nairobi after DRC return",
-          "url": "https://www.aljazeera.com/news/2026/10/6/kenya-confirms-first-ebola-case-after-patient-from-dr-congo-dies-in-nairobi",
-          "date": "2026-10-06"
-        },
-        {
-          "outlet": "EU Reporter",
-          "title": "Copernicus: November 2026 is the first month on record to exceed 2°C above pre-industrial levels",
-          "url": "https://www.eureporter.co/environment/2026/12/11/copernicus-november-2026-is-the-first-month-on-record-to-exceed-2c-above-pre-industrial-levels/",
-          "date": "2026-12-11"
-        }
-      ],
-      "date": "2026-12-11T13:49:49Z",
-      "id": "2026-12-11-world-roundup-house-votes-to-end-iran-war",
-      "image": "images/2026-12-11-world-roundup-house-votes-to-end-iran-war.jpg",
-      "image_alt": "KASS-mtv news graphic: World roundup: House votes to end Iran war, oil falls, Ebola cases top 13,000"
     }
   ],
-  "updated": "2026-12-16T00:20:29Z"
+  "updated": "2026-12-17T00:16:49Z"
 }
