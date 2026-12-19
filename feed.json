@@ -2,6 +2,413 @@
   "version": 1,
   "stories": [
     {
+      "title": "South Africa roundup: Power prices to rise 8.83%; five officers held at N1 roadblock",
+      "slug": "south-africa-roundup-eskom-tariff-police-n1-roadblock",
+      "category": "News",
+      "tags": [
+        "South Africa",
+        "Eskom",
+        "NERSA",
+        "NSFAS",
+        "Kemi Seba"
+      ],
+      "key_points": [
+        "Energy regulator NERSA approved an average 8.83 per cent rise in Eskom prices from April 1, 2027.",
+        "Five police officers were arrested near Polokwane, accused of taking bribes at an illegal roadblock on the N1.",
+        "Student aid scheme NSFAS confirmed a shortfall of about R12.2 billion for 2026.",
+        "The hearing of activist Kemi Seba was put off to January after the judge stepped aside."
+      ],
+      "content": "<h2>Eskom prices go up from April</h2><p>South Africa’s energy regulator, NERSA, has approved an average increase of 8.83 per cent for customers who buy power directly from Eskom. It takes effect on April 1, 2027. Municipalities will pay 8.84 per cent more from July 1. The decision was taken on December 10 and announced on Thursday.</p><p>Chris Hattingh of the Centre for Risk Analysis said the rise was far above the Reserve Bank’s 3 per cent inflation target, IOL reported. He expects mines, smelters, factories and farms to feel it most. Municipalities owed Eskom R128.3 billion at the end of September, up from R105 billion a year earlier.</p><h2>Police officers accused of running illegal roadblock</h2><p>Five police officers were arrested in the early hours of Friday on the N1 highway at Polokwane, Limpopo. They are accused of asking motorists for bribes at an illegal roadblock. African News Agency said R8,750 was found.</p><p>Limpopo police commissioner Lieutenant General Jan Scheepers said police corruption would not be tolerated. The officers are presumed innocent unless a court finds otherwise.</p><p>In a separate case, former police sergeant Fannie Nkosi lost his third bid for bail on Friday in the Pretoria North Magistrate’s Court. He will stay in custody over Christmas. His charges include theft and defeating the ends of justice, The Citizen reported. They have not been tested at trial.</p><h2>Student aid scheme short by R12.2 billion</h2><p>The National Student Financial Aid Scheme (NSFAS) confirmed on Thursday that it is about R12.2 billion short for 2026. It had first projected a gap of R15 billion. Interim board chair Richard Ramashia said next year’s provisional allocation of R52.55 billion would also not be enough, the Mail &amp; Guardian reported.</p><p>More than 1.4 million new applications have come in for 2027. First-time applicants should get provisional decisions by January 10. Those turned down have 15 days to appeal, where they qualify.</p><p>The government said on Friday that marking of the matric exams is complete. National results are due on January 11, with individual results from January 12, if the standards body Umalusi approves them.</p><h2>Judge leaves Kemi Seba case over safety fears</h2><p>The hearing of Kemi Seba, a pan-African activist arrested in Pretoria in April, has been postponed to January. The presiding judge stepped aside, citing concerns about safety and the integrity of the case, Africanews reported.</p><p>Three members of his team were arrested over an alleged attempt to bribe a magistrate. Seba’s camp denies wrongdoing. No exact date has been given for the next hearing.</p>",
+      "sources": [
+        {
+          "outlet": "IOL",
+          "title": "NERSA approves 8.83% Eskom tariff hike as businesses face mounting cost pressures",
+          "url": "https://iol.co.za/mercury/news/2026-12-18-nersa-approves-883-eskom-tariff-hike-as-businesses-face-mounting-cost-pressures/",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "Daily Investor",
+          "title": "NERSA approves huge Eskom electricity price increases",
+          "url": "https://dailyinvestor.com/energy/170183/nersa-approves-huge-eskom-electricity-price-hikes/",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "SAnews",
+          "title": "Police corruption 'will not be tolerated' - Limpopo police commissioner",
+          "url": "https://www.sanews.gov.za/south-africa/police-corruption-will-not-be-tolerated-limpopo-police-commissioner",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "African News Agency",
+          "title": "R8,750 found as five police officers arrested at illegal N1 roadblock",
+          "url": "https://africannewsagency.com/r8750-found-as-five-police-officers-arrested-at-illegal-n1-roadblock/",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "IOL",
+          "title": "Former police sergeant Fannie Nkosi loses third bail bid ahead of Christmas",
+          "url": "https://iol.co.za/mercury/news/2026-12-18-former-police-sergeant-fannie-nkosi-loses-third-bail-bid-ahead-of-christmas/",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "The Citizen",
+          "title": "In case you missed it: Underage pregnancies",
+          "url": "https://www.citizen.co.za/news/in-case-you-missed-it-18-december-2026/",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "Mail & Guardian",
+          "title": "NSFAS funding crisis leaves students and parents facing uncertainty ahead of 2027",
+          "url": "https://mg.co.za/news/south-africa/2026-12-17-nsfas-funding-crisis-leaves-students-and-parents-facing-uncertainty-ahead-of-2027/",
+          "date": "2026-12-17"
+        },
+        {
+          "outlet": "SAnews",
+          "title": "Matric marking completed, results to be announced in January",
+          "url": "https://www.sanews.gov.za/south-africa/matric-marking-completed-results-be-announced-january",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "Africanews",
+          "title": "South Africa: Kemi Seba hearing postponed after judge steps down citing safety fears",
+          "url": "https://www.africanews.com/2026/12/18/south-africa-kemi-seba-hearing-postponed-after-judge-steps-down-citing-safety-fears/",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "CrispNG",
+          "title": "Africa evening wrap, December 18",
+          "url": "https://crispng.com/africa-evening-wrap-december-18-2026/",
+          "date": "2026-12-18"
+        }
+      ],
+      "date": "2026-12-19T00:20:17Z",
+      "id": "2026-12-19-south-africa-roundup-power-prices-to-rise-883",
+      "image": "images/2026-12-19-south-africa-roundup-power-prices-to-rise-883.jpg",
+      "image_alt": "KASS-mtv news graphic: South Africa roundup: Power prices to rise 8.83%; five officers held at N1 roadblock"
+    },
+    {
+      "title": "Baltimore family prepares to take Robinson Songok home to Kenya for burial",
+      "slug": "robinson-songok-baltimore-kenyan-burial-kenya",
+      "category": "Community",
+      "tags": [
+        "Robinson Songok",
+        "Baltimore",
+        "Maryland",
+        "Uasin Gishu"
+      ],
+      "key_points": [
+        "Robinson Songok of Baltimore, Maryland, died on December 12 after a long illness, his family said. He was 54.",
+        "He had lived in the United States since 2001.",
+        "The family is preparing to take him home to Kenya for burial and has asked for prayers and support.",
+        "No burial date had been announced in the notice."
+      ],
+      "content": "<p>The family of Robinson Songok, a Kenyan who lived in Baltimore, Maryland, is preparing to take his body home for burial after he died on December 12 at the age of 54.</p><p>Songok died at midnight after a long illness, according to a family notice carried by Mwakilishi on Thursday, December 17. He had lived in the United States since 2001.</p><h2>Eight months in hospital</h2><p>The family said he had a cardiac arrest in April and spent eight months at Franklin Square Hospital in the Baltimore area. He was moved into hospice care three weeks before his death. His sister Joyce, who also lives in Baltimore, was at his bedside.</p><p>He leaves a wife, Teressa Songok, and children in Kenya and in Baltimore. He was the son of Solomon and Leah Songok and had six siblings. Apart from Joyce, they live in Turbo, in Uasin Gishu County.</p><h2>The journey home</h2><p>The family has asked for prayers and support as it arranges the journey, and for help in giving him “a dignified send-off”. His parents thanked well-wishers in advance.</p><p>The notice did not give a date or place for the burial, or details of any memorial service in Maryland. It also did not set a fundraising target.</p><p>Friends who want to send condolences can find the family’s contact person and a WhatsApp group in the <a href=\"https://mwakilishi.com/news/2026-12-17/death-announcement-robinson-songok-of-baltimore-maryland\">original notice on Mwakilishi</a>.</p>",
+      "sources": [
+        {
+          "outlet": "Mwakilishi",
+          "title": "Death Announcement: Robinson Songok of Baltimore, Maryland",
+          "url": "https://mwakilishi.com/news/2026-12-17/death-announcement-robinson-songok-of-baltimore-maryland",
+          "date": "2026-12-17"
+        }
+      ],
+      "date": "2026-12-19T00:20:17Z",
+      "id": "2026-12-19-baltimore-family-prepares-to-take-robinson-songok-home",
+      "image": "images/2026-12-19-baltimore-family-prepares-to-take-robinson-songok-home.jpg",
+      "image_alt": "KASS-mtv news graphic: Baltimore family prepares to take Robinson Songok home to Kenya for burial"
+    },
+    {
+      "title": "Advance parole trips can now trigger 3- and 10-year US bans, USCIS says",
+      "slug": "uscis-advance-parole-tps-travel-3-and-10-year-bars",
+      "category": "Immigration",
+      "tags": [
+        "USCIS",
+        "Advance parole",
+        "TPS",
+        "Board of Immigration Appeals",
+        "Green card"
+      ],
+      "key_points": [
+        "USCIS said on Friday that leaving the US on advance parole or TPS travel papers counts as a departure that can trigger re-entry bars.",
+        "The rule covers trips begun on or after August 14, 2026, by people with more than 180 days of unlawful presence.",
+        "Green card holders are not covered by the guidance.",
+        "Separately, a judge kept the 30-day limit for most deportation appeals, hours before a 10-day limit was to begin."
+      ],
+      "content": "<p>Immigrants who overstayed and then travel abroad with US government permission can now be barred from a green card for three or ten years, under guidance US Citizenship and Immigration Services (USCIS) issued on Friday, December 18.</p><p>The agency says leaving on advance parole, or on travel papers given to people with Temporary Protected Status (TPS), counts as a “departure”. For someone who has built up enough time in the US without legal status, that departure sets off the ban. Since 2012, advance parole trips had not been treated that way.</p><h2>Trips from August 14 count</h2><p>The change took effect at once and covers applications already pending as well as new ones. It applies to trips that began on or after August 14, 2026. Earlier trips are judged under the old rule.</p><p>It follows an August 13 decision by the Board of Immigration Appeals in a case called <em>Matter of Delcarmen-Lara</em>. USCIS went further than the board, according to legal site Immigration Analytics, by applying it to the three-year bar and to TPS travel as well.</p><h2>Who is at risk</h2><ul><li><strong>Three-year bar:</strong> more than 180 days of unlawful presence in one stay, but less than a year</li><li><strong>Ten-year bar:</strong> one year or more</li></ul><p>The people most exposed include DACA recipients, TPS holders who first entered without inspection, and people with a pending green card application who overstayed before they filed. Mwakilishi reported that green card holders are not covered.</p><p>USCIS gives the example of a US citizen’s spouse who overstayed and applied for a green card 400 days later. A trip on advance parole before August 14 does no harm. The same trip after that date brings the ten-year bar.</p><p>A waiver exists for the spouse, son or daughter of a US citizen or permanent resident who can show that the relative would suffer extreme hardship. Anyone with an overstay in their past should speak to an immigration lawyer or accredited representative before leaving the country, even with a valid travel document.</p><h2>New travel form from Monday</h2><p>From Monday, December 21, USCIS will accept only the 04/22/26 edition of Form I-131, which is used to request advance parole, re-entry permits and refugee travel documents. Mailed forms are judged by their postmark.</p><h2>Deportation appeals keep the 30-day limit</h2><p>A federal judge in Washington has blocked the rule that would have cut the time to appeal most immigration court decisions from 30 days to 10. Judge Randolph Moss ruled late on Wednesday, December 16, hours before the change was due to start. This updates KASS-mtv’s report of December 17, which said the shorter deadline was taking effect.</p><p>Moss also stopped a provision that would have let a single board member dismiss appeals quickly. He allowed other parts of the rule to begin on December 17. His order is a pause while the case, <em>Amica Center for Immigrant Rights v. EOIR</em>, continues.</p><p>The Executive Office for Immigration Review told Reuters that the judge had made errors of law and that it was looking at its options for an appeal.</p>",
+      "sources": [
+        {
+          "outlet": "Mwakilishi",
+          "title": "USCIS Says Trips on Advance Parole or TPS Travel Papers Now Count as Departures That Can Trigger 3 or 10-Year Bars",
+          "url": "https://mwakilishi.com/news/2026-12-18/uscis-says-trips-on-advance-parole-or-tps-travel-papers-now-count-as-departures",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "Immigration Analytics",
+          "title": "Advance Parole Unlawful Presence Bar: USCIS Guidance",
+          "url": "https://immigration-analytics.com/2026/12/18/advance-parole-unlawful-presence-uscis-tps-travel/",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "Immigration Analytics",
+          "title": "BIA Appeal Deadline Stays at 30 Days as Judge Postpones Rule",
+          "url": "https://immigration-analytics.com/2026/12/16/bia-appeal-deadline-rule-postponed/",
+          "date": "2026-12-16"
+        },
+        {
+          "outlet": "US News America",
+          "title": "Federal judge blocks rule cutting immigration appeal deadline from 30 days to 10",
+          "url": "https://usnewsamerica.com/federal-judge-blocks-rule-cutting-immigration-appeal-deadline-from-30-days-to-10/",
+          "date": "2026-12-17"
+        },
+        {
+          "outlet": "Latin Times",
+          "title": "USCIS Form I-131 deadline: Older editions rejected after Dec. 20",
+          "url": "https://www.latintimes.com/uscis-will-reject-older-form-i-131-travel-applications-starting-dec-21-602284",
+          "date": "2026-12-07"
+        }
+      ],
+      "date": "2026-12-19T00:20:17Z",
+      "id": "2026-12-19-advance-parole-trips-can-now-trigger-3--and",
+      "image": "images/2026-12-19-advance-parole-trips-can-now-trigger-3--and.jpg",
+      "image_alt": "KASS-mtv news graphic: Advance parole trips can now trigger 3- and 10-year US bans, USCIS says"
+    },
+    {
+      "title": "Sports roundup: Ulinzi seek walkover against Gor; Eldoret hosts first Sisibo Marathon",
+      "slug": "sports-roundup-ulinzi-walkover-gor-mahia-sisibo-marathon",
+      "category": "Sports",
+      "tags": [
+        "Gor Mahia",
+        "Ulinzi Stars",
+        "Sisibo Marathon",
+        "Premier League",
+        "Sheila Chepkirui"
+      ],
+      "key_points": [
+        "Ulinzi Stars want a walkover after refusing to play Gor Mahia when the Nyayo floodlights came back on.",
+        "New York City Marathon champion Sheila Chepkirui is entered for the Sisibo Marathon in Eldoret on Saturday.",
+        "Virgil van Dijk is unlikely to be fit for Liverpool's home game against Tottenham.",
+        "Leaders Arsenal host Manchester United on Sunday at 8:30am Pacific, 7:30pm Kenya time."
+      ],
+      "content": "<h2>Ulinzi want the points from Gor Mahia</h2><p>Ulinzi Stars are asking for a walkover over Gor Mahia after Thursday night’s FKF Premier League match at Nyayo National Stadium in Nairobi was called off, K24 reported.</p><p>Kick-off had been set for 7pm and was pushed back by an hour when the floodlights developed a fault. The lights came back, but Ulinzi refused to play. They said the delay had gone past the 45 minutes allowed by the federation’s rules.</p><p>Gor Mahia said the game was called off because of protests from their opponents over several concerns. The case now goes to the Football Kenya Federation’s Leagues and Competitions Committee. No new date has been set.</p><p>The decision matters at the top of the table. Gor went into the game on 28 points, two behind leaders KCB, so a win would have put them first.</p><h2>Chepkirui leads the names in Eldoret</h2><p>Sheila Chepkirui, the reigning New York City Marathon champion, is among the runners entered for the first Sisibo Marathon in Eldoret on Saturday, December 19, according to KBC. Organisers expected more than 3,000 entrants.</p><p>The men’s and women’s 42km races start and finish at Eldoret Sports Club. The total prize purse is Sh25 million, with Sh5 million for each winner, which KBC calls the highest pay of any race in Kenya. No results were available when this story was written.</p><h2>Van Dijk doubtful for Liverpool</h2><p>Liverpool captain Virgil van Dijk is unlikely to be fit for Saturday’s home game against Tottenham because of a knee problem, Fantasy Football Scout reported from Friday’s team news. Midfielder Ryan Gravenberch is out with a heel injury, and there is no date for his return. Alexis Mac Allister is available again after a ban.</p><p>Aston Villa will be without Leon Goretzka and Victor Lindelöf when they visit Chelsea on Monday. Manager Unai Emery said both had small injuries that would keep them out for some weeks.</p><p>Arsenal, on 34 points from 15 games and six clear at the top, host a Manchester United side that lost 2-1 at Crystal Palace last weekend. United have 11 points and are in the relegation zone.</p><h2>Weekend fixtures (US Pacific / Kenya time)</h2><ul><li><strong>Saturday:</strong> Brentford v Newcastle, 4:30am / 3:30pm</li><li><strong>Saturday:</strong> Manchester City v Hull, Bournemouth v Coventry, Leeds v Fulham, 7am / 6pm</li><li><strong>Saturday:</strong> Liverpool v Tottenham, 9:30am / 8:30pm</li><li><strong>Sunday:</strong> Sunderland v Crystal Palace, Brighton v Ipswich, Nottingham Forest v Everton, 6am / 5pm</li><li><strong>Sunday:</strong> Arsenal v Manchester United, 8:30am / 7:30pm</li></ul><h2>Nortje takes six against England</h2><p>South African fast bowler Anrich Nortje took six wickets as England were all out for 372 in the first Test at the Wanderers in Johannesburg. Ben Duckett made 94. South Africa were in trouble at 44 for four at lunch on Friday, the second day, the ESPNcricinfo scorecard showed.</p>",
+      "sources": [
+        {
+          "outlet": "K24 Digital",
+          "title": "Gor Mahia match called off after Ulinzi refuse to play even after Nyayo Stadium lights return",
+          "url": "https://k24.digital/sports/kpl/gor-mahia-match-called-off-after-ulinzi-refuse-to-play-even-after-nyayo-stadium-lights-return",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "KBC",
+          "title": "All set for Sisibo Marathon, the highest-paying race in Kenya",
+          "url": "https://www.kbc.co.ke/all-set-for-sisibo-marathon-the-highest-paying-race-in-kenya/",
+          "date": "2026-12-16"
+        },
+        {
+          "outlet": "Fantasy Football Scout",
+          "title": "FPL Gameweek 16 team news: Friday's live injury updates",
+          "url": "https://www.fantasyfootballscout.co.uk/2026/12/18/fpl-gameweek-16-team-news-fridays-live-injury-updates-3",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "Premier League Fixtures",
+          "title": "Premier League fixtures this weekend",
+          "url": "https://www.premierleaguefixtures.net/fixtures/this-weekend",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "DNE Africa",
+          "title": "Africa news today, 18 Dec (South Africa v England scorecard via ESPNcricinfo)",
+          "url": "https://africa.dailynewsegypt.com/africa-news-today-drc-cote-divoire/",
+          "date": "2026-12-18"
+        }
+      ],
+      "date": "2026-12-19T00:20:16Z",
+      "id": "2026-12-19-sports-roundup-ulinzi-seek-walkover-against-gor-eldoret",
+      "image": "images/2026-12-19-sports-roundup-ulinzi-seek-walkover-against-gor-eldoret.jpg",
+      "image_alt": "KASS-mtv news graphic: Sports roundup: Ulinzi seek walkover against Gor; Eldoret hosts first Sisibo Marathon"
+    },
+    {
+      "title": "World roundup: UN keeps Congo peacekeepers for a year; Philippines ousts Duterte",
+      "slug": "world-roundup-un-congo-peacekeepers-duterte-ousted",
+      "category": "News",
+      "tags": [
+        "DR Congo",
+        "Iran",
+        "Philippines",
+        "TikTok",
+        "Bank of Japan"
+      ],
+      "key_points": [
+        "The UN Security Council extended its peacekeeping mission in DR Congo to December 20, 2027.",
+        "Iran's Revolutionary Guards said two tankers were on fire in the Strait of Hormuz and warned ships moving oil between vessels.",
+        "The Philippine Senate convicted Vice President Sara Duterte and barred her from public office for life.",
+        "The EU fined TikTok €1.91 billion over addictive design. The company says it will appeal."
+      ],
+      "content": "<h2>UN extends Congo mission as militia hits Ituri town</h2><p>The UN Security Council on Friday renewed the mandate of its peacekeeping mission in the Democratic Republic of Congo, known as MONUSCO, for another year, Anadolu Agency reported. It now runs to December 20, 2027. The old mandate was due to end on Sunday, and France had to revise the text several times after objections from Congo and other members.</p><p>Hours earlier, fighters of the CODECO militia attacked the trading centre of Largu in Ituri province, according to the Congolese news site Actualite.cd. A local civil society leader said more than ten people were killed, among them women and children. He called the figure provisional.</p><p>The fighting is also slowing the response to Ebola in the east. World Health Organization chief Tedros Adhanom Ghebreyesus, who is in Congo, called for an end to the conflict, Al Jazeera reported on Friday. Doctors Without Borders said its treatment centre in Beni had been attacked for the third time in 40 days.</p><h2>Iran warns ships moving oil off the Gulf coast</h2><p>Iran’s Revolutionary Guards said on Friday that two tankers were on fire in the Strait of Hormuz, according to Al Jazeera. The claim came a day after at least eight tankers were hit across the region, the most in one day since the war began in February.</p><p>The Guards’ navy said vessels that pass crude from ship to ship without permission would be watched more closely. Foreign Minister Abbas Araghchi said any deal with Washington must protect Iran’s interests and prevent another war. Qatar says it is still mediating.</p><p>Brent crude traded at about $89.54 a barrel early on Friday. The National said oil was on course for a weekly gain of about 5 per cent.</p><h2>Philippine Senate removes Vice President Duterte</h2><p>Philippine senators convicted Vice President Sara Duterte this week in an impeachment trial over unexplained wealth. Fifteen of the 20 senators present voted against her. She loses her post and is barred for life from public office, which ends her plan to run for president in 2028.</p><p>Prosecutors said she failed to declare more than 817 million pesos. Duterte denies wrongdoing and calls the case political persecution. President Ferdinand Marcos said he would name a new vice president within days.</p><h2>EU fines TikTok €1.91 billion</h2><p>The European Union has fined TikTok €1.91 billion, saying features of the app are designed to be addictive. The penalty was issued under the bloc’s Digital Services Act. TikTok disputes the findings and says it will appeal. It has until the end of May to present a plan to fix the problems.</p><p>EU governments also agreed a new round of sanctions on Russia. It covers 63 more financial institutions and 74 more ships accused of helping Moscow get around limits on its oil trade.</p><h2>Japan lifts interest rates to a 31-year high</h2><p>The Bank of Japan raised its main interest rate to 1.5 per cent on Friday, the highest in 31 years, by seven votes to two. The European Central Bank had moved its own rate up to 2.75 per cent on Thursday, while the Bank of England held at 4 per cent.</p>",
+      "sources": [
+        {
+          "outlet": "Anadolu Agency",
+          "title": "UN Security Council renews mandate of peacekeeping mission in DR Congo for another year",
+          "url": "https://aa.com.tr/en/africa/un-security-council-renews-mandate-of-peacekeeping-mission-in-dr-congo-for-another-year/4164286",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "DNE Africa",
+          "title": "Africa news today, 18 Dec: UN votes on DR Congo mission",
+          "url": "https://africa.dailynewsegypt.com/africa-news-today-drc-cote-divoire/",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "WHO chief urges end to conflict complicating Congo's bid to beat Ebola",
+          "url": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Iran war live: IRGC says 2 tankers on fire in Hormuz, Houthis hit Jazan",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "The National",
+          "title": "Oil prices on pace for 5 per cent weekly gain as Iran escalates Hormuz attacks",
+          "url": "https://www.thenationalnews.com/business/energy/2026/12/18/oil-prices-on-pace-for-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "10 Things Global News",
+          "title": "10 Things Global News - 18th December 2026",
+          "url": "https://www.10things.news/p/10-things-global-news-18th-december-8d2",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "The Boston Report",
+          "title": "Evening Briefing, Dec. 18",
+          "url": "https://thebostonreport.com/2026/12/18/evening-briefing-december-18-2026/",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "Meskerem",
+          "title": "Morning Brief, Friday, December 18, 2026",
+          "url": "https://meskerem.net/morning-brief-friday-december-18-2026/",
+          "date": "2026-12-18"
+        }
+      ],
+      "date": "2026-12-19T00:20:16Z",
+      "id": "2026-12-19-world-roundup-un-keeps-congo-peacekeepers-for-a",
+      "image": "images/2026-12-19-world-roundup-un-keeps-congo-peacekeepers-for-a.jpg",
+      "image_alt": "KASS-mtv news graphic: World roundup: UN keeps Congo peacekeepers for a year; Philippines ousts Duterte"
+    },
+    {
+      "title": "Europe sends 15% more money to Kenya as North America's share slips to 51%",
+      "slug": "kenya-remittances-europe-up-15-percent-north-america-share-51",
+      "category": "Diaspora",
+      "tags": [
+        "Remittances",
+        "Central Bank of Kenya",
+        "Europe",
+        "North America"
+      ],
+      "key_points": [
+        "Money sent to Kenya from Europe reached $884 million in January to October, up 15.4 per cent.",
+        "North America sent $2.14 billion, down 12.7 per cent, and its share fell from 58.2 to 51 per cent.",
+        "The Central Bank of Kenya expects $5.06 billion in total for 2026, just above last year's record.",
+        "No November figures had been found by Saturday."
+      ],
+      "content": "<p>Money sent to Kenya from Europe rose 15.4 per cent in the first ten months of 2026, covering part of a steep fall from the United States and Canada, according to an analysis of Central Bank of Kenya (CBK) data published this week.</p><p>Europe sent $884 million between January and October, up from $766 million in the same months of 2025, Daily News Egypt’s Africa desk calculated from the bank’s monthly figures. North America sent $2.14 billion, down from about $2.45 billion.</p><p>North America is still the biggest source, with 51 per cent of the total. A year ago its share was 58.2 per cent.</p><h2>Where the money came from, January to October</h2><ul><li><strong>North America:</strong> $2.14 billion, down 12.7 per cent</li><li><strong>Europe:</strong> $884 million, up 15.4 per cent</li><li><strong>Rest of the world:</strong> $1.17 billion, up 18.1 per cent</li></ul><p>The regional numbers are the outlet’s own sums. KASS-mtv could not open the bank’s regional table to check them one by one, but together they come close to the CBK’s published total of $4.199 billion for the ten months. That total is 0.3 per cent below last year’s $4.213 billion.</p><h2>Europe’s steady climb</h2><p>Transfers from Europe have grown every year in the series: $629 million in the first ten months of 2023, $715 million in 2024 and $766 million in 2025. The increase this year, about $118 million, is the largest of the three.</p><p>The rest of the world, a group that includes the Gulf states, had dipped in 2025. It sent $150 million in October alone, up from $125 million in September.</p><h2>What the CBK says</h2><p>In papers prepared for its December monetary policy meeting, the CBK put the slowdown down mainly to lower inflows from the US and Saudi Arabia. It did not say why those two had dropped. The analysis noted that the data cannot show whether fewer people are sending, whether each is sending less, or whether money is travelling by other routes.</p><p>The bank said inflows were still holding up because Kenya now has more source countries and because of government policies to send skilled workers abroad.</p><h2>A close finish to the year</h2><p>October brought in $430.5 million, 1.9 per cent less than in October 2025. Over the 12 months to October the total was $5.023 billion, down from $5.082 billion.</p><p>The CBK projects $5.063 billion for the whole of 2026, slightly above the $5.037 billion received in 2025, and $5.215 billion for 2027. With $4.199 billion in by the end of October, Kenyans abroad would need to send about $864 million in November and December to reach this year’s figure. That is $432 million a month, a little more than October’s amount.</p><p>The bank’s newest source-by-source file covers October. Its exchange rate on Friday, December 18, was Sh130.49 to the dollar, Sh139.61 to the euro and Sh166.13 to the pound. The Monetary Policy Committee meets again in February 2027.</p>",
+      "sources": [
+        {
+          "outlet": "Daily News Egypt (Africa)",
+          "title": "Kenya diaspora remittances: North American flows fall 12.7%",
+          "url": "https://africa.dailynewsegypt.com/kenya-diaspora-remittances-north-america/",
+          "date": "2026-12-16"
+        },
+        {
+          "outlet": "Central Bank of Kenya",
+          "title": "Monetary Policy Committee Meeting: Background Data",
+          "url": "https://centralbank.go.ke/wp-content/uploads/comm_12750/Monetary-Policy-Committee-Meeting-Background-Data-December-10-2026.pdf",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "Central Bank of Kenya",
+          "title": "Diaspora Remittances",
+          "url": "https://www.centralbank.go.ke/diaspora-remittances/",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "People Daily",
+          "title": "Central Bank reveals amount Kenyans abroad sent home as diaspora remittances fall",
+          "url": "https://peopledaily.digital/business/central-bank-reveals-amount-kenyans-abroad-sent-home-as-diaspora-remittances-fall",
+          "date": "2026-11-14"
+        }
+      ],
+      "date": "2026-12-19T00:20:16Z",
+      "id": "2026-12-19-europe-sends-15-more-money-to-kenya-as",
+      "image": "images/2026-12-19-europe-sends-15-more-money-to-kenya-as.jpg",
+      "image_alt": "KASS-mtv news graphic: Europe sends 15% more money to Kenya as North America's share slips to 51%"
+    },
+    {
+      "title": "Court gives IEBC 12 months to write election technology policy, spares 2027 vote",
+      "slug": "court-iebc-12-months-election-technology-policy-omerikwa-ceo",
+      "category": "Politics",
+      "tags": [
+        "IEBC",
+        "Okiya Omtatah",
+        "High Court",
+        "Anthony Omerikwa",
+        "2027 election"
+      ],
+      "key_points": [
+        "The High Court ordered the IEBC on Friday to publish a policy on technology in voting, counting and tallying within 12 months.",
+        "The judges refused Senator Okiya Omtatah's request to scrap manual voting and said the August 2027 election goes ahead under current law.",
+        "The IEBC named NACADA chief executive Anthony Omerikwa as its new Commission Secretary and CEO the same day.",
+        "President Ruto told the opposition to leave the IEBC alone and pick a presidential candidate."
+      ],
+      "content": "<p>The High Court ordered the electoral commission on Friday, December 18, to write and publish a policy on using technology in voting, counting and tallying within 12 months, but said next year’s general election will go ahead under the law as it stands.</p><p>The case was brought by Busia Senator Okiya Omtatah, who wanted the Independent Electoral and Boundaries Commission (IEBC) to move at once to a fully electronic system. Voters are now registered and identified electronically, but they mark paper ballots that are counted by hand.</p><h2>Manual voting stays</h2><p>Justices Jairus Ngaah, Anthony Ndung’u and Tabitha Wanyama declined to abolish manual voting. They held that it is “not unconstitutional in itself”, The Standard reported. The Constitution does not name a voting method, they said. It asks that whichever one is used be simple, accurate, verifiable, secure, accountable and transparent.</p><p>The bench still found the IEBC at fault. It said the commission had failed in its legal duty to develop a policy on the gradual use of technology, and had shown the court no document that considered extending technology to voting or counting.</p><p>The finding does not undo any past election, the judges said. Changing the voting method for August 2027 at this stage would be neither lawful nor responsible, in their view.</p><h2>What the IEBC must deliver</h2><ul><li>A published policy within 12 months, after public participation</li><li>Draft regulations to Parliament within six months of the policy</li><li>A compliance report to the court every six months</li></ul><p>The policy must protect the secrecy of the ballot and give each voter’s choice a record that can be checked against the electronic count. Systems have to be independently tested and certified, and the policy must cater for voters with disabilities.</p><h2>Omerikwa takes over the secretariat</h2><p>The IEBC also named its new Commission Secretary and chief executive on Friday. Anthony Opare Omerikwa moves from NACADA, the national agency against alcohol and drug abuse, where he was chief executive.</p><p>IEBC chairperson Erastus Ethekon announced the appointment. KBC said Omerikwa came out top of a shortlist of nine and fills a post left vacant in February by Hussein Marjan. He will run the secretariat and act as accounting officer. He holds a doctorate from the University of Georgia in the United States. The reports did not give his starting date.</p><h2>Ruto and Gachagua trade warnings</h2><p>The ruling landed in the middle of a dispute over the IEBC’s choice of South Korean firm Miru Systems as preferred bidder for the 2027 election system. Former Deputy President Rigathi Gachagua has threatened street protests in January to force the commission to drop the company. Wiper leader Kalonzo Musyoka says the contract concerns the system that will identify voters and send results.</p><p>President William Ruto, touring Nyandarua, Kiambu and Nakuru counties on Friday, said nobody would be allowed to threaten the commission. He said the opposition was attacking the IEBC because it had failed to agree on a presidential candidate.</p><p>Deputy President Kithure Kindiki said anyone unhappy with the tender should go to the procurement regulator. Voter registration resumes on January 11, and the election is set for August 10, 2027.</p>",
+      "sources": [
+        {
+          "outlet": "The Standard",
+          "title": "Court rejects bid to scrap IEBC's 2027 manual voting, orders technology reforms",
+          "url": "https://www.standardmedia.co.ke/politics/article/2001564535/court-rejects-bid-to-scrap-iebc-s-2027-manual-voting-orders-technology-reforms",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "Citizen Digital",
+          "title": "Court orders IEBC to develop policy on electronic voting, vote counting and tallying",
+          "url": "https://citizen.digital/article/court-orders-iebc-to-develop-policy-on-electronic-voting-vote-counting-and-tallying-n395841",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "KBC",
+          "title": "IEBC appoints NACADA CEO Omerikwa as new commission secretary",
+          "url": "https://www.kbc.co.ke/iebc-appoints-nacada-ceo-omerikwa-as-new-commission-secretary/",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "The Star",
+          "title": "IEBC appoints NACADA boss Omerikwa as commission CEO",
+          "url": "https://www.the-star.co.ke/news/2026-12-18-iebc-appoints-nacada-boss-omerikwa-as-commission-ceo",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "The Star",
+          "title": "Ruto, Kindiki challenge opposition to settle on 2027 flagbearer, leave IEBC alone",
+          "url": "https://www.the-star.co.ke/news/2026-12-18-ruto-kindiki-challenge-opposition-to-settle-on-2027-flagbearer-leave-iebc-alone",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "The Mt Kenya Times",
+          "title": "Ruto defends IEBC as opposition threatens 2027 poll protests",
+          "url": "https://mountkenyatimes.co.ke/ruto-iebc-opposition-2027-election-technology/",
+          "date": "2026-12-18"
+        }
+      ],
+      "date": "2026-12-19T00:20:16Z",
+      "id": "2026-12-19-court-gives-iebc-12-months-to-write-election",
+      "image": "images/2026-12-19-court-gives-iebc-12-months-to-write-election.jpg",
+      "image_alt": "KASS-mtv news graphic: Court gives IEBC 12 months to write election technology policy, spares 2027 vote"
+    },
+    {
       "title": "South Africa roundup: MPs want Meyer recalled from US; ConCourt backs ANC lists",
       "slug": "south-africa-roundup-meyer-recall-concourt-anc-lists",
       "category": "News",
@@ -2095,470 +2502,7 @@
       "id": "2026-12-14-world-roundup-iran-claims-hormuz-tanker-blasts-us",
       "image": "images/2026-12-14-world-roundup-iran-claims-hormuz-tanker-blasts-us.jpg",
       "image_alt": "KASS-mtv news graphic: World roundup: Iran claims Hormuz tanker blasts, US says no ships hit mines"
-    },
-    {
-      "title": "Trump says 14 nations asked to join G20 as Ruto readies for Doral summit",
-      "slug": "trump-14-nations-asked-join-g20-ruto-doral",
-      "category": "Diaspora",
-      "tags": [
-        "William Ruto",
-        "Donald Trump",
-        "G20",
-        "Miami",
-        "Kenya-US relations"
-      ],
-      "key_points": [
-        "The G20 leaders' summit runs December 14-15 at Trump National Doral near Miami.",
-        "Trump said 14 non-member countries asked to attend; he did not name them.",
-        "Kenya and Nigeria are the only African guests. South Africa, a G20 member, was not invited.",
-        "No Ruto-Trump meeting or Kenya-US trade deal had been confirmed by Sunday evening."
-      ],
-      "content": "<p>President William Ruto begins two days of meetings at the G20 leaders' summit near Miami on Monday, a day after President Donald Trump said 14 countries outside the group had asked to attend.</p><p>Ruto and First Lady Rachel Ruto arrived in Miami on Sunday, December 13, The Star and KBC reported. The summit runs on December 14 and 15 at Trump National Doral. It is the first G20 summit hosted by the United States in 17 years, according to Gray News.</p><h2>Trump on the guest list</h2><p>Speaking to reporters at the White House on Saturday before leaving for the Army-Navy football game, Trump said, “We have 14 others who asked to come,” People Daily reported. The Standard carried the same remark from a video of the exchange. Trump did not name the countries or say whether Kenya was among those that asked.</p><p>In earlier remarks reported by Gray News on December 11, Trump said invited non-members would take part “more or less in a non-speaking form.” That could limit what Ruto says in the main sessions.</p><p>Kenya and Nigeria are the only African countries invited, according to Capital FM, People Daily, The Standard and KBC. South Africa, the only African member of the G20 and last year's host, was left out.</p><h2>What Kenya wants from Miami</h2><p>The summit's theme is “Unleashing Prosperity, Delivering Real Results.” Its three sessions cover economic growth, innovation and artificial intelligence, and energy security. No session times had been published by Sunday.</p><p>Kenyan officials say Ruto will push on debt, jobs, cheaper financing for developing countries, private investment, supply chains, critical minerals, trade and technology, according to The Star, KBC and Capital FM. KBC and The Star report that he will hold talks with other leaders on the sidelines but has not named them.</p><p>A one-on-one meeting between Ruto and Trump had not been confirmed in any report by Sunday evening, US time.</p><h2>The trade deal Kenya is still waiting for</h2><p>Kenya and the United States have not signed a trade agreement. In December 2025 Ruto said Kenya was on track to close a bilateral trade deal by the end of January 2026, People Daily reported at the time. That date passed without a deal.</p><p>The two countries did sign a health cooperation framework worth about $2.5 billion on December 4, 2025. A fourth round of the Kenya-US Bilateral Strategic Dialogue is planned and is expected to produce a 2026-2030 framework covering trade, investment, artificial intelligence, health, food security and security, according to Capital FM and The Star. No date has been given.</p><h2>Kenyans in the US</h2><p>No meeting between Ruto and Kenyans living in the United States had been announced as of Sunday evening. The summit closes on Tuesday, December 15.</p>",
-      "sources": [
-        {
-          "outlet": "The Star",
-          "title": "Ruto arrives in US for 2026 G20 Leaders' Summit",
-          "url": "https://www.the-star.co.ke/news/2026-12-13-ruto-arrives-in-us-for-2026-g20-leaders-summit",
-          "date": "2026-12-13"
-        },
-        {
-          "outlet": "KBC",
-          "title": "Ruto arrives in Miami for 2026 G20 Summit",
-          "url": "https://www.kbc.co.ke/ruto-arrives-in-miami-for-2026-g20-summit/",
-          "date": "2026-12-13"
-        },
-        {
-          "outlet": "The Standard",
-          "title": "Ruto arrives in US for G20 summit as Kenya joins select African invitees",
-          "url": "https://www.standardmedia.co.ke/national/article/2001564204/ruto-arrives-in-us-for-g20-summit-as-kenya-joins-select-african-invitees",
-          "date": "2026-12-13"
-        },
-        {
-          "outlet": "People Daily",
-          "title": "'They asked to come': Trump on G20 guests",
-          "url": "https://peopledaily.digital/news/they-asked-to-come-trump-says-ruto-tinubu-and-other-leaders-requested-to-attend-g20-summit",
-          "date": "2026-12-13"
-        },
-        {
-          "outlet": "Capital FM",
-          "title": "Ruto heads to US for Trump-hosted G20 summit as Kenya seeks trade, investment deals",
-          "url": "https://capitalfm.africa/ruto-heads-to-us-for-trump-hosted-g20-summit-as-kenya-seeks-trade-investment-deals/",
-          "date": "2026-12-13"
-        },
-        {
-          "outlet": "Gray News / Valley News Live",
-          "title": "See who is attending the G20 summit Trump is hosting in Miami",
-          "url": "https://www.valleynewslive.com/2026/12/11/see-who-is-attending-g20-summit-trump-is-hosting-miami/",
-          "date": "2026-12-11"
-        }
-      ],
-      "date": "2026-12-14T00:20:36Z",
-      "id": "2026-12-14-trump-says-14-nations-asked-to-join-g20",
-      "image": "images/2026-12-14-trump-says-14-nations-asked-to-join-g20.jpg",
-      "image_alt": "KASS-mtv news graphic: Trump says 14 nations asked to join G20 as Ruto readies for Doral summit"
-    },
-    {
-      "title": "Opposition chiefs join Babu Owino's party launch, vow one candidate against Ruto",
-      "slug": "opposition-chiefs-join-babu-owino-party-launch",
-      "category": "Politics",
-      "tags": [
-        "Babu Owino",
-        "Rigathi Gachagua",
-        "Edwin Sifuna",
-        "IEBC",
-        "Nairobi"
-      ],
-      "key_points": [
-        "Embakasi East MP Babu Owino launched The Mwananchi Party (TMP) at Kasarani Indoor Arena on Sunday, December 13.",
-        "Gachagua, Kalonzo, Karua, Sifuna, Orengo, Wamalwa and Maraga attended.",
-        "Gachagua said the opposition will agree on one presidential candidate for 2027, but gave no date or process.",
-        "Leaders repeated plans for January protests over IEBC election technology."
-      ],
-      "content": "<p>Kenya's main opposition leaders shared one stage in Nairobi on Sunday as Embakasi East MP Babu Owino launched his new party, The Mwananchi Party (TMP), and repeated their promise to field a single presidential candidate against President William Ruto in 2027.</p><p>The launch was held at the Kasarani Indoor Arena on December 13. Owino will run for Nairobi governor on the TMP ticket, according to The Star and Citizen Digital. The Star reported that the move follows disagreements over ODM's plans for the Nairobi race.</p><h2>Who came to Kasarani</h2><p>Those at the launch included:</p><ul><li>Rigathi Gachagua, former Deputy President and DCP leader</li><li>Kalonzo Musyoka, Wiper leader</li><li>Martha Karua, PLP leader</li><li>Edwin Sifuna, Nairobi Senator and leader of Linda Mwananchi</li><li>James Orengo, Siaya Governor</li><li>Eugene Wamalwa, former Defence Cabinet Secretary</li><li>David Maraga, former Chief Justice, who has said he will run for president</li></ul><p>Citizen Digital noted that former Interior CS Fred Matiang'i, who is also seeking the presidency, was not among the leaders listed as arriving. No outlet gave a crowd figure.</p><h2>The promise of a single candidate</h2><p>Gachagua told the crowd that the opposition would “sit down, agree and produce one presidential candidate,” The Standard reported. He did not say how the choice will be made or when. Citizen Digital reported that the leaders insist they will eventually settle on one name.</p><p>Kalonzo said Wiper and the wider Ukombozi Alliance would work with Owino's party, and invited him to an upcoming opposition retreat. Karua told the meeting, “Every party must follow its rules,” according to Eastleigh Voice.</p><p>Sifuna and comedian-turned-politician Eric Omondi both brushed off talk of a rift between Sifuna and Owino. Omondi said the two are not chasing the same seat, Citizen Digital reported.</p><h2>The fight over IEBC technology</h2><p>The leaders also returned to their dispute with the Independent Electoral and Boundaries Commission (IEBC), according to The Standard and Eastleigh Voice. They repeated plans for street protests in January over the commission's election technology, but named no date.</p><p>Sifuna said the opposition had written to the IEBC asking for a meeting on its server system, and warned that they would go to the commission's offices in January. Wamalwa named Owino to lead the opposition's dealings with the IEBC in Nairobi.</p><p>Gachagua attacked an election system he called “Miru” and claimed it had been used to rig elections in five countries. He did not name the countries or give evidence.</p><h2>The government side</h2><p>There was no government reaction to Sunday's launch by Sunday night. On December 11 in Kericho, Interior Cabinet Secretary Kipchumba Murkomen dared Gachagua to lead the planned January protests himself, Citizen Digital reported. Senate Majority Leader Aaron Cheruiyot defended the IEBC at the same event.</p><h2>Abduction claim in Bumula</h2><p>Separately, Bumula MP Wanami Wamboka, a Linda Mwananchi official, said on Sunday that five members of his team were taken from their homes on Saturday night by people in unmarked vehicles. Wamboka had pledged support for Sifuna at a meeting in Bungoma attended by Gachagua the same day. Citizen Digital and Capital FM carried his claim. Neither outlet reported a police response.</p><p>The opposition's next steps are the planned retreat and the January visits to IEBC offices. No dates have been set for either.</p>",
-      "sources": [
-        {
-          "outlet": "The Standard",
-          "title": "Opposition leaders rally behind Babu Owino as he launches new party",
-          "url": "https://www.standardmedia.co.ke/politics/article/2001564198/opposition-leaders-rally-behind-babu-owino-as-he-launches-new-party",
-          "date": "2026-12-13"
-        },
-        {
-          "outlet": "The Star",
-          "title": "Babu Owino launches TMP Party, joined by opposition leaders",
-          "url": "https://www.the-star.co.ke/news/2026-12-13-babu-owino-launches-tmp-party-joined-by-opposition-leaders",
-          "date": "2026-12-13"
-        },
-        {
-          "outlet": "Citizen Digital",
-          "title": "Opposition leaders attend launch of Babu Owino's The Mwananchi Party (TMP)",
-          "url": "https://citizen.digital/article/opposition-leaders-attend-launch-of-babu-owinos-the-mwananchi-party-tmp-n395564",
-          "date": "2026-12-13"
-        },
-        {
-          "outlet": "Eastleigh Voice",
-          "title": "Opposition leaders back Babu Owino's party, pledge one candidate against Ruto in 2027",
-          "url": "https://eastleighvoice.co.ke/politics/434684/opposition-leaders-back-babu-owinos-party-pledge-one-candidate-against-ruto-in-2027",
-          "date": "2026-12-13"
-        },
-        {
-          "outlet": "Citizen Digital",
-          "title": "Interior CS Murkomen dares Gachagua to lead planned January anti-IEBC protests",
-          "url": "https://citizen.digital/article/interior-cs-murkomen-dares-gachagua-to-lead-planned-january-anti-iebc-protests-n395508",
-          "date": "2026-12-11"
-        },
-        {
-          "outlet": "Capital FM",
-          "title": "Linda Mwananchi Official Wanami Wamboka claims five allies abducted after night raid on Bungoma home",
-          "url": "https://capitalfm.africa/linda-mwananchi-official-wanami-wamboka-claims-five-allies-abducted-after-night-raid-on-bungoma-home/",
-          "date": "2026-12-13"
-        }
-      ],
-      "date": "2026-12-14T00:20:35Z",
-      "id": "2026-12-14-opposition-chiefs-join-babu-owinos-party-launch-vow",
-      "image": "images/2026-12-14-opposition-chiefs-join-babu-owinos-party-launch-vow.jpg",
-      "image_alt": "KASS-mtv news graphic: Opposition chiefs join Babu Owino's party launch, vow one candidate against Ruto"
-    },
-    {
-      "title": "Family seeks $36,000 to bring home Kenyan researcher who died in Texas",
-      "slug": "family-seeks-help-jacob-korir-texas",
-      "category": "Community",
-      "tags": [
-        "Lubbock",
-        "Texas Tech University",
-        "Kitale",
-        "Trans Nzoia",
-        "Repatriation"
-      ],
-      "key_points": [
-        "Jacob Kipruto Korir, a Kenyan doctoral researcher at Texas Tech University, died suddenly in Lubbock on December 5.",
-        "His family is raising $36,000, about KSh 4.7 million, to fly his body home and bury him.",
-        "No cause of death has been made public.",
-        "He will be buried at Bukwet Farm in Kitale; no date has been set."
-      ],
-      "content": "<p>The family of Jacob Kipruto Korir, a Kenyan doctoral researcher at Texas Tech University, is appealing for help to raise $36,000, about KSh 4.7 million, to bring his body home from Lubbock, Texas, for burial in Kitale.</p><p>Korir died suddenly in Lubbock on Saturday, December 5, according to the family's fundraising appeal, which was first reported by TUKO.co.ke. No cause of death has been made public, and no statement from police or the university had been reported by Sunday.</p><h2>His work at Texas Tech</h2><p>Korir was a researcher in the Community Nutrition and Health Intervention Lab in Texas Tech's department of nutritional sciences, which he joined in fall 2023, according to Streamline, which cited the university's lab page. He earlier studied food, nutrition and dietetics at Kenyatta University. Kenyan reports refer to him as Dr Korir.</p><p>He leaves his wife, Bibiana Muasya, and two young daughters. His parents are Benjamen Kipkorir Langat and Leah Langat.</p><h2>The appeal</h2><p>The money is meant to cover moving his body to Kenya, the funeral and the burial. The family plans to lay him to rest at Bukwet Farm in Kitale, Trans Nzoia County, in line with their customs. No date has been set for the repatriation or the burial.</p><p>The appeal, organised by Rhoda Kamarey according to Streamline, is running on GoFundMe under the title “Bringing Dr. Jacob Kipruto Korir Home to Kenya”. In it, his wife wrote that “no contribution is too small”. By Sunday, seven donors had given a total of $480, according to Streamline, a little over 1 per cent of the target. The family is also collecting money through other channels, including M-Pesa, according to the same report.</p><p>KASS-mtv has not been able to speak to the family directly. Anyone who wishes to help should give only through the family's own appeal and be wary of other collections using his name.</p>",
-      "sources": [
-        {
-          "outlet": "TUKO.co.ke",
-          "title": "Mother, daughters seek KSh 4.7m to bring home body of Kenyan doctor who died in US",
-          "url": "https://www.tuko.co.ke/people/family/649711-nairobi-mother-daughters-seek-ksh-47m-bring-home-body-kenyan-doctor-died-us/",
-          "date": "2026-12-13"
-        },
-        {
-          "outlet": "Streamline",
-          "title": "Kenyan nutrition researcher dies in Texas, family seeks KSh 4.7m",
-          "url": "https://streamlinefeed.co.ke/news/kenyan-nutrition-researcher-dies-in-texas-family-seeks-ksh-47m",
-          "date": "2026-12-13"
-        }
-      ],
-      "date": "2026-12-13T13:53:14Z",
-      "id": "2026-12-13-family-seeks-36000-to-bring-home-kenyan-researcher",
-      "image": "images/2026-12-13-family-seeks-36000-to-bring-home-kenyan-researcher.jpg",
-      "image_alt": "KASS-mtv news graphic: Family seeks $36,000 to bring home Kenyan researcher who died in Texas"
-    },
-    {
-      "title": "South Africa roundup: ANC youth want envoy Meyer recalled; UDM widow shot dead",
-      "slug": "south-africa-roundup-meyer-recall-namette",
-      "category": "News",
-      "tags": [
-        "South Africa",
-        "Roelf Meyer",
-        "Madlanga Commission",
-        "Gqeberha",
-        "UDM"
-      ],
-      "key_points": [
-        "The ANC Youth League and MK Party want US ambassador Roelf Meyer recalled; the Presidency says it still trusts him.",
-        "Minister Khumbudzo Ntshavheni told the Madlanga Commission that some MPs, prosecutors and magistrates should be vetted.",
-        "The widow of murdered UDM councillor Luxolo Namette was shot dead at her Gqeberha home.",
-        "Four children and a woman died in a head-on crash on the N11 in Mpumalanga."
-      ],
-      "content": "<h2>Calls grow to recall ambassador Roelf Meyer</h2><p>The ANC Youth League has called for South Africa's ambassador to the United States, Roelf Meyer, to be recalled immediately over a paper he gave Washington that floated minerals and gas deals. Its secretary-general, Tsakani Shiviti, called the move “rogue appeasement”, The Citizen reported.</p><p>The MK Party wants the document withdrawn in writing, tabled in Parliament and Meyer brought home. It plans to question International Relations Minister Ronald Lamola when Parliament returns. The EFF blamed disorganisation in the government of national unity, and the DA's international relations spokesperson Ryan Smith called the government's handling disjointed, TimesLIVE reported.</p><p>The paper, first reported by the Financial Times, reportedly offered the US first rights to chrome, manganese, vanadium and platinum-group metals. It also proposed that South Africa buy up to 3 million tonnes of US liquefied natural gas a year for 20 years.</p><p>Meyer told the Sunday Times it was an unsigned “non-paper” meant to test ideas, not an offer, and that calling it a trade deal was a distortion. Presidency spokesperson Vincent Magwenya said President Cyril Ramaphosa still has full confidence in Meyer, although Meyer had no presidential mandate for the paper. Lamola has also backed him.</p><p>South Africa is barred from this week's G20 summit in Miami, and its removal from the US AGOA trade programme takes effect on January 1.</p><h2>Ntshavheni wants MPs and prosecutors vetted</h2><p>Minister in the Presidency Khumbudzo Ntshavheni, who oversees the State Security Agency, told the Madlanga Commission on Friday that MPs serving on Parliament's police and defence committees should be required to hold security clearance. She also called for compulsory vetting of prosecutors and magistrates, Business Day reported. The commission is investigating alleged criminal infiltration of the police and justice system.</p><p>Separately, EWN reported on Saturday that Johannesburg Director of Public Prosecutions Andrew Chauke has laid criminal complaints of defeating the ends of justice and crimen injuria against former National Director of Public Prosecutions Shamila Batohi. The complaints follow Batohi's testimony this week that information allegedly linking Chauke to a criminal cartel had been referred to the Investigating Directorate Against Corruption. An inquiry found no credible evidence of misconduct by Chauke in July. EWN carried no response from Batohi.</p><h2>Widow of murdered UDM councillor killed</h2><p>Mandisa Namette, 41, the widow of murdered UDM councillor Luxolo Namette, was shot dead at her home in Motherwell, Gqeberha, on Friday night. Eastern Cape police spokesperson Brig Nobuntu Gantana said two masked men forced their way in, demanded phones and car keys, questioned her about who she was, shot her and fled on foot without taking anything. Police are searching for the two men, and no arrests have been reported.</p><p>Her husband, a former deputy mayor of Nelson Mandela Bay, was shot dead outside a barbershop in Motherwell on November 7. No one has been arrested for that killing, and police have not said whether the two cases are linked. UDM secretary-general Bulelani Bobotyane called for the Political Killings Task Team to step in, Mail &amp; Guardian reported.</p><h2>Five die in N11 crash in Mpumalanga</h2><p>Four children and a woman died on Sunday in a head-on collision between a bakkie and a car on the N11 between Middelburg and Loskop Dam, TimesLIVE reported, quoting provincial community safety spokesperson Moeti Mmusi. All five were in the car, whose driver was seriously injured. The four people in the bakkie were not hurt. The cause of the crash is being investigated.</p>",
-      "sources": [
-        {
-          "outlet": "TimesLIVE",
-          "title": "ANCYL wants Roelf Meyer recalled over controversial US mineral and gas proposals",
-          "url": "https://www.timeslive.co.za/news/south-africa/2026-12-13-ancyl-wants-roelf-meyer-recalled-over-controversial-us-mineral-and-gas-proposals/",
-          "date": "2026-12-13"
-        },
-        {
-          "outlet": "Daily Maverick",
-          "title": "Ambassador Roelf Meyer's 'non-paper' sparks controversy, confusion",
-          "url": "https://www.dailymaverick.co.za/article/2026-12-13-ambassador-roelf-meyers-non-paper-sparks-controversy-confusion/",
-          "date": "2026-12-13"
-        },
-        {
-          "outlet": "The Citizen",
-          "title": "Roelf Meyer acknowledges 'regrettable' incident as ANCYL demands recall",
-          "url": "https://www.citizen.co.za/news/south-africa/politics/roelf-meyer-regrettable-incident-ancyl-demands-recall/",
-          "date": "2026-12-13"
-        },
-        {
-          "outlet": "Business Day",
-          "title": "Ntshavheni proposes security clearance for MPs serving in police and defence committees",
-          "url": "https://www.businessday.co.za/news/law/2026-12-11-ntshavheni-proposes-security-clearance-for-mps-serving-in-police-and-defence-committees/",
-          "date": "2026-12-11"
-        },
-        {
-          "outlet": "EWN",
-          "title": "Chauke files criminal complaint against Batohi",
-          "url": "https://www.ewn.co.za/2026/12/12/chauke-files-criminal-complaint-against-batohi",
-          "date": "2026-12-12"
-        },
-        {
-          "outlet": "EWN",
-          "title": "Widow of murdered UDM councillor killed in Gqeberha",
-          "url": "https://www.ewn.co.za/2026/12/12/widow-of-murdered-udm-councillor-killed-in-gqeberha",
-          "date": "2026-12-12"
-        },
-        {
-          "outlet": "Mail & Guardian",
-          "title": "Wife of murdered UDM councillor Luxolo Namette shot dead in Gqeberha",
-          "url": "https://mg.co.za/news/south-africa/2026-12-12-wife-of-udm-councillor-shot-dead-a-month-after-husband-s-murder",
-          "date": "2026-12-12"
-        },
-        {
-          "outlet": "TimesLIVE",
-          "title": "Five killed, including four children, in Mpumalanga head-on collision",
-          "url": "https://www.timeslive.co.za/news/south-africa/2026-12-13-five-killed-including-four-children-in-mpumalanga-head-on-collision/",
-          "date": "2026-12-13"
-        }
-      ],
-      "date": "2026-12-13T13:53:04Z",
-      "id": "2026-12-13-south-africa-roundup-anc-youth-want-envoy-meyer",
-      "image": "images/2026-12-13-south-africa-roundup-anc-youth-want-envoy-meyer.jpg",
-      "image_alt": "KASS-mtv news graphic: South Africa roundup: ANC youth want envoy Meyer recalled; UDM widow shot dead"
-    },
-    {
-      "title": "Labor Department raises minimum pay for H-1B and green card workers from Feb 9",
-      "slug": "dol-raises-h1b-perm-prevailing-wages",
-      "category": "Immigration",
-      "tags": [
-        "H-1B",
-        "Department of Labor",
-        "Green cards",
-        "PERM",
-        "Keith Sonderling"
-      ],
-      "key_points": [
-        "A final Labor Department rule raises the minimum wages for H-1B workers and PERM green card sponsorships.",
-        "The entry-level wage moves from the 17th to the 34th percentile of local pay for the job.",
-        "It applies to wage requests and applications filed on or after February 9, 2027.",
-        "Approvals already granted will not be reopened; lawyers say a court challenge is possible."
-      ],
-      "content": "<p>The US Department of Labor has sharply raised the minimum wages employers must pay foreign workers on H-1B visas and workers they sponsor for green cards. The final rule was published in the Federal Register on Friday, December 11, and takes effect on February 9, 2027.</p><p>The rule changes how the department sets the prevailing wage, the lowest salary an employer may offer a foreign worker for a given job in a given area. Employers must pay at least that amount when they file for an H-1B worker or sponsor someone through the PERM labour certification process.</p><h2>The new pay levels</h2><p>The four wage levels stay, but each is now set at a higher point on the government's Occupational Employment and Wage Statistics survey:</p><ul><li><strong>Level I (entry level):</strong> from the 17th to the 34th percentile</li><li><strong>Level II:</strong> from the 34th to the 52nd percentile</li><li><strong>Level III:</strong> from the 50th to the 70th percentile</li><li><strong>Level IV:</strong> from the 67th to the 88th percentile</li></ul><p>Using the department's own estimates, immigration company Boundless reported that the average Level I wage would rise from $73,279 to $97,746 a year, an increase of about 33 per cent. Level IV rises from $144,202 to $175,464. Actual figures depend on the job and the city.</p><p>Employers may still use qualifying private wage surveys instead of the government figures, according to immigration law firm BAL.</p><h2>Who is affected</h2><p>The rule covers:</p><ul><li>H-1B workers, and those on the related H-1B1 visa for Chile and Singapore and the E-3 visa for Australians</li><li>EB-2 and EB-3 green card applicants whose employers must file for PERM labour certification</li></ul><p>For Kenyans and other Africans in the US, these are common routes to working and settling in the country. They include international students who hope to move from an F-1 student visa to an H-1B job after graduation, and professionals whose employers are sponsoring them for permanent residence. Entry-level jobs see the biggest jump in the required wage.</p><p>According to Labor Department counts reported by Boundless, about 63,686 employers had certified H-1B wage applications and about 26,169 had used the PERM process.</p><h2>When the change starts</h2><p>The new levels apply to prevailing wage requests filed on or after February 9, 2027. They also apply to labour condition applications filed from that date where the government survey is the wage source and no wage determination was issued earlier. Wage determinations, PERM applications and labour condition applications already approved will not be reopened, BAL said.</p><p>Labor Secretary Keith Sonderling said the rule “prevents employers from undercutting American workers with cheap foreign labor”, HR Dive reported. The National Desk reported that the rule follows President Donald Trump's September proclamation restricting the entry of some foreign workers.</p><p>Lawyers at the firm Fragomen told HR Dive that a court challenge is possible but advised employers to plan as if the rule will start on time. No lawsuit had been reported by Sunday.</p><p>Workers with a pending or planned H-1B or green card case should ask their employer how the new wage levels affect their filing, and check their own situation with an immigration lawyer or accredited representative.</p>",
-      "sources": [
-        {
-          "outlet": "HR Dive",
-          "title": "Feds finalize increased pay rates for H-1B visa holders, foreign workers",
-          "url": "https://www.hrdive.com/news/feds-finalize-increased-pay-rates-for-h-1b-visa-holders-foreign-workers/877133/",
-          "date": "2026-12-11"
-        },
-        {
-          "outlet": "BAL",
-          "title": "United States: DOL publishes final H-1B and PERM wage rule, effective Feb. 9",
-          "url": "https://www.bal.com/immigration-news/united-states-dol-publishes-final-h-1b-and-perm-wage-rule-effective-feb-9/",
-          "date": "2026-12-11"
-        },
-        {
-          "outlet": "Boundless",
-          "title": "DOL H-1B prevailing wage rule",
-          "url": "https://www.boundless.com/blog/dol-h1b-prevailing-wage-nprm-2026",
-          "date": "2026-12-11"
-        },
-        {
-          "outlet": "The National Desk",
-          "title": "Labor rule sharply raises pay floors for major foreign worker visa programs",
-          "url": "https://thenationaldesk.com/news/americas-news-now/labor-rule-sharply-raises-pay-floors-for-major-foreign-worker-visa-programs",
-          "date": "2026-12-10"
-        },
-        {
-          "outlet": "Boundless",
-          "title": "This Week in Immigration: December 11, 2026",
-          "url": "https://www.boundless.com/blog/boundless-weekly-immigration-news",
-          "date": "2026-12-11"
-        }
-      ],
-      "date": "2026-12-13T13:53:04Z",
-      "id": "2026-12-13-labor-department-raises-minimum-pay-for-h-1b-and",
-      "image": "images/2026-12-13-labor-department-raises-minimum-pay-for-h-1b-and.jpg",
-      "image_alt": "KASS-mtv news graphic: Labor Department raises minimum pay for H-1B and green card workers from Feb 9"
-    },
-    {
-      "title": "Sports roundup: KCB stay top as Gor win late; Man City and Chelsea draw 3-3",
-      "slug": "sports-roundup-kcb-gor-mahia-city-chelsea",
-      "category": "Sports",
-      "tags": [
-        "KCB",
-        "Gor Mahia",
-        "FKF Premier League",
-        "Manchester City",
-        "Chelsea"
-      ],
-      "key_points": [
-        "KCB beat Ulinzi Stars 3-0 for a fifth straight league win and stay top on 29 points.",
-        "Gor Mahia won 1-0 at Mara Sugar with a stoppage-time header and are a point behind with a game in hand.",
-        "Manchester City and Chelsea drew 3-3; Liverpool were held 0-0 by Leeds.",
-        "FKF had still not officially named a new Harambee Stars coach by Sunday."
-      ],
-      "content": "<p>KCB stayed top of the FKF Premier League on Saturday with a 3-0 win over Ulinzi Stars, while champions Gor Mahia kept up the chase with a stoppage-time winner at Mara Sugar. In England, Manchester City and Chelsea shared six goals at the Etihad.</p><h2>FKF Premier League</h2><p>Saturday's Matchweek 12 results:</p><ul><li><strong>KCB 3-0 Ulinzi Stars</strong> (Police Sacco Stadium): after a goalless first half, Assis Mambote headed in from a corner on 50 minutes and Fortune Omoto scored twice. It was KCB's fifth league win in a row. Ulinzi have now gone six games without a win.</li><li><strong>Mara Sugar 0-1 Gor Mahia</strong> (Ole Ntimama Stadium, Narok): substitute Ebenezer Assifuah headed the winner in stoppage time from Bryton Onyona's cross.</li><li><strong>Nairobi United 3-1 Mathare United</strong> (Moi Stadium, Embu): Benson Omala, Kevin Wangaya and Gavin Kizito, from a late penalty, scored for Nairobi United. Hillary Kiprotich replied for Mathare, according to Citizen Digital.</li><li><strong>Migori Youth 2-0 Murang'a Seal</strong>, according to Citizen Digital.</li></ul><p>KCB have 29 points from 12 games. Gor Mahia are second on 28 with a game in hand. Two Matchweek 12 games were set for Sunday: Shabana against Bandari, and AFC Leopards against APS Bomet.</p><h2>Harambee Stars coach</h2><p>The Football Kenya Federation had still not officially named a new Harambee Stars coach by Sunday, 12 days after it sacked Benni McCarthy. Belgian Tom Saintfiet remains the widely reported choice. Pulse Kenya reported on Thursday that FKF had yet to confirm a shortlist or a date for the unveiling. Kenya co-hosts the Africa Cup of Nations with Uganda and Tanzania from June 19 to July 17, 2027.</p><h2>Cross-country in Kisii</h2><p>Mathew Kipkoech won the senior men's 10km at the final meeting of the Athletics Kenya cross-country series at Cardinal Otunga High School in Kisii, finishing in 30:01.59, about a second ahead of Charles Lokir. Edinah Jebitok took the senior women's 10km in 34:05.28, ahead of Jackline Rotich, according to results published on Saturday by Athletics Illustrated. Nicholas Losiwareng and Millicent Jepkonga won the under-20 races.</p><h2>Premier League</h2><ul><li><strong>Manchester City 3-3 Chelsea:</strong> Levi Colwill put Chelsea ahead in the first half. Erling Haaland and Senegal's Iliman Ndiaye, with his first City goal, turned the game around. Morgan Rogers and Cole Palmer then put Chelsea 3-2 up, before Colwill turned Joško Gvardiol's cross into his own net late on. Sky Sports said VAR decisions shaped the match, which left City manager Enzo Maresca without a win against his former club.</li><li><strong>Liverpool 0-0 Leeds:</strong> Liverpool are without a win in three games in all competitions. Virgil van Dijk went off with a swollen knee and some fans booed at full-time.</li><li><strong>Ipswich 0-3 Newcastle:</strong> Matias Fernandez-Pardo scored twice and Dara O'Shea put through his own net, all inside the first ten minutes. Ipswich dropped into the bottom three.</li><li><strong>Fulham 0-2 Brentford:</strong> Jaidon Anthony and Keane Lewis-Potter scored in the first 12 minutes. Dango Ouattara set up the second goal.</li></ul><p>Arsenal lead the table on 31 points from 14 games, with Manchester City second on 28 from 15.</p><h2>Sunday and Monday kick-offs</h2><ul><li>Arsenal v Bournemouth, Brighton v Everton and Sunderland v Nottingham Forest: 6am Pacific, 5pm Kenya (Sunday)</li><li>Coventry v Aston Villa: 8:30am Pacific, 7:30pm Kenya (Sunday)</li><li>Crystal Palace v Manchester United: 11am Pacific, 10pm Kenya (Sunday)</li><li>Hull City v Tottenham: 12pm Pacific, 11pm Kenya (Monday)</li></ul><p>In Turkey, Mohamed Salah faced a late fitness test before Trabzonspor's league match at Fenerbahçe on Sunday, according to Africa Soccer.</p>",
-      "sources": [
-        {
-          "outlet": "Citizen Digital",
-          "title": "K'Ogalo grind past Mara as Naibois punish Mathare",
-          "url": "https://citizen.digital/article/kogalo-grind-past-mara-asaibois-punish-mathare-n395545",
-          "date": "2026-12-12"
-        },
-        {
-          "outlet": "Eastleigh Voice",
-          "title": "Gor Mahia edge Mara Sugar to close in on FKF Premier League leaders KCB",
-          "url": "https://eastleighvoice.co.ke/football/434486/gor-mahia-edge-mara-sugar-to-close-in-on-fkf-premier-league-leaders-kcb",
-          "date": "2026-12-12"
-        },
-        {
-          "outlet": "Mozzart Sport",
-          "title": "KCB fortify title credentials by thumping beleaguered Ulinzi Stars",
-          "url": "https://www.mozzartsport.co.ke/football/news/kcb-fortify-title-credentials-by-thumping-beleaguered-ulinzi-stars/71307",
-          "date": "2026-12-12"
-        },
-        {
-          "outlet": "Pulse Kenya",
-          "title": "FKF President Promises New Dawn for Harambee Stars After Benni McCarthy Sacking",
-          "url": "https://www.pulse.co.ke/story/fkf-president-promises-new-dawn-for-harambee-stars-after-benni-mccarthy-sacking-2026121010515969463",
-          "date": "2026-12-10"
-        },
-        {
-          "outlet": "Athletics Illustrated",
-          "title": "Kipkoech, Jebitok win final Athletics Kenya Cross Country meet",
-          "url": "https://athleticsillustrated.com/kipkoech-and-jebitok-claim-titles-at-final-athletics-kenya-cross-country-meet/",
-          "date": "2026-12-12"
-        },
-        {
-          "outlet": "Sky Sports",
-          "title": "Man City 3-3 Chelsea: VAR takes centre stage in chaotic game at Etihad",
-          "url": "https://www.skysports.com/football/manchester-city-vs-chelsea/report/559592",
-          "date": "2026-12-12"
-        },
-        {
-          "outlet": "Sky Sports",
-          "title": "Liverpool 0-0 Leeds: Anfield crowd show frustration",
-          "url": "https://www.skysports.com/football/liverpool-vs-leeds-united/report/559591",
-          "date": "2026-12-12"
-        },
-        {
-          "outlet": "Sky Sports",
-          "title": "Ipswich 0-3 Newcastle",
-          "url": "https://www.skysports.com/football/ipswich-town-vs-newcastle-united/8703591778879727232",
-          "date": "2026-12-12"
-        },
-        {
-          "outlet": "Brentford FC",
-          "title": "Fulham 0 Brentford 2: Jaidon Anthony and Keane Lewis-Potter strike early",
-          "url": "https://www.brentfordfc.com/en/news/match-reports-fulham-0-brentford-2-premier-league-12-12-2026",
-          "date": "2026-12-12"
-        },
-        {
-          "outlet": "ESPN",
-          "title": "Premier League schedule",
-          "url": "https://www.espn.com/soccer/schedule/_/league/eng.1",
-          "date": "2026-12-13"
-        },
-        {
-          "outlet": "Africa Soccer",
-          "title": "Trabzonspor star Salah faces late fitness test ahead of Fenerbahce clash",
-          "url": "https://africasoccer.com/mohamed-salah-faces-late-fitness-test-ahead-of-trabzonspors-clash-against-fenerbahce/",
-          "date": "2026-12-13"
-        }
-      ],
-      "date": "2026-12-13T13:53:03Z",
-      "id": "2026-12-13-sports-roundup-kcb-stay-top-as-gor-win",
-      "image": "images/2026-12-13-sports-roundup-kcb-stay-top-as-gor-win.jpg",
-      "image_alt": "KASS-mtv news graphic: Sports roundup: KCB stay top as Gor win late; Man City and Chelsea draw 3-3"
-    },
-    {
-      "title": "World roundup: Trump's G20 opens in Miami as Russia hits Ukraine's power grid",
-      "slug": "world-roundup-g20-miami-ukraine-strikes",
-      "category": "News",
-      "tags": [
-        "G20",
-        "Ukraine",
-        "Russia",
-        "Nigeria",
-        "Milwaukee"
-      ],
-      "key_points": [
-        "About 35 leaders gather at Trump's Doral resort for the G20; Putin is to join by video and Ukraine was not invited.",
-        "Russian strikes damaged infrastructure in six Ukrainian regions overnight into Sunday.",
-        "Nigeria's ADC says Atiku Abubakar survived an attack in Port Harcourt; police say they found nothing to support it.",
-        "Trump called Friday's Milwaukee mosque shooting 'a terrible thing'."
-      ],
-      "content": "<h2>G20 leaders gather at Trump's Doral resort</h2><p>Leaders of the world's biggest economies open a two-day summit on Monday at President Donald Trump's Doral golf resort near Miami. AP put the number of leaders from member and invited countries at about 35. Sessions will cover economic growth, artificial intelligence and energy security.</p><p>Trump said Russian President Vladimir Putin would join by video. Al Jazeera reported that Moscow had not confirmed this; Foreign Minister Sergei Lavrov is leading Russia's delegation in person. Ukraine was not invited, and President Volodymyr Zelenskyy told Sky News the decision showed Ukraine was not at the centre of the agenda.</p><p>Saudi Crown Prince Mohammed bin Salman cancelled his trip because of near-daily Houthi attacks on the kingdom. Foreign Minister Prince Faisal bin Farhan is attending instead. Trump will host Chinese President Xi Jinping for dinner on Tuesday. The White House said it expected no announcements, but the meeting comes before the US-China trade truce expires on January 10. Trump is also set to sign a trade deal with Vietnam.</p><p>On Saturday, Vice President JD Vance told business leaders at a side event in Doral that “the era of globalism is over”, Al Jazeera reported.</p><p>For Kenyans: President William Ruto and Nigeria's President Bola Tinubu are attending as Trump's invited guests.</p><h2>Russia hits power in six Ukrainian regions</h2><p>Russian drones and missiles damaged critical infrastructure in six Ukrainian regions overnight into Sunday, Zelenskyy said. The Zhytomyr region lost power completely and eight other regions had local cuts, Reuters reported. The attacks came days after both sides accepted holiday truces.</p><p>Zelenskyy said Russia had fired about 1,740 attack drones, nearly 1,500 guided bombs and more than 80 missiles over the past week. Kyiv Post reported that Russian drone strikes on buses in Zaporizhzhia had killed 27 people and wounded more than 50.</p><p>Russia's Defence Ministry said it struck energy and transport sites, drone facilities, airfields and three cargo ships near Odesa that it said carried military supplies. Reuters could not verify those claims.</p><p>Trump said on Saturday that he had spoken to Zelenskyy and urged him to reach a peace deal soon. The Financial Times reported that the call was tense, according to Reuters and Kyiv Post.</p><h2>Nigeria's opposition says Atiku was targeted</h2><p>Nigeria's opposition African Democratic Congress (ADC) says its presidential candidate, former Vice President Atiku Abubakar, survived an assassination attempt on Saturday on the airport road in Port Harcourt, Rivers State. Campaign spokesman Phrank Shaibu said trucks blocked Atiku's route to a rally, armed men fired at his vehicle and two supporters were killed. He blamed the ruling All Progressives Congress (APC).</p><p>Rivers State police said they had received no report of an attack and that early inquiries found nothing to support the claim. They said roads were blocked by youth protests in Eleme and a sanitation exercise. The APC condemned the reported attack and called for an investigation. Al Jazeera said it could not independently verify images and videos shared by the ADC.</p><p>Atiku is running against President Bola Tinubu in the presidential election set for January 16, according to Al Jazeera.</p><h2>Milwaukee mosque shooting</h2><p>Trump on Saturday called Friday's shooting at the Islamic Dawah Center in Milwaukee, Wisconsin, “a terrible thing”. Police say a 19-year-old gunman killed one person and wounded another before an armed man at the mosque shot him dead.</p><p>Milwaukee Police Chief Jeffrey Norman said investigators believe it was a targeted attack on the Muslim community, NPR member station WUSF reported. Officers found rifles and body armour marked with a swastika.</p><p>On Saturday, protesters outside the mosque clashed with supporters of far-right activist Jake Lang after his pickup truck drove past them. Reuters reported that Lang and five others were detained after a confrontation near Milwaukee.</p>",
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "title": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine's exclusion",
-          "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions",
-          "date": "2026-12-13"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "US's Vance tells CEOs that 'era of globalism is over'",
-          "url": "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over",
-          "date": "2026-12-13"
-        },
-        {
-          "outlet": "MLQ.ai (citing AP/AFP)",
-          "title": "Xi and Macron due in Miami as G20 opens without Saudi crown prince",
-          "url": "https://mlq.ai/news/xi-and-macron-due-in-miami-as-g20-opens-without-saudi-crown-prince/",
-          "date": "2026-12-13"
-        },
-        {
-          "outlet": "Reuters (via ThePrint)",
-          "title": "Ukraine's Zelenskiy urges allies not to ignore intensifying Russian attacks",
-          "url": "https://theprint.in/world/ukraines-zelenskiy-urges-allies-not-to-ignore-intensifying-russian-attacks/3125474/",
-          "date": "2026-12-13"
-        },
-        {
-          "outlet": "Kyiv Post",
-          "title": "Russia launched over 1,740 drones, over 80 missiles in past week, Zelensky says",
-          "url": "https://www.kyivpost.com/post/92834",
-          "date": "2026-12-13"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Nigerian presidential candidate survives assassination attempt, party says",
-          "url": "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says",
-          "date": "2026-12-13"
-        },
-        {
-          "outlet": "P.M. News",
-          "title": "Police dismiss report of attack on Atiku in Rivers, give reasons for roadblocks",
-          "url": "https://pmnewsnigeria.com/2026/12/13/police-dismiss-report-of-attack-on-atiku-in-rivers-give-reasons-for-roadblocks/",
-          "date": "2026-12-13"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Trump says Milwaukee mosque shooting 'terrible thing'",
-          "url": "https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing",
-          "date": "2026-12-13"
-        },
-        {
-          "outlet": "WUSF (NPR)",
-          "title": "Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say",
-          "url": "https://www.wusf.org/2026-12-11/milwaukee-mosque-was-targeted-in-shooting-by-a-19-year-old-gunman-authorities-say",
-          "date": "2026-12-11"
-        },
-        {
-          "outlet": "Reuters (via Devdiscourse)",
-          "title": "Reuters World News Summary",
-          "url": "https://www.devdiscourse.com/article/international/4020547-reuters-world-news-summary",
-          "date": "2026-12-13"
-        }
-      ],
-      "date": "2026-12-13T13:53:03Z",
-      "id": "2026-12-13-world-roundup-trumps-g20-opens-in-miami-as",
-      "image": "images/2026-12-13-world-roundup-trumps-g20-opens-in-miami-as.jpg",
-      "image_alt": "KASS-mtv news graphic: World roundup: Trump's G20 opens in Miami as Russia hits Ukraine's power grid"
     }
   ],
-  "updated": "2026-12-18T12:43:18Z"
+  "updated": "2026-12-19T00:20:17Z"
 }
