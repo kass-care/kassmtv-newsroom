@@ -236,7 +236,7 @@ $kassmtv_yt    = kassmtv_option( 'youtube' );
 			<?php
 			// A second ad between the section rows, after the second row.
 			if ( 2 === $kassmtv_rows && $kassmtv_feed_ad ) {
-				echo '<div class="k-ad-inrow">' . $kassmtv_feed_ad . '</div>'; // phpcs:ignore WordPress.Security.EscapeOutput -- escaped inside.
+				echo '<div class="k-ad-inrow">' . kassmtv_ad( 'feed', false ) . '</div>'; // phpcs:ignore WordPress.Security.EscapeOutput -- escaped inside.
 			}
 			?>
 		<?php endforeach; ?>

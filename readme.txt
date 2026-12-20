@@ -60,3 +60,8 @@ then the latest stories. Give every post a featured image and a category.
   for example "G Ngigi"), a round badge with their initials, an optional
   title ("byline_title"), a short box about the column, yellow pull quotes
   and a closing line that the views are the writer's own.
+
+== 1.5.6: KassCare ad ==
+* KassCare now fills the empty ad space on the homepage, in news lists and
+  inside stories. A paid ad always comes first. Turn it on or off in
+  WP Admin > Ads > Settings & Google > "KassCare ad".

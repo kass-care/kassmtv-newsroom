@@ -4,7 +4,7 @@ Theme URI: https://kassmtvusa.com
 Author: KASS MTV USA
 Author URI: https://kassmtvusa.com
 Description: The KASS-mtv Diaspora News theme. News first, with ad spaces (your own ads and Google AdSense), the KASS platforms, services, video and contact — built for phones and computers.
-Version: 1.5.5
+Version: 1.5.6
 Requires at least: 6.0
 Tested up to: 6.8
 Requires PHP: 7.4
@@ -3404,6 +3404,124 @@ a.k-ad-item:hover .k-ad-img {
 	white-space: nowrap;
 }
 
+/* KassCare ad (the company's own) */
+.k-kc {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 200px;
+	gap: 32px;
+	padding: 0 40px;
+	overflow: hidden;
+	border-radius: 18px;
+	background: #0a2545;
+	color: #ffffff;
+	text-align: left;
+}
+
+.k-kc-copy {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	padding: 32px 0;
+}
+
+.k-kc-brand {
+	color: #8fd6c8;
+	font-size: 18px;
+	font-weight: 800;
+	line-height: 1.2;
+}
+
+.k-kc-title {
+	max-width: 22em;
+	font-family: var(--k-head);
+	font-size: 28px;
+	font-weight: 900;
+	line-height: 1.15;
+}
+
+.k-kc-text {
+	max-width: 36em;
+	color: #d3deea;
+	font-size: 16px;
+	line-height: 1.5;
+}
+
+.k-kc-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 10px 20px;
+	margin-top: 4px;
+}
+
+.k-kc a.k-kc-btn {
+	display: inline-flex;
+	align-items: center;
+	min-height: 46px;
+	padding: 0 20px;
+	border-radius: 999px;
+	background: #2dd6c1;
+	color: #062b2b;
+	font-size: 16px;
+	font-weight: 800;
+	text-decoration: none;
+}
+
+.k-kc a.k-kc-btn:hover {
+	background: #5be3d2;
+	color: #062b2b;
+}
+
+.k-kc a.k-kc-call {
+	display: inline-flex;
+	align-items: center;
+	min-height: 44px;
+	color: #ffffff;
+	font-size: 16px;
+	font-weight: 700;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+.k-kc-note {
+	color: #a9bbcf;
+	font-size: 14px;
+	line-height: 1.4;
+}
+
+.k-kc-media {
+	position: relative;
+	display: block;
+	align-self: stretch;
+}
+
+.k-kc-media img {
+	position: absolute;
+	top: 32px;
+	left: 0;
+	display: block;
+	width: 200px;
+	max-width: none;
+	height: auto;
+	margin: 0;
+	border-radius: 0;
+}
+
+/* Inside a story the column is narrow */
+.k-ad-article .k-kc {
+	grid-template-columns: minmax(0, 1fr) 150px;
+	gap: 24px;
+	padding: 0 28px;
+}
+
+.k-ad-article .k-kc-title {
+	font-size: 24px;
+}
+
+.k-ad-article .k-kc-media img {
+	width: 150px;
+}
+
 .k-topbar-ad {
 	color: var(--k-cyan);
 	font-weight: 800;
@@ -3859,6 +3977,41 @@ a.k-ad-item:hover .k-ad-img {
 	.k-ad-feed.k-ad-house .k-ad-house-inner {
 		display: flex;
 		padding: 22px;
+	}
+
+	.k-kc,
+	.k-ad-article .k-kc {
+		display: block;
+		padding: 0 22px;
+	}
+
+	.k-kc-copy {
+		padding: 24px 0;
+	}
+
+	.k-kc-title,
+	.k-ad-article .k-kc-title {
+		font-size: 24px;
+	}
+
+	.k-kc a.k-kc-btn {
+		width: 100%;
+		justify-content: center;
+	}
+
+	.k-kc-media {
+		height: 210px;
+	}
+
+	.k-ad-article .k-kc-media {
+		display: none;
+	}
+
+	.k-kc-media img {
+		top: 0;
+		left: 50%;
+		width: 190px;
+		transform: translateX(-50%);
 	}
 
 	.k-adv-lead {

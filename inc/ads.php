@@ -1,7 +1,7 @@
 <?php
 /**
- * KASS-mtv ads: your own paid ads first, Google ads when a space is empty,
- * and an "Advertise with us" box when there is neither.
+ * KASS-mtv ads: your own paid ads first, then the KassCare ad, Google ads when a
+ * space is empty, and an "Advertise with us" box when there is nothing else.
  *
  * WP Admin → Ads:
  *   - Add new ad: advertiser name, picture, link, where it shows, start and end date.
@@ -62,6 +62,7 @@ function kassmtv_ads_defaults() {
 		'slot_side'     => '',
 		'slot_article'  => '',
 		'slot_feed'     => '',
+		'kasscare_on'   => 1,
 		'house_on'      => 1,
 		'prices'        => '',
 		'lead_email'    => '',
@@ -99,6 +100,7 @@ function kassmtv_ads_sanitize( $input ) {
 
 	$clean['google_client'] = isset( $input['google_client'] ) ? sanitize_text_field( $input['google_client'] ) : '';
 	$clean['google_on']     = empty( $input['google_on'] ) ? 0 : 1;
+	$clean['kasscare_on']   = empty( $input['kasscare_on'] ) ? 0 : 1;
 	$clean['house_on']      = empty( $input['house_on'] ) ? 0 : 1;
 	$clean['prices']        = isset( $input['prices'] ) ? sanitize_textarea_field( $input['prices'] ) : '';
 	$clean['lead_email']    = isset( $input['lead_email'] ) ? sanitize_email( $input['lead_email'] ) : '';
@@ -427,7 +429,7 @@ function kassmtv_ads_settings_html() {
 	<div class="wrap">
 		<h1><?php esc_html_e( 'Ads: settings & Google', 'kassmtv' ); ?></h1>
 		<p style="font-size:14px;max-width:760px">
-			<?php esc_html_e( 'How the ad spaces are filled: 1) your own paid ad (WP Admin → Ads → Add new ad). 2) If there is none, a Google ad (once Google has approved the website). 3) If there is neither, a small "Advertise with KASS-mtv" box that sends businesses to your advertise page.', 'kassmtv' ); ?>
+			<?php esc_html_e( 'How the ad spaces are filled: 1) your own paid ad (WP Admin → Ads → Add new ad). 2) If there is none, the KassCare ad (on the homepage, in news lists and inside stories). 3) If KassCare is switched off, a Google ad (once Google has approved the website). 4) If there is nothing else, a small "Advertise with KASS-mtv" box that sends businesses to your advertise page.', 'kassmtv' ); ?>
 		</p>
 		<?php if ( $page ) : ?>
 			<p><a class="button" href="<?php echo esc_url( get_permalink( $page ) ); ?>" target="_blank"><?php esc_html_e( 'Open the "Advertise with us" page', 'kassmtv' ); ?></a></p>
@@ -468,6 +470,10 @@ function kassmtv_ads_settings_html() {
 
 			<h2><?php esc_html_e( 'Your own ads', 'kassmtv' ); ?></h2>
 			<table class="form-table" role="presentation">
+				<tr>
+					<th scope="row"><?php esc_html_e( 'KassCare ad', 'kassmtv' ); ?></th>
+					<td><label><input type="checkbox" name="kassmtv_ads[kasscare_on]" value="1" <?php checked( $o['kasscare_on'] ); ?>> <?php esc_html_e( 'Show the KassCare ad on the homepage, in news lists and inside stories when no paid ad is booked there', 'kassmtv' ); ?></label></td>
+				</tr>
 				<tr>
 					<th scope="row"><?php esc_html_e( '"Advertise with us" box', 'kassmtv' ); ?></th>
 					<td><label><input type="checkbox" name="kassmtv_ads[house_on]" value="1" <?php checked( $o['house_on'] ); ?>> <?php esc_html_e( 'When a space has no ad at all, show a small box inviting businesses to advertise', 'kassmtv' ); ?></label></td>
@@ -568,11 +574,34 @@ function kassmtv_ads_for( $place ) {
  * ---------------------------------------------------------------------- */
 
 /**
+ * The company's own KassCare ad, for the roomy spaces (feed and article).
+ *
+ * @param string $place feed or article.
+ */
+function kassmtv_kasscare_ad( $place ) {
+	$tour = add_query_arg(
+		array(
+			'utm_source'   => 'kassmtvusa',
+			'utm_medium'   => 'website_ad',
+			'utm_campaign' => 'kasscare_' . $place,
+		),
+		'https://app.kasscarehealth.com/tour'
+	);
+
+	ob_start();
+	?>
+	<aside class="k-ad k-ad-<?php echo esc_attr( $place ); ?> k-ad-kc" aria-label="<?php esc_attr_e( 'Advertisement', 'kassmtv' ); ?>"><span class="k-ad-label"><?php esc_html_e( 'Advertisement', 'kassmtv' ); ?></span><div class="k-kc"><div class="k-kc-copy"><span class="k-kc-brand">KassCare</span><span class="k-kc-title"><?php esc_html_e( 'Still running your adult family home on paper binders?', 'kassmtv' ); ?></span><span class="k-kc-text"><?php esc_html_e( 'Medicines, care plans and pharmacy refills in one app. Caregivers can use it in Kiswahili, Somali, Spanish and more.', 'kassmtv' ); ?></span><span class="k-kc-actions"><a class="k-kc-btn" href="<?php echo esc_url( $tour ); ?>" target="_blank" rel="sponsored noopener"><?php esc_html_e( 'Take the 2-minute tour', 'kassmtv' ); ?></a><a class="k-kc-call" href="tel:+12066028000"><?php esc_html_e( 'Call or text (206) 602-8000', 'kassmtv' ); ?></a></span><span class="k-kc-note"><?php esc_html_e( '30 days free. KassCare is made by KASS MTV USA.', 'kassmtv' ); ?></span></div><a class="k-kc-media" href="<?php echo esc_url( $tour ); ?>" target="_blank" rel="sponsored noopener" tabindex="-1" aria-hidden="true"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/img/kasscare-phone.webp' ); ?>" width="334" height="597" alt="" loading="lazy" decoding="async"></a></div></aside>
+	<?php
+	return trim( ob_get_clean() );
+}
+
+/**
  * The HTML for one ad space, or '' when there is nothing to show.
  *
- * @param string $place top, side, article or feed.
+ * @param string $place    top, side, article or feed.
+ * @param bool   $kasscare False to leave out the KassCare ad (second space on a page).
  */
-function kassmtv_ad( $place ) {
+function kassmtv_ad( $place, $kasscare = true ) {
 	if ( is_admin() || is_feed() || is_preview() ) {
 		return '';
 	}
@@ -629,7 +658,12 @@ function kassmtv_ad( $place ) {
 		return $html . '</aside>';
 	}
 
-	// 2. Google ads.
+	// 2. The company's own KassCare ad.
+	if ( $kasscare && kassmtv_ads_option( 'kasscare_on' ) && in_array( $place, array( 'article', 'feed' ), true ) ) {
+		return kassmtv_kasscare_ad( $place );
+	}
+
+	// 3. Google ads.
 	$slot = preg_replace( '/\D/', '', (string) kassmtv_ads_option( 'slot_' . $place ) );
 
 	if ( kassmtv_google_on() && $slot ) {
@@ -644,7 +678,7 @@ function kassmtv_ad( $place ) {
 		);
 	}
 
-	// 3. "Advertise with us" box, only in the roomier spaces.
+	// 4. "Advertise with us" box, only in the roomier spaces.
 	if ( kassmtv_ads_option( 'house_on' ) && in_array( $place, array( 'side', 'feed' ), true ) ) {
 		$page = kassmtv_advertise_page();
 
