@@ -2,6 +2,373 @@
   "version": 1,
   "stories": [
     {
+      "title": "South Africa roundup: 14 die in Limpopo bus crash; KZN storm toll rises to five",
+      "slug": "south-africa-roundup-limpopo-bus-crash-kzn-storms",
+      "category": "News",
+      "tags": [
+        "South Africa",
+        "Limpopo",
+        "KwaZulu-Natal",
+        "Brown Mogotsi",
+        "Eskom"
+      ],
+      "key_points": [
+        "At least 14 people died when a bus and a truck collided on the R36 near Tzaneen on Monday.",
+        "Storms in KwaZulu-Natal have killed five people and destroyed more than 600 homes.",
+        "Brown Mogotsi will hear on Wednesday whether he gets bail in his Madlanga Commission case.",
+        "Eskom says its power plants are performing at their best festive-season level in six years."
+      ],
+      "content": "<h2>Bus and truck crash near Tzaneen</h2>\n<p>At least 14 people were killed on Monday morning when a bus and a truck collided on the R36 near Mokgolobotho, outside Tzaneen in Limpopo, Eyewitness News reported. The Citizen also put the death toll at 14.</p>\n<p>The Limpopo Department of Transport and Community Safety closed the road until further notice while emergency teams worked at the scene. Department spokesperson Mashudu Mabata asked motorists travelling from Nkowankowa and Lenyenye to use the R71 through Tzaneen. The number of injured and the cause of the crash had not been released by Monday evening.</p>\n<h2>KZN storm toll rises</h2>\n<p>Weekend storms in KwaZulu-Natal have killed five people, according to The Citizen. Three people are missing and 13 are critically injured. More than 600 homes were completely destroyed, leaving hundreds of people homeless, the province's Co-operative Governance MEC Thulasizwe Buthelezi said on Monday. Earlier reports had put the death toll at two.</p>\n<p>The South African Weather Service warned of more severe thunderstorms, flooding, hail and damaging winds on Tuesday, along with heatwave conditions and high fire danger in some areas.</p>\n<h2>Mogotsi waits for bail ruling</h2>\n<p>North West businessman Oupa Brown Mogotsi will learn on Wednesday, December 23, whether he will be released on bail, after final arguments in the Pretoria Magistrate's Court on Monday, Eyewitness News reported. It is his sixth bail bid across two cases.</p>\n<p>Mogotsi is charged under the Commissions Act with lying to the Madlanga Commission, which is investigating allegations of political interference and corruption in the criminal justice system. He told the commission in November 2025 that he was a registered Crime Intelligence contact agent. In court he insisted he was an agent, citing a 2009 registration, and said the state was treating him unfairly. The Citizen reported that he accused prosecutors of \"grabbing at straws\".</p>\n<p>The state says its case is simple and fears he could interfere with witnesses. It told the court he was found in custody with cellphones he used to contact the man he named as his handler. Mogotsi is presumed innocent. Even if he gets bail, he stays in custody on a separate case over an alleged staged shooting, which is due for trial in January.</p>\n<h2>Eskom's best festive season in years</h2>\n<p>Eskom said its energy availability factor, a measure of how much of its power fleet is working, reached 67.9 percent over the festive season, its highest in six years, Eyewitness News reported. Koeberg Unit 2 is back on the grid, and the country has gone 581 days in a row without load shedding. Eskom said it had cut diesel spending by 66.93 percent, saving R4.17 billion compared with the same period in 2025.</p>\n<p>Households will still pay more from next year. The energy regulator Nersa has approved an increase of about 8.8 percent in Eskom's tariffs. Cape Town's Executive Deputy Mayor Xanthea Limberg said the city hopes to pass on a smaller increase to its own customers, helped by cheaper power from new private suppliers. About a third of the city buys directly from Eskom and will get the full increase.</p>",
+      "sources": [
+        {
+          "outlet": "Eyewitness News",
+          "title": "14 people die in horrific crash near Tzaneen",
+          "url": "https://www.ewn.co.za/2026/12/21/14-people-die-in-horrific-crash-near-tzaneen",
+          "date": "2026-12-21"
+        },
+        {
+          "outlet": "Eyewitness News",
+          "title": "R36 near Tzaneen closed after serious bus and truck collision",
+          "url": "https://www.ewn.co.za/2026/12/21/r36-near-tzaneen-closed-after-serious-bus-and-truck-collision",
+          "date": "2026-12-21"
+        },
+        {
+          "outlet": "The Citizen",
+          "title": "In case you missed it: More charges loom for Mogotsi",
+          "url": "https://www.citizen.co.za/news/in-case-you-missed-it-21-december-2026/",
+          "date": "2026-12-21"
+        },
+        {
+          "outlet": "Eyewitness News",
+          "title": "Brown Mogotsi claims unfair treatment in 6th bail bid as witness tampering fears linger",
+          "url": "https://www.ewn.co.za/2026/12/21/brown-mogotsi-claims-unfair-treatment-in-6th-bail-bid-as-witness-tampering-fears-linger",
+          "date": "2026-12-21"
+        },
+        {
+          "outlet": "Eyewitness News",
+          "title": "Eskom hits highest festive season energy availability factor",
+          "url": "https://www.ewn.co.za/2026/12/21/eskom-hits-highest-festive-season-energy-availability-factor",
+          "date": "2026-12-21"
+        },
+        {
+          "outlet": "Eyewitness News",
+          "title": "City of Cape Town hopes to shield residents from Eskom's 8.84% electricity increase",
+          "url": "https://www.ewn.co.za/2026/12/21/city-of-cape-town-hopes-to-shield-residents-from-eskoms-884-electricity-increase",
+          "date": "2026-12-21"
+        }
+      ],
+      "date": "2026-12-22T00:21:09Z",
+      "id": "2026-12-22-south-africa-roundup-14-die-in-limpopo-bus",
+      "image": "images/2026-12-22-south-africa-roundup-14-die-in-limpopo-bus.jpg",
+      "image_alt": "KASS-mtv news graphic: South Africa roundup: 14 die in Limpopo bus crash; KZN storm toll rises to five"
+    },
+    {
+      "title": "Kenyans abroad back Kibera Christmas drive as diaspora guests visit Wamunyoro",
+      "slug": "kenyans-abroad-kibera-christmas-drive-wamunyoro",
+      "category": "Community",
+      "tags": [
+        "Kibera",
+        "Isaac Ngatia Kimondo",
+        "Windsor and Maidenhead",
+        "Wamunyoro",
+        "Christmas"
+      ],
+      "key_points": [
+        "A diaspora network led by UK councillor Isaac Ngatia Kimondo is collecting gifts for Kibera's street families.",
+        "The drive follows a Jamhuri Day outreach on December 12, when hundreds of street families were fed.",
+        "Organisers are asking for food, clothes, shoes, sanitary pads and cash.",
+        "On Monday, Kenyans from abroad attended an early Christmas lunch at Rigathi Gachagua's Wamunyoro home."
+      ],
+      "content": "<p>Kenyans living abroad are collecting food, clothes and money for homeless and struggling families in Kibera, Nairobi, ahead of Christmas, in a drive led by a Kenyan councillor in England.</p>\n<p>The network is led by Isaac Ngatia Kimondo, who sits on the council of the Royal Borough of Windsor and Maidenhead, west of London, Mwakilishi reported on December 19. Organisers are asking for food, clothes, shoes, sanitary pads and cash for street families and others facing hardship in Kibera, one of Nairobi's largest informal settlements.</p>\n<h2>Building on Jamhuri Day</h2>\n<p>The Christmas appeal follows an outreach on Jamhuri Day, December 12, when hundreds of street families in Kibera received food from the same group, according to Mwakilishi. The organisers say they want to reach the families again before Christmas Day.</p>\n<p>The group has published phone and M-Pesa contacts for donations in the Mwakilishi report. Anyone who wants to give should confirm the details directly with the organisers before sending money, and keep a record of every payment.</p>\n<h2>Diaspora guests at Wamunyoro</h2>\n<p>Separately, a group of Kenyans living abroad attended an early Christmas lunch on Monday, December 21, at the Wamunyoro home of former Deputy President Rigathi Gachagua in Nyeri County, Mwakilishi reported. The guests shared traditional food and sang old songs. Pastor Dorcas Rigathi, Gachagua's wife, also spoke.</p>\n<p>The visitors presented Gachagua with a list of what they expect from the next government. He did not make its contents public. Gachagua thanked them for their support during his recent trips to the US and the UK. \"Our diaspora community is vital to Kenya's growth,\" he wrote on X, pointing to remittances, investment and skills that Kenyans abroad bring home.</p>\n<p>Gachagua leads the Democracy for Citizens Party and is part of the opposition preparing for the 2027 general election. Several leaders, including Nairobi Senator Edwin Sifuna's Linda Mwananchi delegation and Wiper leader Kalonzo Musyoka, visited Wamunyoro in October. Mwakilishi did not say how many guests attended.</p>\n<h2>Holiday travel</h2>\n<p>Many Kenyans abroad are travelling home this month for Christmas. Kenya's High Commission in Canberra, Australia, closed for consular services on December 21 and will reopen on January 11, 2027, with an emergency line staying open, Mwakilishi reported. Kenyans abroad who need passports or other documents over the holidays should check opening hours with their nearest embassy before travelling.</p>",
+      "sources": [
+        {
+          "outlet": "Mwakilishi",
+          "title": "Kenyans in Diaspora Mobilise Christmas Support for Vulnerable Families in Kibera",
+          "url": "https://mwakilishi.com/news/2026-12-19/kenyans-in-diaspora-mobilise-christmas-support-for-vulnerable-families-in-kibera",
+          "date": "2026-12-19"
+        },
+        {
+          "outlet": "Mwakilishi",
+          "title": "Gachagua Welcomes Diaspora Community to Wamunyoro for Christmas Festivities",
+          "url": "https://mwakilishi.com/news/2026-12-21/gachagua-welcomes-diaspora-community-to-wamunyoro-for-christmas-festivities",
+          "date": "2026-12-21"
+        },
+        {
+          "outlet": "Mwakilishi",
+          "title": "Mwakilishi News Bulletin - Midday Edition, Saturday 19 December 2026",
+          "url": "https://mwakilishi.com/news/2026-12-19/mwakilishi-news-bulletin-midday-edition-saturday-19-december-2026",
+          "date": "2026-12-19"
+        }
+      ],
+      "date": "2026-12-22T00:21:09Z",
+      "id": "2026-12-22-kenyans-abroad-back-kibera-christmas-drive-as-diaspora",
+      "image": "images/2026-12-22-kenyans-abroad-back-kibera-christmas-drive-as-diaspora.jpg",
+      "image_alt": "KASS-mtv news graphic: Kenyans abroad back Kibera Christmas drive as diaspora guests visit Wamunyoro"
+    },
+    {
+      "title": "USCIS now rejects old travel-document forms, with more form deadlines in January",
+      "slug": "uscis-rejects-old-i-131-forms-january-deadlines",
+      "category": "Immigration",
+      "tags": [
+        "USCIS",
+        "Form I-131",
+        "Form N-400",
+        "Advance parole",
+        "TPS Sudan"
+      ],
+      "key_points": [
+        "Since December 21, USCIS accepts only the 04/22/26 edition of Form I-131; older editions are sent back.",
+        "The rule covers advance parole, re-entry permits, refugee travel documents and parole requests.",
+        "Only the new 01/30/26 edition of the citizenship form N-400 will be accepted from January 19, 2027.",
+        "Temporary Protected Status for Sudan ends on February 16, 2027."
+      ],
+      "content": "<p>US Citizenship and Immigration Services (USCIS) began rejecting older versions of its travel-document form on Monday, December 21. From that date it accepts only the edition of Form I-131 dated 04/22/26. Any application on an older edition, whether posted or filed online, is returned unfiled, Mwakilishi and Newsweek reported. USCIS announced the change on November 19 and allowed both versions until December 20.</p>\n<h2>Who uses Form I-131</h2>\n<p>The form is used by many Kenyans and other Africans in the US. It covers:</p>\n<ul>\n<li>advance parole for people with a pending green card application (Form I-485) or asylum case</li>\n<li>re-entry permits for green card holders who plan long trips abroad</li>\n<li>refugee travel documents</li>\n<li>travel authorisation for people with Temporary Protected Status (TPS)</li>\n<li>parole, parole in place and re-parole requests</li>\n</ul>\n<p>For paper filings, every page must show the edition date and page number, and all pages must come from the same edition, Newsweek reported. Under the new edition, people asking for re-parole can no longer request a work permit on the same form. They must file a separate Form I-765 after approval.</p>\n<p>The mailing addresses for paper I-131 filings also changed on December 1, and on December 15 for refugee travel documents. USCIS will still accept packages sent to the old addresses until January 4, 2027, or January 15 for refugee travel documents, according to Mwakilishi. Fees must match the current USCIS fee schedule, or the package can be rejected.</p>\n<h2>New citizenship form from January 19</h2>\n<p>From January 19, 2027, USCIS will accept only the 01/30/26 edition of Form N-400, the application for US citizenship. Older editions filed online or posted on or after that date will be rejected. The new form asks applicants for social media usernames used in the past five years. USCIS has said it will not automatically deny an application that leaves them out, according to the law firm Cyrus D. Mehta and Partners, which cited USCIS.</p>\n<h2>Two smaller forms from January 21</h2>\n<p>USCIS also issued new 12/03/26 editions of three forms on December 21, GSM Global News reported. From January 21, 2027, only the new editions of Form G-1566, used to request a certificate of non-existence, and Form G-884, used to ask for original documents back, will be accepted. A new edition of Form I-912, the fee waiver request, was also released, but older versions are still accepted.</p>\n<h2>TPS for Sudan ends</h2>\n<p>The Department of Homeland Security is ending Temporary Protected Status for Sudan from February 16, 2027. DHS estimates the decision affects 2,018 people. Their work permits are extended automatically during the 60-day wind-down period, according to the USCIS notice cited by Cyrus D. Mehta and Partners. After that date, Sudanese nationals who relied on TPS need another legal basis to stay or work in the US.</p>\n<h2>Check before you post</h2>\n<p>Applicants should download forms directly from uscis.gov and check the edition date at the bottom of each page before filing. Anyone unsure how these changes affect their own case should speak to an immigration lawyer or an accredited representative.</p>",
+      "sources": [
+        {
+          "outlet": "Mwakilishi",
+          "title": "USCIS Sets December 21 Cutoff for Travel Document Forms, Raising Rejection Risks for Green Card and Parole Applicants",
+          "url": "https://mwakilishi.com/news/2026-12-19/uscis-sets-december-21-cutoff-for-travel-document-forms-raising-rejection-risks-for",
+          "date": "2026-12-19"
+        },
+        {
+          "outlet": "Newsweek",
+          "title": "Green Card Update: Two Major Application Changes Coming in December",
+          "url": "https://www.newsweek.com/green-card-update-two-major-application-changes-coming-in-december-12774188",
+          "date": "2026-12-21"
+        },
+        {
+          "outlet": "Cyrus D. Mehta and Partners",
+          "title": "Immigration Update - December 21, 2026",
+          "url": "https://cyrusmehta.com/blog/2026/12/21/immigration-update-december-21-2026/",
+          "date": "2026-12-21"
+        },
+        {
+          "outlet": "GSM Global News",
+          "title": "USCIS Updates Three Forms: Only the December 3 Editions of G-1566 and G-884 Will Be Accepted Starting January 21, 2027",
+          "url": "https://gsmglobalnews.com/article/d20261221-mail-uscisforms1.html",
+          "date": "2026-12-21"
+        }
+      ],
+      "date": "2026-12-22T00:21:08Z",
+      "id": "2026-12-22-uscis-now-rejects-old-travel-document-forms-with-more",
+      "image": "images/2026-12-22-uscis-now-rejects-old-travel-document-forms-with-more.jpg",
+      "image_alt": "KASS-mtv news graphic: USCIS now rejects old travel-document forms, with more form deadlines in January"
+    },
+    {
+      "title": "Sports roundup: KCB beat Shabana to go four clear; England thrash Proteas",
+      "slug": "sports-roundup-kcb-shabana-england-proteas",
+      "category": "Sports",
+      "tags": [
+        "KCB",
+        "Gor Mahia",
+        "FKF Premier League",
+        "Arsenal",
+        "Proteas"
+      ],
+      "key_points": [
+        "KCB beat Shabana 1-0 on Monday to stay top of the FKF Premier League, four points clear of Gor Mahia.",
+        "Gor Mahia drew 2-2 with Police in Embu but have two matches in hand.",
+        "Arsenal lead the Premier League by six points; Manchester United are bottom.",
+        "England beat South Africa by 218 runs in the first Test at the Wanderers."
+      ],
+      "content": "<h2>KCB stretch their lead</h2>\n<p>KCB beat Shabana 1-0 on Monday to stay top of the FKF Premier League. Assis Mambote scored the only goal in the 15th minute, from a cross from Joel Kinyanjui, according to Pan Africa Football. The bankers are now four points clear of Gor Mahia and unbeaten in 11 league matches, with six wins in their last seven.</p>\n<p>Gor Mahia were held 2-2 by Police at Moi Stadium in Embu. Ben Stanley Omondi and Ebenezer Assifuah scored for K'Ogalo, but Police came back twice, the second time late in the match. Gor still have two matches in hand on KCB. Their next league game is away to Mombasa United on January 9.</p>\n<p>Other round 14 results:</p>\n<ul>\n<li>Kakamega Homeboyz 0-1 Nairobi United (Mohammed Bajaber)</li>\n<li>AFC Leopards 1-0 Mathare United</li>\n<li>Ulinzi Stars 3-1 APS Bomet</li>\n<li>Migori Youth 2-1 Bandari</li>\n<li>Mara Sugar 0-1 Murang'a Seal</li>\n<li>Mombasa United 0-0 Posta Rangers</li>\n<li>Tusker 0-0 3K FC</li>\n</ul>\n<p>Police and Nairobi United sit 11 points behind KCB.</p>\n<h2>Arsenal six points clear in England</h2>\n<p>Arsenal go into Christmas six points clear at the top of the Premier League after Sunday's 3-2 win over Manchester United. They have 37 points from 16 matches. Manchester City are second on 31 after a 2-1 win over Hull City, and Brighton moved up to third on 30 by beating Ipswich Town 4-0. Liverpool, 2-1 winners over Tottenham on Saturday, are fourth with 29.</p>\n<p>The rest of the weekend's results:</p>\n<ul>\n<li>Leeds United 3-0 Fulham</li>\n<li>Brentford 1-4 Newcastle United</li>\n<li>Bournemouth 1-1 Coventry City</li>\n<li>Nottingham Forest 2-1 Everton</li>\n<li>Sunderland 2-2 Crystal Palace</li>\n</ul>\n<p>Manchester United are bottom of the table with 11 points, one behind Ipswich and Crystal Palace. Chelsea, ninth, have a game in hand. The next round is due over the Christmas holiday.</p>\n<h2>England crush the Proteas</h2>\n<p>England beat South Africa by 218 runs inside four days in the first Test at the Wanderers in Johannesburg, Eyewitness News reported. England made 372 and declared their second innings on 328. South Africa were bowled out for 150 in their first innings and 332 in the second.</p>\n<p>Captain Temba Bavuma top-scored in the second innings with 81 off 161 balls. \"There's obviously something that we are not doing right,\" Bavuma said. South Africa must win the next Test to level the series.</p>\n<h2>Sundowns match postponed</h2>\n<p>In South Africa's Premiership, the league postponed Mamelodi Sundowns' match against Stellenbosch after Sundowns forward Arthur Sales was taken to hospital, Eyewitness News reported. A new date has not been announced.</p>",
+      "sources": [
+        {
+          "outlet": "Pan Africa Football",
+          "title": "KCB edge Shabana to stay top of FKF Premier League",
+          "url": "https://panafricafootball.com/article/kcb-edge-shabana",
+          "date": "2026-12-21"
+        },
+        {
+          "outlet": "Goal",
+          "title": "Gor Mahia fixtures and results 2026/27",
+          "url": "https://www.goal.com/en-ke/team/gor-mahia/fixtures-results/a5b4if5fvar17mo2ph307ipob",
+          "date": "2026-12-20"
+        },
+        {
+          "outlet": "VAVEL",
+          "title": "Premier League results 2026/27",
+          "url": "https://www.vavel.com/en-us/data/premier-league/results/",
+          "date": "2026-12-20"
+        },
+        {
+          "outlet": "Football Web Pages",
+          "title": "Football results, Sunday 20 December 2026",
+          "url": "https://www.footballwebpages.co.uk/20261220",
+          "date": "2026-12-20"
+        },
+        {
+          "outlet": "Eyewitness News",
+          "title": "England crush Proteas by 218 runs in first Test at Wanderers",
+          "url": "https://www.ewn.co.za/2026/12/21/england-crush-proteas-by-218-runs-in-first-test-at-wanderers",
+          "date": "2026-12-21"
+        },
+        {
+          "outlet": "Eyewitness News",
+          "title": "PSL postpones Sundowns vs Stellenbosch fixture following Arthur Sales' hospitalisation",
+          "url": "https://www.ewn.co.za/2026/12/21/psl-postpones-sundowns-vs-stellenbosch-fixture-following-arthur-sales-hospitalisation",
+          "date": "2026-12-21"
+        }
+      ],
+      "date": "2026-12-22T00:21:08Z",
+      "id": "2026-12-22-sports-roundup-kcb-beat-shabana-to-go-four",
+      "image": "images/2026-12-22-sports-roundup-kcb-beat-shabana-to-go-four.jpg",
+      "image_alt": "KASS-mtv news graphic: Sports roundup: KCB beat Shabana to go four clear; England thrash Proteas"
+    },
+    {
+      "title": "World roundup: More ships hit near Hormuz; drone strikes kill civilians in Sudan's Nyala",
+      "slug": "world-roundup-hormuz-ships-nyala-drone-strikes",
+      "category": "News",
+      "tags": [
+        "Strait of Hormuz",
+        "Iran",
+        "Sudan",
+        "US Senate",
+        "Israel"
+      ],
+      "key_points": [
+        "Three more ships were hit by projectiles in and near the Strait of Hormuz from Sunday; no one was hurt.",
+        "Drone strikes on a market and a displacement camp in Nyala, Sudan, killed dozens of civilians on Saturday.",
+        "The US Senate failed to advance the $1.15 trillion defence bill in a 56-42 vote.",
+        "Israel's Prime Minister Gadi Eisenkot condemned violence at a Tel Aviv rally by Netanyahu supporters."
+      ],
+      "content": "<h2>Ships struck in the Strait of Hormuz</h2>\n<p>A tanker and a bulk carrier were hit by projectiles in the Strait of Hormuz on Sunday, the UK Maritime Trade Operations centre (UKMTO) said on Monday. The tanker caught fire, but the blaze was put out and there were no reported casualties or pollution. A third ship, a tanker off Sohar in Oman, was later reported struck, with all crew safe, according to the shipping news site gCaptain.</p>\n<p>No one has claimed the attacks and the ships have not been named. The Joint Maritime Information Centre says 14 vessels have been struck in the strait since December 1. US Central Command said its blockade of Iranian ports had turned back 174 commercial ships. Iran's Foreign Minister Abbas Araghchi said on Sunday: \"No one in Iran will kneel before the enemy because of this pressure.\" Iran has announced gas rationing and shorter office hours, Al Jazeera reported. US Secretary of State Marco Rubio said the two sides were no closer to a settlement.</p>\n<h2>Civilians killed in Nyala, Sudan</h2>\n<p>Drone strikes hit three sites in Nyala, the main city of South Darfur, on Saturday evening, including the Tunkunj night market and the Dereig displacement camp, the Sudan Tribune reported, citing local witnesses. Witnesses said a drone struck a football pitch in the camp at about 6:30pm, killing at least 10 people, including four children.</p>\n<p>Later reports put the toll much higher. Democracy Now reported at least 43 dead, including 10 children, and more than 150 wounded. Doctors Without Borders (MSF) condemned the attack. A Sudanese rights group, Emergency Lawyers, blamed the army. The army did not claim the strikes, but military sources told the Sudan Tribune it was stepping up air operations around Nyala, a stronghold of the paramilitary Rapid Support Forces. The death toll has not been independently confirmed.</p>\n<h2>US Senate stalls defence bill</h2>\n<p>The US Senate voted 56-42 on Sunday to move forward the $1.15 trillion National Defense Authorization Act, four votes short of the 60 needed. Democrats want an amendment limiting President Donald Trump's power to wage war on Iran without approval from Congress. The annual bill sets pay and policy for the US military. Democracy Now said it was the first time since 1961 that the bill had failed in this way.</p>\n<h2>Violence at Tel Aviv rally</h2>\n<p>Israeli Prime Minister Gadi Eisenkot condemned violence at a Saturday demonstration in Tel Aviv by supporters of his predecessor, Benjamin Netanyahu. Protesters blocked a highway, set fires and clashed with police, the Associated Press reported. Democracy Now said 43 officers were hurt. Netanyahu said the protests would go on until the government falls. Eisenkot, who took office on December 10, is due to meet Trump in person on Tuesday, according to Axios.</p>\n<p>In Gaza, the Civil Defence agency said Israeli shells hit a UN aid centre in Tuffah, in Gaza City, killing three people, including a child. The UN agency for Palestinian refugees, UNRWA, said two shells hit one of its distribution centres, which was not operating at the time. The Israeli military said it was looking into the report.</p>",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Two more ships attacked in Hormuz as Iran remains defiant",
+          "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant",
+          "date": "2026-12-21"
+        },
+        {
+          "outlet": "gCaptain",
+          "title": "Three More Ships Attacked as Gulf Shipping Security Crisis Deepens",
+          "url": "https://gcaptain.com/three-more-ships-attacked-as-gulf-shipping-security-crisis-deepens/",
+          "date": "2026-12-21"
+        },
+        {
+          "outlet": "Sudan Tribune",
+          "title": "Drone strikes on Nyala kill and wound dozens of civilians, sources say",
+          "url": "https://sudantribune.com/article/322526",
+          "date": "2026-12-19"
+        },
+        {
+          "outlet": "Havana Times / Democracy Now",
+          "title": "International News Briefs for Monday, December 21, 2026",
+          "url": "https://havanatimes.org/news/international-news-briefs-for-monday-december-21-2026/",
+          "date": "2026-12-21"
+        },
+        {
+          "outlet": "Just Security",
+          "title": "Early Edition: December 21, 2026",
+          "url": "https://www.justsecurity.org/180050/early-edition-december-21-2026/",
+          "date": "2026-12-21"
+        }
+      ],
+      "date": "2026-12-22T00:21:08Z",
+      "id": "2026-12-22-world-roundup-more-ships-hit-near-hormuz-drone",
+      "image": "images/2026-12-22-world-roundup-more-ships-hit-near-hormuz-drone.jpg",
+      "image_alt": "KASS-mtv news graphic: World roundup: More ships hit near Hormuz; drone strikes kill civilians in Sudan's Nyala"
+    },
+    {
+      "title": "More Kenyan families told their sons died fighting for Russia in Ukraine",
+      "slug": "kenyan-families-told-sons-died-fighting-russia-ukraine",
+      "category": "Diaspora",
+      "tags": [
+        "Russia",
+        "Ukraine",
+        "State Department for Diaspora Affairs",
+        "Musalia Mudavadi",
+        "Limuru"
+      ],
+      "key_points": [
+        "Families across Kenya are receiving letters saying relatives died while fighting for Russia.",
+        "The letters, relaying Russia's account, say the men signed contracts with Russia's Ministry of Defence.",
+        "Several families dispute this and say the men were promised other jobs abroad.",
+        "In October, Prime CS Musalia Mudavadi gave senators a figure of 84 Kenyans killed or missing."
+      ],
+      "content": "<p>More Kenyan families have received official letters telling them that relatives who went abroad died while fighting for Russia in its war against Ukraine, and some are now questioning why the government is passing on Moscow's version of events without its own inquiry.</p>\n<p>The Standard reported on December 19 that notices have come from the government's diaspora office and, in some cases, directly from the Russian Embassy in Nairobi. Peter Kamau Gitau, who speaks for a group of affected families and is the lead petitioner in their case, told the paper that ten families had been contacted by authorities so far.</p>\n<h2>What the letters say</h2>\n<p>The letters cite Russian authorities, who say the men knowingly signed contracts with Russia's Ministry of Defence. One letter from the Russian Embassy, signed by the head of its consular section, says Russia's foreign ministry notified Kenya of the deaths on November 6. The Ngure family received a letter from the diaspora department dated December 15.</p>\n<p>Families dispute the claim that the men chose to fight. Samuel Mwaura Wainaina, from Ngarariga in Limuru, is among those reported dead. His sister, Winrose Wainaina, told The Standard: \"My brother signed a contract written in Russian.\"</p>\n<p>Lydia Wangare, from Kigumo in Murang'a, says her husband James Muchoki Mwangi told the family by phone that he had been taken to Russia when he expected to work in Germany. In Cherang'any, the family of Dennis Kipkogei Chumba held a mock funeral after his father learned of his death from the diaspora office. There is no body to bury.</p>\n<h2>Disputed numbers</h2>\n<p>The true number of Kenyans who have died is not known. Prime Cabinet Secretary Musalia Mudavadi told a joint Senate committee on October 8 that 84 Kenyans had been killed or were missing in the war. Gitau says his own contacts in Russia put the death toll above 300. The Standard has estimated that nearly 300 may have died. None of these higher figures has been confirmed by the government.</p>\n<h2>Criticism of the diaspora office</h2>\n<p>Critics quoted by Mwakilishi on December 21 say the State Department for Diaspora Affairs is relaying Russia's position without examining how the men were recruited. The families want the government to confirm how each man died, give them direct help. Wangare told The Standard that officials said there was little they could do.</p>\n<p>The State Department for Diaspora Affairs had not commented publicly on the criticism by the time of publishing.</p>\n<h2>Questions for the government</h2>\n<p>Families say the letters leave basic questions unanswered: where each man died, how, and whether his body can ever come home. Gitau leads a petition on behalf of the families and says more relatives are still waiting for news. Others, like the Mwangi family, are still trying to find out what happened.</p>\n<p>Kenyans offered jobs abroad through agents can check whether an agency is licensed by the National Employment Authority before paying any fees or travelling.</p>",
+      "sources": [
+        {
+          "outlet": "The Standard",
+          "title": "More families receive news of relatives killed in Russia",
+          "url": "https://www.standardmedia.co.ke/article/2001564571/more-families-receive-news-of-relatives-killed-in-russia",
+          "date": "2026-12-19"
+        },
+        {
+          "outlet": "Mwakilishi",
+          "title": "Government Criticised for Accepting Russia's Account of Kenyans Killed in Ukraine",
+          "url": "https://mwakilishi.com/news/2026-12-21/government-criticised-for-accepting-russias-account-of-kenyans-killed-in-ukraine",
+          "date": "2026-12-21"
+        }
+      ],
+      "date": "2026-12-22T00:21:08Z",
+      "id": "2026-12-22-more-kenyan-families-told-their-sons-died-fighting",
+      "image": "images/2026-12-22-more-kenyan-families-told-their-sons-died-fighting.jpg",
+      "image_alt": "KASS-mtv news graphic: More Kenyan families told their sons died fighting for Russia in Ukraine"
+    },
+    {
+      "title": "Ruto says there will be no January protests as opposition targets IEBC",
+      "slug": "ruto-no-january-protests-opposition-iebc",
+      "category": "Politics",
+      "tags": [
+        "William Ruto",
+        "Rigathi Gachagua",
+        "Kipchumba Murkomen",
+        "IEBC",
+        "Baringo"
+      ],
+      "key_points": [
+        "Ruto told a Baringo crowd on Monday that the opposition will not be allowed to hold protests in January.",
+        "The opposition, led by Rigathi Gachagua, plans to march to IEBC offices over an election technology tender.",
+        "Interior CS Kipchumba Murkomen challenged Gachagua to lead any protest in person.",
+        "No protest date has been set; opposition leaders say they will agree on one in January."
+      ],
+      "content": "<p>President William Ruto on Monday warned the opposition that it would not be allowed to hold the street protests it is planning for January, in a growing row over the technology the electoral commission will use in the 2027 general election.</p>\n<p>Speaking at Tumboiywo Grounds in Baringo Central, Ruto said he had heard of plans for another protest early next year. \"There will be no such demonstrations,\" he said, according to KBC. He said the government would not allow a repeat of the violence seen during the 2024 Finance Bill protests, and denied that he had ever ordered police to shoot peaceful protesters.</p>\n<p>He was accompanied by Interior Cabinet Secretary Kipchumba Murkomen, ICT Principal Secretary John Tanui, Lands Principal Secretary Nixon Korir and several MPs. The President was in Baringo for the county cultural festival and the Kimalel goat auction.</p>\n<h2>Attack on \"puppet masters\"</h2>\n<p>At Timbiywo School, also in Baringo, Ruto took aim at politicians he called \"puppet masters\", who he said had been holding meetings to decide who should lead Kenya. \"We will fight you,\" he said, according to The Star. He pledged Sh20 million towards the school's building project.</p>\n<p>A day earlier, at the Piny Luo Cultural Festival at Jomo Kenyatta International Stadium in Mamboleo, Kisumu, Ruto said the opposition was regrouping to choose a candidate for 2027 and dared it to name one. He said former President Uhuru Kenyatta and Kanu leader Gideon Moi had met recently and described former Deputy President Rigathi Gachagua as the main agent of the effort. ODM leader Oburu Oginga and party chairperson Gladys Wanga spoke at the same event and criticised Gachagua.</p>\n<h2>What the opposition wants</h2>\n<p>Gachagua, who leads the Democracy for Citizens Party, said at a church service in Witeithie on December 6 that Kenyans would march to the offices of the Independent Electoral and Boundaries Commission (IEBC) in January. The protest is against the use of election technology from Miru Systems, a firm the opposition says has been awarded an IEBC tender. Gachagua alleged the company's systems had been used to rig elections in the Philippines, Iraq and the Democratic Republic of Congo. Those claims have not been proven.</p>\n<p>\"In January, Kenya will come to a standstill,\" Gachagua said, according to Citizen Digital. He said opposition leaders would meet to agree on a date.</p>\n<h2>Murkomen's challenge</h2>\n<p>In Baringo, Murkomen dared Gachagua to lead the planned protests himself, KBC reported. He also dismissed opposition claims that some regions were being sidelined in the issuing of national identity cards, saying registration was open across the country, and urged young people to get IDs and register as voters. Earlier this month, Murkomen said security agencies were ready for the January plans.</p>\n<h2>Health fund figures</h2>\n<p>Ruto also used the Baringo stop to defend the Social Health Authority (SHA). He said 34 million Kenyans had registered and Sh240 billion had been paid to health facilities. In Baringo, he said, 442,000 people, about 65 percent of the population, are registered and Sh1.7 billion has gone to local hospitals. He urged residents to report any facility that charges for services SHA already covers.</p>\n<p>Gachagua and other opposition leaders had not publicly responded to the President's Monday remarks by the time of publishing. The opposition has not yet announced a date for the protests.</p>",
+      "sources": [
+        {
+          "outlet": "KBC",
+          "title": "Ruto warns opposition against planned January protests",
+          "url": "https://www.kbc.co.ke/ruto-warns-opposition-against-planned-january-protests/",
+          "date": "2026-12-21"
+        },
+        {
+          "outlet": "The Star",
+          "title": "Ruto warns 'puppet masters' against imposing leaders on Kenyans",
+          "url": "https://www.the-star.co.ke/news/2026-12-21-ruto-warns-puppet-masters-against-imposing-leaders-on-kenyans",
+          "date": "2026-12-21"
+        },
+        {
+          "outlet": "KBC",
+          "title": "Ruto takes aim at opposition 'Puppet Masters' ahead of 2027 elections",
+          "url": "https://www.kbc.co.ke/ruto-takes-aim-at-opposition-puppet-masters-ahead-of-2027-elections/",
+          "date": "2026-12-21"
+        },
+        {
+          "outlet": "KBC",
+          "title": "Murkomen assures Kenyans of fair access to ID registration, dismisses discrimination claims",
+          "url": "https://www.kbc.co.ke/murkomen-assures-kenyans-of-fair-access-to-id-registration-dismisses-discrimination-claims/",
+          "date": "2026-12-21"
+        },
+        {
+          "outlet": "Citizen Digital",
+          "title": "Gachagua insists opposition will take to the streets in January, calls Murkomen 'clueless'",
+          "url": "https://citizen.digital/article/gachagua-insists-opposition-will-take-to-the-streets-in-january-calls-murkomen-clueless-n395160",
+          "date": "2026-12-06"
+        },
+        {
+          "outlet": "Citizen Digital",
+          "title": "'We're ready for you!' Murkomen warns opposition against planned anti-IEBC protests",
+          "url": "https://citizen.digital/article/were-ready-for-you-murkomen-warns-opposition-against-planned-anti-iebc-protests-n395135",
+          "date": "2026-12-05"
+        }
+      ],
+      "date": "2026-12-22T00:21:08Z",
+      "id": "2026-12-22-ruto-says-there-will-be-no-january-protests",
+      "image": "images/2026-12-22-ruto-says-there-will-be-no-january-protests.jpg",
+      "image_alt": "KASS-mtv news graphic: Ruto says there will be no January protests as opposition targets IEBC"
+    },
+    {
       "title": "ARC goes bigger in 2027: Zambia returns to join Kenya, Uganda, Tanzania and Rwanda",
       "slug": "arc-2027-zambia-returns-kenya-uganda-tanzania-rwanda",
       "category": "Sports",
@@ -1960,397 +2327,7 @@
       "id": "2026-12-17-sports-roundup-nairobi-united-sink-leopards-liverpool-palace",
       "image": "images/2026-12-17-sports-roundup-nairobi-united-sink-leopards-liverpool-palace.jpg",
       "image_alt": "KASS-mtv news graphic: Sports roundup: Nairobi United sink Leopards; Liverpool, Palace reach semis"
-    },
-    {
-      "title": "World roundup: Tanker sinks off Djibouti as oil jumps on new Hormuz claims",
-      "slug": "world-roundup-tanker-sinks-off-djibouti-oil-jumps",
-      "category": "News",
-      "tags": [
-        "Djibouti",
-        "Strait of Hormuz",
-        "Oil prices",
-        "Ukraine",
-        "Sudan"
-      ],
-      "key_points": [
-        "A tanker sank after being hit by a projectile off Djibouti on Wednesday; 19 crew were rescued and four are missing.",
-        "Iran's Revolutionary Guards claimed four tankers were on fire in Hormuz; Brent crude rose 3.6% to $86.18.",
-        "Russia and Ukraine swapped 1,000 more prisoners, taking the two-day exchange to about 2,000.",
-        "G7 countries urged restraint over a reported military build-up on the Sudan–Ethiopia border."
-      ],
-      "content": "<h2>Tanker sinks in the Gulf of Aden</h2><p>A tanker sank on Wednesday after it was struck by an unknown projectile about 33 nautical miles northeast of Djibouti, near the Bab al-Mandeb strait. The UK Maritime Trade Operations centre (UKMTO) reported the attack at 13:37 GMT and said there were multiple casualties.</p><p>Twenty-three crew were on board. A passing sailing yacht picked up 19 of them and four are missing, Al Jazeera and gCaptain reported, citing a security firm and a statement reported by AFP. UKMTO did not name the ship. Security firms identified it as the Dominica-flagged <em>Lilac</em>. Al Jazeera reported that it is owned by a Saudi company.</p><p>No group has claimed the attack. Analysts quoted by Al Jazeera said it matched the kind of ship Yemen's Houthis have targeted before, but that has not been confirmed. The last confirmed Houthi attack on a merchant ship was on August 24. Djibouti's coast guard is leading the search, and UKMTO has told ships to pass through the area with caution.</p><h2>Iran claims four tankers on fire</h2><p>Iran's Revolutionary Guards navy said on Wednesday that four oil tankers were burning in the Strait of Hormuz, two of them under US protection, and announced what it called a “new phase of management” of the waterway. Reuters said it could not verify the claim. The US Central Command has said the main shipping routes were cleared of mines by US forces earlier this year.</p><p>UKMTO separately reported a tanker attacked near Basra in Iraq, and Reuters reported a ship hit east of Saudi Arabia.</p><p>Oil prices rose a day after closing at four-month lows. Brent crude settled at $86.18 a barrel, up $3.01 or 3.6 per cent, and US crude settled at $78.34, according to Reuters. A surprise fall in US crude stocks also pushed prices up.</p><h2>Ukraine and Russia finish prisoner swap</h2><p>Russia and Ukraine exchanged 1,000 more prisoners on Wednesday at the Belarus–Ukraine border, bringing the two-day swap to about 2,000, Reuters reported. That is below the 3,404 figure US President Donald Trump had cited. US envoys Steve Witkoff and Jared Kushner attended, and the US and the United Arab Emirates helped broker the deal. Kushner called it “a great breakthrough”.</p><p>Ukrainian negotiator Davyd Arakhamia said a preliminary deal had been reached to swap about 700 more prisoners before the end of the year. Russia has announced three 48-hour truces over Christmas and New Year, which Kyiv supports, though the dates have not been set.</p><p>President Volodymyr Zelenskyy told Reuters he would step down if that would end the war. A day earlier Trump had accused him of not wanting peace.</p><h2>G7 warns over Sudan–Ethiopia border</h2><p>The G7 and partners including the European Union said on Wednesday they were concerned by reports of fighters and weapons gathering along the border between Sudan and Ethiopia. The statement, issued through the British embassy in Addis Ababa, urged all sides to “exercise maximum restraint”.</p><p>On Monday Sudan's foreign ministry said fighters of the Rapid Support Forces (RSF) were gathering inside Ethiopia, across from Sudan's Gedaref State. Three residents told Reuters RSF fighters were present. Ethiopia rejects the claim and accuses Khartoum of backing Ethiopian rebels, which Sudan denies. Neither government nor the RSF responded to Reuters.</p>",
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "title": "Oil tanker sunk, four crew missing after attack off Djibouti",
-          "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti",
-          "date": "2026-12-16"
-        },
-        {
-          "outlet": "gCaptain",
-          "title": "Tanker sinks after attack off Djibouti, multiple casualties reported",
-          "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/",
-          "date": "2026-12-16"
-        },
-        {
-          "outlet": "MarineLink / Reuters",
-          "title": "Iran announces new phase of management, four tankers on fire",
-          "url": "https://www.marinelink.com/news/iran-announces-new-phase-management-four-545143",
-          "date": "2026-12-16"
-        },
-        {
-          "outlet": "Korea Times / Reuters",
-          "title": "Oil climbs over 3% on surprise US crude draw, Middle East tanker attacks",
-          "url": "https://www.koreatimes.co.kr/world/20261217/oil-climbs-over-3-on-surprise-us-crude-draw-middle-east-tanker-attacks",
-          "date": "2026-12-16"
-        },
-        {
-          "outlet": "Irish Times / Reuters",
-          "title": "Ukraine and Russia swap 1,000 more prisoners as US envoys claim diplomacy victory",
-          "url": "https://www.irishtimes.com/world/europe/2026/12/16/ukraine-and-russia-swap-1000-more-prisoners-as-us-envoys-claim-diplomacy-victory/",
-          "date": "2026-12-16"
-        },
-        {
-          "outlet": "Arab News / Reuters",
-          "title": "G7 countries concerned by reported military build-up along Sudan-Ethiopia border",
-          "url": "https://www.arabnews.com/world/g7-countries-concerned-by-reported-military-build-up-along-sudan-ethiopia-border-3016740",
-          "date": "2026-12-16"
-        },
-        {
-          "outlet": "The Star",
-          "title": "G7 raises concern over reported military build-up on Ethiopia-Sudan border",
-          "url": "https://www.the-star.co.ke/news/2026-12-16-g7-raises-concern-over-reported-military-build-up-on-ethiopia-sudan-border",
-          "date": "2026-12-16"
-        }
-      ],
-      "date": "2026-12-17T00:16:49Z",
-      "id": "2026-12-17-world-roundup-tanker-sinks-off-djibouti-as-oil",
-      "image": "images/2026-12-17-world-roundup-tanker-sinks-off-djibouti-as-oil.jpg",
-      "image_alt": "KASS-mtv news graphic: World roundup: Tanker sinks off Djibouti as oil jumps on new Hormuz claims"
-    },
-    {
-      "title": "JKIA opens self-service e-gates for Kenyans as diaspora heads home",
-      "slug": "jkia-opens-e-gates-for-kenyan-citizens",
-      "category": "Diaspora",
-      "tags": [
-        "JKIA",
-        "Kipchumba Murkomen",
-        "Davis Chirchir",
-        "Immigration",
-        "Nairobi"
-      ],
-      "key_points": [
-        "Ten automated e-gates were switched on at JKIA Terminal 1A on Wednesday, December 16.",
-        "The pilot is open only to eligible Kenyan citizens, who must first enrol their biometrics once at JKIA.",
-        "Officials say clearance takes under a minute; Capital FM reported about 30 seconds and Citizen Digital 17 seconds.",
-        "The government plans to extend the gates to other entry points later, without naming them yet."
-      ],
-      "content": "<p>Kenyans flying into or out of Nairobi this Christmas can now clear immigration at self-service gates at Jomo Kenyatta International Airport, after the government switched on 10 automated e-gates on Wednesday, December 16.</p><p>The gates were commissioned at Terminal 1A by Interior Cabinet Secretary Kipchumba Murkomen and Roads and Transport Cabinet Secretary Davis Chirchir. Immigration Principal Secretary Belio Kipsang also attended. The project was delivered by the Kenya Airports Authority and the Directorate of Immigration Services, Capital FM reported.</p><p>Five gates serve departing passengers and five serve arrivals, according to Capital FM. Two new 3D security screening machines were also installed.</p><h2>Who can use the gates</h2><p>For now the gates are a pilot open only to eligible Kenyan citizens, Citizen Digital and People Daily reported. Capital FM said the first phase covers citizens aged 16 to 60 who hold the chip-enabled e-passport.</p><p>A traveller must first enrol once at JKIA, where an immigration officer takes their biometric details. After that, they can use the gates on later trips without queuing at a counter.</p><p>People Daily noted that full eligibility rules had not yet been published. None of the reports said whether Kenyans who also hold a foreign passport, or travellers using a foreign passport, can enrol. Kenyans in the US who plan to use the gates should check with the Directorate of Immigration Services or at the JKIA enrolment desk.</p><h2>How fast it is</h2><p>Officials say the gates cut clearance to under a minute, but the outlets gave different figures. Capital FM reported about 30 seconds per traveller. Citizen Digital reported 17 seconds.</p><p>Murkomen said officers would only step in when something goes wrong. “There will be no human intervention unless there is a technical issue,” he said, as quoted by Citizen Digital.</p><p>Chirchir linked the gates to JKIA's bid to win more transit traffic. “Every minute we save a passenger strengthens the case for airlines to route through Nairobi,” he said, according to Capital FM.</p><h2>A crowded airport</h2><p>JKIA handled 8.8 million passengers in 2025, above its design capacity of 7.5 million, and expects more than 10 million this year, Capital FM reported. Kenya Airports Authority Managing Director Moses Wekesa was among the officials at the launch. A new terminal is expected by 2030, according to Capital FM.</p><p>The launch comes at the start of the festive season, when thousands of Kenyans living in the US, the UK and the Gulf travel home.</p><p>Citizen Digital reported that Kenya is joining eight other African countries that already use similar technology.</p><h2>What comes next</h2><p>The government says the gates will be rolled out to other airports and border points under the Integrated Border Management System. No dates or locations have been announced. Capital FM reported that the 100ml limit on liquids in hand luggage stays in place.</p>",
-      "sources": [
-        {
-          "outlet": "Capital FM",
-          "title": "JKIA introduces e-gates to cut immigration clearance to 30 seconds",
-          "url": "https://capitalfm.africa/jkia-introduces-e-gates-to-cut-immigration-clearance-to-30-seconds/",
-          "date": "2026-12-16"
-        },
-        {
-          "outlet": "Citizen Digital",
-          "title": "JKIA rolls out e-gates to cut immigration clearance time to 17 seconds",
-          "url": "https://citizen.digital/article/jkia-rolls-out-e-gates-to-cut-immigration-clearance-time-to-17-seconds-n395751",
-          "date": "2026-12-16"
-        },
-        {
-          "outlet": "People Daily",
-          "title": "JKIA e-gates: What Kenyans must do before using the new passport gates",
-          "url": "https://peopledaily.digital/news/jkia-e-gates-what-kenyans-must-do-before-using-the-new-passport-gates",
-          "date": "2026-12-16"
-        }
-      ],
-      "date": "2026-12-17T00:16:49Z",
-      "id": "2026-12-17-jkia-opens-self-service-e-gates-for-kenyans-as-diaspora",
-      "image": "images/2026-12-17-jkia-opens-self-service-e-gates-for-kenyans-as-diaspora.jpg",
-      "image_alt": "KASS-mtv news graphic: JKIA opens self-service e-gates for Kenyans as diaspora heads home"
-    },
-    {
-      "title": "Mbadi defends Sh39bn spending blocked by Controller of Budget",
-      "slug": "mbadi-defends-sh39bn-spending-blocked-by-controller-of-budget",
-      "category": "Politics",
-      "tags": [
-        "John Mbadi",
-        "Margaret Nyakang'o",
-        "Controller of Budget",
-        "National Treasury",
-        "Article 223"
-      ],
-      "key_points": [
-        "Treasury CS John Mbadi approved about Sh38.9 billion of spending outside the budget between July and September 2026.",
-        "Controller of Budget Margaret Nyakang'o has not authorised withdrawal of the money, saying it undermines budget credibility.",
-        "On Wednesday Mbadi said Article 223 of the Constitution gives him that power and challenged critics to name any abuse.",
-        "Under Article 223, Parliament must later approve such spending."
-      ],
-      "content": "<p>Treasury Cabinet Secretary John Mbadi on Wednesday defended his approval of about Sh39 billion in spending that was not in the budget, days after Controller of Budget Margaret Nyakang'o refused to release the money.</p><p>The dispute sets the Treasury against an independent constitutional office less than eight months before the August 2027 general election.</p><h2>What the Controller of Budget found</h2><p>Dr Nyakang'o's latest Budget Implementation Review Report, covering July to September 2026, shows Mbadi approved Sh38.90 billion under Article 223 of the Constitution, The Star reported on Sunday. Of that, Sh26.59 billion was for recurrent spending and Sh12.32 billion for development.</p><p>Article 223 allows the government to spend money not yet approved by Parliament in limited cases. Parliament must approve the spending afterwards.</p><p>The requests were approved in August and September. According to The Star, the report's column for withdrawals approved by the Controller is blank for every item. Kenyans.co.ke reported that the money was meant for 12 ministries and agencies, and that they had not answered the Controller's questions to her satisfaction by September 30.</p><p>The items listed by The Star include:</p><ul><li>Sh5.3 billion for drought relief under the State Department for Special Programmes</li><li>Sh3.13 billion for roads</li><li>Sh2.9 billion to settle a Kenya Airways loan, approved on September 29</li><li>Sh2.8 billion for the petroleum sector</li><li>Sh105.6 million for the campaign of a Supreme Court judge seeking a seat at the International Criminal Court</li></ul><p>In her report, Dr Nyakang'o said Article 223 should not be used for costs that could have been foreseen and planned for. She warned that the practice “undermines budget credibility”.</p><h2>Mbadi's response</h2><p>Speaking on Wednesday, Mbadi said the Constitution gives the Treasury CS the power to allocate money while waiting for Parliament's approval when a need comes up, Kenyans.co.ke reported.</p><p>He said ministries sometimes ask for extra money adding up to about a trillion shillings, and that he approves only around Sh50 billion to Sh60 billion of it. He told critics to point to a specific case of abuse. He also said a former Treasury CS had used the same provision to pay compensation for the Ruaraka land without facing similar criticism.</p><p>Mbadi said government officials should not fight in public, according to Kenyans.co.ke.</p><p>The Treasury had earlier said the spending was less than one per cent of the national budget and well within the 10 per cent limit set by Article 223, The Star reported.</p><h2>What happens next</h2><p>Under Article 223, the Treasury must seek Parliament's approval for the money, normally through a supplementary budget. No date for that has been reported, and none of the outlets reported a reply from Dr Nyakang'o to Mbadi's remarks by Wednesday night.</p>",
-      "sources": [
-        {
-          "outlet": "Kenyans.co.ke",
-          "title": "CS Mbadi fires back after Controller of Budget declines to approve Ksh39B spending",
-          "url": "https://www.kenyans.co.ke/news/130333-cs-mbadi-fires-back-after-controller-budget-declines-approve-ksh-39b-spending",
-          "date": "2026-12-16"
-        },
-        {
-          "outlet": "The Star",
-          "title": "Treasury approves Sh39bn extra spending without CoB clearance",
-          "url": "https://www.the-star.co.ke/news/2026-12-13-treasury-approves-sh39bn-extra-spending-without-cob-clearance",
-          "date": "2026-12-13"
-        }
-      ],
-      "date": "2026-12-17T00:16:49Z",
-      "id": "2026-12-17-mbadi-defends-sh39bn-spending-blocked-by-controller-of",
-      "image": "images/2026-12-17-mbadi-defends-sh39bn-spending-blocked-by-controller-of.jpg",
-      "image_alt": "KASS-mtv news graphic: Mbadi defends Sh39bn spending blocked by Controller of Budget"
-    },
-    {
-      "title": "South Africa roundup: Cachalia warns of criminalised politics; ConCourt closes rape loophole",
-      "slug": "south-africa-roundup-cachalia-madlanga-concourt-rape-loophole",
-      "category": "News",
-      "tags": [
-        "South Africa",
-        "Madlanga Commission",
-        "Constitutional Court",
-        "Wally Serote",
-        "Thando Mngomeni"
-      ],
-      "key_points": [
-        "Acting Police Minister Firoz Cachalia told the Madlanga Commission that criminal infiltration could soon be irreversible.",
-        "The Constitutional Court struck down the 'unreasonable belief in consent' defence in rape cases and gave Parliament 24 months to fix the law.",
-        "Poet laureate and ANC veteran Mongane Wally Serote has died aged 82.",
-        "A Johannesburg court stopped the cremation of murdered ex-Bafana player Thando Mngomeni."
-      ],
-      "content": "<h2>Cachalia: police infiltration could soon be beyond repair</h2><p>Acting Police Minister Firoz Cachalia told the Madlanga Commission on Tuesday, December 15, that criminal syndicates appear to be targeting political parties, and that infiltration of the police could soon become impossible to reverse. He was testifying at the Brigitte Mabandla Justice College in Pretoria.</p><p>“Failure is not an option,” Cachalia said, according to EWN. He proposed turning the Hawks into an FBI-style agency against organised crime, digitising firearm records by the end of 2027, appointing officers on merit, and laws to seize crime bosses' unexplained wealth. Daily Maverick reported that the police's detection rate for murder fell from 31 per cent in 2012 to 9.5 per cent in 2025.</p><p>The commission is investigating alleged infiltration of the justice system by a cartel known as the “Big Five”. Public hearings resume on January 13, and the report is due to President Cyril Ramaphosa by January 25, 2027, Daily Maverick reported.</p><h2>Constitutional Court closes rape-law loophole</h2><p>The Constitutional Court ruled on Tuesday that parts of the Sexual Offences Act are unconstitutional because they allow an accused person to escape a rape conviction if he genuinely, but unreasonably, believed the victim consented. Justice Leona Theron wrote the main judgment, saying the law “cannot shrug its shoulders” at such survivors, Daily Maverick reported.</p><p>The case was brought by rape survivor Inge Holzträger, who says she froze during an assault in 2018, and the non-profit The Embrace Project. The court suspended its declaration of invalidity for 24 months so Parliament can amend the law. It did not confirm a wider 2024 High Court order on other sections of the Act.</p><h2>Poet laureate Wally Serote dies at 82</h2><p>Mongane Wally Serote, South Africa's national poet laureate and a veteran of the ANC's armed wing uMkhonto weSizwe, has died aged 82. The ANC announced his death on Tuesday and said he died peacefully, TimesLIVE reported.</p><p>Born in Sophiatown in 1944 and raised in Alexandra, Serote was held for nine months without trial under the Terrorism Act in 1969. In exile he co-founded the Medu Art Ensemble in Botswana. His books include <em>Yakhal'inkomo</em> (1972) and <em>Third World Express</em>, which won the Noma Award. After 1994 he served as an ANC MP and chaired Parliament's arts, culture, science and technology committee. He was named poet laureate in 2018. Speaker Thoko Didiza and NCOP chair Refilwe Mtshweni-Tsipane paid tribute.</p><h2>Court stops cremation of ex-Bafana player Mngomeni</h2><p>The Johannesburg High Court on Tuesday ordered that the body of former Bafana Bafana midfielder Thando Mngomeni, 43, must not be cremated. His family had gone to court against his wife, saying cremation goes against their customs, and wants to bury him in Cape Town. The matter was stood down so the two sides can keep talking, with a final ruling to follow, IOL and eNCA reported.</p><p>Mngomeni was found dead with stab wounds near Malibongwe Drive in Randburg on December 7. Police have opened a murder case and say they have identified a person of interest. No arrest has been reported.</p>",
-      "sources": [
-        {
-          "outlet": "Daily Maverick",
-          "title": "Infiltration 'beyond remedy' and criminalised politics — protect SA now, warns Cachalia",
-          "url": "https://www.dailymaverick.co.za/article/2026-12-15-cachalia-warns-criminal-infiltration-of-sa-policing-may-soon-be-beyond-remedy/",
-          "date": "2026-12-15"
-        },
-        {
-          "outlet": "EWN",
-          "title": "Cachalia warns of criminal syndicate infiltration within political parties",
-          "url": "https://www.ewn.co.za/cachalia-warns-of-criminal-syndicate-infiltration-within-political-parties",
-          "date": "2026-12-15"
-        },
-        {
-          "outlet": "Daily Maverick",
-          "title": "ConCourt rules parts of Sexual Offences Act unconstitutional in landmark rape laws case",
-          "url": "https://www.dailymaverick.co.za/article/2026-12-15-concourt-rules-parts-of-sexual-offences-act-unconstitutional-in-landmark-rape-laws-case/",
-          "date": "2026-12-15"
-        },
-        {
-          "outlet": "TimesLIVE",
-          "title": "ConCourt closes loophole that shielded accused from rape charges",
-          "url": "https://www.timeslive.co.za/news/south-africa/2026-12-15-concourt-closes-loophole-that-shielded-accused-from-rape-charges/",
-          "date": "2026-12-15"
-        },
-        {
-          "outlet": "TimesLIVE",
-          "title": "ANC mourns liberation stalwart and celebrated poet Wally Serote",
-          "url": "https://www.timeslive.co.za/politics/2026-12-15-anc-mourns-liberation-stalwart-and-celebrated-poet-wally-serote/",
-          "date": "2026-12-15"
-        },
-        {
-          "outlet": "Parliament of RSA (via Africa Newsroom)",
-          "title": "Parliament's Presiding Officers pay tribute to Prof Mongane Wally Serote",
-          "url": "https://www.africa-newsroom.com/press/parliaments-presiding-officers-pay-tribute-to-prof-mongane-wally-serote?lang=en",
-          "date": "2026-12-15"
-        },
-        {
-          "outlet": "IOL",
-          "title": "High Court stops cremation of late Bafana Bafana star Thando Mngomeni",
-          "url": "https://iol.co.za/news/crime-and-courts/2026-12-15-just-in-high-court-stops-cremation-of-late-bafana-bafana-star-thando-mngomeni/",
-          "date": "2026-12-15"
-        },
-        {
-          "outlet": "eNCA",
-          "title": "Court rules Thando Mngomeni cannot be cremated",
-          "url": "https://www.enca.com/news-top-stories/update-court-rules-thando-mngomeni-cannot-be-cremated",
-          "date": "2026-12-15"
-        }
-      ],
-      "date": "2026-12-16T00:20:29Z",
-      "id": "2026-12-16-south-africa-roundup-cachalia-warns-of-criminalised-politics",
-      "image": "images/2026-12-16-south-africa-roundup-cachalia-warns-of-criminalised-politics.jpg",
-      "image_alt": "KASS-mtv news graphic: South Africa roundup: Cachalia warns of criminalised politics; ConCourt closes rape loophole"
-    },
-    {
-      "title": "Kenyans in Bedford mark Jamhuri Day with call for colonial-era justice",
-      "slug": "kenyans-bedford-jamhuri-day-colonial-justice",
-      "category": "Community",
-      "tags": [
-        "Bedford",
-        "Jamhuri Day",
-        "Kenyans in the UK",
-        "Mau Mau"
-      ],
-      "key_points": [
-        "Kenyans in Bedford, England, held a free Jamhuri Day festival at the Harpur Suite on December 12.",
-        "Community representative Clement Njenga called for recognition of the Mau Mau struggle and accountability for colonial injustices.",
-        "Local MP Mohammad Yasin and Bedford Mayor Tom Wootton were among the guests.",
-        "The day closed the Back to Our Roots heritage project, funded by the Harpur Trust and the National Lottery."
-      ],
-      "content": "<p>Kenyans living in Bedford, England, raised the national flag, sang the anthem and prayed together on Saturday, December 12, at a free Jamhuri Day festival in the town centre.</p><p>The event ran from midday at the Harpur Suite and was organised by the Queen's Park Community Organisation (QPCO), a local community group, with the town's Kenyan community. The Bedford Independent reported that Bishop Abel was to lead the opening prayer. Jamhuri Day marks Kenya's independence from Britain in 1963.</p><h2>A call to remember the Mau Mau</h2><p>Clement Njenga, a representative of the Kenyan community, gave the main speech. According to Mwakilishi, he called for wider recognition of Kenya's fight for independence, including the Mau Mau resistance to British rule, and for accountability for historical injustices. He urged Kenyans at home and abroad to build stronger community networks and to pass accurate history on to young people.</p><p>June Kuria-Low of QPCO, who coordinated the day, spoke about people of Indian heritage who moved to Britain from Kenya and who, she said, sometimes feel displaced. She encouraged Kenyans abroad to join community associations and unions. Mwakilishi reported that she first put the idea to the Kenyan community's chairman in late September, to give the community something bigger than the barbecues and informal meetups it had held before.</p><h2>Orchestra, choir and children's dance</h2><p>The programme included community stalls, children's activities and traditional dance by children, as well as a short film shown by Clement Njenga and Boni Chuma. Performers included the Philharmonia Orchestra, the Roxtonnette Christmas Choir, the M4M Tibbs Dementia Foundation with action songs, and DJ Gaad.</p><p>Guests included Bedford and Kempston MP Mohammad Yasin, Bedford Mayor Tom Wootton, Deputy Lieutenant Bavesh Shah, High Sheriff of Bedfordshire Ismail Anilmis, Police and Crime Commissioner John Tizard and former High Sheriff Kuldip Singh Rupra, according to Mwakilishi.</p><h2>Last event of the Back to Our Roots project</h2><p>The festival was the third and final showcase of QPCO's Back to Our Roots heritage project, funded by the Harpur Trust and The National Lottery Community Fund. Three free workshops came first: a DJ session for women on November 14, a drumming workshop on November 21 and an Afro dance class on December 5.</p><p>Before the event, a QPCO representative told the Bedford Independent the day was a chance to “honour Kenyan independence and culture”.</p><p>The organising committee was made up of Shahida Ahmed, Clement Njenga, Peter Githeiya, Boni Chuma, Naomi Mwaura, Joram Donga, Lucy Karera and George Njambi. No attendance figure was given. Bedford's celebration came on the same weekend as Jamhuri Day events held by Kenyan communities in other countries, including Canada.</p>",
-      "sources": [
-        {
-          "outlet": "Mwakilishi",
-          "title": "Kenyan Diaspora Leader Calls for Colonial-era Justice at Bedford Independence Event",
-          "url": "https://mwakilishi.com/news/2026-12-15/kenyan-diaspora-leader-calls-for-colonial-era-justice-at-bedford-independence-event",
-          "date": "2026-12-15"
-        },
-        {
-          "outlet": "Bedford Independent",
-          "title": "Bedford celebrates Kenyan Jamhuri Day with free family festival this weekend",
-          "url": "https://www.bedfordindependent.co.uk/bedford-celebrates-kenyan-jamhuri-day-with-free-family-festival-this-weekend/",
-          "date": "2026-12-08"
-        }
-      ],
-      "date": "2026-12-16T00:20:28Z",
-      "id": "2026-12-16-kenyans-in-bedford-mark-jamhuri-day-with-call",
-      "image": "images/2026-12-16-kenyans-in-bedford-mark-jamhuri-day-with-call.jpg",
-      "image_alt": "KASS-mtv news graphic: Kenyans in Bedford mark Jamhuri Day with call for colonial-era justice"
-    },
-    {
-      "title": "Judge orders US to open 2027 green card lottery by December 31",
-      "slug": "judge-orders-us-open-2027-green-card-lottery",
-      "category": "Immigration",
-      "tags": [
-        "Diversity Visa",
-        "DV-2027",
-        "Green card lottery",
-        "State Department",
-        "Federal courts"
-      ],
-      "key_points": [
-        "Judge Jinsook Ohta in San Diego ordered the State Department to open DV-2027 registration by December 31, 2026.",
-        "Registration must stay open 30 days, with the draw and notifications by February 13, 2027.",
-        "The government can ask the Ninth Circuit for an emergency stay, as it did successfully in October.",
-        "Entries are only valid at dvprogram.state.gov; the list of eligible countries has not yet been published."
-      ],
-      "content": "<p>A federal judge in San Diego has ordered the State Department to open registration for the 2027 Diversity Visa lottery by December 31, after the government let the usual autumn entry period pass without opening it.</p><p>Judge Jinsook Ohta of the US District Court for the Southern District of California granted a preliminary injunction on Monday, December 14, in <em>Kuznetsova v. Rubio</em>. The case was brought by three immigrants living in the US who want to enter the lottery. They argue the department broke the Administrative Procedure Act by not running the program, which Congress created to give up to 55,000 green cards a year to people from countries with low immigration to the US.</p><h2>The deadlines in the order</h2><p>According to Courthouse News, Immigration Analytics and Pulse Kenya, the order sets these deadlines, each at midnight US Eastern time:</p><ul><li>By December 28, 2026: publish the registration dates, entry website and eligibility rules on the State Department's website and in the Federal Register.</li><li>By December 31, 2026: open registration, which must stay open for 30 days.</li><li>By February 6, 2027: finish screening entries.</li><li>By February 13, 2027: hold the random draw and notify those selected.</li></ul><p>Cases of those selected must then be processed until the 2027 visas run out or until September 30, 2027, the end of the US fiscal year, whichever comes first.</p><h2>Arguments in court</h2><p>Courthouse News reported that Ohta accused the government of “dragging its feet”. Justice Department lawyer Ian Pike argued that the plaintiffs lacked standing and asked for a 150-day delay. He also suggested a draw for just the three plaintiffs, which the judge said would give them about a one-in-200,000 chance. Curtis Morrison of Red Eagle Law, who represents the plaintiffs, said the government's strategy was to delay until the deadline passed.</p><p>The State Department had not commented on the ruling by Tuesday, and nothing about it had appeared on travel.state.gov. In October a department spokesman declined to comment on earlier litigation because it was pending, Newsweek reported.</p><h2>Second order after October setback</h2><p>This is the second time Ohta has ordered the lottery to go ahead. On October 14, in a case brought by the law firm Red Eagle Law, she ordered the department to restart it. On October 29 the Ninth Circuit Court of Appeals put that order on hold, finding that a law firm was probably not the kind of party the law is meant to protect. It did not rule on whether halting the lottery was lawful. The new case was filed by would-be entrants themselves to get around that problem.</p><p>The government can still ask the Ninth Circuit for an emergency stay of the new order. Reports differ on whether it has already done so. If a stay is granted, the December deadlines would be paused while the appeal goes on.</p><p>The State Department said in November 2025 that it would set DV-2027 dates “as soon as practicable”, according to Immigration Analytics, but it never did. Separately, visa issuance in the program was paused after the December 2025 shootings at Brown University and MIT; Newsweek reported that pause was lifted in August 2026.</p><h2>What entrants should check</h2><p>Kenya has been eligible for the lottery in past years. The list of eligible countries for DV-2027 has not been published yet and is due with the official instructions by December 28.</p><p>If registration opens, entries can be made only on the official site, dvprogram.state.gov. Pulse Kenya notes that the State Department now charges a $1 registration fee. Entrants need at least a high school education or two years of qualifying work experience. Be careful with websites, agents and social media pages that charge to enter or promise a win: the draw is random. Anyone with questions about their own case should speak to an immigration lawyer or accredited representative.</p>",
-      "sources": [
-        {
-          "outlet": "Courthouse News",
-          "title": "Judge renews orders for Trump administration to restart 2027 green card lottery",
-          "url": "https://www.courthousenews.com/judge-renews-orders-for-trump-administration-to-restart-2027-green-card-lottery/",
-          "date": "2026-12-14"
-        },
-        {
-          "outlet": "Immigration Analytics",
-          "title": "DV-2027 Lottery: Judge Orders Registration by Dec. 31",
-          "url": "https://immigration-analytics.com/2026/12/14/dv-2027-lottery-kuznetsova-injunction/",
-          "date": "2026-12-14"
-        },
-        {
-          "outlet": "Pulse Kenya",
-          "title": "2027 Green Card Lottery: US Court orders 30-day entry window from December 31",
-          "url": "https://www.pulse.co.ke/story/2027-green-card-lottery-us-court-orders-30-day-entry-window-from-december-31-2026121518101184132",
-          "date": "2026-12-15"
-        },
-        {
-          "outlet": "Ahluwalia Law",
-          "title": "DV-2027 Lottery Update: Where the Diversity Visa Litigation Stands",
-          "url": "https://www.ahluwalialaw.com/dv-2027-lottery-update/",
-          "date": "2026-12-06"
-        },
-        {
-          "outlet": "Newsweek",
-          "title": "2027 green card lottery cancellation faces appeal",
-          "url": "https://www.newsweek.com/2027-green-card-lottery-cancellation-faces-appeal-12598052",
-          "date": "2026-10-21"
-        }
-      ],
-      "date": "2026-12-16T00:20:28Z",
-      "id": "2026-12-16-judge-orders-us-to-open-2027-green-card",
-      "image": "images/2026-12-16-judge-orders-us-to-open-2027-green-card.jpg",
-      "image_alt": "KASS-mtv news graphic: Judge orders US to open 2027 green card lottery by December 31"
-    },
-    {
-      "title": "Sports roundup: Man City hit Bradford for five; KCB held 2-2 by Police",
-      "slug": "sports-roundup-man-city-bradford-kcb-police-draw",
-      "category": "Sports",
-      "tags": [
-        "KCB",
-        "Kenya Police FC",
-        "Manchester City",
-        "Carabao Cup",
-        "Elche Marathon"
-      ],
-      "key_points": [
-        "KCB came from 2-0 down to draw 2-2 with Kenya Police, ending their six-match home winning run.",
-        "Manchester City beat 10-man Bradford City 5-0 to reach the Carabao Cup semi-finals.",
-        "Kenya's Dickson Simba Nyakundi and Caroline Jeptoo Kiprop won the Elche-Alicante Marathon in Spain.",
-        "Liverpool, Crystal Palace and Everton play their Carabao Cup quarter-finals on Wednesday and Thursday."
-      ],
-      "content": "<p>Kenya Police ended leaders KCB's winning run at home on Tuesday, while Manchester City cruised into the Carabao Cup semi-finals.</p><h2>KCB fight back against Police</h2><p>League leaders KCB came from 2-0 down to draw 2-2 with Kenya Police in round 13 of the FKF Premier League on Tuesday, December 15. Police went ahead early when a Brian Chonjo cross was turned into his own net by KCB's Batshi Mambote, and Kalifa Traore doubled the lead three minutes before half-time.</p><p>Paul Kinyanjui pulled one back with a free-kick soon after the break. KCB levelled late from a Jimmy Owili cross. The SportPesa blog credited the goal to Joshua Onyango, but some reports listed it as an own goal.</p><p>The draw ended KCB's run of six straight home wins. By KASS-mtv's count, KCB now have 30 points from 13 games. Gor Mahia, on 28 points, have a game in hand and can go top with a win.</p><h2>City through to the semi-finals</h2><p>Manchester City beat 10-man Bradford City 5-0 at the Etihad Stadium in the Carabao Cup quarter-final on Tuesday. Bradford defender Matthew Pennington was sent off early, in the seventh minute according to most reports, for pulling down Antoine Semenyo.</p><p>Nico O'Reilly headed City in front from a Rayan Cherki corner inside the first five minutes. Rico Lewis added the second on 33 minutes. After the break Rayan Ait-Nouri scored from a free-kick, Cherki curled in the fourth, and Semenyo's shot deflected in off Macaulay Gillesphey for the fifth, which was credited as an own goal.</p><h2>Kenyans win both races in Elche</h2><p>Dickson Simba Nyakundi won the men's Elche-Alicante Marathon in Spain on Sunday, December 13, in 2:07:26, according to results published by World Track. Fellow Kenyan Daniel Kipkemboi Kiptoo was second in 2:12:10. Caroline Jeptoo Kiprop won the women's race in 2:34:21, almost 13 minutes ahead of Sweden's Nicole Pelin. The race had been moved from November 29.</p><h2>McCarthy's former staff speak out</h2><p>Two weeks after the Football Kenya Federation sacked Harambee Stars coach Benni McCarthy and his technical bench on December 1, a former member of his staff has defended him. The former trainer told Kenyan media this week that the players loved McCarthy, and spoke about a players' strike during his time in charge, Capital FM and Pulse reported. FKF has not named a new coach.</p><p>Kenya co-hosts AFCON 2027 with Tanzania and Uganda. CAF said last week that each of the three countries will stage its own opening ceremony.</p><h2>Coming up</h2><ul><li>Wednesday, Dec 16: Crystal Palace v Sunderland, Carabao Cup quarter-final – 11:30am Pacific / 10:30pm Kenya</li><li>Wednesday, Dec 16: Liverpool v Bournemouth, Carabao Cup quarter-final – 12:00pm Pacific / 11:00pm Kenya</li><li>Thursday, Dec 17: Fleetwood Town v Everton, Carabao Cup quarter-final – 12:00pm Pacific / 11:00pm Kenya</li></ul><p>In the Premier League, Arsenal lead on 34 points after 15 games, six ahead of Manchester City.</p>",
-      "sources": [
-        {
-          "outlet": "SportPesa blog",
-          "title": "Onyango salvages a draw as KCB FC stumble, handing Gor Mahia a chance to go top",
-          "url": "https://blog.ke.sportpesa.com/2026/12/15/onyango-salvages-a-draw-as-kcb-fc-stumble-handing-gor-mahia-a-chance-to-go-top/",
-          "date": "2026-12-15"
-        },
-        {
-          "outlet": "Afreeque",
-          "title": "KCB v Kenya Police",
-          "url": "https://afreeque.com/en/football/match/kcb-kenya-police-2026-12-15",
-          "date": "2026-12-15"
-        },
-        {
-          "outlet": "Yahoo Sports",
-          "title": "Match Report & Player Ratings: Manchester City 5-0 Bradford City",
-          "url": "https://sports.yahoo.com/soccer/articles/match-report-player-ratings-manchester-215958575.html",
-          "date": "2026-12-15"
-        },
-        {
-          "outlet": "CityXtra",
-          "title": "Match Report & Player Ratings: Man City 5-0 Bradford City (Carabao Cup QF)",
-          "url": "https://cityxtra.co.uk/match-coverage/match-report-player-ratings-manchester-city-5-0-bradford-city-carabao-cup-quarter-final",
-          "date": "2026-12-15"
-        },
-        {
-          "outlet": "World Track",
-          "title": "Elche-Alicante Marathon 2026 Results",
-          "url": "https://world-track.org/2026/12/elche-alicante-marathon-2026-results-dickson-simba-caroline-jeptoo-kiprop-win/",
-          "date": "2026-12-13"
-        },
-        {
-          "outlet": "Capital FM",
-          "title": "Ex-Harambee Stars trainer reveals why players loved former head coach Benni McCarthy",
-          "url": "https://capitalfm.africa/ex-harambee-stars-trainer-reveals-why-players-loved-former-head-coach-benni-mccarthy/",
-          "date": "2026-12-15"
-        },
-        {
-          "outlet": "Pulse Kenya",
-          "title": "Benni McCarthy's assistant reveals how he led Harambee Stars players strike",
-          "url": "https://www.pulse.co.ke/story/they-were-used-to-puppet-coaches-benni-mccarthys-assistant-reveals-how-he-led-harambee-stars-players-strike-2026121505322432831",
-          "date": "2026-12-15"
-        },
-        {
-          "outlet": "CAF",
-          "title": "Kenya, Tanzania and Uganda to each host an Opening Ceremony at AFCON Pamoja 2027",
-          "url": "https://www.cafonline.com/afcon/news/kenya-tanzania-and-uganda-to-each-host-an-opening-ceremony-at-the-historic-totalenergies-caf-afcon-pamoja-2027/",
-          "date": "2026-12-11"
-        },
-        {
-          "outlet": "Carabao Cup Fixtures",
-          "title": "Carabao Cup Quarter-finals Fixtures 2026/27",
-          "url": "https://www.carabaocupfixtures.com/rounds/quarter-finals",
-          "date": "2026-12-15"
-        }
-      ],
-      "date": "2026-12-16T00:20:28Z",
-      "id": "2026-12-16-sports-roundup-man-city-hit-bradford-for-five",
-      "image": "images/2026-12-16-sports-roundup-man-city-hit-bradford-for-five.jpg",
-      "image_alt": "KASS-mtv news graphic: Sports roundup: Man City hit Bradford for five; KCB held 2-2 by Police"
     }
   ],
-  "updated": "2026-12-21T00:20:20Z"
+  "updated": "2026-12-22T00:21:09Z"
 }
