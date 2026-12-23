@@ -2,6 +2,451 @@
   "version": 1,
   "stories": [
     {
+      "title": "South Africa roundup: Nine relatives die in Pongola crash; Joburg cuts off Nigerian consulate",
+      "slug": "south-africa-roundup-pongola-crash-nigerian-consulate",
+      "category": "News",
+      "tags": [
+        "South Africa",
+        "Pongola",
+        "Herman Mashaba",
+        "Nigeria",
+        "Brown Mogotsi"
+      ],
+      "key_points": [
+        "Nine members of one family, aged 13 to 21, died in a head-on crash on the N2 near Pongola, KwaZulu-Natal.",
+        "The death toll from Monday's bus and truck crash near Tzaneen has risen to 16.",
+        "Johannesburg cut services to the Nigerian Consulate in Sandton over an alleged R8.1 million debt.",
+        "Petrol is expected to fall by only cents in January as temporary fuel levy relief ends."
+      ],
+      "content": "<h2>Nine from one family killed on the N2</h2>\n<p>Nine members of one family, aged between 13 and 21, died when their Toyota Fortuner and a truck collided head-on on the N2 near Itshelejuba, outside Pongola in northern KwaZulu-Natal, at about 7.45pm on Sunday, The Witness reported, citing a preliminary report by the Road Traffic Inspectorate. They were reportedly on their way home from a traditional ceremony. SABC News also reported the nine deaths.</p>\n<p>KwaZulu-Natal Transport MEC Siboniso Duma said: \"The circumstances surrounding the collision are yet to be established.\" The case has been handed to the Road Traffic Management Corporation (RTMC) and the police.</p>\n<p>The death toll from Monday's crash on the R36 near Tzaneen in Limpopo, where a bus hit a jackknifed truck, has risen to 16, eNCA and Daily Maverick reported. Reports differ on the number injured, with eNCA giving 17 and Daily Maverick 19.</p>\n<p>Police and traffic officers arrested 4,721 road users between December 1 and 20, about 44 per cent of them for drunk driving, Daily Maverick reported. RTMC spokesperson Simon Zwane said driver behaviour plays a part in about 80 per cent of crashes.</p>\n<h2>Joburg switches off Nigerian consulate</h2>\n<p>The City of Johannesburg on Tuesday cut municipal services to the Nigerian Consulate in Sandton over an alleged debt of R8.1 million, IOL and TimesLIVE reported. Mayor Herman Mashaba led the operation, part of the city's drive to collect unpaid bills.</p>\n<p>Mashaba said the city had cut services about six months ago, then reconnected them after being promised payment. \"Unfortunately, not a cent was ever paid,\" he said, according to TimesLIVE. He said the action was not political.</p>\n<p>Nigeria's High Commission said Consul-General Nini Okey-Uche would meet Mashaba and hoped to resolve the matter, Nigeria's Vanguard newspaper reported. The mission referred to \"disputed utility bills\", suggesting it may challenge the amount.</p>\n<h2>Small January petrol cut expected</h2>\n<p>Motorists can expect only a small cut in the petrol price in January, according to Central Energy Fund data reported by TimesLIVE and EWN. Inland 95 petrol is set to fall by about 28 cents a litre and 93 by about 17 cents. Diesel is expected to drop by between R1.23 and R1.53 a litre.</p>\n<p>The cuts are smaller because temporary fuel levy relief, announced by Finance Minister Enoch Godongwana in October, ends on January 5. That puts back R1 a litre on petrol and R1.50 on diesel. The final figures will be announced before the new prices take effect on Wednesday, January 6.</p>\n<h2>Mogotsi bail ruling due</h2>\n<p>The Pretoria Magistrate's Court is due to rule on Wednesday on bail for Brown Mogotsi, who is charged with perjury for allegedly lying to the Madlanga Commission by claiming to be an authorised Crime Intelligence agent. He is presumed innocent. Prosecutor Donald Shiko opposed bail, saying Mogotsi allegedly had cellphones in custody and failed to disclose previous convictions, The Citizen reported. His lawyer, Makau Sekgatja, asked for bail of R10,000 and called the state's case baseless. Mogotsi has been denied bail four times before.</p>",
+      "sources": [
+        {
+          "outlet": "The Witness",
+          "title": "Nine family members killed in horrific Pongola N2 crash",
+          "url": "https://witness.co.za/news/2026/12/21/nine-family-members-killed-in-horrific-pongola-n2-crash/",
+          "date": "2026-12-21"
+        },
+        {
+          "outlet": "eNCA",
+          "title": "Death toll in Tzaneen crash rises to 16",
+          "url": "https://www.enca.com/news-top-stories/death-toll-tzaneen-crash-rises-16",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "Daily Maverick",
+          "title": "More than 4,700 arrested as drunk driving drives deadly festive season road toll",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-22-more-than-4700-arrested-as-drunk-driving-drives-deadly-festive-season-road-toll/",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "TimesLIVE",
+          "title": "Joburg cuts Nigerian consulate's services over R8.1m debt",
+          "url": "https://www.timeslive.co.za/news/south-africa/2026-12-22-joburg-cuts-nigerian-consulates-services-over-r81m-debt/",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "IOL",
+          "title": "Mashaba switches off electricity at Nigerian consulate over R8.1m debt",
+          "url": "https://iol.co.za/news/south-africa/2026-12-22-mashaba-switches-off-electricity-at-nigerian-consulate-over-r81m-debt/",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "Vanguard",
+          "title": "Consulate disconnection: Consul-General, not Fani-Kayode, to meet Johannesburg mayor",
+          "url": "https://vanguardngr.com/2026/12/consulate-disconnection-consul-general-not-fani-kayode-to-meet-johannesburg-mayor",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "TimesLIVE",
+          "title": "Petrol set for small January cut, diesel drivers to score",
+          "url": "https://www.timeslive.co.za/motoring/2026-12-21-petrol-set-for-small-january-cut-diesel-drivers-to-score/",
+          "date": "2026-12-21"
+        },
+        {
+          "outlet": "EWN",
+          "title": "Fuel prices: Janu-worry just got a bit longer for motorists",
+          "url": "https://www.ewn.co.za/2026/12/22/fuel-prices-janu-worry-just-got-a-bit-longer-for-motorists-heres-why",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "The Citizen",
+          "title": "Brown Mogotsi perjury bail judgment",
+          "url": "https://www.citizen.co.za/news/south-africa/courts/brown-mogotsi-perjury-bail-judgment/",
+          "date": "2026-12-21"
+        }
+      ],
+      "date": "2026-12-23T00:23:53Z",
+      "id": "2026-12-23-south-africa-roundup-nine-relatives-die-in-pongola",
+      "image": "images/2026-12-23-south-africa-roundup-nine-relatives-die-in-pongola.jpg",
+      "image_alt": "KASS-mtv news graphic: South Africa roundup: Nine relatives die in Pongola crash; Joburg cuts off Nigerian consulate"
+    },
+    {
+      "title": "Family of Kenyan woman who died in Saudi deportation centre seeks Sh375,000 to bring her home",
+      "slug": "virginia-wanjiru-saudi-deportation-centre-family-appeal",
+      "category": "Community",
+      "tags": [
+        "Virginia Wanjiru",
+        "Saudi Arabia",
+        "Riyadh",
+        "Kenyans abroad",
+        "Consular services"
+      ],
+      "key_points": [
+        "Virginia Wanjiru died in a Saudi deportation centre a day before her flight home, diaspora outlets reported.",
+        "Her family needs about Sh375,000 to bring her body back to Kenya and was given six days to raise it.",
+        "A video recorded before her death, in which she says she is very sick, has been widely shared.",
+        "No statement from Kenya's Foreign Ministry or embassy in Riyadh had been reported by Tuesday."
+      ],
+      "content": "<p>The family of Virginia Wanjiru, a Kenyan woman who died in a deportation centre in Saudi Arabia a day before she was due to fly home, is trying to raise about Sh375,000 to bring her body back to Kenya, Mwakilishi and The Kenyan Diaspora Media reported on Monday.</p>\n<p>Relatives reportedly have six days to raise the money. Neither outlet named a family spokesperson, and the date of her death and her age have not been made public.</p>\n<h2>What is known</h2>\n<p>Wanjiru was reportedly waiting to be moved to Medina so that her return to Kenya could be processed, according to both outlets. Why she was being held is not clear, Mwakilishi said. The cause of her death has not been given by any official.</p>\n<p>A video of Wanjiru recorded before she died has been shared widely on social media. In it, she appears too weak to stand without help and describes chest pains, a dry cough and severe weakness. \"Maisha imenigeuka\" (life has turned against me), she says in the clip, as quoted by Mwakilishi. It is not clear who recorded the video or when.</p>\n<p>By Tuesday, neither report carried a statement from Kenya's Ministry of Foreign and Diaspora Affairs, the Kenyan Embassy in Riyadh or the Saudi authorities.</p>\n<h2>Other Kenyans held in Saudi centres</h2>\n<p>Both outlets placed Wanjiru's death alongside other cases. The Standard has reported that more than 100 Kenyans were held at the Samasco deportation camp in Riyadh, together with more than 1,000 women from other countries. Lilian Muthoni, a Kenyan who was later released, spent about 18 months in a deportation centre, the reports said. In August, the family of Caren Muyumba from Vihiga made a public appeal after she died in Saudi Arabia.</p>\n<p>About 350,000 Kenyans live and work in Saudi Arabia, Prime Cabinet Secretary Musalia Mudavadi told Parliament in November 2025. Amnesty International estimated in May 2025 that about 150,000 Kenyans work there as domestic workers.</p>\n<h2>Emergency contacts over the holidays</h2>\n<p>Kenyan missions in the Gulf close for Christmas Day, Boxing Day and New Year's Day, The Kenyan Diaspora Media reported. Families who need urgent help for a relative abroad can use these emergency lines listed by the outlet:</p>\n<ul>\n<li>Foreign Ministry, Nairobi (24 hours): +254 20 331 8888</li>\n<li>Kenyan Embassy, Riyadh: +966 50 075 5060</li>\n<li>Kenyan Consulate, Jeddah: +966 800 100 0352</li>\n</ul>\n<p>KASS-mtv will report any statement from the government or the family on arrangements to bring Wanjiru home.</p>",
+      "sources": [
+        {
+          "outlet": "Mwakilishi",
+          "title": "Video of dying Kenyan woman in Saudi detention sparks outrage",
+          "url": "https://mwakilishi.com/news/2026-12-21/video-of-dying-kenyan-woman-in-saudi-detention-sparks-outrage",
+          "date": "2026-12-21"
+        },
+        {
+          "outlet": "The Kenyan Diaspora Media",
+          "title": "Kenyan woman dies in Saudi deportation centre as past testimonies expose horrifying conditions",
+          "url": "https://thekenyandiaspora.com/stories/10268/Kenyan-woman-dies-in-Saudi-deportation-centre-as-past-testimonies-expose-horrifying-conditions",
+          "date": "2026-12-21"
+        },
+        {
+          "outlet": "The Kenyan Diaspora Media",
+          "title": "Kenya's 24/7 consular emergency duty network: the open lifeline when embassies lock up for Christmas",
+          "url": "https://thekenyandiaspora.com/stories/10266/Kenya%E2%80%99s-247-consular-emergency-duty-network-The-open-lifeline-when-embassies-lock-up-for-Christmas",
+          "date": "2026-12-21"
+        },
+        {
+          "outlet": "The Standard",
+          "title": "Over 100 Kenyans detained in Saudi as State dithers",
+          "url": "https://www.standardmedia.co.ke/business/amp/national/article/2001540210/over-100-kenyans-detained-in-saudi-as-state-dithers",
+          "date": "2026"
+        }
+      ],
+      "date": "2026-12-23T00:23:53Z",
+      "id": "2026-12-23-family-of-kenyan-woman-who-died-in-saudi",
+      "image": "images/2026-12-23-family-of-kenyan-woman-who-died-in-saudi.jpg",
+      "image_alt": "KASS-mtv news graphic: Family of Kenyan woman who died in Saudi deportation centre seeks Sh375,000 to bring her home"
+    },
+    {
+      "title": "January Visa Bulletin moves EB-2 forward nine months, warns dates could go back",
+      "slug": "january-2027-visa-bulletin-eb2-f2a-retrogression-warning",
+      "category": "Immigration",
+      "tags": [
+        "Visa Bulletin",
+        "State Department",
+        "USCIS",
+        "Green card",
+        "Advance parole"
+      ],
+      "key_points": [
+        "The January 2027 Visa Bulletin moves EB-2 for most countries, including Kenya, to January 1, 2026.",
+        "F2A, for spouses and children of green card holders, moves forward one month to December 22, 2026.",
+        "The State Department warns some dates may move back or become unavailable in coming months.",
+        "Summaries of the bulletin show no Diversity Visa cut-off numbers."
+      ],
+      "content": "<p>The State Department's Visa Bulletin for January 2027 moves the employment-based EB-2 category forward by about nine months for applicants from most countries, including Kenya, and moves the F2A family category forward by one month, according to summaries published on Tuesday by immigration law firms.</p>\n<p>The bulletin also carries a warning. \"Retrogression or category unavailability may become necessary in upcoming months,\" the department said, as quoted by Murthy Law Firm. Retrogression means a cut-off date moves backwards, so applicants who were close to the front of the line have to wait longer.</p>\n<p>Kenyans, like most Africans, fall under the \"All Chargeability Areas Except Those Listed\" column. The new dates apply from January 1.</p>\n<h2>Family categories</h2>\n<ul>\n<li><strong>F2A</strong> (spouses and children under 21 of green card holders): December 22, 2026, up one month.</li>\n<li><strong>F1</strong> (unmarried adult children of US citizens): January 22, 2021, unchanged.</li>\n<li><strong>F2B</strong> (unmarried adult children of green card holders): August 22, 2020, unchanged.</li>\n<li><strong>F3</strong> (married children of US citizens): October 22, 2015, unchanged.</li>\n<li><strong>F4</strong> (brothers and sisters of US citizens): October 22, 2012, unchanged.</li>\n</ul>\n<p>These are final action dates, as reported by Murthy Law Firm and Zenmo Law. An applicant whose priority date is earlier than the date shown can be given a green card.</p>\n<h2>Employment categories</h2>\n<ul>\n<li><strong>EB-1:</strong> current.</li>\n<li><strong>EB-2:</strong> January 1, 2026, a jump of about nine months, according to Envoy Global.</li>\n<li><strong>EB-3:</strong> August 15, 2024. Other workers: June 1, 2022.</li>\n<li><strong>EB-4:</strong> December 15, 2022.</li>\n<li><strong>EB-5:</strong> current.</li>\n</ul>\n<p>Envoy Global said no employment final action dates moved backwards this month.</p>\n<p>As of Tuesday, US Citizenship and Immigration Services (USCIS) had not said which of the bulletin's two charts people inside the US should use to file for adjustment of status in January. For October to December it accepted the \"dates for filing\" chart. USCIS posts its choice at uscis.gov/visabulletininfo.</p>\n<h2>No Diversity Visa numbers</h2>\n<p>None of the law firm summaries show Diversity Visa (green card lottery) cut-off numbers for Africa or any other region. Bulletins since October have carried no DV section because the State Department did not run DV-2027 registration, the immigration site VisaVerge reported. On December 20, KASS-mtv reported that a federal appeals court had frozen an order requiring the department to open the DV-2027 lottery by December 31.</p>\n<h2>New travel guidance for green card applicants</h2>\n<p>A separate USCIS policy alert issued on December 18 means that people who built up unlawful presence in the US and then left on advance parole on or after August 14, 2026 can now face the three-year or ten-year bar on returning. The guidance follows an August decision by the Board of Immigration Appeals, Matter of Delcarmen-Lara, the American Immigration Lawyers Association (AILA) and Newsweek reported. Trips taken before August 14 are not affected, a DHS official told Newsweek. Public comments on the guidance are open until January 19.</p>\n<p>Anyone with a pending green card case, especially before travelling abroad, should check their own situation with an immigration lawyer or an accredited representative.</p>\n<p>The February 2027 Visa Bulletin is expected in mid-January.</p>",
+      "sources": [
+        {
+          "outlet": "Murthy Law Firm",
+          "title": "January 2027 Visa Bulletin",
+          "url": "https://www.murthy.com/2026/12/22/january-2027-visa-bulletin/",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "Envoy Global",
+          "title": "January 2027 Visa Bulletin",
+          "url": "https://envoyglobal.com/news-alert/january-2027-visa-bulletin",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "Zenmo Law",
+          "title": "Visa Bulletin",
+          "url": "https://zenmolaw.com/insights/visa-bulletin/",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "VisaVerge",
+          "title": "January 2027 Visa Bulletin: complete analysis and forecast",
+          "url": "https://www.visaverge.com/visa-bulletin/january-2027-visa-bulletin-complete-analysis-and-forecast/",
+          "date": "2026-12-13"
+        },
+        {
+          "outlet": "AILA",
+          "title": "USCIS issues policy alert on unlawful presence grounds of inadmissibility",
+          "url": "https://www.aila.org/library/uscis-issues-policy-alert-on-unlawful-presence-grounds-of-inadmissibility",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "Newsweek via AOL",
+          "title": "Green card applicants risk 10-year ban under new USCIS guidance",
+          "url": "https://www.aol.com/articles/green-card-applicants-risk-10-104030000.html",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "US State Department",
+          "title": "Visa Bulletin",
+          "url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html",
+          "date": "2026-12-22"
+        }
+      ],
+      "date": "2026-12-23T00:23:52Z",
+      "id": "2026-12-23-january-visa-bulletin-moves-eb-2-forward-nine-months",
+      "image": "images/2026-12-23-january-visa-bulletin-moves-eb-2-forward-nine-months.jpg",
+      "image_alt": "KASS-mtv news graphic: January Visa Bulletin moves EB-2 forward nine months, warns dates could go back"
+    },
+    {
+      "title": "Sports roundup: Ulinzi end losing run as FKF league breaks; Alpha Onyango leaves Gor",
+      "slug": "sports-roundup-ulinzi-alpha-onyango-boxing-day",
+      "category": "Sports",
+      "tags": [
+        "Ulinzi Stars",
+        "Gor Mahia",
+        "Alpha Onyango",
+        "William Odek",
+        "Premier League"
+      ],
+      "key_points": [
+        "Ulinzi Stars beat APS Bomet 3-1 as the FKF Premier League closed Round 14 before its Christmas break.",
+        "Gor Mahia midfielder Alpha Onyango has left for Tanzania's Singida Black Stars after nine years.",
+        "William Odek retained the NCBA Nyali Open golf title by nine shots.",
+        "Arsenal visit Crystal Palace on Sunday as the Premier League returns for Boxing Day."
+      ],
+      "content": "<p>Ulinzi Stars beat APS Bomet 3-1 at Wang'uru Stadium in Kirinyaga to end a seven-match run without a win, as the FKF Premier League completed Round 14 before stopping for Christmas.</p>\n<p>Jacob Onyango, Boniface Muchiri and Joseph Ochieng scored for the soldiers. Bruno Bunyaga replied for Bomet, whose goalkeeper was sent off in the 69th minute, The Standard reported. Capital FM also reported the result.</p>\n<h2>The rest of Round 14</h2>\n<ul>\n<li>Ulinzi Stars 3-1 APS Bomet (Wang'uru Stadium)</li>\n<li>Migori Youth 2-1 Bandari (Awendo Green Stadium). Dennis Oguta and Frederick Ologi scored for Migori; Andrew Juma pulled one back in the 90th minute.</li>\n<li>Murang'a Seal 1-0 Mara Sugar (William Ole Ntimama Stadium, Narok). Majaliwa Charo scored in stoppage time.</li>\n<li>3K FC 0-0 Tusker (Wang'uru Stadium), according to the Nation.</li>\n</ul>\n<p>KCB lead the table with 33 points from 14 matches after Monday's 1-0 win over Shabana in Nakuru. Kenya Police and APS Bomet have 21 points each. Ulinzi's win lifts them to 13 points, level with Bandari. The league now takes a break for Christmas and the New Year, the Nation reported. A restart date has not been announced.</p>\n<h2>Alpha Onyango joins Singida</h2>\n<p>Gor Mahia have released midfielder Alpha Onyango to join Singida Black Stars in Tanzania. The club's executive committee approved the move, Gor said in a statement on December 20, thanking him \"for nine memorable years\". KBC and K24 also reported the transfer. The fee has not been officially announced.</p>\n<h2>Kenyans abroad</h2>\n<p>Harambee Stars midfielder Javan Ochieng was picked 44th overall by Orlando City in the second round of the MLS SuperDraft on Monday, according to Pepeta. Ochieng, who was born in Kisumu and plays college football at Liberty University, won his first Kenya cap against Guinea in October.</p>\n<p>Four Kenyan officials, led by referee Peter Waweru Kamaku, will handle the CAF Champions League match between MC Alger and Club Africain in Algiers on January 9, Pepeta reported.</p>\n<h2>Odek keeps Nyali title</h2>\n<p>William Odek of Nyali Golf and Country Club retained the NCBA Nyali Open in Mombasa with a total of 213, nine shots clear of Elvis Muigua and Kamoza Longwe, Capital FM reported. John Kamaisi of Nakuru Golf Club was named the 2026 golfer of the year with 1,450 points, which earns him a place at the 2027 Magical Kenya Open.</p>\n<h2>Premier League over Christmas</h2>\n<p>There are no Premier League matches until Saturday. Arsenal lead with 37 points from 16 games, six ahead of Manchester City. Manchester United are bottom with 11 points. Kick-off times (US Pacific / Kenya):</p>\n<ul>\n<li>Sat Dec 26: Aston Villa v Leeds, 4:30am / 3:30pm</li>\n<li>Sat Dec 26: Everton v Sunderland, Fulham v Brighton, Ipswich v Brentford, Tottenham v Bournemouth, all 7:00am / 6:00pm</li>\n<li>Sat Dec 26: Hull City v Liverpool, 9:30am / 8:30pm</li>\n<li>Sat Dec 26: Newcastle v Manchester City, 12:00pm / 11:00pm</li>\n<li>Sun Dec 27: Coventry v Chelsea, 6:00am / 5:00pm</li>\n<li>Sun Dec 27: Manchester United v Nottingham Forest, 8:30am / 7:30pm</li>\n<li>Sun Dec 27: Crystal Palace v Arsenal, 11:00am / 10:00pm</li>\n</ul>\n<h2>Proteas at Centurion</h2>\n<p>South Africa and England start the second Test at SuperSport Park, Centurion, on Saturday, December 26. Play begins at 10am in South Africa, which is midnight on Christmas night in Los Angeles and 11am in Kenya. England lead the series 1-0. South Africa will be without batter Lhuan-dre Pretorius, who has a fractured thumb, ClubCricket SA reported.</p>",
+      "sources": [
+        {
+          "outlet": "The Standard",
+          "title": "High-flying KCB bank vital points to maintain top spot",
+          "url": "https://www.standardmedia.co.ke/sports/article/2001564700/high-flying-kcb-bank-vital-points-to-maintain-top-spot",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "Capital FM",
+          "title": "Ulinzi Stars break seven-match hoodoo with APS Bomet victory",
+          "url": "https://capitalfm.africa/about-turn-as-ulinzi-stars-break-seven-match-hoodoo-with-aps-bomet-victory/",
+          "date": "2026-12-21"
+        },
+        {
+          "outlet": "Nation",
+          "title": "KCB beat Shabana, tighten grip on top spot",
+          "url": "https://nation.africa/kenya/sports/football/kcb-break-shabana-hearts-tighten-grip-on-top-spot--11257278",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "KBC",
+          "title": "Gor Mahia confirm Alpha Onyango's departure to Singida Black Stars",
+          "url": "https://www.kbc.co.ke/gor-mahia-confirm-alpha-onyangos-departure-to-singida-black-stars/",
+          "date": "2026-12-21"
+        },
+        {
+          "outlet": "Pepeta",
+          "title": "Orlando City draft Harambee Stars midfielder Javan Ochieng",
+          "url": "https://pepeta.co.ke/orlando-city-draft-harambee-stars-midfielder-javan-ochieng/",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "Capital FM",
+          "title": "Odek retains NCBA Nyali Open title as Kamaisi takes Golfer of the Year honours",
+          "url": "https://capitalfm.africa/odek-retains-ncba-nyali-open-title-as-kamaisi-takes-golfer-of-the-year-honours/",
+          "date": "2026-12-21"
+        },
+        {
+          "outlet": "Where's The Match",
+          "title": "Premier League fixtures on TV",
+          "url": "https://www.wheresthematch.com/epl-fixtures-on-tv/",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "ESPNcricinfo",
+          "title": "South Africa vs England, 2nd Test",
+          "url": "https://www.espn.com/cricket/series/19430/game/1525672/south-africa-vs-england-2nd-test-icc-world-test-championship-2025-2027",
+          "date": "2026-12-22"
+        }
+      ],
+      "date": "2026-12-23T00:23:52Z",
+      "id": "2026-12-23-sports-roundup-ulinzi-end-losing-run-as-fkf",
+      "image": "images/2026-12-23-sports-roundup-ulinzi-end-losing-run-as-fkf.jpg",
+      "image_alt": "KASS-mtv news graphic: Sports roundup: Ulinzi end losing run as FKF league breaks; Alpha Onyango leaves Gor"
+    },
+    {
+      "title": "World roundup: Tankers hit off Iraq and UAE as oil jumps; famine warning for South Sudan",
+      "slug": "world-roundup-tankers-iraq-uae-oil-south-sudan-famine",
+      "category": "News",
+      "tags": [
+        "Iraq",
+        "Iran",
+        "South Sudan",
+        "Gadi Eisenkot",
+        "Ukraine"
+      ],
+      "key_points": [
+        "Tankers were hit at Iraq's Basra port and off the UAE's Khor Fakkan on Tuesday; Brent crude rose more than 3 per cent.",
+        "Donald Trump said after meeting Israel's Prime Minister Gadi Eisenkot there is no immediate plan to strike Iran.",
+        "UN-backed experts expect famine in three counties of South Sudan's Jonglei State by the end of March.",
+        "Ukraine says it hit a Russian target with its own ballistic missile for the first time."
+      ],
+      "content": "<h2>Tanker attacks spread beyond Hormuz</h2>\n<p>Attacks on shipping in the Gulf spread to Iraq and the United Arab Emirates on Tuesday. A Panama-flagged tanker was hit by an unidentified projectile at Iraq's Basra port, with no injuries reported, Reuters said. Iraq's military said a drone struck the bridge of another tanker in Iraqi waters. Off Khor Fakkan in the UAE, a gas tanker caught fire after being hit and a cargo ship was also struck, the UK Maritime Trade Operations centre (UKMTO) said. The fire was put out and all crews were accounted for. No group has claimed the attacks.</p>\n<p>Yemen's Houthi rebels claimed through their Al-Masirah TV channel that they hit a Saudi gas plant at Uthmaniyah, Aramco's head office in Riyadh and Jazan port. Saudi Arabia did not confirm any damage. The Saudi-led coalition said it intercepted a Houthi missile and drones, The National reported.</p>\n<p>Brent crude rose 3.3 per cent to about $93.60 a barrel in afternoon trading, according to The National.</p>\n<p>For Kenyans: EPRA cut pump prices by Sh3 a litre on December 15, citing lower world oil prices. Those prices hold until January 14.</p>\n<h2>Trump and Eisenkot meet in Florida</h2>\n<p>Trump met Israel's new Prime Minister, Gadi Eisenkot, at Mar-a-Lago in Palm Beach, Florida, on Tuesday. It was their first meeting since Eisenkot took office on December 10. Trump said the two had \"no immediate plan\" for new military action against Iran, the Associated Press reported. \"Iran is doing very poorly,\" Trump told reporters, according to The Times of Israel.</p>\n<p>On Gaza, Trump wants Israel to say whether it accepts his 20-point plan. Eisenkot said Israel would not accept Hamas staying armed. Trump also said he wants Israel to scale back its operations in Syria. Former Prime Minister Benjamin Netanyahu, speaking on Fox News the same day, urged new strikes on Iran.</p>\n<h2>Famine expected in South Sudan</h2>\n<p>Famine is expected in three counties of South Sudan's Jonglei State, Nyirol, Uror and Akobo West, between now and the end of March, the UN-backed Integrated Food Security Phase Classification (IPC) said. Fighting since January has displaced about 465,000 people there and killed more than 1,000, according to UN figures reported by Al Jazeera.</p>\n<p>The IPC projects 7.3 million people in severe hunger across South Sudan from December to March. It blames fighting, dry spells, aid cuts and blocked access for aid workers. If confirmed, it would be the country's third famine since independence in 2011. Reuters reported that the government accepted the findings.</p>\n<h2>Ukraine fires its own ballistic missile</h2>\n<p>President Volodymyr Zelenskyy said on Tuesday that Ukraine had for the first time hit a Russian military target with its own FP-7 ballistic missile. He did not name the target, and the claim has not been independently confirmed. Russia did not comment.</p>\n<p>Russian missiles hit Kyiv on Tuesday night, killing at least one person, Mayor Vitali Klitschko said. Six people were killed in Zaporizhzhia. Both sides have said they will observe a series of holiday ceasefires, the first starting on Thursday, ABC News Australia reported, citing AP and Reuters.</p>",
+      "sources": [
+        {
+          "outlet": "Reuters via Geo News",
+          "title": "Several tankers hit off Iraq and UAE in latest Gulf escalation",
+          "url": "https://www.geo.tv/latest/696149-several-tankers-hit-off-iraq-and-uae-in-latest-gulf-escalation",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "The National",
+          "title": "Brent tops $93 as tanker attacks spread to Iraq's Basra",
+          "url": "https://www.thenationalnews.com/business/energy/2026/12/22/brent-tops-93-as-tanker-attacks-spread-to-iraqs-basra/",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "AP via Hawaii News Now",
+          "title": "Trump, Israel's Eisenkot discuss Iran, Gaza, Syria in first face-to-face talks",
+          "url": "https://www.hawaiinewsnow.com/2026/12/23/trump-israels-eisenkot-discuss-iran-gaza-syria-their-first-face-to-face-talks/",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "The Times of Israel",
+          "title": "Trump: No immediate plan to attack Iran",
+          "url": "https://www.timesofisrael.com/liveblog_entry/trump-no-immediate-plan-to-attack-iran-unexpected-topics-came-up-in-eisenkot-meeting/",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Famine to hit several areas of South Sudan imminently, experts warn",
+          "url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "The New Arab",
+          "title": "Parts of South Sudan could face famine",
+          "url": "https://www.newarab.com/news/parts-south-sudan-could-face-famine-early-month",
+          "date": "2026-12-20"
+        },
+        {
+          "outlet": "Kyiv Independent",
+          "title": "Ukraine uses domestically produced ballistic missile against Russia for first time, Zelensky says",
+          "url": "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "ABC News (Australia)",
+          "title": "First Ukrainian ballistic missile used to strike Russian target",
+          "url": "https://www.abc.net.au/news/2026-12-23/first-ukrainian-ballistic-missile-used-to-strike-russian-target/107530634",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "EPRA announces new fuel prices",
+          "url": "https://www.kenyans.co.ke/news/130269-epra-announces-new-fuel-prices-petrol-drops-ksh22396-diesel-ksh22476",
+          "date": "2026-12-14"
+        }
+      ],
+      "date": "2026-12-23T00:23:52Z",
+      "id": "2026-12-23-world-roundup-tankers-hit-off-iraq-and-uae",
+      "image": "images/2026-12-23-world-roundup-tankers-hit-off-iraq-and-uae.jpg",
+      "image_alt": "KASS-mtv news graphic: World roundup: Tankers hit off Iraq and UAE as oil jumps; famine warning for South Sudan"
+    },
+    {
+      "title": "SHA sets December 29 deadline to move patients from hospitals without new contracts",
+      "slug": "sha-december-29-patient-transfer-deadline",
+      "category": "Diaspora",
+      "tags": [
+        "SHA",
+        "Mercy Mwangangi",
+        "SHIF",
+        "Hospitals",
+        "Kenyans abroad"
+      ],
+      "key_points": [
+        "SHA says inpatients in hospitals that do not renew their contracts must be discharged or moved by 11:59pm on December 29.",
+        "Hospitals that miss the December 31 signing deadline cannot admit new SHA patients from January 1, 2027.",
+        "SHA says members' cover is not cancelled; emergency care remains protected by law.",
+        "By December 10, only 54 facilities had completed the new 2026-2029 contracts, according to SHA's published list."
+      ],
+      "content": "<p>Patients admitted under the Social Health Authority (SHA) in hospitals that have not renewed their contracts must be discharged or moved to another facility by 11:59pm on Tuesday, December 29, under a notice signed on December 21 by SHA chief executive Dr Mercy Mwangangi, Mwakilishi reported.</p>\n<p>The notice matters to many Kenyans abroad who pay SHA contributions for parents and relatives at home, or who send money for their hospital bills.</p>\n<h2>The two deadlines</h2>\n<ul>\n<li><strong>December 29, 11:59pm:</strong> inpatients in hospitals that are not renewing must be discharged or transferred, according to Mwakilishi's account of the notice.</li>\n<li><strong>December 31, 11:59pm:</strong> last day for hospitals to sign the new 2026-2029 contracts. SHA said in a notice on December 10 that there will be no further extension.</li>\n<li><strong>January 1, 2027:</strong> SHA members can use the Social Health Insurance Fund (SHIF) and the Emergency, Chronic and Critical Illness Fund (ECCIF) only at facilities with active contracts, Kenyans.co.ke and The Kenya Times reported.</li>\n</ul>\n<p>Where a patient is too sick to move, the hospital must inform the SHA county office and submit a plan for continued care, Mwakilishi reported. SHA says membership and medical cover are not cancelled by the change. Emergency treatment is \"protected by law\", the authority said in its December 10 notice.</p>\n<h2>How many hospitals have signed</h2>\n<p>SHA's list published on December 10 showed 54 facilities that had completed the new contracts, most of them large Level 5 and Level 6 hospitals. Nairobi had 12, Kiambu and Meru four each, and Kisii and Uasin Gishu three each, across 27 counties. SHA has not published a figure for facilities that have not yet signed.</p>\n<p>Hospitals sign through SHA's e-contracting portal and must show a compliance certificate, a tax compliance certificate from the Kenya Revenue Authority and approvals from their regulators, The Kenya Times reported.</p>\n<p>The contracting process has run late before. Current contracts were first due to expire on September 30. SHA extended them on October 15 because many facilities had trouble with the online system, The Standard reported.</p>\n<h2>Hospital owners' complaints</h2>\n<p>Four groups representing hospitals, the Kenya Association of Private Hospitals (KAPH), the Rural and Urban Private Hospitals Association (RUPHA), the Christian Health Association of Kenya (CHAK) and the Supreme Council of Kenya Muslims (SUPKEM), have written to Health CS Aden Duale asking him to gazette their nominee to the SHA board, The Standard reported on December 11. Their previous representative's term ended on November 21. The groups also raised unpaid claims left over from the old National Hospital Insurance Fund (NHIF).</p>\n<h2>Checking a relative's hospital</h2>\n<p>Families can check whether a hospital has an active contract on SHA's website or by calling the SHA toll-free line 147, according to Mwakilishi. This matters most for relatives with chronic or critical illnesses, whose care is paid through ECCIF and must be at a contracted facility from January 1.</p>\n<p>SHA is expected to publish an updated list of contracted facilities after the December 31 deadline.</p>",
+      "sources": [
+        {
+          "outlet": "Mwakilishi",
+          "title": "What SHA's December 29 patient transfer deadline means for Kenyans abroad",
+          "url": "https://mwakilishi.com/news/2026-12-22/what-shas-december-29-patient-transfer-deadline-means-for-kenyans-abroad",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "SHA announces new deadline for hospitals ahead of 2027 changes",
+          "url": "https://kenyans.co.ke/news/130181-sha-announces-new-deadline-hospitals-ahead-2027-changes",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "The Standard",
+          "title": "Hospitals demand SHA board representation as contract deadline looms",
+          "url": "https://standardmedia.co.ke/article/2001564105/hospitals-demand-sha-board-representation-as-contract-deadline-looms",
+          "date": "2026-12-11"
+        },
+        {
+          "outlet": "The Kenya Times",
+          "title": "Full list of hospitals with SHA active contracts across counties",
+          "url": "https://thekenyatimes.com/health/sha-active-contracts/",
+          "date": "2026-12-11"
+        }
+      ],
+      "date": "2026-12-23T00:23:52Z",
+      "id": "2026-12-23-sha-sets-december-29-deadline-to-move-patients",
+      "image": "images/2026-12-23-sha-sets-december-29-deadline-to-move-patients.jpg",
+      "image_alt": "KASS-mtv news graphic: SHA sets December 29 deadline to move patients from hospitals without new contracts"
+    },
+    {
+      "title": "Gachagua's DCP hands Kang'ata the manifesto job, confirms Methu as secretary-general",
+      "slug": "dcp-kangata-manifesto-methu-secretary-general",
+      "category": "Politics",
+      "tags": [
+        "Rigathi Gachagua",
+        "DCP",
+        "Irungu Kang'ata",
+        "John Methu",
+        "2027 election"
+      ],
+      "key_points": [
+        "The DCP named Murang'a Governor Irungu Kang'ata its Director of Policy and Programmes on Tuesday.",
+        "Kang'ata will lead work on the party's manifesto for the 2027 election.",
+        "Nyandarua Senator John Methu was confirmed as the party's substantive secretary-general.",
+        "Methu's name now goes to the Registrar of Political Parties for formal recognition."
+      ],
+      "content": "<p>Rigathi Gachagua's Democracy for Citizens Party (DCP) on Tuesday put Murang'a Governor Irungu Kang'ata in charge of its policies and its manifesto for the 2027 election, in a reshuffle announced in Nairobi.</p>\n<p>The party also confirmed Nyandarua Senator John Methu as its substantive secretary-general. Methu had held the post as secretary-general-designate since May. The decisions were made by the party's National Executive Committee (NEC), the body that takes its major decisions, according to The Star, Capital FM and Dawan Africa.</p>\n<h2>Kang'ata's new role</h2>\n<p>Kang'ata, who left the ruling UDA and joined the DCP in July, becomes the party's Director of Policy and Programmes. Capital FM reported that he was also made an adopted member of the NEC.</p>\n<p>Deputy party leader Cleophas Malala said Kang'ata would help the party develop its policies \"and even the manifesto\", Capital FM reported. Gachagua, the former Deputy President who leads the DCP, told the governor: \"Kang'ata, you have found a full in-tray,\" according to The Star.</p>\n<p>The Star reported that Gachagua wants the policy blueprint ready within about two months. That would put it around late February 2027, before party primaries. Gachagua had first hinted at the role on November 29 during a church service at ACK Mukuria Hungu in Kiharu, the paper said.</p>\n<p>Kang'ata holds a PhD in law from the University of Nairobi and writes a newspaper column, The Star noted. His appointment gives the DCP a sitting governor at the centre of its campaign planning in Mt Kenya, where Gachagua is trying to keep his hold on voters ahead of the August 2027 general election.</p>\n<h2>Other changes in the party</h2>\n<ul>\n<li>John Methu: confirmed as secretary-general. His name will be sent to the Office of the Registrar of Political Parties.</li>\n<li>Hezron Obaga: moved to executive director, according to Capital FM.</li>\n<li>Jacinta Chege: named deputy chairperson of the Women's League, which is led by Cate Waruguru.</li>\n<li>Andrew Muge: moved from director of elections to secretary for legal affairs. The elections post will be filled next year.</li>\n</ul>\n<h2>The opposition's plans for January</h2>\n<p>The reshuffle comes as Gachagua and other opposition leaders plan rallies in January to press the electoral commission, IEBC, over the technology it will use in the 2027 election. Mwakilishi reported on Tuesday that Gachagua wants the IEBC to drop a supplier he referred to as \"mirror systems\", which appeared to mean the firm Miru Systems. President William Ruto said on Monday in Baringo that there would be no protests in January.</p>\n<p>None of the reports carried a response from UDA or the government to the DCP changes.</p>\n<p>The party has not said when Kang'ata will present the first draft of the manifesto. Methu's confirmation takes effect once the Registrar of Political Parties records it.</p>",
+      "sources": [
+        {
+          "outlet": "The Star",
+          "title": "DCP appoints Kang'ata director of policies, confirms Methu as SG",
+          "url": "https://www.the-star.co.ke/news/2026-12-22-dcp-appoints-kangata-director-of-policies-confirms-methu-as-sg",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "Capital FM",
+          "title": "Gachagua reshuffles DCP leadership, appoints Kang'ata and confirms Methu",
+          "url": "https://capitalfm.africa/gachagua-reshuffles-dcp-leadership-appoints-kangata-and-confirms-methu/",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "Dawan Africa",
+          "title": "DCP names Methu secretary-general, Kang'ata takes policy role",
+          "url": "https://www.dawan.africa/news/dcp-names-methu-secretary-general-kangata-takes-policy-role",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "Mwakilishi",
+          "title": "Gachagua plans January protests to demand electoral reforms from IEBC",
+          "url": "https://mwakilishi.com/news/2026-12-22/gachagua-plans-january-protests-to-demand-electoral-reforms-from-iebc",
+          "date": "2026-12-22"
+        }
+      ],
+      "date": "2026-12-23T00:23:52Z",
+      "id": "2026-12-23-gachaguas-dcp-hands-kangata-the-manifesto-job-confirms",
+      "image": "images/2026-12-23-gachaguas-dcp-hands-kangata-the-manifesto-job-confirms.jpg",
+      "image_alt": "KASS-mtv news graphic: Gachagua's DCP hands Kang'ata the manifesto job, confirms Methu as secretary-general"
+    },
+    {
       "title": "South Africa roundup: 14 die in Limpopo bus crash; KZN storm toll rises to five",
       "slug": "south-africa-roundup-limpopo-bus-crash-kzn-storms",
       "category": "News",
@@ -1906,428 +2351,7 @@
       "id": "2026-12-18-uda-says-gachagua-plans-to-reject-2027-results",
       "image": "images/2026-12-18-uda-says-gachagua-plans-to-reject-2027-results.jpg",
       "image_alt": "KASS-mtv news graphic: UDA says Gachagua plans to reject 2027 results as he renews protest threat"
-    },
-    {
-      "title": "Kenya hands Brian Kiplagat to UK to face trial over Marianne Kilonzi's death",
-      "slug": "kenya-extradites-brian-kiplagat-uk-marianne-kilonzi",
-      "category": "Diaspora",
-      "tags": [
-        "Marianne Kilonzi",
-        "Brian Kiplagat",
-        "United Kingdom",
-        "Extradition",
-        "ODPP"
-      ],
-      "key_points": [
-        "Brian Kiprop Kiplagat was handed to British authorities and has left Nairobi, prosecutors confirmed on Friday, December 18.",
-        "He is wanted in the UK for murder, manslaughter, perverting the course of justice and fraud over the death of Marianne Kilonzi.",
-        "Kilonzi, a Kenyan living in London, died in January 2025.",
-        "Prosecutors stressed that he is presumed innocent; a Nairobi magistrate approved the extradition on November 19."
-      ],
-      "content": "<p>Kenya has handed Brian Kiprop Kiplagat to British authorities to face trial over the death of his girlfriend, Marianne Kilonzi, a Kenyan who died in London in January 2025.</p><p>The Office of the Director of Public Prosecutions (ODPP) confirmed on Friday, December 18, that Kiplagat had left Nairobi after the formal handover. The extradition was handled with homicide detectives from the Directorate of Criminal Investigations and their UK counterparts.</p><h2>The charges in Britain</h2><p>Kiplagat is wanted in the UK on four counts: murder, manslaughter, perverting the course of justice and fraud by false representation.</p><p>Investigators allege that after Kilonzi died he hid evidence and took her mobile phone from her home. They also accuse him of moving money from her bank accounts into his own and using her credit card, according to Citizen Digital and KBC.</p><p>None of the allegations has been tested at a trial. The ODPP said people facing extradition keep their rights, including the presumption of innocence.</p><h2>How the case reached a Nairobi court</h2><p>Kilonzi is alleged to have been killed on or about January 13, 2025. A post-mortem found she died of blunt force injuries to the head, The Star reported. Her body was found at her apartment. The two had been in a relationship and had lived together in London.</p><p>The Nairobi court heard that CCTV and witness statements were used to trace Kiplagat's movements from the apartment complex to Heathrow Airport. He flew to Nairobi the same day, the prosecution said. It also relied on fingerprints, phone data and a review of money transfers.</p><p>Westminster Magistrates' Court in London issued the arrest warrant, which was then endorsed in Kenya.</p><h2>The magistrate's ruling</h2><p>Milimani Principal Magistrate Carolyne Mugo approved the extradition on November 19 under the Extradition (Commonwealth Countries) Act. She found enough of a link between Kiplagat and the alleged conduct to send him for trial, but said the court could not treat the allegations as established fact.</p><p>Kiplagat had challenged the forensic reports, the phone evidence and the conclusions drawn from the bank transfers and his departure from the UK. Mugo said those were matters for the trial court.</p><p>He was held in custody and given 15 days to appeal. Senior Assistant Director of Public Prosecutions Duncan Ondimu led the application for Kenya.</p><p>The reports on Friday did not give a date for his first appearance before a British court.</p>",
-      "sources": [
-        {
-          "outlet": "Citizen Digital",
-          "title": "Marianne Kilonzi murder: Brian Kiplagat extradited to UK to face trial",
-          "url": "https://citizen.digital/article/marianne-kilonzi-murder-brian-kiplagat-extradited-to-uk-to-face-trial-n395836",
-          "date": "2026-12-18"
-        },
-        {
-          "outlet": "KBC",
-          "title": "Brian Kiplagat extradited to UK to face trial in Marianne Kilonzi murder",
-          "url": "https://www.kbc.co.ke/brian-kiplagat-extradited-to-uk-to-face-trial-in-marianne-kilonzi-murder/",
-          "date": "2026-12-18"
-        },
-        {
-          "outlet": "The Star",
-          "title": "Court allows extradition of man wanted in UK over alleged murder of Kenyan woman",
-          "url": "https://www.the-star.co.ke/news/2026-11-19-court-allows-extradition-of-man-wanted-in-uk-over-murder",
-          "date": "2026-11-19"
-        },
-        {
-          "outlet": "Mwakilishi",
-          "title": "Kenyan Man Extradited to UK to Face Murder Charges Over Girlfriend's Death",
-          "url": "https://mwakilishi.com/news/2026-12-18/kenyan-man-extradited-to-uk-to-face-murder-charges-over-girlfriends-death",
-          "date": "2026-12-18"
-        }
-      ],
-      "date": "2026-12-18T12:42:59Z",
-      "id": "2026-12-18-kenya-hands-brian-kiplagat-to-uk-to-face",
-      "image": "images/2026-12-18-kenya-hands-brian-kiplagat-to-uk-to-face.jpg",
-      "image_alt": "KASS-mtv news graphic: Kenya hands Brian Kiplagat to UK to face trial over Marianne Kilonzi's death"
-    },
-    {
-      "title": "World roundup: Eight tankers hit in a day in Gulf; Congress overrides Trump veto",
-      "slug": "world-roundup-eight-tankers-hit-congress-overrides-trump-veto",
-      "category": "News",
-      "tags": [
-        "Iran",
-        "Crimean Bridge",
-        "Donald Trump",
-        "Somalia",
-        "Strait of Hormuz"
-      ],
-      "key_points": [
-        "At least eight oil tankers were hit in 24 hours around the Gulf, the most in a single day since the Iran war began, Al Jazeera and Reuters reported.",
-        "Russian-installed officials said Ukraine attacked the Crimean Bridge again, days before a holiday ceasefire.",
-        "Congress overrode Trump's veto of a second Epstein files bill, 415-5 in the House and 98-1 in the Senate.",
-        "Somalia's Speaker questioned his country's trade with Kenya."
-      ],
-      "content": "<h2>Record day of tanker attacks in the Gulf</h2><p>At least eight oil tankers were hit within 24 hours across the Gulf region, the highest daily count since the US-Israeli war on Iran began, Al Jazeera and Reuters reported on Thursday. Six of the eight were carrying crude oil.</p><p>The strikes stretched from Iraq's Basra port to Fujairah in the United Arab Emirates. The tanker Mulberry caught fire in its engine room off Saudi Arabia and three of its sailors were reported missing. Another ship was hit early on Thursday while crossing the Strait of Hormuz.</p><p>Maritime security sources told Reuters that Iran is targeting ships on the Omani side of the strait in answer to the US blockade of its oil. Iran did not immediately comment. Iraq's army said the drones used near Basra were unidentified.</p><p>Counts of the missing also differ for the tanker Lilac, which sank off Djibouti on Wednesday. India's government said four people were missing. Djibouti said seven, counting security guards on board. Nobody has claimed that attack.</p><h2>Crimean Bridge closed after new attack</h2><p>Traffic on the bridge linking Russia to occupied Crimea was stopped on Friday after what Russian-installed officials said was an overnight Ukrainian attack. Russia's Transport Ministry said no one was hurt. Ukrainian officials had not commented when ABC News published its report.</p><p>Strikes in mid-November brought down an arch and dropped about 270 metres of road deck into the Kerch Strait, The Moscow Times reported. Three 48-hour holiday ceasefires are due between December 24 and January 8, and the Kremlin said on Thursday they would also cover the Black Sea.</p><h2>Congress overrides Trump on Epstein files</h2><p>The US Congress on Thursday overrode President Donald Trump's veto of the Epstein Files Transparency Act II, making it law. The House voted 415-5 and the Senate 98-1. It is the first time Congress has overridden a Trump veto in his second term.</p><p>The law lets victims, members of Congress and states sue the Justice Department over files on the late sex offender Jeffrey Epstein that they believe were wrongly withheld. Trump called the bill unconstitutional and said he had nothing to hide. His administration says it has already released millions of pages. Attorney General Todd Blanche has signalled a court challenge.</p><h2>Somali Speaker questions trade with Kenya</h2><p>The Speaker of Somalia's Parliament, Abdulkadir Mohamed Nur, said his country could not go on trading with Kenya while, he alleged, Nairobi backed interests opposed to the Somali people. He also accused the UAE of interfering in Somalia and stirring tension in Baidoa.</p><p>The Star, which reported the remarks on Friday, said the claims were the Speaker's own and that it was unclear whether any policy would change.</p><p>For Kenyans: Kenya sells farm produce and other basic goods to Somalia, and the two countries are still at odds over their sea border.</p>",
-      "sources": [
-        {
-          "outlet": "Al Jazeera / Reuters",
-          "title": "Iran attacks most tankers in single day since start of war",
-          "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
-          "date": "2026-12-17"
-        },
-        {
-          "outlet": "ABC News",
-          "title": "Iran live updates: Tanker hit by projectile in Strait of Hormuz, UKMTO says",
-          "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700",
-          "date": "2026-12-17"
-        },
-        {
-          "outlet": "ABC News",
-          "title": "Crimean Bridge shut down following reported overnight attack",
-          "url": "https://abcnews.com/International/crimean-bridge-shut-reported-overnight-attack/story?id=139031078",
-          "date": "2026-12-18"
-        },
-        {
-          "outlet": "The Moscow Times",
-          "title": "Ukraine Attacks Crimean Bridge, Halting Traffic",
-          "url": "https://www.themoscowtimes.com/2026/12/18/ukraine-attacks-crimean-bridge-halting-traffic-a812561",
-          "date": "2026-12-18"
-        },
-        {
-          "outlet": "BBC via The Star",
-          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-          "url": "https://www.the-star.co.ke/news/world/2026-12-18-trump-says-he-has-nothing-to-hide-after-congress-overrides-epstein-files-veto",
-          "date": "2026-12-18"
-        },
-        {
-          "outlet": "CBS News",
-          "title": "House and Senate override Trump's veto of bill to release more Epstein files",
-          "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/",
-          "date": "2026-12-17"
-        },
-        {
-          "outlet": "The Star",
-          "title": "Somalia Speaker warns Kenya, UAE as regional diplomatic tensions deepen",
-          "url": "https://www.the-star.co.ke/news/2026-12-18-somalia-speaker-warns-kenya-uae-as-regional-diplomatic-tensions-deepen",
-          "date": "2026-12-18"
-        }
-      ],
-      "date": "2026-12-18T12:42:59Z",
-      "id": "2026-12-18-world-roundup-eight-tankers-hit-in-a-day",
-      "image": "images/2026-12-18-world-roundup-eight-tankers-hit-in-a-day.jpg",
-      "image_alt": "KASS-mtv news graphic: World roundup: Eight tankers hit in a day in Gulf; Congress overrides Trump veto"
-    },
-    {
-      "title": "Sports roundup: Floodlights fail in Gor-Ulinzi tie; Everton draw Man City",
-      "slug": "sports-roundup-gor-ulinzi-floodlights-everton-man-city",
-      "category": "Sports",
-      "tags": [
-        "Gor Mahia",
-        "Ulinzi Stars",
-        "Sisibo Marathon",
-        "Everton",
-        "Carabao Cup"
-      ],
-      "key_points": [
-        "Gor Mahia's league match against Ulinzi Stars at Nyayo Stadium on Thursday was abandoned after the floodlights failed.",
-        "Eldoret hosts the first Sisibo Marathon on Saturday, with Sh5 million each for the men's and women's winners.",
-        "Everton beat Fleetwood Town 4-0 and will play Manchester City in the Carabao Cup semi-finals.",
-        "Liverpool face Crystal Palace in the other semi-final in January and February."
-      ],
-      "content": "<h2>Gor Mahia and Ulinzi left in the dark</h2><p>Gor Mahia's FKF Premier League match against Ulinzi Stars was abandoned on Thursday night after the floodlights failed at Nyayo National Stadium in Nairobi, Citizen Digital reported. Ulinzi said they were waiting for the Football Kenya Federation to decide what happens next, according to Eastleigh Voice.</p><p>Gor had a chance to go top. Before kick-off they had 28 points, two behind leaders KCB and with a game in hand, Mozzart Sport reported. Police FC were third on 21. Ulinzi had gone seven matches without a win and had just replaced coach Mulinge Ndeto with Stephen Ocholla.</p><p>Shabana and Bandari both won on Thursday, Eastleigh Voice reported. Shabana were playing 3K FC in Embu and Bandari were up against Mara Sugar in Mbaraki.</p><h2>Sh5 million on offer at first Sisibo Marathon</h2><p>Eldoret stages the first Sisibo Marathon on Saturday, December 19. Race director Barnaba Korir said Ethiopia's Haile Gebrselassie, twice the Olympic 10,000m champion, will be the chief guest. Paul Tergat, who won two Olympic silver medals for Kenya, is also expected.</p><p>The prize money is the same for men and women, The Star reported:</p><ul><li>Winner: Sh5 million</li><li>Second: Sh3 million</li><li>Third: Sh1 million</li><li>Fourth: Sh750,000</li><li>Fifth: Sh600,000</li></ul><p>Runners down to 50th place will be paid. The race patron, Farouk Kibet, warned athletes against doping and said a training centre and academy will be opened in Eldoret.</p><h2>Everton end ten-year wait</h2><p>Everton beat League Two side Fleetwood Town 4-0 away on Thursday to reach the Carabao Cup semi-finals, their first domestic cup semi-final in ten years. James Tarkowski headed in from a set piece after 26 minutes. Thierno Barry scored twice early in the second half, the first in the 49th minute, and Tyrique George added the fourth in the 90th.</p><p>Manager David Moyes was serving a touchline ban. Fleetwood had knocked out Arsenal and Sheffield United on the way to the quarter-finals.</p><p>The draw followed the match:</p><ul><li>Everton v Manchester City</li><li>Liverpool v Crystal Palace</li></ul><p>Everton and Liverpool are at home in the first legs, set for the week of January 11. The return matches are in the week of February 1, Sky Sports reported. The final is at Wembley on March 21. City beat Everton 4-3 on aggregate when the clubs met at this stage in 2015/16.</p><h2>Weekend fixtures</h2><ul><li><strong>Saturday, Dec 19:</strong> Brentford v Newcastle, 4:30am Pacific / 3:30pm Kenya</li><li><strong>Saturday, Dec 19:</strong> Manchester City v Hull, 7am Pacific / 6pm Kenya</li><li><strong>Saturday, Dec 19:</strong> Liverpool v Tottenham, 9:30am Pacific / 8:30pm Kenya</li><li><strong>Sunday, Dec 20:</strong> Nottingham Forest v Everton</li></ul>",
-      "sources": [
-        {
-          "outlet": "Citizen Digital",
-          "title": "Musa slams 'big shame' as floodlight failure abandons Gor-Ulinzi tie",
-          "url": "https://citizen.digital/article/musa-slams-big-shame-as-floodlight-failure-abandons-gor-ulinzi-tie-n395833",
-          "date": "2026-12-18"
-        },
-        {
-          "outlet": "Eastleigh Voice",
-          "title": "Gor Mahia-Ulinzi clash abandoned as Shabana, Bandari claim victories",
-          "url": "https://eastleighvoice.co.ke/football/436185/gor-mahia-ulinzi-clash-abandoned-as-shabana-bandari-claim-victories",
-          "date": "2026-12-17"
-        },
-        {
-          "outlet": "Eastleigh Voice",
-          "title": "Ulinzi break silence on abandoned Gor Mahia match, await FKF decision",
-          "url": "https://eastleighvoice.co.ke/football/436244/ulinzi-break-silence-on-abandoned-gor-mahia-match-await-fkf-decision",
-          "date": "2026-12-18"
-        },
-        {
-          "outlet": "Mozzart Sport",
-          "title": "FKFPL: Top spot on offer as Gor Mahia face threatened Ulinzi Stars",
-          "url": "https://www.mozzartsport.co.ke/football/news/fkfpl-top-spot-on-offer-as-gor-mahia-face-threatened-ulinzi-stars/71405",
-          "date": "2026-12-17"
-        },
-        {
-          "outlet": "The Star",
-          "title": "Gebrselassie, Tergat to grace inaugural Sisibo Marathon",
-          "url": "https://www.the-star.co.ke/sports/athletics/2026-12-17-gebrselassie-tergat-to-grace-inaugural-sisibo-marathon",
-          "date": "2026-12-17"
-        },
-        {
-          "outlet": "Goal",
-          "title": "Thierno Barry double fires Everton to 4-0 Carabao Cup win at Fleetwood Town",
-          "url": "https://www.goal.com/en/news/thierno-barry-double-fires-everton-4-0-carabao-cup-win-fleetwood-town-end-10-year-semi-final-wait/blt95ac67737bf4526c",
-          "date": "2026-12-17"
-        },
-        {
-          "outlet": "Sky Sports",
-          "title": "Carabao Cup semi-final draw: Everton play Man City, Liverpool draw Crystal Palace",
-          "url": "https://www.skysports.com/football/news/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
-          "date": "2026-12-17"
-        }
-      ],
-      "date": "2026-12-18T12:42:59Z",
-      "id": "2026-12-18-sports-roundup-floodlights-fail-in-gor-ulinzi-tie-everton",
-      "image": "images/2026-12-18-sports-roundup-floodlights-fail-in-gor-ulinzi-tie-everton.jpg",
-      "image_alt": "KASS-mtv news graphic: Sports roundup: Floodlights fail in Gor-Ulinzi tie; Everton draw Man City"
-    },
-    {
-      "title": "South Africa roundup: Mashatile warns leaders on division; Zuma's MK turns three",
-      "slug": "south-africa-roundup-mashatile-reconciliation-day-mk-turns-three",
-      "category": "News",
-      "tags": [
-        "South Africa",
-        "Paul Mashatile",
-        "MK Party",
-        "Jacob Zuma",
-        "Danny Jordaan"
-      ],
-      "key_points": [
-        "Deputy President Paul Mashatile led Reconciliation Day in Robert Sobukwe Town and told leaders not to exploit racial and political differences.",
-        "Jacob Zuma used MK's third anniversary rally in Durban to call for unity among black-majority parties.",
-        "Early data point to a petrol and diesel price cut in January, but the temporary fuel levy relief ends on January 5.",
-        "A Johannesburg court dismissed SAFA president Danny Jordaan's bid to stop his fraud prosecution."
-      ],
-      "content": "<h2>Mashatile leads Reconciliation Day</h2><p>Deputy President Paul Mashatile led South Africa's national Day of Reconciliation event on Wednesday, December 16, in Robert Sobukwe Town in the Eastern Cape, the town formerly called Graaff-Reinet. The theme was “National Unity, Healing, Renewal and Trust”.</p><p>Mashatile said political leaders must not use racial, ethnic, cultural or political differences for their own ends. “Political leaders, in particular, have a responsibility to unite rather than divide our people,” he said, as quoted by IOL. He said reconciliation needs social and economic justice, and that poverty, unemployment, corruption, crime and poor services were wearing down public trust. Forgiveness, he said, cannot be demanded from victims.</p><p>He also condemned the vandalism of the grave of Robert Sobukwe, founder of the Pan Africanist Congress, and called for those responsible to be held to account. The Citizen reported the grave has been vandalised twice this year. The reports did not say why President Cyril Ramaphosa did not lead the event.</p><h2>Zuma calls for black unity at MK birthday</h2><p>Former president Jacob Zuma's uMkhonto weSizwe (MK) Party marked its third anniversary with a rally in Durban on Wednesday. The party was launched on December 16, 2023. IOL reported that thousands attended but gave no count.</p><p>Zuma urged parties backed mainly by black voters to work together. He said voters had elected MK to govern, not to sit in opposition. “We need to unite so that we can restore our ancestral land,” he said, according to IOL.</p><p>MK now shares power with the ANC in eThekwini (Durban), where MK's Mxolisi Phakathi was elected executive mayor on November 27, IOL reported. A proposed ANC, ActionSA, EFF and MK arrangement in Johannesburg would hold 138 of the council's 270 seats, just above the 136 needed for a majority.</p><p>Zuma also said MK second deputy president Tony Yengeni “is going nowhere”, The National reported, after speculation about his position following leadership changes that put Zuma's son Duduzane and daughter Thuthukile into senior posts. Political analyst Ntsikelelo Breakfast told The Citizen the party had won about 14 per cent of the vote in its first election, but criticised the frequent changes of secretaries-general and the lack of an elective conference.</p><h2>Fuel prices may fall, but levy relief ends</h2><p>Mid-month data from the Central Energy Fund point to lower fuel prices in January, Business News South Africa reported on Wednesday. As of December 14, the data showed petrol 95 about 61 cents a litre cheaper and diesel (50ppm) about R1.52 a litre cheaper. The expected cut has been shrinking since earlier forecasts.</p><p>The temporary fuel levy cut, currently R1 a litre on petrol and R1.50 on diesel, ends on January 5, 2027, and the full levy returns on January 6. Official January prices will be announced by the Department of Mineral and Petroleum Resources in early January.</p><h2>Jordaan loses bid to stop prosecution</h2><p>The Gauteng High Court in Johannesburg on Tuesday dismissed an application by South African Football Association president Danny Jordaan to halt his criminal prosecution, calling it an abuse of court processes, EWN reported. Jordaan faces charges of fraud, theft and conspiracy linked to more than R1 million in SAFA contracts and payments. SAFA's chief financial officer Gronie Hluyo is among his co-accused. Jordaan and his co-accused are presumed innocent until proven guilty. The pre-trial hearing is set for February 26, 2027.</p>",
-      "sources": [
-        {
-          "outlet": "EWN",
-          "title": "Mashatile leads Reconciliation Day commemoration at Robert Sobukwe Town",
-          "url": "https://ewn.co.za/2026/12/16/mashatile-leads-reconciliation-day-commemoration-at-robert-sobukwe-town",
-          "date": "2026-12-16"
-        },
-        {
-          "outlet": "IOL",
-          "title": "Reconciliation cannot replace justice: Mashatile",
-          "url": "https://iol.co.za/news/politics/2026-12-16-reconciliation-cannot-replace-justice-mashatile-confronts-south-africas-painful-past-and-present-inequalities",
-          "date": "2026-12-16"
-        },
-        {
-          "outlet": "The Citizen",
-          "title": "Mashatile urges politicians not to exploit South Africa's racial and cultural differences",
-          "url": "https://www.citizen.co.za/news/south-africa/politics/mashatile-urges-politicians-not-to-exploit-south-africas-racial-and-cultural-differences/",
-          "date": "2026-12-16"
-        },
-        {
-          "outlet": "IOL",
-          "title": "Jacob Zuma calls for black political unity as MK Party embraces ANC coalitions",
-          "url": "https://iol.co.za/news/politics/2026-12-16-jacob-zuma-calls-for-black-political-unity-as-mk-party-embraces-anc-coalitions/",
-          "date": "2026-12-16"
-        },
-        {
-          "outlet": "The Citizen",
-          "title": "'They have had moments of madness': MK Party celebrates 3rd birthday",
-          "url": "https://www.citizen.co.za/news/south-africa/politics/they-have-had-moments-of-madness-mk-party-celebrates-3rd-birthday/",
-          "date": "2026-12-16"
-        },
-        {
-          "outlet": "The National",
-          "title": "Zuma backs Yengeni, marks MKP's third anniversary",
-          "url": "https://thenational.co.za/news/2026-12-16-zuma-backs-yengeni-marks-mkp-s-third-anniversary/",
-          "date": "2026-12-16"
-        },
-        {
-          "outlet": "Business News South Africa",
-          "title": "January 2027 fuel price outlook: diesel cut, petrol shrinking, levy relief ends",
-          "url": "https://businessnewssouthafrica.co.za/energy-infrastructure/january-2027-fuel-price-outlook-diesel-cut-petrol-shrinking-levy-relief-ends/",
-          "date": "2026-12-16"
-        },
-        {
-          "outlet": "EWN",
-          "title": "Court rules against Danny Jordaan in bid to stop criminal prosecution",
-          "url": "https://www.ewn.co.za/2026/12/15/court-rules-against-danny-jordaan-in-bid-to-stop-criminal-prosecution",
-          "date": "2026-12-15"
-        }
-      ],
-      "date": "2026-12-17T00:16:49Z",
-      "id": "2026-12-17-south-africa-roundup-mashatile-warns-leaders-on-division",
-      "image": "images/2026-12-17-south-africa-roundup-mashatile-warns-leaders-on-division.jpg",
-      "image_alt": "KASS-mtv news graphic: South Africa roundup: Mashatile warns leaders on division; Zuma's MK turns three"
-    },
-    {
-      "title": "Kenyan-born London councillor says he will not run for Homa Bay Senate seat",
-      "slug": "kenyan-born-london-councillor-kwame-otiende-homa-bay-senate",
-      "category": "Community",
-      "tags": [
-        "Kwame Otiende",
-        "Hackney",
-        "London",
-        "Homa Bay",
-        "Green Party"
-      ],
-      "key_points": [
-        "Kwame Otiende, a Kenyan-born Green Party councillor in Hackney, east London, says he will not stand for the Homa Bay Senate seat in 2027.",
-        "UK newspapers reported on December 14 that he was campaigning for the seat; Labour and Conservative politicians criticised him.",
-        "He says he will serve his full council term to 2030; the Green Party says the coverage targeted him unfairly.",
-        "No formal action by the council has been reported."
-      ],
-      "content": "<p>A Kenyan-born councillor in east London has said he will not stand for the Homa Bay Senate seat in Kenya's 2027 election, after British newspapers reported that he was campaigning for it.</p><p>Kwame Otiende, a Green Party councillor for the London Fields ward on Hackney Council, said in a statement: “I do not intend to stand for the Homa Bay Senate seat in 2027.” He said he will serve his full term on the council, which runs to 2030, the Hackney Citizen reported on Tuesday, December 15.</p><p>Otiende was elected on May 8, 2026, and chairs the council's licensing committee, according to the Hackney Citizen and Mwakilishi. Mwakilishi reported that he is 43 and has lived in Britain for more than 20 years.</p><h2>How the reports started</h2><p>The Star in Kenya reported on November 23 that Otiende had addressed women's groups in Arembe village, Homa Bay County, and described himself as an aspirant for the Senate seat, the Hackney Citizen said.</p><p>On Monday, December 14, national UK newspapers, among them the Daily Mail, reported that he was running for the seat while sitting as a London councillor.</p><p>Hackney's Labour group leader, Anntoinette Bramble, criticised him, both outlets reported. Mwakilishi reported that Conservative shadow home secretary Chris Philp and Reform UK MP Lee Anderson called for him to step down.</p><h2>The councillor's answer</h2><p>Otiende called the reports factually inaccurate and baseless, according to Mwakilishi. He said he had attended 83 per cent of council meetings since his election, the Hackney Citizen reported.</p><p>In a statement reported by the Hackney Citizen, the Green Party said Otiende had considered running in Kenya in 2025 but dropped the idea after he was selected as a candidate in Hackney. It said campaign material made by supporters in Kenya did not reflect his current plans. The party also accused the Daily Mail of targeting a councillor from a Global Majority background.</p><h2>What happens next</h2><p>Neither outlet reported any formal step by Hackney Council or any electoral body. Kenya's general election is due in August 2027, and the Independent Electoral and Boundaries Commission will hold a second round of voter registration from January 11 to February 9, 2027, The Star reported.</p>",
-      "sources": [
-        {
-          "outlet": "Hackney Citizen",
-          "title": "Hackney councillor Kwame Otiende denies Kenya Senate bid in Homa Bay",
-          "url": "https://hackneycitizen.co.uk/2026/12/15/hackney-councillor-kwame-otiende-kenya-senate-homa-bay/",
-          "date": "2026-12-15"
-        },
-        {
-          "outlet": "Mwakilishi",
-          "title": "Kenyan-born UK councillor denies 2027 Homa Bay Senate bid amid calls to resign",
-          "url": "https://mwakilishi.com/news/2026-12-15/kenyan-born-uk-councillor-denies-2027-homa-bay-senate-bid-amid-calls-to-resign-in",
-          "date": "2026-12-15"
-        },
-        {
-          "outlet": "The Star",
-          "title": "IEBC sets dates for second phase of enhanced voter registration",
-          "url": "https://www.the-star.co.ke/news/2026-12-16-iebc-sets-dates-for-second-phase-of-enhanced-voter-registration",
-          "date": "2026-12-16"
-        }
-      ],
-      "date": "2026-12-17T00:16:49Z",
-      "id": "2026-12-17-kenyan-born-london-councillor-says-he-will-not-run",
-      "image": "images/2026-12-17-kenyan-born-london-councillor-says-he-will-not-run.jpg",
-      "image_alt": "KASS-mtv news graphic: Kenyan-born London councillor says he will not run for Homa Bay Senate seat"
-    },
-    {
-      "title": "Deportation appeal window shrinks to 10 days from today as judge weighs challenge",
-      "slug": "deportation-appeal-window-shrinks-to-10-days",
-      "category": "Immigration",
-      "tags": [
-        "Board of Immigration Appeals",
-        "EOIR",
-        "Immigration courts",
-        "Deportation",
-        "Judge Randolph Moss"
-      ],
-      "key_points": [
-        "Immigration judge decisions issued on or after December 17, 2026 must be appealed within 10 days instead of 30.",
-        "Decisions issued before December 17 keep the old 30-day deadline.",
-        "A federal judge who blocked a similar rule in March heard a new challenge on Monday but had not ruled by Wednesday.",
-        "In a separate decision on December 15, the appeals board ended open-ended 'pauses' of deportation cases."
-      ],
-      "content": "<p>People who lose their case before a US immigration judge from today, Thursday, December 17, will have 10 days to appeal instead of 30, under a Justice Department rule that takes effect even as a federal court considers blocking it.</p><p>The rule, called “Appellate Procedures for the Board of Immigration Appeals”, was published in the Federal Register on November 17 by the Executive Office for Immigration Review (EOIR), the Justice Department office that runs the immigration courts. It applies to people in detention and those who are not.</p><h2>Who is affected and from when</h2><p>The 10-day deadline applies to immigration judge decisions issued on or after December 17, 2026, in almost all types of cases. Decisions issued before that date keep the 30-day deadline, according to legal analyses by the Rio Times and Immigration Analytics. The Rio Times reported that asylum cases decided on their merits keep 30 days, though Kenyans with any case in immigration court should confirm their own deadline.</p><p>The rule also changes how appeals are handled:</p><ul><li>Any argument not listed in the notice of appeal is lost.</li><li>A single board member can dismiss most appeals unless a majority of the board agrees to take the case.</li><li>Briefs are due within 20 days.</li></ul><p>The rule comes as the board's backlog has grown sharply. Cases pending at the Board of Immigration Appeals rose from 35,837 in fiscal year 2017 to 325,774 in fiscal year 2026, Newsweek reported. Hunter Hammill of the American Immigration Lawyers Association told Newsweek the rule would make appeals “nearly impossible, even for people with attorneys”.</p><h2>The court challenge</h2><p>The rule is being challenged in <em>Amica Center for Immigrant Rights v. EOIR</em> in federal court in Washington, DC. Judge Randolph Moss struck down the same 10-day provisions in an earlier, interim version of the rule on March 8, 2026, Reuters reported at the time.</p><p>At a hearing on Monday, December 14, Judge Moss said he had “a number of problems” with the new version and suggested he could block it again, Immigration Analytics reported, citing Law360. No ruling had been reported by Wednesday evening, so the 10-day deadline applies unless the court acts.</p><h2>Board ends open-ended case pauses</h2><p>In a separate decision on Tuesday, December 15, the Board of Immigration Appeals overturned a 2012 precedent and limited the power of immigration judges to put deportation cases on hold, a practice known as administrative closure.</p><p>Under <em>Matter of Hernandez-Fuentes</em>, written by Deputy Chief Appellate Immigration Judge Gregory Radics, any pause must now have a fixed end date and the agreement of both the immigrant and the Department of Homeland Security. The board said pausing a case to wait for a USCIS I-601A waiver is inappropriate. Radics described open-ended holds as “a de facto non-statutory amnesty program”, Alaska News reported.</p><p>The board cited EOIR data showing about 379,000 cases had been closed this way since 1974. Cases already on hold are not automatically put back on the court calendar, Immigration Analytics reported.</p><p>The decision mainly affects people in deportation proceedings who are waiting for USCIS to decide a family petition or waiver.</p><p>Anyone with a case in immigration court should check their own deadlines with an immigration lawyer or an accredited representative straight away.</p>",
-      "sources": [
-        {
-          "outlet": "Newsweek",
-          "title": "Immigrants face 10-day deportation appeal deadline after court block",
-          "url": "https://www.newsweek.com/immigrants-10-day-deportation-appeal-deadline-after-court-block-12723646",
-          "date": "2026-11-16"
-        },
-        {
-          "outlet": "Rio Times",
-          "title": "US immigration appeal deadline cut to 10 days",
-          "url": "https://www.riotimesonline.com/us-immigration-appeal-deadline-10-days/",
-          "date": "2026-11-28"
-        },
-        {
-          "outlet": "Immigration Analytics",
-          "title": "BIA appeal rule hearing before Judge Moss",
-          "url": "https://immigration-analytics.com/2026/12/14/bia-appeal-rule-hearing-moss/",
-          "date": "2026-12-14"
-        },
-        {
-          "outlet": "Immigration Analytics",
-          "title": "Administrative closure: BIA overrules Avetisyan",
-          "url": "https://immigration-analytics.com/2026/12/15/administrative-closure-bia-overrules-avetisyan/",
-          "date": "2026-12-15"
-        },
-        {
-          "outlet": "US Department of Justice (EOIR)",
-          "title": "Matter of Hernandez-Fuentes, 30 I&N Dec. 332 (BIA 2026)",
-          "url": "https://www.justice.gov/eoir/media/1477701/dl?inline=",
-          "date": "2026-12-15"
-        }
-      ],
-      "date": "2026-12-17T00:16:49Z",
-      "id": "2026-12-17-deportation-appeal-window-shrinks-to-10-days-from",
-      "image": "images/2026-12-17-deportation-appeal-window-shrinks-to-10-days-from.jpg",
-      "image_alt": "KASS-mtv news graphic: Deportation appeal window shrinks to 10 days from today as judge weighs challenge"
-    },
-    {
-      "title": "Sports roundup: Nairobi United sink Leopards; Liverpool, Palace reach semis",
-      "slug": "sports-roundup-nairobi-united-sink-leopards-liverpool-palace-semis",
-      "category": "Sports",
-      "tags": [
-        "Nairobi United",
-        "AFC Leopards",
-        "Kenya Rugby Union",
-        "Liverpool",
-        "Crystal Palace"
-      ],
-      "key_points": [
-        "Nairobi United beat AFC Leopards 2-1 in Embu, handing Ingwe a third straight league defeat.",
-        "SportPesa signed a five-year Ksh650 million sponsorship deal with the Kenya Rugby Union.",
-        "Liverpool beat Bournemouth 4-2 and Crystal Palace beat Sunderland 1-0 to reach the Carabao Cup semi-finals.",
-        "Fleetwood host Everton in the last quarter-final on Thursday, followed by the semi-final draw."
-      ],
-      "content": "<h2>Nairobi United beat Leopards in Embu</h2><p>Nairobi United beat AFC Leopards 2-1 at Moi Stadium in Embu on Wednesday, December 16, in the FKF Premier League. It was Leopards' third league defeat in a row. Citizen Digital reported it was Nairobi United's first ever win over Ingwe.</p><p>Benson Omalla opened the scoring before half-time and Nairobi United added a second goal after the break. Sam Ssenyonjo pulled one back for Leopards in stoppage time. Outlets gave different accounts of who scored Nairobi United's second goal.</p><p>The win lifts Nairobi United to fourth place on 19 points, one point above sixth-placed Leopards, Capital FM reported.</p><p>Other FKF Premier League results on Wednesday:</p><ul><li>Murang'a SEAL 1-1 Kakamega Homeboyz</li><li>Posta Rangers 2-1 Migori Youth</li><li>Mathare United 1-0 Mombasa United</li></ul><h2>SportPesa signs Ksh650m deal with rugby union</h2><p>Betting firm SportPesa on Wednesday renewed its sponsorship of the Kenya Rugby Union in a deal worth Ksh650 million over five years, KBC and Pulse reported. The money is split as follows:</p><ul><li>Ksh410 million for the national sevens team, Shujaa, and the Morans</li><li>Ksh200 million for the men's and women's National Sevens Circuit</li><li>Ksh40 million to promote the HSBC SVNS 2 tournament in Nairobi on January 23–24, 2027, at Raila Odinga International Stadium</li></ul><p>SportPesa CEO Ronald Karauri and KRU chair Harriet Okatch spoke at the launch.</p><h2>Kenya keep EALA Games volleyball title</h2><p>Kenya's team kept the men's volleyball title at the East African Legislative Assembly Games, which ended this week, The Standard reported. Dan Wanyama was named the most valuable player. Kenya also won the men's darts team trophy, while Tanzania won the football.</p><h2>Liverpool and Palace into Carabao Cup semis</h2><p>Liverpool beat Bournemouth 4-2 at Anfield on Wednesday to reach the Carabao Cup semi-finals. James McConnell scored in the 36th minute, Víctor Muñoz scored twice, in the 40th and 50th minutes, and Trey Nyoni added a fourth in the 58th. Bafodé Diakité and Amine Adli scored for Bournemouth in the second half.</p><p>Crystal Palace beat Sunderland 1-0 at Selhurst Park. Quinten Timber scored his first Palace goal in the 42nd minute from an Eddie Nketiah pass. Sunderland's Jules Ahoka had a goal ruled out for offside. Palace manager Thomas Frank made nine changes and said it was the club's first semi-final in 15 years, Sky Sports reported.</p><p>Manchester City are already through after scoring five against Bradford City on Tuesday. The two-legged semi-finals are played in early 2027, and the final is at Wembley on Sunday, March 21.</p><h2>Coming up</h2><ul><li><strong>Thursday, Dec 17:</strong> Fleetwood Town v Everton, Carabao Cup quarter-final, 12pm Pacific / 11pm Kenya, followed by the semi-final draw</li><li><strong>Saturday, Dec 19:</strong> Brentford v Newcastle, 4:30am Pacific / 3:30pm Kenya</li><li><strong>Saturday, Dec 19:</strong> Manchester City v Hull, Bournemouth v Coventry, Leeds v Fulham, 7am Pacific / 6pm Kenya</li><li><strong>Saturday, Dec 19:</strong> Liverpool v Tottenham, 9:30am Pacific / 8:30pm Kenya</li></ul>",
-      "sources": [
-        {
-          "outlet": "Capital FM",
-          "title": "Nairobi United hand Leopards third straight defeat to climb to fourth",
-          "url": "https://capitalfm.africa/nairobi-united-hand-leopards-third-straight-defeat-to-climb-to-fourth/",
-          "date": "2026-12-16"
-        },
-        {
-          "outlet": "Citizen Digital",
-          "title": "Nairobi United deepen AFC Leopards slump as Posta rally to beat Migori",
-          "url": "https://citizen.digital/article/nairobi-united-deepen-afc-leopards-slump-as-posta-rally-to-beat-migori-n395747",
-          "date": "2026-12-16"
-        },
-        {
-          "outlet": "KBC",
-          "title": "SportPesa unveils Ksh 650 million 5-year sponsorship for KRU",
-          "url": "https://www.kbc.co.ke/sportpesa-unveils-ksh-650-million-5-year-sponsorship-for-kru/",
-          "date": "2026-12-16"
-        },
-        {
-          "outlet": "The Standard",
-          "title": "Kenya retains volleyball and darts crowns as EALA Games champions call for sustainable funding",
-          "url": "https://www.standardmedia.co.ke/sports/article/2001564426/kenya-retains-volleyball-and-darts-crowns-as-eala-games-champions-call-for-sustainable-funding",
-          "date": "2026-12-16"
-        },
-        {
-          "outlet": "Sky Sports",
-          "title": "Liverpool vs Bournemouth report",
-          "url": "https://www.skysports.com/football/liverpool-vs-bournemouth/report/579050",
-          "date": "2026-12-16"
-        },
-        {
-          "outlet": "ESPN",
-          "title": "Liverpool v Bournemouth match report",
-          "url": "https://www.espn.com/soccer/report/_/gameId/401932187",
-          "date": "2026-12-16"
-        },
-        {
-          "outlet": "Sky Sports",
-          "title": "Crystal Palace vs Sunderland report",
-          "url": "https://www.skysports.com/football/c-palace-vs-sunderland/report/579048",
-          "date": "2026-12-16"
-        }
-      ],
-      "date": "2026-12-17T00:16:49Z",
-      "id": "2026-12-17-sports-roundup-nairobi-united-sink-leopards-liverpool-palace",
-      "image": "images/2026-12-17-sports-roundup-nairobi-united-sink-leopards-liverpool-palace.jpg",
-      "image_alt": "KASS-mtv news graphic: Sports roundup: Nairobi United sink Leopards; Liverpool, Palace reach semis"
     }
   ],
-  "updated": "2026-12-22T00:21:09Z"
+  "updated": "2026-12-23T00:23:53Z"
 }
