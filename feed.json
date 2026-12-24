@@ -2,6 +2,389 @@
   "version": 1,
   "stories": [
     {
+      "title": "South Africa roundup: Nine suspected illegal miners shot dead in Toekomsrus; MPs fault Mchunu",
+      "slug": "south-africa-roundup-toekomsrus-nine-dead-mkhwanazi-report",
+      "category": "News",
+      "tags": [
+        "South Africa",
+        "Toekomsrus",
+        "Senzo Mchunu",
+        "Brown Mogotsi",
+        "Durban"
+      ],
+      "key_points": [
+        "Police found the bodies of nine men, believed to be illegal miners, in open veld at Toekomsrus near Randfontein.",
+        "A parliamentary committee says Senzo Mchunu should be held accountable for disbanding the Political Killings Task Team.",
+        "Brown Mogotsi will spend Christmas in custody after the magistrate delayed the bail ruling to December 31.",
+        "Durban is on alert for waves of up to six metres, while parts of the Western Cape expect 40°C."
+      ],
+      "content": "<h2>Nine bodies found in Toekomsrus</h2>\n<p>Police are investigating nine murders after the bodies of nine men were found in open veld in Toekomsrus, near Randfontein on Gauteng's West Rand, on Wednesday, December 23. The men are believed to be illegal miners, known as zama zamas, Reuters and AFP reported.</p>\n<p>Residents reported gunfire at about 11pm on Tuesday, The Star reported. Two officers at the local satellite police station saw a group of suspected miners pass and called for help. When police arrived, they were shot at from the veld and pulled back. No officers were hurt.</p>\n<p>Gauteng Deputy Provincial Commissioner Major General Fred Kekana said the shooting appeared to be among the miners themselves, Reuters reported. Police have not ruled out a turf war or personal grudges. \"This area has been a thorn in our flesh for some time,\" Kekana said, according to AFP. No arrests have been made and the men have not been identified.</p>\n<p>A task team has been set up and more police and soldiers may be sent to the area. Kekana said a joint operation the week before had led to 44 arrests for illegal mining. Ward councillor Koekie Allie told The Star that shootings happen almost daily and that old mine shafts should be sealed.</p>\n<h2>MPs report on police interference claims</h2>\n<p>Parliament's ad hoc committee on claims made in July 2025 by Lieutenant General Nhlanhla Mkhwanazi, then KwaZulu-Natal police commissioner, has found that Senzo Mchunu, then police minister, should be held politically accountable for ordering the Political Killings Task Team to be disbanded on December 31, 2024. The report was made public on Wednesday, Daily Sun and Sunday World reported.</p>\n<p>The committee found the order lacked a sound basis and that Mchunu's freeze on Crime Intelligence appointments went beyond his legal powers. It did not find that he lied deliberately or acted corruptly, Sunday World reported. It found no direct link between Mchunu and businessman Vusimuzi \"Cat\" Matlala, and no evidence that any single cartel controls the police or the justice system.</p>\n<p>The committee recommends a review of the South African Police Service Act to separate the minister's role from operational command, an audit of police task teams and stronger protection for whistleblowers. It said its findings are not criminal findings. The National Assembly will debate the report in 2027.</p>\n<h2>Mogotsi stays in custody</h2>\n<p>North West businessman Brown Mogotsi, who the committee found had \"extraordinary access\" to Mchunu, will spend Christmas in custody. On Wednesday Pretoria magistrate Thobile Mbhele postponed the bail ruling to December 31, saying her judgment was not ready and her court roll was full, IOL and Sowetan reported.</p>\n<p>Mogotsi is charged with perjury and breaking the Commissions Act over evidence he gave to the Madlanga Commission. His lawyer asked for R10,000 bail; the state opposed it. He is presumed innocent.</p>\n<h2>Waves and heat over Christmas</h2>\n<p>The South African Weather Service warned of damaging winds and waves of four to six metres along the eThekwini coast until late on Thursday, December 24, IOL and The Witness reported. The municipality has put emergency teams on standby and told people to stay away from beaches, piers and rocks.</p>\n<p>The NSRI said a supermoon on Thursday will make tides stronger through the weekend. In the Western Cape and Northern Cape, temperatures of 36°C to 40°C are expected from Christmas Day to Sunday, TimesLIVE reported.</p>",
+      "sources": [
+        {
+          "outlet": "Yahoo News (Reuters)",
+          "title": "South African police say nine bodies found in suspected mass shooting",
+          "url": "https://www.yahoo.com/news/articles/south-african-police-nine-bodies-103406386.html",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "The Star (IOL)",
+          "title": "Nine illegal miners' bodies found in Toekomsrus",
+          "url": "https://thestar.co.za/news/2026-12-23-nine-illegal-miners-bodies-found-in-toekomsrus/",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "Sunday World",
+          "title": "Mkhwanazi vindicated: Parliament slams SAPS for poor governance, R360m tender",
+          "url": "https://sundayworld.co.za/politics/mkhwanazi-vindicated-parliament-slams-saps-for-poor-governance-r360m-tender/",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "Daily Sun",
+          "title": "Parly releases Mkhwanazi report",
+          "url": "https://www.snl24.com/news/parly-releases-mkhwanazi-report-20261223/",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "IOL Pretoria News",
+          "title": "Mogotsi to spend Christmas in custody as bail ruling is delayed",
+          "url": "https://iol.co.za/pretoria-news/news/2026-12-23-mogotsi-to-spend-christmas-in-custody-as-bail-ruling-is-delayed/",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "TimesLIVE",
+          "title": "Summer showers and temperatures of up to 40°C expected this Christmas",
+          "url": "https://www.timeslive.co.za/news/south-africa/2026-12-23-summer-showers-and-temperatures-of-up-to-40c-expected-this-christmas/",
+          "date": "2026-12-23"
+        }
+      ],
+      "date": "2026-12-24T00:21:11Z",
+      "id": "2026-12-24-south-africa-roundup-nine-suspected-illegal-miners-shot",
+      "image": "images/2026-12-24-south-africa-roundup-nine-suspected-illegal-miners-shot.jpg",
+      "image_alt": "KASS-mtv news graphic: South Africa roundup: Nine suspected illegal miners shot dead in Toekomsrus; MPs fault Mchunu"
+    },
+    {
+      "title": "Kenyan-born ex-Dickinson State running star John Kungu dies after being hit in Bismarck",
+      "slug": "john-kungu-dickinson-state-runner-dies-bismarck",
+      "category": "Community",
+      "tags": [
+        "John Kungu",
+        "Bismarck",
+        "North Dakota",
+        "Dickinson State University"
+      ],
+      "key_points": [
+        "John Kungu, 43, a former Dickinson State University runner originally from Kenya, has died after being hit by a pickup in Bismarck, North Dakota.",
+        "Police say he was lying in the road on East Broadway when he was struck on December 10.",
+        "Bismarck Police were told of his death on December 21; the investigation is continuing.",
+        "Kungu was inducted into Dickinson State's athletics Hall of Fame in October."
+      ],
+      "content": "<p>John Kungu, a former Dickinson State University track star who was originally from Kenya, has died nearly two weeks after he was hit by a pickup truck in Bismarck, North Dakota, police said.</p>\n<p>Kungu, 43, lived in Bismarck. Police said he was lying in the road near East Broadway and 24th Street on December 10 when the pickup struck him, KFYR-TV and KFGO radio reported. The driver called police to report the crash, according to KFGO.</p>\n<p>Kungu was seriously injured and taken to a hospital in Bismarck. KFGO reported that he was later moved to a hospital outside the city for further treatment. Bismarck Police were notified of his death on Monday, December 21. Police have not said where he died.</p>\n<h2>What police have said</h2>\n<p>Bismarck Police say the investigation is continuing. They have not named the driver, and no charges have been reported. Police have not explained why Kungu was in the road.</p>\n<h2>A record at Dickinson State</h2>\n<p>Kungu was one of the best distance runners in the history of Dickinson State, a university in western North Dakota. According to the university, as reported by KFYR, he ran one of the fastest 3,000-metre steeplechase times in school history and finished second in the steeplechase at the 2006 NAIA national championships. He was also an All-American in cross country. He studied nursing.</p>\n<p>In August the university named him to its 2026 Blue Hawk Athletic Hall of Fame class for track and field. The class was honoured at a luncheon at the All In Events Center in Dickinson on October 2, about two months before the crash.</p>\n<p>Kenyan athletes have long been a strong presence in US college running, especially in the steeplechase and cross country.</p>\n<h2>Family and funeral plans</h2>\n<p>His family has not made a public statement, and no funeral or memorial arrangements have been announced. Neither the university nor his former coaches have been quoted in local reports. KASS-mtv will update this story when the family or officials share more information.</p>",
+      "sources": [
+        {
+          "outlet": "KFYR-TV",
+          "title": "Former Dickinson State Track star killed in Bismarck",
+          "url": "https://www.kfyrtv.com/2026/12/22/former-dickinson-state-track-star-killed-bismarck/",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "KFGO",
+          "title": "Man dies from injuries after being hit by car earlier this month",
+          "url": "https://kfgo.com/2026/12/22/1387935/",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "Dickinson State Athletics",
+          "title": "Dickinson State announces 2026 Blue Hawk Athletic Hall of Fame class",
+          "url": "https://dsubluehawks.com/news/2026/8/14/general-dickinson-state-announces-2026-blue-hawk-athletic-hall-of-fame-class.aspx",
+          "date": "2026-08-14"
+        }
+      ],
+      "date": "2026-12-24T00:21:11Z",
+      "id": "2026-12-24-kenyan-born-ex-dickinson-state-running-star-john-kungu-dies",
+      "image": "images/2026-12-24-kenyan-born-ex-dickinson-state-running-star-john-kungu-dies.jpg",
+      "image_alt": "KASS-mtv news graphic: Kenyan-born ex-Dickinson State running star John Kungu dies after being hit in Bismarck"
+    },
+    {
+      "title": "Judge halts Trump plan to deport Somali refugees without green cards until January 8",
+      "slug": "judge-halts-deportation-somali-refugees-january-8",
+      "category": "Immigration",
+      "tags": [
+        "Somali refugees",
+        "DHS",
+        "Marco Rubio",
+        "Massachusetts",
+        "USCIS"
+      ],
+      "key_points": [
+        "Judge Myong Joun in Boston has paused the plan to deport Somali refugees who do not have green cards until at least January 8, 2027.",
+        "The government says more than 4,400 refugees are affected; DHS had told them to leave by February 15.",
+        "Refugee groups sued on December 22, saying the policy breaks the Constitution and immigration law.",
+        "The State Department says Somalis cannot be properly vetted."
+      ],
+      "content": "<p>A federal judge in Boston has temporarily blocked the Trump administration from deporting Somali refugees who have not yet received green cards, a day after the groups representing them went to court.</p>\n<p>US District Judge Myong J. Joun issued an administrative stay on Wednesday, December 23. It stops the government from carrying out the policy until January 8, 2027, to give the court time to hear both sides, CBS News and the Associated Press reported.</p>\n<h2>Who is affected</h2>\n<p>The White House and State Department say the policy covers more than 4,400 Somali nationals who were admitted to the United States as refugees, have lived in the country for over a year and do not have green cards. CBS News reported a government estimate of more than 5,000 people when Somalis who lost Temporary Protected Status (TPS) are included.</p>\n<p>Refugees can normally apply for a green card after one year in the country. Advocates say many of the Somalis do not have one because the administration stopped processing their applications, AP reported.</p>\n<p>The policy names only Somali nationals. No other nationality, including Kenyans, is covered.</p>\n<h2>How the policy came about</h2>\n<p>On Friday, December 18, Secretary of State Marco Rubio decided that Somali refugees without green cards pose \"serious adverse foreign policy consequences\" for the United States, NPR reported. That finding, based on rarely used parts of immigration law, opened the way for removals.</p>\n<p>On December 22, Homeland Security Secretary Markwayne Mullin said on X that the refugees had until February 15 to leave. Those who leave through the CBP Home app are offered $3,000 and a free flight; those who stay face removal, Fox News and AP reported. ICE said removal operations were beginning.</p>\n<p>The State Department said on Wednesday that Somalis are impossible to screen properly because Somalia lacks a central authority that issues passports and civil documents.</p>\n<h2>The lawsuit</h2>\n<p>African Communities Together, the International Institute of New England and Church World Service filed the case in federal court in Massachusetts on December 22. They are represented by Democracy Forward and the International Refugee Assistance Project. They argue that the policy violates equal protection and due process, goes beyond the powers in the Immigration and Nationality Act and breaks the Administrative Procedure Act. The groups called it \"brazen, cruel and patently unlawful\", AP reported.</p>\n<p>Fox News reported that the parties must file a joint status report by December 31. Either side can ask the court to change the stay before January 8.</p>\n<h2>Other changes coming in January</h2>\n<p>Separately, US Citizenship and Immigration Services (USCIS) has filed a notice raising the minimum investment for the EB-5 investor green card for petitions filed from January 1, 2027. It is due to be published in the Federal Register on December 28. According to Envoy Global, the standard amount rises from $1,050,000 to $1,250,000, and the amount for targeted employment areas from $800,000 to $937,500.</p>\n<p>Somali refugees and others affected by these changes should check their own case with an immigration lawyer or an accredited representative.</p>",
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "title": "Judge pauses Trump administration's new plan to deport Somali refugees",
+          "url": "https://www.cbsnews.com/news/judge-somali-refugees-trump-administration-deportations/",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "PBS NewsHour (AP)",
+          "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
+          "url": "https://www.pbs.org/newshour/politics/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "Fox News",
+          "title": "Federal judge blocks Somali refugee deportation policy through Jan. 8",
+          "url": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "OPB (NPR)",
+          "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+          "url": "https://www.opb.org/article/2026/12/19/rubio-says-somali-refugees-are-a-threat-moves-to-deport-thousands/",
+          "date": "2026-12-19"
+        },
+        {
+          "outlet": "Federal Register",
+          "title": "Adjustment of the EB-5 Minimum Investment Amounts (public inspection 2026-26241)",
+          "url": "https://www.federalregister.gov/public-inspection/2026-26241/adjustment-of-the-eb-5-minimum-investment-amounts",
+          "date": "2026-12-23"
+        }
+      ],
+      "date": "2026-12-24T00:21:11Z",
+      "id": "2026-12-24-judge-halts-trump-plan-to-deport-somali-refugees",
+      "image": "images/2026-12-24-judge-halts-trump-plan-to-deport-somali-refugees.jpg",
+      "image_alt": "KASS-mtv news graphic: Judge halts Trump plan to deport Somali refugees without green cards until January 8"
+    },
+    {
+      "title": "Sports roundup: FKF hands Ulinzi walkover win over Gor; Villa stun Chelsea",
+      "slug": "sports-roundup-fkf-ulinzi-walkover-gor-villa-chelsea",
+      "category": "Sports",
+      "tags": [
+        "Gor Mahia",
+        "Ulinzi Stars",
+        "FKF Premier League",
+        "Aston Villa",
+        "NBA"
+      ],
+      "key_points": [
+        "FKF has awarded Ulinzi Stars a 2-0 win over Gor Mahia after the floodlights failed at Nyayo Stadium on December 17.",
+        "Gor Mahia chairman Ambrose Rachier disputes the ruling and says the club did everything to secure the venue.",
+        "Ten-man Aston Villa won 2-0 at Chelsea to stretch their unbeaten league run to 12 games.",
+        "Five NBA games are on Christmas Day, starting with Spurs at Knicks at 9am Pacific, 8pm in Kenya."
+      ],
+      "content": "<p>The Football Kenya Federation (FKF) has awarded Ulinzi Stars a 2-0 win and three points over Gor Mahia after their FKF Premier League match at Nyayo National Stadium was called off when the floodlights failed.</p>\n<p>The match was due to kick off at 7pm on Thursday, December 17. Only one floodlight mast was working at kick-off and a backup generator was late, and the officials abandoned the game at 8:10pm, The Star and Pulse reported.</p>\n<h2>Why Gor lost the points</h2>\n<p>The FKF Leagues and Competitions Committee, chaired by Peter Kamau Chege, ruled that Gor Mahia, as the home side, had failed to secure the venue. It said the club had no written confirmation from the stadium managers and had not paid Sports Kenya. The committee found Gor in breach of Article 3.4.1 of the league rules, The Star reported.</p>\n<p>Gor chairman Ambrose Rachier rejected the decision on Wednesday. In a statement reported by Mozzart Sport, he said the club \"made every effort to secure the venue\". Gor says it first asked for Nyayo on October 22, wrote again on December 7, got confirmation on December 13 and handed over a KSh500,000 cheque before the match. The club also asked why fans were let into the stadium from 2pm. Gor has not said whether it will appeal.</p>\n<p>The three points lift Ulinzi from 13 to 16 points. KCB lead the league with 33 points. The league is on its Christmas break and FKF has not given a restart date.</p>\n<h2>No word on Harambee Stars coach</h2>\n<p>More than three weeks after FKF sacked Benni McCarthy on December 1, the federation has not named a new Harambee Stars coach. Belgian Tom Saintfiet has been widely reported as the favourite, but there is no official announcement. The first test event for AFCON 2027, Bayern Munich against Ajax at Talanta Stadium in Nairobi, is on January 5.</p>\n<h2>Villa win at Stamford Bridge</h2>\n<p>Aston Villa beat Chelsea 2-0 at Stamford Bridge on Monday night despite having a player sent off. Alysson scored both goals, each set up by Johan Manzambi, AP reported. Villa's Joao Gomes was sent off, while a red card shown to Alysson was reduced to a yellow after a VAR review.</p>\n<p>The win stretches Villa's unbeaten league run to 12 games and lifts them to seventh. Xabi Alonso's Chelsea dropped to tenth, Gulf News reported.</p>\n<p>The Premier League returns on Saturday, December 26, with Villa against Leeds at 4:30am Pacific, 3:30pm in Kenya. Arsenal lead with 37 points, six ahead of Manchester City.</p>\n<h2>Carabao Cup semi-finals</h2>\n<p>Everton will play Manchester City and Liverpool will face Crystal Palace in the Carabao Cup semi-finals. First legs are on January 11 and second legs on February 1. The final is at Wembley on March 21.</p>\n<h2>NBA on Christmas Day</h2>\n<p>The NBA plays five games on Friday, December 25, all on ABC and ESPN in the United States. Times are US Pacific, then Kenya:</p>\n<ul>\n<li>San Antonio Spurs at New York Knicks: 9am / 8pm</li>\n<li>Miami Heat at Boston Celtics: 11:30am / 10:30pm</li>\n<li>Philadelphia 76ers at Los Angeles Lakers: 2pm / 1am Saturday</li>\n<li>Oklahoma City Thunder at Minnesota Timberwolves: 5pm / 4am Saturday</li>\n<li>Denver Nuggets at Golden State Warriors: 7:30pm / 6:30am Saturday</li>\n</ul>",
+      "sources": [
+        {
+          "outlet": "The Star",
+          "title": "Gor Mahia docked points after FKF awards Ulinzi Stars walkover",
+          "url": "https://www.the-star.co.ke/sports/football/2026-12-23-gor-mahia-docked-points-after-fkf-awards-ulinzi-stars-walkover",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "Mozzart Sport",
+          "title": "Gor Mahia demand answers after FKF awards Ulinzi Stars three points",
+          "url": "https://www.mozzartsport.co.ke/football/news/gor-mahia-demand-answers-after-fkf-awards-ulinzi-stars-three-points/71537",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "Pulse Kenya",
+          "title": "Gor Mahia vs Ulinzi Stars: Why K'Ogalo Lost 3 Points Without Kicking a Ball",
+          "url": "https://www.pulse.co.ke/story/gor-mahia-vs-ulinzi-stars-why-kogalo-lost-3-points-without-kicking-a-ball-2026122305393608322",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "KSL (AP)",
+          "title": "10-man Aston Villa survives Chelsea onslaught to extend unbeaten run to 12 games",
+          "url": "https://www.ksl.com/article/51653688/10-man-aston-villa-survives-chelsea-onslaught-to-extend-unbeaten-run-to-12-games",
+          "date": "2026-12-21"
+        },
+        {
+          "outlet": "Fox Sports",
+          "title": "2026 NBA Christmas games schedule",
+          "url": "https://www.foxsports.com/stories/nba/2026-nba-christmas-games-schedule-matchups-start-times",
+          "date": "2026-12"
+        }
+      ],
+      "date": "2026-12-24T00:21:10Z",
+      "id": "2026-12-24-sports-roundup-fkf-hands-ulinzi-walkover-win-over",
+      "image": "images/2026-12-24-sports-roundup-fkf-hands-ulinzi-walkover-win-over.jpg",
+      "image_alt": "KASS-mtv news graphic: Sports roundup: FKF hands Ulinzi walkover win over Gor; Villa stun Chelsea"
+    },
+    {
+      "title": "World roundup: Russia pounds Ukraine before Christmas truce; UN picks first woman leader",
+      "slug": "world-roundup-ukraine-strikes-christmas-truce-un-pollard",
+      "category": "News",
+      "tags": [
+        "Ukraine",
+        "Russia",
+        "United Nations",
+        "Catherine Pollard",
+        "Zambia"
+      ],
+      "key_points": [
+        "Russian missiles and drones killed at least 17 people across Ukraine hours before a holiday ceasefire, Kyiv Post reported.",
+        "Two more liquefied gas tankers were hit in the Gulf; oil fell about 3% after Trump said there was no immediate plan on Iran.",
+        "The UN General Assembly named Catherine Pollard of Guyana caretaker secretary-general from January 1.",
+        "Zambia's parliament backed a motion to remove the two-term limit on presidents."
+      ],
+      "content": "<h2>Deadly strikes before Ukraine ceasefire</h2>\n<p>Russia fired dozens of missiles and more than 240 attack drones at Ukraine from late Tuesday into Wednesday, hours before a short Christmas ceasefire was due to begin. President Volodymyr Zelensky said the attack included 36 ballistic missiles and 40 cruise and air-launched missiles, Kyiv Post reported.</p>\n<p>At least 17 people were killed across the country, according to Kyiv Post. Local officials said nine died in Zaporizhzhia and three in the Dnipropetrovsk region. In Kyiv, police said two people were killed and 20 injured, and Mayor Vitali Klitschko said parts of the city lost power, heating and water. Al Jazeera reported that a school was hit.</p>\n<p>Russia's Defence Ministry said it struck military, energy and port targets. Both sides deny targeting civilians.</p>\n<p>The ministry said the first truce would run from one minute past midnight Moscow time on December 24, which is the same time in Kenya, until midnight on December 26. Two more pauses are planned over New Year and Orthodox Christmas on January 7. The truces were agreed after US President Donald Trump spoke separately to Zelensky and Vladimir Putin, Al Jazeera reported. Zelensky said about 700 more Ukrainian prisoners are expected home soon.</p>\n<h2>More gas tankers hit in the Gulf</h2>\n<p>Attacks on shipping in the Gulf hit two more liquefied natural gas (LNG) carriers. Qatar's Nakilat said its tanker Al Shamal was struck by an \"unidentified object\" with no injuries to the crew, gCaptain reported. Near Fujairah in the UAE, the Bermuda-flagged GasLog Greece caught fire after being hit; the crew put out the fire and no one was hurt, the owner said, according to the Cyprus Mail. No group has claimed either attack.</p>\n<p>The US military also disabled a Panama-flagged bulk carrier, the Ken G, off Sohar in Oman as part of its blockade of Iran, gCaptain said.</p>\n<p>Oil prices still fell on Wednesday, by about 3 per cent, after Trump said there was \"no immediate plan\" to act against Iran, Reuters reported. Brent crude had closed at $93.90 a barrel on Tuesday.</p>\n<p>For Kenyans: Kenya buys most of its fuel from Gulf suppliers, and world oil prices feed into the monthly pump prices set by the Energy and Petroleum Regulatory Authority (EPRA).</p>\n<h2>UN chooses a caretaker chief</h2>\n<p>The UN General Assembly on Wednesday appointed Catherine Pollard, a 66-year-old diplomat from Guyana, as interim secretary-general. She will be the first woman to lead the United Nations, Al Jazeera and Euronews reported.</p>\n<p>Pollard will serve from January 1 to February 28, 2027, after Antonio Guterres's term ends on December 31. The 193 members approved her without a vote after the Security Council recommended her. It is the first time since 1961 that the UN has failed to choose a full secretary-general in time: after 11 rounds of voting since July, none of the seven candidates has the support of all five permanent members of the Security Council. Pollard has worked at the UN since 1989 and has headed its management department since 2019.</p>\n<h2>Zambia moves on term limits</h2>\n<p>Zambia's National Assembly has adopted a motion asking the government to change the constitution and remove the two-term limit on presidents, AFP reported. The motion, by independent MP Kondwani Winga, passed on Tuesday without a recorded vote.</p>\n<p>Any bill would come from the justice minister no earlier than 2027 and needs a two-thirds majority. Justice Minister Jack Mwiimbu said the government would follow the procedure in Article 79 of the constitution, Lusaka Times reported. Opposition parties, church groups and the Law Association of Zambia oppose the change. The governing UPND denies sponsoring it. President Hakainde Hichilema has not stated his position.</p>",
+      "sources": [
+        {
+          "outlet": "Kyiv Post",
+          "title": "Russia Launches Missiles and Drones at Ukraine Hours Before Christmas Ceasefire, Killing 17",
+          "url": "https://www.kyivpost.com/post/93797",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Russia pounds Ukraine's Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+          "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "gCaptain",
+          "title": "Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught",
+          "url": "https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught/",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "Arab News (Reuters)",
+          "title": "Oil prices fall after Trump says no immediate plan on Iran",
+          "url": "https://www.arabnews.com/energy/oil-prices-fall-after-trump-says-no-immediate-plan-on-iran-3017491",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+          "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "The Standard (AFP)",
+          "title": "Zambia Parliament moves to end presidential term limit",
+          "url": "https://www.standardmedia.co.ke/africa/article/2001564779/zambia-parliament-moves-to-end-presidential-term-limit",
+          "date": "2026-12-23"
+        }
+      ],
+      "date": "2026-12-24T00:21:10Z",
+      "id": "2026-12-24-world-roundup-russia-pounds-ukraine-before-christmas-truce",
+      "image": "images/2026-12-24-world-roundup-russia-pounds-ukraine-before-christmas-truce.jpg",
+      "image_alt": "KASS-mtv news graphic: World roundup: Russia pounds Ukraine before Christmas truce; UN picks first woman leader"
+    },
+    {
+      "title": "Mudavadi puts jobs abroad and protection of Kenyans overseas at heart of 2027 diplomacy",
+      "slug": "mudavadi-2027-diplomacy-jobs-abroad-kenyans-overseas",
+      "category": "Diaspora",
+      "tags": [
+        "Musalia Mudavadi",
+        "Ministry of Foreign and Diaspora Affairs",
+        "United States",
+        "Labour migration"
+      ],
+      "key_points": [
+        "Mudavadi's year-end statement says Kenya will push destination countries for more legal jobs for Kenyans in 2027.",
+        "He promised tighter checks on recruitment agents and consular help for Kenyans in trouble abroad.",
+        "He listed the new Kenya-US Bilateral Strategic Dialogue Framework, signed at the G20 summit in Miami, among 2026 wins.",
+        "The statement gives no new figures on jobs, remittances or diaspora voting."
+      ],
+      "content": "<p>Prime Cabinet Secretary Musalia Mudavadi says Kenya's foreign policy in 2027 will focus on finding legal jobs for Kenyans abroad, tightening control of recruitment agents and helping citizens who get into trouble overseas.</p>\n<p>Mudavadi, who also heads the Ministry of Foreign and Diaspora Affairs, set out the plans in an end-of-year statement released on Wednesday, December 23. The Star, The Standard, People Daily and Mwakilishi all reported it.</p>\n<h2>Jobs and recruitment agents</h2>\n<p>The ministry will step up talks with countries that hire Kenyan workers to open more legitimate jobs, the statement said. It promised stronger safeguards on recruitment, an area where Kenyan workers in the Gulf and elsewhere have reported abuse and unpaid wages in recent years.</p>\n<p>The Standard and People Daily reported that the statement also mentions labour mobility agreements and protection against the exploitation of migrant workers. The Star said the statement described the welfare of Kenyans abroad as a central part of foreign policy, with embassies and consulates expected to help citizens facing emergencies or legal problems.</p>\n<p>Diplomacy \"must not simply be about who we meet\" or where officials travel, Mudavadi said, according to The Star.</p>\n<p>The statement does not give figures for the number of Kenyans placed in jobs abroad, money sent home or plans for diaspora voting in 2027. Mwakilishi noted that its section on labour migration was short.</p>\n<h2>The US deal</h2>\n<p>Among the year's achievements, Mudavadi listed the 2026 Kenya-US Bilateral Strategic Dialogue Framework, signed on the sidelines of the G20 Leaders' Summit in Miami. It covers investment, trade, job creation, skills, technology transfer and critical minerals. The Star reported that the ministry described it as a structured pathway for Kenyan businesses and workers.</p>\n<p>A photo caption in The Standard says Mudavadi and US Deputy Secretary of State Christopher Landau signed the framework on December 15. The other reports do not give a date. None of the four reports mentions visas or the African Growth and Opportunity Act (AGOA).</p>\n<h2>Other items on the list</h2>\n<ul>\n<li>The proposed Dangote refinery and petrochemicals complex in Lamu, valued at Sh2.2 trillion. Ground was broken on September 30.</li>\n<li>The Africa Forward Summit in Nairobi in May, co-hosted with French President Emmanuel Macron and attended by more than 30 heads of state and government.</li>\n<li>Expansion of the UN office in Nairobi, valued at Sh44.31 billion by The Standard and People Daily.</li>\n<li>Three agreements with India and a $100 million credit line.</li>\n<li>The election of Kenyan judges Njoki Ndung'u to the International Criminal Court and Phoebe Okowa to the International Court of Justice.</li>\n</ul>\n<p>The Standard said the ministry has also started a public-private partnership with the National Treasury to rebuild and earn money from Kenya's diplomatic properties abroad, and has relaunched its digital diplomacy platform.</p>\n<p>\"Kenya is increasingly being heard, respected and sought after,\" Mudavadi said, as quoted by The Standard.</p>\n<h2>Questions from the diaspora</h2>\n<p>The statement comes days after diaspora leaders at the 13th Kenya Diaspora Homecoming Convention in Nairobi asked for more polling stations and wider voter registration abroad before the 2027 election, Mshale reported. In 2022 about 10,400 Kenyans abroad were registered to vote, in 12 countries. The United States had 744 registered voters at three centres, according to Mshale.</p>",
+      "sources": [
+        {
+          "outlet": "The Star",
+          "title": "Mudavadi eyes more jobs, exports and foreign investment in diplomatic push",
+          "url": "https://www.the-star.co.ke/news/2026-12-23-mudavadi-eyes-more-jobs-exports-and-foreign-investment-in-kenyas-2027-diplomatic-push",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "The Standard",
+          "title": "Mudavadi hails Kenya's diplomatic resurgence",
+          "url": "https://www.standardmedia.co.ke/national/article/2001564810/mudavadi-hails-kenyas-diplomatic-resurgence",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "People Daily",
+          "title": "Mudavadi lists Kenya's major diplomatic achievements in 2026",
+          "url": "https://peopledaily.digital/news/mudavadi-lists-kenyas-major-diplomatic-achievements-in-2026",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "Mwakilishi",
+          "title": "Kenya Shifts 2027 Foreign Policy Focus to Jobs, Investments and Diaspora Protection",
+          "url": "https://mwakilishi.com/news/2026-12-23/kenya-shifts-2027-foreign-policy-focus-to-jobs-investments-and-diaspora-protection",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "Mshale",
+          "title": "Kenya Diaspora Homecoming Convention calls for inclusion",
+          "url": "https://mshale.com/2026/12/23/kenya-diaspora-homecoming-convention-2026-political-inclusion/",
+          "date": "2026-12-23"
+        }
+      ],
+      "date": "2026-12-24T00:21:10Z",
+      "id": "2026-12-24-mudavadi-puts-jobs-abroad-and-protection-of-kenyans",
+      "image": "images/2026-12-24-mudavadi-puts-jobs-abroad-and-protection-of-kenyans.jpg",
+      "image_alt": "KASS-mtv news graphic: Mudavadi puts jobs abroad and protection of Kenyans overseas at heart of 2027 diplomacy"
+    },
+    {
+      "title": "Gachagua says he warned Uhuru of 'trouble' as Kindiki calls protest backers saboteurs",
+      "slug": "gachagua-warned-uhuru-kindiki-protest-saboteurs",
+      "category": "Politics",
+      "tags": [
+        "Rigathi Gachagua",
+        "Kithure Kindiki",
+        "Uhuru Kenyatta",
+        "IEBC",
+        "Nyeri"
+      ],
+      "key_points": [
+        "Rigathi Gachagua says he told Uhuru Kenyatta on December 10 that Ruto was turning other communities against Mt Kenya.",
+        "He told a Kieni delegation that the January protests over the IEBC will go ahead unless the commission acts.",
+        "Deputy President Kithure Kindiki said in Meru that leaders calling for protests are in panic mode.",
+        "Uhuru Kenyatta has not responded to Gachagua's account of their meeting."
+      ],
+      "content": "<p>Former Deputy President Rigathi Gachagua has given his first account of what he told retired President Uhuru Kenyatta at their meeting this month, saying he went to warn him that President William Ruto was uniting other communities against Mt Kenya.</p>\n<p>Gachagua, who leads the Democracy for the Citizens Party (DCP), spoke on Wednesday, December 23, at his Wamunyoro home in Nyeri County, where he hosted a delegation from Kieni Constituency. On the same day, Deputy President Kithure Kindiki told a meeting in Meru that opposition leaders calling for street protests in January were \"economic saboteurs\", Mwakilishi reported.</p>\n<h2>What Gachagua says he told Uhuru</h2>\n<p>Gachagua visited Kenyatta at his Ichaweri home in Gatundu South, Kiambu County, on December 10. The Office of the Fourth President described it as a courtesy visit, and neither side said what was discussed, The Standard reported at the time.</p>\n<p>On Wednesday Gachagua said he had told Kenyatta: \"I smell trouble,\" according to Nairobi Leo. He said he was worried about a return of the \"41 versus one\" campaign, a phrase used in past elections to describe other communities lining up against the Kikuyu. People Daily reported that he told Kenyatta \"I see danger\" and that retired leaders could be called back into politics when needed.</p>\n<p>Gachagua said the two agreed to carry out separate outreach in different regions. People Daily linked this to Kenyatta's later visit to former Interior CS Fred Matiang'i in Kisii. Kenyatta has not publicly responded to Gachagua's account.</p>\n<h2>Warning to former allies</h2>\n<p>Speaking in Swahili, Gachagua told the Kieni group that some people he had helped into office should no longer come to his home, Mwakilishi reported. He accused them of turning against him. Mwakilishi linked the remarks to his impeachment in October 2024, when several Mt Kenya MPs voted to remove him.</p>\n<p>He repeated that the opposition's planned January protests would go ahead unless the Independent Electoral and Boundaries Commission (IEBC) dealt with their concerns over the technology to be used in the 2027 election. He also promised a Westlands aspirant, Simon Kimani Komu, that DCP's nominations early next year would be free and fair.</p>\n<h2>Kindiki: \"panic mode\"</h2>\n<p>Kindiki spoke at Michimikuru Tea Factory in Tigania East, Meru County, where KSh131 million recovered for tea farmers was handed over. He said leaders calling for protests \"have sensed defeat and are in panic mode\", The Star reported.</p>\n<p>He urged Kenyans to ignore the calls and warned against violence presented as peaceful protest, saying the country should not see a repeat of the 2024 unrest. He told young people to apply for government NYOTA grants instead. In what The Star and Mwakilishi read as a reference to Nairobi Senator Edwin Sifuna, he said politicians could not make threats overnight and expect to be taken seriously.</p>\n<p>Kindiki said Ruto would seek a second term in 2027 and retire after two terms. He also challenged former senior government officials now in the opposition to explain what they had done for Mt Kenya while in office.</p>\n<p>Belgut MP Nelson Koech, a Ruto ally, urged Interior Cabinet Secretary Kipchumba Murkomen not to be intimidated by Gachagua and said elections are won through voters, not demonstrations, Mwakilishi reported.</p>\n<h2>Court ruling on teargas</h2>\n<p>The war of words comes as the High Court limits how police can respond to protests. Justice Gregory Mutai has barred police from firing teargas and water cannon at hospitals, ambulances, medical posts and places of worship sheltering people, in a case filed by the Kenya Human Rights Commission against the Inspector General of Police. He also found that police cannot impose blanket bans on protests in Nairobi's city centre, The Star reported. Police have not said whether they will appeal.</p>\n<h2>What comes next</h2>\n<p>Gachagua had promised to give Mt Kenya a political direction before Christmas, and has set December 31 as the deadline for MPs who want to join DCP. The opposition has not announced dates for the January protests.</p>",
+      "sources": [
+        {
+          "outlet": "Mwakilishi",
+          "title": "Gachagua Warns Former Allies to Stay Away from His Wamunyoro Home",
+          "url": "https://mwakilishi.com/news/2026-12-23/gachagua-warns-former-allies-to-stay-away-from-his-wamunyoro-home",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "The Star",
+          "title": "Kindiki brands Opposition leaders calling for protests economic saboteurs",
+          "url": "https://www.the-star.co.ke/news/2026-12-23-kindiki-brands-opposition-leaders-calling-for-protests-economic-saboteurs",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "People Daily",
+          "title": "Gachagua reveals details of his meeting with Uhuru at Ichaweri",
+          "url": "https://peopledaily.digital/inside-politics/gachagua-reveals-details-of-his-meeting-with-uhuru-at-ichaweri",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "Nairobi Leo",
+          "title": "Gachagua Lifts Lid on Discussion With Uhuru During Ichaweri Visit",
+          "url": "https://nairobileo.co.ke/news/article/32231/gachagua-lifts-lid-on-discussion-with-uhuru-during-ichaweri-visit",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "The Star",
+          "title": "Court bars police from using tear gas at hospitals, churches during protests",
+          "url": "https://www.the-star.co.ke/news/2026-12-23-court-bars-police-from-using-tear-gas-at-hospitals-churches-during-protests",
+          "date": "2026-12-23"
+        }
+      ],
+      "date": "2026-12-24T00:21:10Z",
+      "id": "2026-12-24-gachagua-says-he-warned-uhuru-of-trouble-as",
+      "image": "images/2026-12-24-gachagua-says-he-warned-uhuru-of-trouble-as.jpg",
+      "image_alt": "KASS-mtv news graphic: Gachagua says he warned Uhuru of 'trouble' as Kindiki calls protest backers saboteurs"
+    },
+    {
       "title": "South Africa roundup: Nine relatives die in Pongola crash; Joburg cuts off Nigerian consulate",
       "slug": "south-africa-roundup-pongola-crash-nigerian-consulate",
       "category": "News",
@@ -1938,420 +2321,7 @@
       "id": "2026-12-19-sports-roundup-ulinzi-seek-walkover-against-gor-eldoret",
       "image": "images/2026-12-19-sports-roundup-ulinzi-seek-walkover-against-gor-eldoret.jpg",
       "image_alt": "KASS-mtv news graphic: Sports roundup: Ulinzi seek walkover against Gor; Eldoret hosts first Sisibo Marathon"
-    },
-    {
-      "title": "World roundup: UN keeps Congo peacekeepers for a year; Philippines ousts Duterte",
-      "slug": "world-roundup-un-congo-peacekeepers-duterte-ousted",
-      "category": "News",
-      "tags": [
-        "DR Congo",
-        "Iran",
-        "Philippines",
-        "TikTok",
-        "Bank of Japan"
-      ],
-      "key_points": [
-        "The UN Security Council extended its peacekeeping mission in DR Congo to December 20, 2027.",
-        "Iran's Revolutionary Guards said two tankers were on fire in the Strait of Hormuz and warned ships moving oil between vessels.",
-        "The Philippine Senate convicted Vice President Sara Duterte and barred her from public office for life.",
-        "The EU fined TikTok €1.91 billion over addictive design. The company says it will appeal."
-      ],
-      "content": "<h2>UN extends Congo mission as militia hits Ituri town</h2><p>The UN Security Council on Friday renewed the mandate of its peacekeeping mission in the Democratic Republic of Congo, known as MONUSCO, for another year, Anadolu Agency reported. It now runs to December 20, 2027. The old mandate was due to end on Sunday, and France had to revise the text several times after objections from Congo and other members.</p><p>Hours earlier, fighters of the CODECO militia attacked the trading centre of Largu in Ituri province, according to the Congolese news site Actualite.cd. A local civil society leader said more than ten people were killed, among them women and children. He called the figure provisional.</p><p>The fighting is also slowing the response to Ebola in the east. World Health Organization chief Tedros Adhanom Ghebreyesus, who is in Congo, called for an end to the conflict, Al Jazeera reported on Friday. Doctors Without Borders said its treatment centre in Beni had been attacked for the third time in 40 days.</p><h2>Iran warns ships moving oil off the Gulf coast</h2><p>Iran’s Revolutionary Guards said on Friday that two tankers were on fire in the Strait of Hormuz, according to Al Jazeera. The claim came a day after at least eight tankers were hit across the region, the most in one day since the war began in February.</p><p>The Guards’ navy said vessels that pass crude from ship to ship without permission would be watched more closely. Foreign Minister Abbas Araghchi said any deal with Washington must protect Iran’s interests and prevent another war. Qatar says it is still mediating.</p><p>Brent crude traded at about $89.54 a barrel early on Friday. The National said oil was on course for a weekly gain of about 5 per cent.</p><h2>Philippine Senate removes Vice President Duterte</h2><p>Philippine senators convicted Vice President Sara Duterte this week in an impeachment trial over unexplained wealth. Fifteen of the 20 senators present voted against her. She loses her post and is barred for life from public office, which ends her plan to run for president in 2028.</p><p>Prosecutors said she failed to declare more than 817 million pesos. Duterte denies wrongdoing and calls the case political persecution. President Ferdinand Marcos said he would name a new vice president within days.</p><h2>EU fines TikTok €1.91 billion</h2><p>The European Union has fined TikTok €1.91 billion, saying features of the app are designed to be addictive. The penalty was issued under the bloc’s Digital Services Act. TikTok disputes the findings and says it will appeal. It has until the end of May to present a plan to fix the problems.</p><p>EU governments also agreed a new round of sanctions on Russia. It covers 63 more financial institutions and 74 more ships accused of helping Moscow get around limits on its oil trade.</p><h2>Japan lifts interest rates to a 31-year high</h2><p>The Bank of Japan raised its main interest rate to 1.5 per cent on Friday, the highest in 31 years, by seven votes to two. The European Central Bank had moved its own rate up to 2.75 per cent on Thursday, while the Bank of England held at 4 per cent.</p>",
-      "sources": [
-        {
-          "outlet": "Anadolu Agency",
-          "title": "UN Security Council renews mandate of peacekeeping mission in DR Congo for another year",
-          "url": "https://aa.com.tr/en/africa/un-security-council-renews-mandate-of-peacekeeping-mission-in-dr-congo-for-another-year/4164286",
-          "date": "2026-12-18"
-        },
-        {
-          "outlet": "DNE Africa",
-          "title": "Africa news today, 18 Dec: UN votes on DR Congo mission",
-          "url": "https://africa.dailynewsegypt.com/africa-news-today-drc-cote-divoire/",
-          "date": "2026-12-18"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "WHO chief urges end to conflict complicating Congo's bid to beat Ebola",
-          "url": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola",
-          "date": "2026-12-18"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Iran war live: IRGC says 2 tankers on fire in Hormuz, Houthis hit Jazan",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll",
-          "date": "2026-12-18"
-        },
-        {
-          "outlet": "The National",
-          "title": "Oil prices on pace for 5 per cent weekly gain as Iran escalates Hormuz attacks",
-          "url": "https://www.thenationalnews.com/business/energy/2026/12/18/oil-prices-on-pace-for-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/",
-          "date": "2026-12-18"
-        },
-        {
-          "outlet": "10 Things Global News",
-          "title": "10 Things Global News - 18th December 2026",
-          "url": "https://www.10things.news/p/10-things-global-news-18th-december-8d2",
-          "date": "2026-12-18"
-        },
-        {
-          "outlet": "The Boston Report",
-          "title": "Evening Briefing, Dec. 18",
-          "url": "https://thebostonreport.com/2026/12/18/evening-briefing-december-18-2026/",
-          "date": "2026-12-18"
-        },
-        {
-          "outlet": "Meskerem",
-          "title": "Morning Brief, Friday, December 18, 2026",
-          "url": "https://meskerem.net/morning-brief-friday-december-18-2026/",
-          "date": "2026-12-18"
-        }
-      ],
-      "date": "2026-12-19T00:20:16Z",
-      "id": "2026-12-19-world-roundup-un-keeps-congo-peacekeepers-for-a",
-      "image": "images/2026-12-19-world-roundup-un-keeps-congo-peacekeepers-for-a.jpg",
-      "image_alt": "KASS-mtv news graphic: World roundup: UN keeps Congo peacekeepers for a year; Philippines ousts Duterte"
-    },
-    {
-      "title": "Europe sends 15% more money to Kenya as North America's share slips to 51%",
-      "slug": "kenya-remittances-europe-up-15-percent-north-america-share-51",
-      "category": "Diaspora",
-      "tags": [
-        "Remittances",
-        "Central Bank of Kenya",
-        "Europe",
-        "North America"
-      ],
-      "key_points": [
-        "Money sent to Kenya from Europe reached $884 million in January to October, up 15.4 per cent.",
-        "North America sent $2.14 billion, down 12.7 per cent, and its share fell from 58.2 to 51 per cent.",
-        "The Central Bank of Kenya expects $5.06 billion in total for 2026, just above last year's record.",
-        "No November figures had been found by Saturday."
-      ],
-      "content": "<p>Money sent to Kenya from Europe rose 15.4 per cent in the first ten months of 2026, covering part of a steep fall from the United States and Canada, according to an analysis of Central Bank of Kenya (CBK) data published this week.</p><p>Europe sent $884 million between January and October, up from $766 million in the same months of 2025, Daily News Egypt’s Africa desk calculated from the bank’s monthly figures. North America sent $2.14 billion, down from about $2.45 billion.</p><p>North America is still the biggest source, with 51 per cent of the total. A year ago its share was 58.2 per cent.</p><h2>Where the money came from, January to October</h2><ul><li><strong>North America:</strong> $2.14 billion, down 12.7 per cent</li><li><strong>Europe:</strong> $884 million, up 15.4 per cent</li><li><strong>Rest of the world:</strong> $1.17 billion, up 18.1 per cent</li></ul><p>The regional numbers are the outlet’s own sums. KASS-mtv could not open the bank’s regional table to check them one by one, but together they come close to the CBK’s published total of $4.199 billion for the ten months. That total is 0.3 per cent below last year’s $4.213 billion.</p><h2>Europe’s steady climb</h2><p>Transfers from Europe have grown every year in the series: $629 million in the first ten months of 2023, $715 million in 2024 and $766 million in 2025. The increase this year, about $118 million, is the largest of the three.</p><p>The rest of the world, a group that includes the Gulf states, had dipped in 2025. It sent $150 million in October alone, up from $125 million in September.</p><h2>What the CBK says</h2><p>In papers prepared for its December monetary policy meeting, the CBK put the slowdown down mainly to lower inflows from the US and Saudi Arabia. It did not say why those two had dropped. The analysis noted that the data cannot show whether fewer people are sending, whether each is sending less, or whether money is travelling by other routes.</p><p>The bank said inflows were still holding up because Kenya now has more source countries and because of government policies to send skilled workers abroad.</p><h2>A close finish to the year</h2><p>October brought in $430.5 million, 1.9 per cent less than in October 2025. Over the 12 months to October the total was $5.023 billion, down from $5.082 billion.</p><p>The CBK projects $5.063 billion for the whole of 2026, slightly above the $5.037 billion received in 2025, and $5.215 billion for 2027. With $4.199 billion in by the end of October, Kenyans abroad would need to send about $864 million in November and December to reach this year’s figure. That is $432 million a month, a little more than October’s amount.</p><p>The bank’s newest source-by-source file covers October. Its exchange rate on Friday, December 18, was Sh130.49 to the dollar, Sh139.61 to the euro and Sh166.13 to the pound. The Monetary Policy Committee meets again in February 2027.</p>",
-      "sources": [
-        {
-          "outlet": "Daily News Egypt (Africa)",
-          "title": "Kenya diaspora remittances: North American flows fall 12.7%",
-          "url": "https://africa.dailynewsegypt.com/kenya-diaspora-remittances-north-america/",
-          "date": "2026-12-16"
-        },
-        {
-          "outlet": "Central Bank of Kenya",
-          "title": "Monetary Policy Committee Meeting: Background Data",
-          "url": "https://centralbank.go.ke/wp-content/uploads/comm_12750/Monetary-Policy-Committee-Meeting-Background-Data-December-10-2026.pdf",
-          "date": "2026-12-10"
-        },
-        {
-          "outlet": "Central Bank of Kenya",
-          "title": "Diaspora Remittances",
-          "url": "https://www.centralbank.go.ke/diaspora-remittances/",
-          "date": "2026-12-18"
-        },
-        {
-          "outlet": "People Daily",
-          "title": "Central Bank reveals amount Kenyans abroad sent home as diaspora remittances fall",
-          "url": "https://peopledaily.digital/business/central-bank-reveals-amount-kenyans-abroad-sent-home-as-diaspora-remittances-fall",
-          "date": "2026-11-14"
-        }
-      ],
-      "date": "2026-12-19T00:20:16Z",
-      "id": "2026-12-19-europe-sends-15-more-money-to-kenya-as",
-      "image": "images/2026-12-19-europe-sends-15-more-money-to-kenya-as.jpg",
-      "image_alt": "KASS-mtv news graphic: Europe sends 15% more money to Kenya as North America's share slips to 51%"
-    },
-    {
-      "title": "Court gives IEBC 12 months to write election technology policy, spares 2027 vote",
-      "slug": "court-iebc-12-months-election-technology-policy-omerikwa-ceo",
-      "category": "Politics",
-      "tags": [
-        "IEBC",
-        "Okiya Omtatah",
-        "High Court",
-        "Anthony Omerikwa",
-        "2027 election"
-      ],
-      "key_points": [
-        "The High Court ordered the IEBC on Friday to publish a policy on technology in voting, counting and tallying within 12 months.",
-        "The judges refused Senator Okiya Omtatah's request to scrap manual voting and said the August 2027 election goes ahead under current law.",
-        "The IEBC named NACADA chief executive Anthony Omerikwa as its new Commission Secretary and CEO the same day.",
-        "President Ruto told the opposition to leave the IEBC alone and pick a presidential candidate."
-      ],
-      "content": "<p>The High Court ordered the electoral commission on Friday, December 18, to write and publish a policy on using technology in voting, counting and tallying within 12 months, but said next year’s general election will go ahead under the law as it stands.</p><p>The case was brought by Busia Senator Okiya Omtatah, who wanted the Independent Electoral and Boundaries Commission (IEBC) to move at once to a fully electronic system. Voters are now registered and identified electronically, but they mark paper ballots that are counted by hand.</p><h2>Manual voting stays</h2><p>Justices Jairus Ngaah, Anthony Ndung’u and Tabitha Wanyama declined to abolish manual voting. They held that it is “not unconstitutional in itself”, The Standard reported. The Constitution does not name a voting method, they said. It asks that whichever one is used be simple, accurate, verifiable, secure, accountable and transparent.</p><p>The bench still found the IEBC at fault. It said the commission had failed in its legal duty to develop a policy on the gradual use of technology, and had shown the court no document that considered extending technology to voting or counting.</p><p>The finding does not undo any past election, the judges said. Changing the voting method for August 2027 at this stage would be neither lawful nor responsible, in their view.</p><h2>What the IEBC must deliver</h2><ul><li>A published policy within 12 months, after public participation</li><li>Draft regulations to Parliament within six months of the policy</li><li>A compliance report to the court every six months</li></ul><p>The policy must protect the secrecy of the ballot and give each voter’s choice a record that can be checked against the electronic count. Systems have to be independently tested and certified, and the policy must cater for voters with disabilities.</p><h2>Omerikwa takes over the secretariat</h2><p>The IEBC also named its new Commission Secretary and chief executive on Friday. Anthony Opare Omerikwa moves from NACADA, the national agency against alcohol and drug abuse, where he was chief executive.</p><p>IEBC chairperson Erastus Ethekon announced the appointment. KBC said Omerikwa came out top of a shortlist of nine and fills a post left vacant in February by Hussein Marjan. He will run the secretariat and act as accounting officer. He holds a doctorate from the University of Georgia in the United States. The reports did not give his starting date.</p><h2>Ruto and Gachagua trade warnings</h2><p>The ruling landed in the middle of a dispute over the IEBC’s choice of South Korean firm Miru Systems as preferred bidder for the 2027 election system. Former Deputy President Rigathi Gachagua has threatened street protests in January to force the commission to drop the company. Wiper leader Kalonzo Musyoka says the contract concerns the system that will identify voters and send results.</p><p>President William Ruto, touring Nyandarua, Kiambu and Nakuru counties on Friday, said nobody would be allowed to threaten the commission. He said the opposition was attacking the IEBC because it had failed to agree on a presidential candidate.</p><p>Deputy President Kithure Kindiki said anyone unhappy with the tender should go to the procurement regulator. Voter registration resumes on January 11, and the election is set for August 10, 2027.</p>",
-      "sources": [
-        {
-          "outlet": "The Standard",
-          "title": "Court rejects bid to scrap IEBC's 2027 manual voting, orders technology reforms",
-          "url": "https://www.standardmedia.co.ke/politics/article/2001564535/court-rejects-bid-to-scrap-iebc-s-2027-manual-voting-orders-technology-reforms",
-          "date": "2026-12-18"
-        },
-        {
-          "outlet": "Citizen Digital",
-          "title": "Court orders IEBC to develop policy on electronic voting, vote counting and tallying",
-          "url": "https://citizen.digital/article/court-orders-iebc-to-develop-policy-on-electronic-voting-vote-counting-and-tallying-n395841",
-          "date": "2026-12-18"
-        },
-        {
-          "outlet": "KBC",
-          "title": "IEBC appoints NACADA CEO Omerikwa as new commission secretary",
-          "url": "https://www.kbc.co.ke/iebc-appoints-nacada-ceo-omerikwa-as-new-commission-secretary/",
-          "date": "2026-12-18"
-        },
-        {
-          "outlet": "The Star",
-          "title": "IEBC appoints NACADA boss Omerikwa as commission CEO",
-          "url": "https://www.the-star.co.ke/news/2026-12-18-iebc-appoints-nacada-boss-omerikwa-as-commission-ceo",
-          "date": "2026-12-18"
-        },
-        {
-          "outlet": "The Star",
-          "title": "Ruto, Kindiki challenge opposition to settle on 2027 flagbearer, leave IEBC alone",
-          "url": "https://www.the-star.co.ke/news/2026-12-18-ruto-kindiki-challenge-opposition-to-settle-on-2027-flagbearer-leave-iebc-alone",
-          "date": "2026-12-18"
-        },
-        {
-          "outlet": "The Mt Kenya Times",
-          "title": "Ruto defends IEBC as opposition threatens 2027 poll protests",
-          "url": "https://mountkenyatimes.co.ke/ruto-iebc-opposition-2027-election-technology/",
-          "date": "2026-12-18"
-        }
-      ],
-      "date": "2026-12-19T00:20:16Z",
-      "id": "2026-12-19-court-gives-iebc-12-months-to-write-election",
-      "image": "images/2026-12-19-court-gives-iebc-12-months-to-write-election.jpg",
-      "image_alt": "KASS-mtv news graphic: Court gives IEBC 12 months to write election technology policy, spares 2027 vote"
-    },
-    {
-      "title": "South Africa roundup: MPs want Meyer recalled from US; ConCourt backs ANC lists",
-      "slug": "south-africa-roundup-meyer-recall-concourt-anc-lists",
-      "category": "News",
-      "tags": [
-        "South Africa",
-        "Roelf Meyer",
-        "Ronald Lamola",
-        "ANC",
-        "Constitutional Court"
-      ],
-      "key_points": [
-        "MPs called for ambassador Roelf Meyer to be recalled from Washington over an unapproved minerals offer to the US.",
-        "The Constitutional Court ruled on Friday that the IEC's 'submit as final' button was not a legal requirement for candidate lists.",
-        "Foreign minister Ronald Lamola faulted Kenya and Nigeria for not raising South Africa's exclusion from the G20 summit.",
-        "Household credit growth reached 5.5% in October, the Reserve Bank said."
-      ],
-      "content": "<h2>MPs call for Meyer's recall over minerals offer</h2><p>Members of three parliamentary committees met on Thursday over a document that South Africa's ambassador to the US, Roelf Meyer, sent to Washington without approval. Several called for him to be recalled.</p><p>The paper reportedly offered the US first call on South African chrome, manganese, vanadium and platinum-group metals. South Africa would in return commit to buying up to 3 million tonnes of American gas a year for 20 years, The National reported.</p><p>EFF MP Natasha Ntlangwini said Meyer should already have been recalled, and MK MPs demanded that he be fired. The DA has defended him, EWN reported.</p><p>International Relations Minister Ronald Lamola told Parliament in writing that the government had not endorsed the proposal and that it bound no one. He said he had spoken to Meyer, who promised to follow procedure in future. Meyer has described the document as a “non-paper”, an informal discussion text.</p><h2>ConCourt explains ruling on ANC candidate lists</h2><p>The Constitutional Court ruled on Friday that the ANC had met the legal steps for naming its candidates in last month's municipal elections, even though it did not click a “submit as final” button on the electoral commission's website.</p><p>Justice Rammaka Mothopo, writing for the majority, said the button was there for the commission's convenience and was not required by law. Three weeks before the vote the court had ordered the IEC to put 181 ANC candidates back on the ballot. The case affected lists in six municipalities, EWN reported. The judgment gives the reasons for that order.</p><h2>Lamola faults Kenya and Nigeria over G20</h2><p>Lamola criticised Kenya and Nigeria for not speaking up about South Africa's exclusion from this week's G20 summit in Miami, the BBC reported. Presidents William Ruto and Bola Tinubu attended as guests of the United States.</p><p>Lamola said he welcomed their presence, but that it would have been important for guest countries to raise the matter. US President Donald Trump left South Africa out after accusing it of failing to protect its white minority, a claim Pretoria rejects.</p><p>For Kenyans: Foreign Affairs Principal Secretary Korir Sing'Oei told the BBC it would have been “discourteous” for Kenya to raise the issue with its host.</p><h2>Households borrow more</h2><p>Credit to South African households grew by 5.5% in October, up from 4.1% in January and the fastest pace in more than two years, according to the Reserve Bank's latest quarterly bulletin.</p><p>Household debt stood at 56.5% of disposable income in the third quarter, slightly below the 56.6% recorded before. The cost of servicing it stayed at 7.7% of income.</p>",
-      "sources": [
-        {
-          "outlet": "EWN",
-          "title": "MPs demand recall of US ambassador Roelf Meyer over 'unmandated' minerals offer",
-          "url": "https://www.ewn.co.za/2026/12/17/mps-demand-recall-of-us-ambassador-roelf-meyer-over-unmandated-minerals-offer",
-          "date": "2026-12-17"
-        },
-        {
-          "outlet": "The National",
-          "title": "Lamola moves to rein in Meyer over US minerals proposal",
-          "url": "https://thenational.co.za/news/2026-12-18-lamola-moves-to-rein-in-meyer-over-us-minerals-proposal/",
-          "date": "2026-12-18"
-        },
-        {
-          "outlet": "EWN",
-          "title": "ANC candidates list battle: ConCourt rules 'submit as final' button not legally required",
-          "url": "https://www.ewn.co.za/2026/12/18/anc-candidates-list-battle-concourt-rules-submit-as-final-button-not-legally-required",
-          "date": "2026-12-18"
-        },
-        {
-          "outlet": "allAfrica",
-          "title": "ConCourt to Clarify ANC Candidates List Ruling - South African News Briefs",
-          "url": "https://allafrica.com/stories/202612180132.html",
-          "date": "2026-12-18"
-        },
-        {
-          "outlet": "BBC via Citi Newsroom",
-          "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
-          "url": "https://www.citinewsroom.com/2026/12/south-africa-criticises-nigeria-and-kenya-over-silence-at-g20-exclusion/",
-          "date": "2026-12-18"
-        },
-        {
-          "outlet": "EWN",
-          "title": "SA households taking on more debt as credit growth accelerates: SARB",
-          "url": "https://www.ewn.co.za/2026/12/17/sa-household-taking-on-more-debt-as-credit-growth-accelerates-sarb",
-          "date": "2026-12-17"
-        }
-      ],
-      "date": "2026-12-18T12:43:18Z",
-      "id": "2026-12-18-south-africa-roundup-mps-want-meyer-recalled-from",
-      "image": "images/2026-12-18-south-africa-roundup-mps-want-meyer-recalled-from.jpg",
-      "image_alt": "KASS-mtv news graphic: South Africa roundup: MPs want Meyer recalled from US; ConCourt backs ANC lists"
-    },
-    {
-      "title": "US citizenship form now asks for five years of social media usernames",
-      "slug": "us-citizenship-form-n-400-social-media-usernames",
-      "category": "Immigration",
-      "tags": [
-        "USCIS",
-        "N-400",
-        "US citizenship",
-        "Green card",
-        "Social media"
-      ],
-      "key_points": [
-        "USCIS released a new edition of Form N-400 on December 17 that asks for social media usernames used in the past five years.",
-        "From January 19, 2027, only the edition dated 01/30/26 will be accepted.",
-        "USCIS says it will not deny an application only because the social media field is blank, but missing details can cause delays.",
-        "The order to open the 2027 green card lottery by December 31 is under appeal at the Ninth Circuit."
-      ],
-      "content": "<p>Green card holders applying for US citizenship will have to list the social media usernames they have used in the past five years, under a new version of Form N-400 released on Thursday, December 17.</p><p>US Citizenship and Immigration Services (USCIS) names Facebook, X and Instagram among the platforms covered. The form also asks for more identity and background details, according to immigration firm Envoy Global.</p><h2>The January 19 cut-off</h2><p>The new form carries the edition date 01/30/26. Starting January 19, 2027, USCIS will accept only that edition. It will reject older versions filed online or postmarked on or after that day.</p><p>Until then, both the old and new editions are accepted, Immigration Analytics reported. The edition date is printed at the bottom of each page. The reports on the new form do not say whether people with citizenship cases already pending will be asked for their usernames.</p><h2>How officers will use the usernames</h2><p>USCIS says officers will look only at content that is open to the public, and that only staff with special training and certification may do the checks.</p><p>The agency also says it will not automatically reject or deny a case just because the social media field is empty. It warns that missing information can slow a case or lead to further review, and applicants must still give complete and accurate answers.</p><p>Civil liberties groups including the Brennan Center, the Knight First Amendment Institute and the Electronic Frontier Foundation objected to the plan when it was open for public comment, Mwakilishi reported.</p><h2>Other forms are next</h2><p>The N-400 is the first USCIS benefit form to ask for usernames from every applicant, according to Immigration Analytics. A September 2025 notice covered nine forms in all, and the rest are expected to follow. No dates have been given. The agency estimates that about 909,700 people file the N-400 each year.</p><p>The change follows an executive order on vetting that President Donald Trump signed on January 20, 2025.</p><p>Anyone unsure how to answer, for example about old or shared accounts, should ask an immigration lawyer or accredited representative before filing.</p><h2>Green card lottery order goes to appeal</h2><p>The government has appealed the December 14 order by Judge Jinsook Ohta in San Diego that told the State Department to open the 2027 Diversity Visa lottery by December 31. The Ninth Circuit opened the case on December 15.</p><p>Immigration Analytics reported that the government has also asked the appeals court for an emergency stay and wants an answer by December 22. The Kenya Times, writing on Friday, said the request was still to be filed. Both said no court had paused the order, and that registration had not opened.</p>",
-      "sources": [
-        {
-          "outlet": "Envoy Global",
-          "title": "USCIS Updates Form N-400 to Require Social Media Information",
-          "url": "https://www.envoyglobal.com/news-alert/uscis-updates-form-n-400-to-require-social-media-information/",
-          "date": "2026-12-17"
-        },
-        {
-          "outlet": "Immigration Analytics",
-          "title": "N-400 Social Media Handles: USCIS Adds Five-Year Question",
-          "url": "https://immigration-analytics.com/2026/12/17/n-400-social-media-handles/",
-          "date": "2026-12-17"
-        },
-        {
-          "outlet": "Mwakilishi",
-          "title": "Filing for US Citizenship? USCIS to Now Require Five Years of Social Media Usernames on Form N-400",
-          "url": "https://mwakilishi.com/news/2026-12-17/filing-for-us-citizenship-uscis-to-now-require-five-years-of-social-media-usernames",
-          "date": "2026-12-17"
-        },
-        {
-          "outlet": "Shihab Burke",
-          "title": "Form N-400 Social Media Question: New Edition Required Jan. 19",
-          "url": "https://immigrationvisaattorney.com/form-n-400-social-media/",
-          "date": "2026-12-17"
-        },
-        {
-          "outlet": "Immigration Analytics",
-          "title": "DV-2027 Lottery Order Appealed to Ninth Circuit as Dec. 28 Deadline Nears",
-          "url": "https://immigration-analytics.com/2026/12/17/dv-2027-lottery-appeal-ninth-circuit",
-          "date": "2026-12-17"
-        },
-        {
-          "outlet": "The Kenya Times",
-          "title": "US Green Card Lottery 2027: Foreign Applicants Face Fresh Uncertainty",
-          "url": "https://thekenyatimes.com/diaspora-news/kenyans-eyeing-us-green-card-lottery-face-new-hurdle-as-trump-makes-fresh-move/",
-          "date": "2026-12-18"
-        }
-      ],
-      "date": "2026-12-18T12:43:09Z",
-      "id": "2026-12-18-us-citizenship-form-now-asks-for-five-years",
-      "image": "images/2026-12-18-us-citizenship-form-now-asks-for-five-years.jpg",
-      "image_alt": "KASS-mtv news graphic: US citizenship form now asks for five years of social media usernames"
-    },
-    {
-      "title": "Minnesota woman Angela Maiko found dead in Nairobi days after flying home",
-      "slug": "angela-maiko-minnesota-kenyan-found-dead-nairobi",
-      "category": "Community",
-      "tags": [
-        "Angela Maiko",
-        "Minnesota",
-        "Nairobi",
-        "Kenyans in the US"
-      ],
-      "key_points": [
-        "Angela Maiko, 60, a Kenyan-American from Minnesota, was found dead in a short-stay apartment in Nairobi's Spring Valley area.",
-        "She had arrived on December 9 to deal with her late father's estate.",
-        "Her nephew reported her missing on December 13 after four days without contact.",
-        "Police are investigating. A post-mortem was set for December 17 and no cause of death has been reported."
-      ],
-      "content": "<p>Police in Nairobi are investigating the death of Angela Maiko, a 60-year-old Kenyan-American from Minnesota, who was found in a locked short-stay apartment days after she flew home to settle family matters.</p><p>Maiko arrived in Kenya on December 9, Mwakilishi reported. She had travelled to follow up on succession matters over property left by her late father, Francis Beda Maiko, the founding director of the Kenya Bureau of Standards.</p><h2>Four days without contact</h2><p>She checked into a rented unit in the Spring Valley area of Nairobi and phoned relatives to arrange a meeting the next day, December 10. She did not turn up, and calls to her phone went unanswered for the next four days.</p><p>On December 13 her nephew, Joshua Maiko, reported her missing at Spring Valley Police Station. The building's managers said no one had seen her leave since she checked in, and that she had received no visitors.</p><p>Officers forced their way into the apartment, which was locked from the inside. They found her body on the bed. Her clothes and belongings had not been disturbed, according to Mwakilishi's account of the police report.</p><h2>Post-mortem to establish the cause</h2><p>Detectives opened an inquiry and asked for a post-mortem examination, which was scheduled for Thursday, December 17. The result had not been reported by Friday, and police have not given a cause of death.</p><p>Diaspora Messenger said the community was in mourning. The site urged people who travel home alone to stay in regular touch with their families.</p><h2>The family and the estate</h2><p>Francis Beda Maiko led the standards bureau, known as KEBS, when it was set up. Angela Maiko's brother was George Onchera Maiko. The reports do not say how far the succession process had gone or name any other party to it.</p><p>The reports carried no funeral or memorial plans by Friday.</p>",
-      "sources": [
-        {
-          "outlet": "Mwakilishi",
-          "title": "Kenyan-American Woman Found Dead in Locked Nairobi Apartment Four Days After Arrival",
-          "url": "https://mwakilishi.com/news/2026-12-18/kenyan-american-woman-found-dead-in-locked-nairobi-apartment-four-days-after",
-          "date": "2026-12-18"
-        },
-        {
-          "outlet": "Mwakilishi",
-          "title": "Minnesota-Based Kenyan Woman Angela Maiko Found Dead Inside Locked Nairobi Apartment",
-          "url": "https://mwakilishi.com/news/2026-12-18/minnesota-based-kenyan-woman-angela-maiko-found-dead-inside-locked-nairobi-apartment",
-          "date": "2026-12-18"
-        },
-        {
-          "outlet": "Diaspora Messenger",
-          "title": "Missing Kenyan-US Woman Found Dead in Nairobi Apartment",
-          "url": "https://diasporamessenger.com/2026/12/missing-kenyan-us-woman-found-dead-in-nairobi-apartment/",
-          "date": "2026-12-17"
-        },
-        {
-          "outlet": "Nation",
-          "title": "Missing for four days: Kenyan-US woman found dead in Spring Valley apartment",
-          "url": "https://nation.africa/kenya/news/diaspora/missing-for-four-days-kenyan-us-woman-found-dead-in-spring-valley-apartment-11252570",
-          "date": "2026-12-17"
-        }
-      ],
-      "date": "2026-12-18T12:43:09Z",
-      "id": "2026-12-18-minnesota-woman-angela-maiko-found-dead-in-nairobi",
-      "image": "images/2026-12-18-minnesota-woman-angela-maiko-found-dead-in-nairobi.jpg",
-      "image_alt": "KASS-mtv news graphic: Minnesota woman Angela Maiko found dead in Nairobi days after flying home"
-    },
-    {
-      "title": "UDA says Gachagua plans to reject 2027 results as he renews protest threat",
-      "slug": "uda-gachagua-reject-2027-results-january-protests-miru",
-      "category": "Politics",
-      "tags": [
-        "Rigathi Gachagua",
-        "UDA",
-        "IEBC",
-        "Miru Systems",
-        "2027 election"
-      ],
-      "key_points": [
-        "UDA secretary general Hassan Omar said on Friday that Rigathi Gachagua is preparing to reject the August 10, 2027 election results.",
-        "A day earlier Gachagua renewed his threat of January protests over the IEBC's plan to use election technology from South Korea's Miru Systems.",
-        "The IEBC has said its tender notice was not a signed contract and that losing bidders could still complain.",
-        "The next phase of voter registration opens on January 11, 2027."
-      ],
-      "content": "<p>UDA secretary general Hassan Omar accused former Deputy President Rigathi Gachagua on Friday of preparing to reject the results of the August 10, 2027 election, a day after Gachagua renewed his threat to lead street protests against the electoral commission in January.</p><p>Speaking at the ruling party's headquarters, Omar said Gachagua's attacks on the IEBC and on voter registration figures were meant to lay the ground for disputing the outcome, The Star reported. He said UDA expects President William Ruto to win a second term.</p><p>The opposition says its questions about the IEBC are aimed at a transparent and credible election.</p><h2>Gachagua's January plan</h2><p>Gachagua, who leads the Democracy for the Citizens Party (DCP), spoke at a meeting of the party's women leaders in Nairobi on Thursday. He said opposition principals would meet before the end of the year or in early January to agree on dates and activities.</p><p>He wants the IEBC to drop election technology from the South Korean firm Miru Systems and to register voters at the same pace across the country. He accused the commission of favouring areas seen as friendly to Ruto. The Star said those claims have not been independently established.</p><p>Interior Cabinet Secretary Kipchumba Murkomen has warned that security agencies are ready for any violence in January, and has dared Gachagua to lead the marches himself.</p><h2>The Miru tender</h2><p>The IEBC gave notice on November 30 that it intended to award the contract, with reports naming Miru as the choice. The system would handle biometric voter registration, voter identification and the sending of results. Voters would still mark paper ballots.</p><p>People Daily reported these bids, against an IEBC budget of Sh12 billion:</p><ul><li>Laxton: Sh10 billion</li><li>Miru Systems: Sh14 billion</li><li>Smartmatic: Sh17 billion</li></ul><p>IEBC chairperson Erastus Ethekon said earlier this month that the notice was not a signed contract, and that bidders who lost could ask for reasons or file complaints.</p><h2>Fight over the voter register</h2><p>The register released on December 15 has 25,442,749 voters. Since 2022, Mt Kenya counties have grown by 10.9 per cent to 4.93 million, The Star reported, while growth reached 29.2 per cent in Bomet and 27.9 per cent in Turkana. Gachagua calls the pattern voter suppression. Nyaribari Chache MP Zaheer Jhanda mocked him for having claimed to command 10 million Mt Kenya votes.</p><p>On Thursday the IEBC also explained why its county totals were 16,774 short of the national figure. The county list left out 9,943 voters registered abroad and 6,831 prisoners, Ethekon said. The commission has promised an independent audit of the register.</p><h2>Ruto answers Uhuru</h2><p>Ruto, on a development tour on Friday, defended the current Parliament after former President Uhuru Kenyatta called it the worst since independence. Ruto said it had passed laws on health, housing and infrastructure that earlier Parliaments did not.</p><p>The second phase of voter registration runs from January 11 to February 9, 2027.</p>",
-      "sources": [
-        {
-          "outlet": "The Star",
-          "title": "UDA claims Gachagua preparing ground to reject 2027 poll results",
-          "url": "https://www.the-star.co.ke/news/2026-12-18-uda-claims-gachagua-preparing-ground-to-reject-2027-poll-results",
-          "date": "2026-12-18"
-        },
-        {
-          "outlet": "The Star",
-          "title": "Gachagua renews January protest threat, tells Murkomen to prepare for showdown",
-          "url": "https://www.the-star.co.ke/news/2026-12-17-gachagua-renews-protest-threat-tells-murkomen-to-prepare-for-showdown",
-          "date": "2026-12-17"
-        },
-        {
-          "outlet": "The Star",
-          "title": "MP Jhanda takes on Gachagua over January anti-IEBC protest threat",
-          "url": "https://www.the-star.co.ke/news/2026-12-18-mp-jhanda-takes-on-gachagua-over-january-anti-iebc-protest-threat",
-          "date": "2026-12-18"
-        },
-        {
-          "outlet": "People Daily",
-          "title": "Gachagua-IEBC row: How 2027 election technology tender sparked January protest threat",
-          "url": "https://peopledaily.digital/inside-politics/gachagua-iebc-row-how-2027-election-technology-tender-sparked-january-protest-threat",
-          "date": "2026-12-07"
-        },
-        {
-          "outlet": "The Star",
-          "title": "IEBC explains 16,774-voter gap in national register",
-          "url": "https://www.the-star.co.ke/news/2026-12-17-iebc-explains-16774-voter-gap-in-national-register",
-          "date": "2026-12-17"
-        },
-        {
-          "outlet": "The Star",
-          "title": "Ruto to Uhuru: This is Kenya's most consequential Parliament",
-          "url": "https://www.the-star.co.ke/news/2026-12-18-ruto-to-uhuru-this-is-kenyas-most-consequential-parliament",
-          "date": "2026-12-18"
-        }
-      ],
-      "date": "2026-12-18T12:42:59Z",
-      "id": "2026-12-18-uda-says-gachagua-plans-to-reject-2027-results",
-      "image": "images/2026-12-18-uda-says-gachagua-plans-to-reject-2027-results.jpg",
-      "image_alt": "KASS-mtv news graphic: UDA says Gachagua plans to reject 2027 results as he renews protest threat"
     }
   ],
-  "updated": "2026-12-23T00:23:53Z"
+  "updated": "2026-12-24T00:21:11Z"
 }
