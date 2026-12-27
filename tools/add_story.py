@@ -25,6 +25,9 @@ Story file fields:
                Leave out for news (shows "KASS-mtv Newsroom").
   byline_title Optional. Writer's title, e.g. "CEO, KASS MTV USA".
   breaking     Optional. true only for real breaking news (shows in the red strip).
+  cartoon      Optional. true for the daily KASS-mtv cartoon (category Opinion).
+  picture      Cartoon only: the cartoon made by tools/make_cartoon.py, e.g.
+               images/2026-12-27-cartoon.png. Used instead of a news picture.
   id           Optional. Made from the date and headline if missing.
   date         Optional. ISO time. Now (UTC) if missing.
 """
@@ -74,8 +77,15 @@ def check(story):
             fail("content uses a tag that is not allowed: <%s>" % tag)
     text = html.unescape(re.sub(r"<[^>]+>", " ", body))
     words = len(text.split())
-    if not 200 <= words <= 900:
-        fail("story should be 200-900 words (it has %d)" % words)
+    low = 60 if story.get("cartoon") else 200
+    if not low <= words <= 900:
+        fail("story should be %d-900 words (it has %d)" % (low, words))
+    if story.get("cartoon"):
+        if story["category"] != "Opinion":
+            fail("a cartoon must have category Opinion")
+        pic = str(story.get("picture") or "")
+        if not re.fullmatch(r"images/[a-z0-9-]+\.(png|jpg)", pic) or not os.path.exists(os.path.join(ROOT, pic)):
+            fail("a cartoon needs picture: images/<name>.png made by tools/make_cartoon.py")
 
     srcs = story.get("sources") or []
     good = [s for s in srcs if isinstance(s, dict) and str(s.get("url", "")).startswith(("https://", "http://")) and s.get("title")]
@@ -96,10 +106,14 @@ def main(path):
     story["id"] = story.get("id") or day + "-" + slugify(story["title"])
     story["id"] = re.sub(r"[^a-z0-9-]", "", story["id"].lower())[:90]
 
-    image_rel = "images/%s.jpg" % story["id"]
-    make(story["title"], story["category"], day, os.path.join(ROOT, image_rel))
+    if story.get("cartoon"):
+        image_rel = story.pop("picture")
+        story.setdefault("image_alt", "KASS-mtv cartoon: " + story["title"])
+    else:
+        image_rel = "images/%s.jpg" % story["id"]
+        make(story["title"], story["category"], day, os.path.join(ROOT, image_rel))
+        story.setdefault("image_alt", "KASS-mtv news graphic: " + story["title"])
     story["image"] = image_rel
-    story.setdefault("image_alt", "KASS-mtv news graphic: " + story["title"])
 
     feed_path = os.path.join(ROOT, "feed.json")
     feed = {"version": 1, "stories": []}
