@@ -26,6 +26,8 @@ Story file fields:
   byline_title Optional. Writer's title, e.g. "CEO, KASS MTV USA".
   breaking     Optional. true only for real breaking news (shows in the red strip).
   cartoon      Optional. true for the daily KASS-mtv cartoon (category Opinion).
+  feature      Optional. true for regular extras (Bei ya Leo, Week in review, Sunday quiz,
+               Mkenya wa Wiki). They go on the website but not on the daily WhatsApp picture.
   picture      Cartoon only: the cartoon made by tools/make_cartoon.py, e.g.
                images/2026-12-27-cartoon.png. Used instead of a news picture.
   id           Optional. Made from the date and headline if missing.
@@ -46,7 +48,7 @@ sys.path.insert(0, HERE)
 from make_card import make  # noqa: E402
 
 ALLOWED_TAGS = {"p", "h2", "h3", "ul", "ol", "li", "strong", "em", "b", "i", "a", "blockquote", "br"}
-CATEGORIES = {"diaspora voice", "opinion", "politics", "diaspora", "immigration", "community", "business", "development", "sports", "technology", "news"}
+CATEGORIES = {"diaspora voice", "opinion", "quiz", "politics", "diaspora", "immigration", "community", "business", "development", "sports", "technology", "news"}
 
 
 def fail(msg):
@@ -77,7 +79,7 @@ def check(story):
             fail("content uses a tag that is not allowed: <%s>" % tag)
     text = html.unescape(re.sub(r"<[^>]+>", " ", body))
     words = len(text.split())
-    low = 60 if story.get("cartoon") else 200
+    low = 60 if story.get("cartoon") else 100 if story.get("feature") else 200
     if not low <= words <= 900:
         fail("story should be %d-900 words (it has %d)" % (low, words))
     if story.get("cartoon"):

@@ -40,6 +40,7 @@ CATEGORY_COLOURS = {
     "community": ((236, 72, 153), WHITE),
     "opinion": ((250, 204, 21), (26, 20, 0)),
     "diaspora voice": ((250, 204, 21), (26, 20, 0)),
+    "quiz": ((132, 204, 22), (12, 24, 0)),
 }
 
 

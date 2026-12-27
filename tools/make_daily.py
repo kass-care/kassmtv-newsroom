@@ -36,7 +36,7 @@ def is_sa(s):
 
 
 def pick(stories, day):
-    stories = [s for s in stories if not s.get("cartoon")]
+    stories = [s for s in stories if not s.get("cartoon") and not s.get("feature")]
     todays = [s for s in stories if str(s.get("id", "")).startswith(day)]
     chosen = todays if todays else stories
     order = ["diaspora voice", "opinion", "politics", "diaspora", "immigration", "community", "southafrica", "news", "sports"]
