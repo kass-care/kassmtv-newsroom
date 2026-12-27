@@ -325,3 +325,39 @@ def page(title, panels, fonts_dir):
 @font-face{{font-family:Archivo;src:url(file://{fonts_dir}/ArchivoBlack-Regular.ttf)}}
 @font-face{{font-family:InterB;src:url(file://{fonts_dir}/Inter-Bold.otf)}}
 body{{margin:0}}</style></head><body>{svg}</body></html>'''
+
+
+# ---------------------------------------------------------------- video tags
+# Mark pieces so tools/make_cartoon_video.py knows what to animate:
+# k-char (people walk in / Mheshimiwa rises), k-prop (drops in), k-bubble (pops in order).
+
+def _tag(fn, cls, enter=""):
+    def wrapped(*a, **k):
+        return f'<g class="{cls}" data-enter="{enter}">{fn(*a, **k)}</g>'
+    wrapped.__doc__ = fn.__doc__
+    return wrapped
+
+
+_raw_mheshimiwa = mheshimiwa
+
+
+def _standing(x, y, s=1.0, belly=1.0, mood="grin", arm="wave"):
+    legs = (f'<g transform="translate({x},{y}) scale({s})" stroke="{INK}" stroke-width="4">'
+            '<rect x="-48" y="-70" width="36" height="70" fill="#3a414d"/><rect x="12" y="-70" width="36" height="70" fill="#3a414d"/>'
+            '<path d="M-58,0 h50 M8,0 h50" stroke-width="10"/></g>')
+    return legs + _raw_mheshimiwa(x, y - 100 * s, s, belly, mood, arm)
+
+
+_standing.__doc__ = mheshimiwa_standing.__doc__
+mheshimiwa = _tag(_raw_mheshimiwa, "k-char", "rise")
+mheshimiwa_standing = _tag(_standing, "k-char", "side")
+wanjiku = _tag(wanjiku, "k-char", "side")
+child = _tag(child, "k-char", "side")
+kijana = _tag(kijana, "k-char", "side")
+ughaibuni = _tag(ughaibuni, "k-char", "side")
+sign = _tag(sign, "k-prop", "drop")
+leaflet = _tag(leaflet, "k-prop", "drop")
+money_bag = _tag(money_bag, "k-prop", "drop")
+box = _tag(box, "k-prop", "drop")
+bubble = _tag(bubble, "k-bubble", "pop")
+caption_box = _tag(caption_box, "k-bubble", "pop")

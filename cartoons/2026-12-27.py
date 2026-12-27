@@ -36,3 +36,6 @@ def rally(later):
 
 
 PANELS = [("2022", rally(False)), ("2027", rally(True))]
+
+VIDEO_LINES = ["Kampeni 2022", "Miaka 5 baadaye..."]
+VIDEO_END = ["Ahadi zile zile.", "Sufuria bado tupu."]

@@ -15,6 +15,17 @@ One cartoon a day, tied to one of the day's stories. It goes to the website as a
    to the KASS-mtv story), and sources (the linked KASS-mtv story and its main source).
 5. `python3 -I tools/add_story.py stories/YYYY-MM-DD-cartoon.json`
 
+## Video for Facebook Reels and TikTok
+
+`python3 -I tools/make_cartoon_video.py cartoons/YYYY-MM-DD.py --out /tmp/kassmtv-cartoon-reel-YYYY-MM-DD.mp4 --sheet /tmp/reel-sheet.png`
+
+Makes a tall 1080 x 1920 video (about 12-22 seconds, silent track) from the same scene:
+people walk in, Mheshimiwa rises behind his podium, signs drop in, bubbles pop up in the
+order they are drawn (so draw bubbles in the order they should be read). Open the sheet
+to check it. Optional in the scene file:
+`VIDEO_LINES = ["Kampeni 2022", "Miaka 5 baadaye..."]` (big line under each panel) and
+`VIDEO_END = ["line 1", "line 2"]` (end screen). Never commit the video.
+
 ## Scene file
 
 ```python
