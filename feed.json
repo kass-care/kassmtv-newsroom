@@ -2,6 +2,505 @@
   "version": 1,
   "stories": [
     {
+      "title": "Cartoon: Karibu nyumbani – lakini lipa kwanza",
+      "slug": "kassmtv-cartoon-karibu-nyumbani-lipa-kwanza",
+      "category": "Opinion",
+      "cartoon": true,
+      "tags": [
+        "Cartoon",
+        "Diaspora",
+        "Kenyans in America",
+        "Travel health insurance"
+      ],
+      "key_points": [
+        "At a rally, Mheshimiwa begs the diaspora to come home; at the airport, a $44 'mgeni' insurance sign waits for the family.",
+        "The cartoon is based on Kenya's visitor health insurance rule, which covers diaspora children born abroad who travel on foreign passports."
+      ],
+      "content": "<p>In the first panel, Mheshimiwa stands at a \"Diaspora Day\" podium and calls on Kenyans abroad to come home. Mkenya Ughaibuni and his child happily reply that they are coming for Christmas.</p>\n<p>In the second panel, at the airport, a sign reads \"Insurance: $44 kila mgeni\". The father asks how his own child can be a visitor at grandfather's home, the child asks \"Baba, mimi ni mgeni?\", and Mheshimiwa waves: \"Karibu sana! Lakini lipa kwanza.\"</p>\n<p>The news behind it: since October 5, 2026, non-Kenyans visiting for less than 12 months must have Kenya-approved health insurance, and diaspora families say it is catching out their children born abroad, Mwakilishi reported. Read the full story: <a href=\"https://kassmtvusa.com/kenya-visitor-health-insurance-diaspora-families-us-born-children/\">Kenya's visitor health insurance rule catches diaspora families with US-born children</a>.</p>\n<p><em>The characters are fictional. They do not stand for any real person or party.</em></p>",
+      "sources": [
+        {
+          "outlet": "KASS-mtv",
+          "title": "Kenya's visitor health insurance rule catches diaspora families with US-born children",
+          "url": "https://kassmtvusa.com/kenya-visitor-health-insurance-diaspora-families-us-born-children/",
+          "date": "2026-12-29"
+        },
+        {
+          "outlet": "Mwakilishi",
+          "title": "Mandatory Kenyan Travel Health Insurance Rules Catch Diaspora Families Off Guard",
+          "url": "https://mwakilishi.com/news/2026-12-26/mandatory-kenyan-travel-health-insurance-rules-catch-diaspora-families-off-guard",
+          "date": "2026-12-26"
+        }
+      ],
+      "date": "2026-12-29T00:24:38Z",
+      "id": "2026-12-29-cartoon-karibu-nyumbani-lakini-lipa-kwanza",
+      "image_alt": "KASS-mtv cartoon: Cartoon: Karibu nyumbani – lakini lipa kwanza",
+      "image": "images/2026-12-29-cartoon.png"
+    },
+    {
+      "title": "Bei ya Leo: Shilling at 130.05 to the dollar",
+      "slug": "bei-ya-leo-2026-12-29",
+      "category": "Business",
+      "feature": true,
+      "tags": [
+        "Bei ya Leo",
+        "Central Bank of Kenya",
+        "Kenya shilling",
+        "EPRA",
+        "Fuel prices"
+      ],
+      "key_points": [
+        "CBK's latest indicative rate, for Thursday, December 24, is KSh 130.05 to the US dollar.",
+        "The shilling gained 23 cents from the day before and 36 cents from a week earlier.",
+        "Sending $100 home: about KSh 13,005 before fees.",
+        "Nairobi pump prices until January 14: petrol KSh 223.96, diesel KSh 224.76, kerosene KSh 195.24."
+      ],
+      "content": "<p>These are the Central Bank of Kenya's (CBK) latest indicative exchange rates, for Thursday, December 24, 2026. They were the newest rates on the CBK website when we checked; Friday, December 25 and Saturday, December 26 were public holidays.</p>\n<h2>Shilling against major currencies</h2>\n<ul>\n<li>US dollar: KSh 130.05</li>\n<li>British pound: KSh 166.08</li>\n<li>Euro: KSh 138.95</li>\n<li>South African rand: KSh 7.32</li>\n</ul>\n<p>CBK does not list a rate for the Canadian dollar in its daily table.</p>\n<h2>How the dollar rate moved</h2>\n<ul>\n<li>Wednesday, December 23: KSh 130.28, so the shilling gained 23 cents in a day.</li>\n<li>Thursday, December 17: KSh 130.41, so the shilling gained 36 cents in a week.</li>\n</ul>\n<p>Sending $100 home: about KSh 13,005 before fees.</p>\n<p>CBK's weekly bulletin of December 24 said only that the shilling remained stable against major international and regional currencies, without giving a reason for the small gain.</p>\n<h2>Fuel prices in Nairobi</h2>\n<p>The Energy and Petroleum Regulatory Authority (EPRA) set these maximum pump prices for Nairobi for December 15, 2026 to January 14, 2027:</p>\n<ul>\n<li>Super petrol: KSh 223.96 a litre (down KSh 3)</li>\n<li>Diesel: KSh 224.76 a litre (down KSh 3)</li>\n<li>Kerosene: KSh 195.24 a litre (down from KSh 219.87)</li>\n</ul>\n<p>These prices run until January 14.</p>",
+      "sources": [
+        {
+          "outlet": "Central Bank of Kenya",
+          "title": "Kenya Shilling Exchange Rates",
+          "url": "https://centralbank.go.ke/exchange-rates/",
+          "date": "2026-12-24"
+        },
+        {
+          "outlet": "Central Bank of Kenya",
+          "title": "Weekly CBK Bulletin, 24 December 2026",
+          "url": "https://centralbank.go.ke/wp-content/uploads/documents/Weekly-CBK-Bulletin-24-December-2026-2.pdf",
+          "date": "2026-12-24"
+        },
+        {
+          "outlet": "Capital FM",
+          "title": "Petrol, Diesel prices drop by KSh3 in latest EPRA review",
+          "url": "https://capitalfm.africa/petrol-diesel-prices-drop-by-ksh3-in-latest-epra-review/",
+          "date": "2026-12-14"
+        },
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "EPRA Announces New Fuel Prices as Petrol Drops to Ksh223.96, Diesel to Ksh224.76",
+          "url": "https://www.kenyans.co.ke/news/130269-epra-announces-new-fuel-prices-petrol-drops-ksh22396-diesel-ksh22476",
+          "date": "2026-12-14"
+        }
+      ],
+      "date": "2026-12-29T00:23:22Z",
+      "id": "2026-12-29-bei-ya-leo-shilling-at-13005-to-the",
+      "image_alt": "KASS-mtv news graphic: Bei ya Leo: Shilling at 130.05 to the dollar",
+      "image": "images/2026-12-29-bei-ya-leo-shilling-at-13005-to-the.jpg"
+    },
+    {
+      "title": "South Africa roundup: Pretoria condemns Cuba strike as rand hits 2026 low; GBVF audit",
+      "slug": "south-africa-roundup-dirco-cuba-condemnation-rand-low-gbvf-audit",
+      "category": "News",
+      "tags": [
+        "South Africa",
+        "Dirco",
+        "Ronald Lamola",
+        "Rand",
+        "Sindisiwe Chikunga"
+      ],
+      "key_points": [
+        "Dirco called the US strike on Cuba a \"crime of aggression\" and asked for urgent UN action.",
+        "The rand fell to about R17.85–R17.90 to the dollar on Monday, its weakest level of 2026.",
+        "A government audit found 87,951 unresolved cases of serious violence against women and children.",
+        "Police say DNA tests have found no link between the killings of women in Ekurhuleni."
+      ],
+      "content": "<h2>Dirco calls US strike a \"crime of aggression\"</h2>\n<p>South Africa's Department of International Relations and Cooperation (Dirco), led by Minister Ronald Lamola, on Monday, December 28, condemned the US air strikes on Havana as an act of aggression and a \"crime of aggression\", IOL, Daily Maverick and Sunday World reported.</p>\n<p>The department said force against another country is unlawful unless the UN Security Council approves it or it is in self-defence under Article 51 of the UN Charter. It called for urgent Security Council action and a special session of the UN General Assembly, and said Washington had \"abandoned any pretence of abiding by the rule of law\", according to Sunday World.</p>\n<p>Daily Maverick reported that the ANC condemned the strike \"in the strongest possible terms\", the SACP planned peaceful protests outside US offices in South Africa, and the EFF called for fuel, food and medicine to be sent to Cuba. The Presidency had not issued its own statement by Monday evening.</p>\n<p>The comments go further than Dirco's warning to Washington last week, before the strikes.</p>\n<h2>Rand slides to weakest level this year</h2>\n<p>The rand weakened to R17.85 against the US dollar on Monday, according to Bloomberg data reported by BusinessTech, and to R17.90 in early trade according to The National, which cited Trading Economics. Both outlets said it was the currency's weakest level of 2026. The rand ended 2025 at R16.56 to the dollar.</p>\n<p>Analyst Nick Twidale of AT Global Markets warned that emerging-market currencies could swing sharply if fighting spreads. Minutes of the US Federal Reserve's last meeting are due on Wednesday.</p>\n<h2>Audit finds 87,951 unresolved GBVF cases</h2>\n<p>A government audit has found 87,951 unresolved cases of murder, attempted murder, rape and serious sexual offences against women and children, the inter-ministerial committee on gender-based violence and femicide (GBVF) said on Monday. Of these, 17,161 are still under investigation and 70,790 are before the courts, TimesLIVE and Daily Maverick reported.</p>\n<p>The briefing, chaired by Women, Youth and Persons with Disabilities Minister Sindisiwe Chikunga, reported on President Cyril Ramaphosa's four-point plan announced on September 29 after a series of killings of women in Ekurhuleni.</p>\n<p>Gauteng police commissioner Lt Gen Tommy Mthombeni said DNA and forensic tests have found no link between the Ekurhuleni cases, so a serial killer has not been confirmed. Nine people have been arrested. Daily Maverick reported that police are now looking at the deaths of 13 women.</p>\n<p>The National Prosecuting Authority is reviewing 14,398 GBVF cases that were withdrawn or struck off the court roll between 2021 and 2023, to see whether they can be reopened. Officials also said 58,099 DNA samples are past the 90-day target for results. The government and the NPA expect to give their next progress report within three months.</p>",
+      "sources": [
+        {
+          "outlet": "IOL (Cape Argus)",
+          "title": "South Africa condemns US precision strike on Havana naval shipyard as 'crime of aggression'",
+          "url": "https://iol.co.za/capeargus/news/2026-12-28-south-africa-condemns-us-precision-strike-on-havana-naval-shipyard-as-crime-of-aggression/",
+          "date": "2026-12-28"
+        },
+        {
+          "outlet": "Daily Maverick",
+          "title": "SA demands UN action as Cuban President says US wants to 'exterminate' his country",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-28-cuba-rejects-us-claims-of-weapons-threat-after-strikes/",
+          "date": "2026-12-28"
+        },
+        {
+          "outlet": "Sunday World",
+          "title": "South Africa demands urgent UN action after US attacks Cuba",
+          "url": "https://sundayworld.co.za/politics/south-africa-demands-urgent-un-action-after-us-attacks-cuba/",
+          "date": "2026-12-28"
+        },
+        {
+          "outlet": "BusinessTech (Bloomberg)",
+          "title": "Rand takes a hit as the United States launches attacks on Cuba",
+          "url": "https://businesstech.co.za/news/finance/889416/rand-takes-a-hit-as-the-united-states-launches-attacks-on-cuba/",
+          "date": "2026-12-28"
+        },
+        {
+          "outlet": "The National (SA)",
+          "title": "Rand hits year low as US strikes on Cuba rattle global markets",
+          "url": "https://thenational.co.za/news/2026-12-28-rand-hits-2026-low-as-us-strikes-on-cuba-rattle-markets/",
+          "date": "2026-12-28"
+        },
+        {
+          "outlet": "TimesLIVE",
+          "title": "87,951 GBVF cases identified under audit",
+          "url": "https://www.timeslive.co.za/news/south-africa/2026-12-28-87951-gbvf-cases-identified-under-audit/",
+          "date": "2026-12-28"
+        },
+        {
+          "outlet": "Daily Maverick",
+          "title": "Cops probe killings of 13 Ekurhuleni women, DNA link absent",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-28-police-probe-killings-of-13-ekurhuleni-women-but-dna-link-absent/",
+          "date": "2026-12-28"
+        }
+      ],
+      "date": "2026-12-29T00:23:22Z",
+      "id": "2026-12-29-south-africa-roundup-pretoria-condemns-cuba-strike-as",
+      "image_alt": "KASS-mtv news graphic: South Africa roundup: Pretoria condemns Cuba strike as rand hits 2026 low; GBVF audit",
+      "image": "images/2026-12-29-south-africa-roundup-pretoria-condemns-cuba-strike-as.jpg"
+    },
+    {
+      "title": "Kenyan-born Samuel Mwangi sworn in to Champlin City Council in Minnesota",
+      "slug": "samuel-mwangi-sworn-in-champlin-city-council-minnesota",
+      "category": "Community",
+      "tags": [
+        "Samuel Mwangi",
+        "Champlin",
+        "Minnesota",
+        "Kenyans in America"
+      ],
+      "key_points": [
+        "Samuel Mwangi took the oath of office at Champlin City Hall, Minnesota, on December 28, Mshale reported.",
+        "He won the Ward 4 seat in a November 3 special election with 1,178 votes, on his third try.",
+        "Mshale says he is the first African-born member of the council, though the city has no full record going back to 1971.",
+        "His term runs to December 31, 2028; a public ceremony is planned for January 11."
+      ],
+      "content": "<p>Samuel Mwangi, a Kenyan immigrant who has lived in Champlin, Minnesota, for nearly 25 years, was sworn in as a member of the Champlin City Council on Monday, December 28, the Minneapolis-based African news outlet Mshale reported.</p>\n<p>City Clerk Julie Tembreull gave him the oath in the council chambers at Champlin City Hall, with his wife, Anne, beside him. Champlin is a suburb north-west of Minneapolis.</p>\n<p>Mwangi takes the Ward 4 seat and will serve the rest of its term, which ends on December 31, 2028. The early oath allows him to act on city business before a public ceremonial swearing-in, which Mshale said is set for January 11, 2027, at the council's first regular meeting of the year.</p>\n<h2>Third time lucky</h2>\n<p>Mwangi won the seat in a special election on November 3, 2026, with 1,178 votes, or 41.3%, according to unofficial results reported by Mshale, Kenyans.co.ke and Mwakilishi. Lorraine Coan, who had been appointed to the seat earlier in the year, came second with 990 votes.</p>\n<p>It was his third attempt. He lost the 2020 council race to Ryan Sabas, who is now the city's mayor, and in 2024 he came within 47 votes of the Ward 4 incumbent at the time, Tim LaCroix, Mshale reported. When the seat fell vacant in March 2026, he applied for the appointment, but the council chose Coan.</p>\n<p>After his November win, Mwangi thanked his supporters online. \"Thanks for your support my community. God is Good,\" he wrote, as quoted by The Star.</p>\n<h2>A first for the city</h2>\n<p>Mshale reported that Mwangi is the first African-born person to serve on the Champlin City Council since the city took its present form in 1971. The outlet noted that the clerk knew of no earlier African-born member but that the city has no complete list of past council members going back that far.</p>\n<p>In November, Mshale said it had found no record of a Kenyan-born person being elected to a city council anywhere in the seven-county Twin Cities area.</p>\n<p>Mwangi has served for years on Champlin's Environmental Resources Commission. Kenyans.co.ke and Mwakilishi reported that he has also been executive director of the Global Fatherhood Foundation.</p>\n<h2>His plans</h2>\n<p>Mwangi told Mshale his priorities are public safety, careful management of the city's money, opportunities for young people and support for local businesses. He said he wants more residents, including older people, veterans, families and people with disabilities, to attend council meetings. \"We want them to be involved in the decision making,\" he said.</p>",
+      "sources": [
+        {
+          "outlet": "Mshale",
+          "title": "Samuel Mwangi sworn in as Champlin's first African-born council member",
+          "url": "https://mshale.com/2026/12/28/samuel-mwangi-champlin-city-council-swearing-in/",
+          "date": "2026-12-28"
+        },
+        {
+          "outlet": "Mshale",
+          "title": "Third time's the charm as Samuel Mwangi wins Champlin council seat",
+          "url": "https://mshale.com/2026/11/04/third-times-the-charm-as-samuel-mwangi-wins-champlin-council-seat/",
+          "date": "2026-11-04"
+        },
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "Kenyan-Born Politician Samuel Mwangi Wins U.S. City Council Seat",
+          "url": "https://www.kenyans.co.ke/news/129142-kenyan-born-politician-samuel-mwangi-wins-us-city-council-seat",
+          "date": "2026-11-05"
+        },
+        {
+          "outlet": "The Star",
+          "title": "Kenyan-American politician Sam Mwangi wins Minnesota council seat",
+          "url": "https://www.the-star.co.ke/news/2026-11-05-kenyan-born-politician-wins-minnesota-seat",
+          "date": "2026-11-05"
+        }
+      ],
+      "date": "2026-12-29T00:23:22Z",
+      "id": "2026-12-29-kenyan-born-samuel-mwangi-sworn-in-to-champlin-city",
+      "image_alt": "KASS-mtv news graphic: Kenyan-born Samuel Mwangi sworn in to Champlin City Council in Minnesota",
+      "image": "images/2026-12-29-kenyan-born-samuel-mwangi-sworn-in-to-champlin-city.jpg"
+    },
+    {
+      "title": "Investor green card price rises to $1.25 million from January 1",
+      "slug": "eb-5-investor-green-card-minimum-rises-january-1-2027",
+      "category": "Immigration",
+      "tags": [
+        "EB-5",
+        "USCIS",
+        "DHS",
+        "Green card",
+        "Federal Register"
+      ],
+      "key_points": [
+        "The minimum investment for an EB-5 investor green card rises from $1,050,000 to $1,250,000 on January 1, 2027.",
+        "In targeted employment areas and for infrastructure projects it rises from $800,000 to $937,500.",
+        "The new amounts apply to petitions filed on or after January 1 and stay in place until the end of 2031.",
+        "DHS published the change in the Federal Register on December 28 as an automatic inflation adjustment."
+      ],
+      "content": "<p>Foreign investors who want a US green card through the EB-5 programme will have to invest at least $1.25 million from January 1, 2027, up from $1.05 million, under a notice published by the Department of Homeland Security (DHS) on Monday, December 28.</p>\n<p>The lower amount for projects in targeted employment areas (TEAs), which are rural areas or places with high unemployment, and for infrastructure projects rises from $800,000 to $937,500.</p>\n<p>The new amounts apply to petitions filed on or after January 1, the notice says. That leaves only a few days for investors who want to file under the current figures.</p>\n<h2>How the new figure was set</h2>\n<p>The increase is automatic. The EB-5 Reform and Integrity Act of 2022 requires the minimum to be adjusted for inflation on January 1, 2027, and every five years after that.</p>\n<p>The notice, signed by Homeland Security Secretary Markwayne Mullin, says consumer prices rose by about 19.5% between January 2022 and November 2026. Applying that rise to $1,050,000 gives $1,255,004, which the law says must be rounded down to the nearest $50,000, giving $1,250,000. The TEA and infrastructure figure is set by law at 75% of the standard amount, or $937,500.</p>\n<p>The notice states that the new amounts run from January 1, 2027, through December 31, 2031. Under the five-year cycle in the law, the next change would come on January 1, 2032.</p>\n<p>The document is Federal Register notice 2026-26241 (91 FR 86220), issued by DHS and US Citizenship and Immigration Services (USCIS).</p>\n<h2>Who it affects</h2>\n<p>EB-5 is open to people of any nationality, including Kenyans and other Africans, who put money into a new US business that creates at least 10 full-time jobs for American workers. Investors apply on Form I-526, or Form I-526E if they invest through a USCIS-approved regional centre. The notice does not change either form.</p>\n<p>The notice does not say anything directly about petitions already filed. Its wording applies the new minimum only to petitions filed from January 1.</p>\n<h2>Another January deadline</h2>\n<p>From January 19, USCIS will accept only the new edition of Form N-400, the citizenship application, which asks applicants for their social media usernames.</p>\n<p>Anyone planning an EB-5 petition should check the details of their own case with an immigration lawyer or accredited representative.</p>",
+      "sources": [
+        {
+          "outlet": "Federal Register (via Justia)",
+          "title": "Adjustment of the EB-5 Minimum Investment Amounts (2026-26241)",
+          "url": "https://regulations.justia.com/regulations/fedreg/2026/12/28/2026-26241.html",
+          "date": "2026-12-28"
+        },
+        {
+          "outlet": "Federal Register",
+          "title": "Adjustment of the EB-5 Minimum Investment Amounts",
+          "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26241/adjustment-of-the-eb-5-minimum-investment-amounts",
+          "date": "2026-12-28"
+        },
+        {
+          "outlet": "KASS-mtv",
+          "title": "USCIS to accept only new citizenship form from January 19, with social media questions",
+          "url": "https://kassmtvusa.com/uscis-new-n-400-citizenship-form-january-19-social-media/",
+          "date": "2026-12-28"
+        }
+      ],
+      "date": "2026-12-29T00:23:22Z",
+      "id": "2026-12-29-investor-green-card-price-rises-to-125-million",
+      "image_alt": "KASS-mtv news graphic: Investor green card price rises to $1.25 million from January 1",
+      "image": "images/2026-12-29-investor-green-card-price-rises-to-125-million.jpg"
+    },
+    {
+      "title": "Sports roundup: Kenyans win Christmas marathon in Nigeria; City visit Everton tonight",
+      "slug": "sports-roundup-kenyans-win-ondo-marathon-city-everton-arsenal-fulham",
+      "category": "Sports",
+      "tags": [
+        "Kevin Kemboi",
+        "Harambee Stars",
+        "Premier League",
+        "Manchester City",
+        "Arsenal"
+      ],
+      "key_points": [
+        "Kenyans Kevin Kirrono Kemboi and Shabon Chepnelo won Adebayo's Christmas Marathon in Ondo City, Nigeria, on December 27.",
+        "FKF had still not named the new Harambee Stars coach by Monday; Belgian Tom Saintfiet remains the favourite.",
+        "Manchester City play at Everton on Tuesday at 12:15pm Pacific (11:15pm Kenya), four points behind leaders Arsenal.",
+        "Arsenal visit Fulham and Liverpool go to Aston Villa on Wednesday."
+      ],
+      "content": "<h2>Kenyan double in Nigeria</h2>\n<p>Kenyan runners won both races at Adebayo's Christmas Marathon in Ondo City, south-west Nigeria, on Sunday, December 27, according to Nigeria's New Telegraph newspaper.</p>\n<p>Kevin Kirrono Kemboi won the men's race and Shabon Chepnelo the women's race. Each took home N2 million in prize money. Another Kenyan, Ken Kibet Mutau, finished third among the men. Winning times were not reported.</p>\n<h2>Stars still waiting for a coach</h2>\n<p>Football Kenya Federation (FKF) had not announced a new Harambee Stars head coach by Monday, December 28, despite wide reports that Belgian Tom Saintfiet has agreed a deal.</p>\n<p>FKF president Hussein Mohammed said on December 24 that an offer had been sent and the coach would be named once he signs a contract. Kenya's High Commissioner to the UK, Manoah Esipisu, posted \"It is a Here We go\" on X on Sunday, which Kenyan media read as confirmation of Saintfiet. Kahawatungu reported that the official unveiling was still expected in the coming days.</p>\n<p>Saintfiet, 53, took The Gambia to the Africa Cup of Nations quarter-finals in 2021 and Mali to the last eight of AFCON 2025, Pulse Kenya reported. The job has been vacant since Benni McCarthy was sacked on December 1.</p>\n<h2>Premier League: busy week begins</h2>\n<p>The Premier League's next round starts on Tuesday, December 29, with Arsenal four points clear at the top after the Boxing Day games.</p>\n<ul>\n<li>Arsenal 38 points</li>\n<li>Manchester City 34</li>\n<li>Brighton 33</li>\n<li>Liverpool 30</li>\n<li>Aston Villa 28</li>\n<li>Leeds 27</li>\n</ul>\n<p>All teams have played 17 games.</p>\n<p>Tuesday's matches (times are US Pacific / Kenya):</p>\n<ul>\n<li>Tottenham v Brighton – 11:30am / 10:30pm</li>\n<li>Hull v Leeds – 11:30am / 10:30pm</li>\n<li>Everton v Manchester City – 12:15pm / 11:15pm</li>\n</ul>\n<p>Wednesday, December 30:</p>\n<ul>\n<li>Fulham v Arsenal – 11:30am / 10:30pm</li>\n<li>Manchester United v Sunderland – 11:30am / 10:30pm</li>\n<li>Newcastle v Nottingham Forest, Coventry v Brentford, Crystal Palace v Bournemouth – 11:30am / 10:30pm</li>\n<li>Aston Villa v Liverpool – 12:15pm / 11:15pm</li>\n<li>Ipswich v Chelsea – 12:15pm / 11:15pm</li>\n</ul>\n<p>Leeds host Everton in the only game on New Year's Day. Arsenal play Ipswich at home on Saturday, January 2, and Manchester City host Tottenham on Sunday, January 3.</p>\n<p>City won 2-1 at Newcastle on Boxing Day, with goals from Erling Haaland and Jérémy Doku, while Brighton climbed to third with a 4-0 win at Fulham.</p>\n<h2>AFCON 2027 venues due in January</h2>\n<p>Kenya, Uganda and Tanzania host the Africa Cup of Nations from June 19 to July 18, 2027. CAF secretary-general Samson Adamu said earlier this month that the venues for the opening match and the final are likely to be announced in January, Kenyans.co.ke reported.</p>\n<p>The Kenyan Premier League is on its festive break.</p>",
+      "sources": [
+        {
+          "outlet": "New Telegraph",
+          "title": "Kenyan Runners Kemboi, Chepnelo Win N2m Each At Adebayo's Christmas Marathon",
+          "url": "https://newtelegraphng.com/kenyan-runners-kemboi-chepnelo-win-n2m-each-at-adebayos-christmas-marathon/",
+          "date": "2026-12-28"
+        },
+        {
+          "outlet": "Kahawatungu",
+          "title": "Manoah Esipisu confirms Tom Saintfiet as Kenya's New Harambee Stars Coach on Twitter",
+          "url": "https://kahawatungu.com/manoah-esipisu-confirms-tom-saintfiet-as-kenyas-new-harambee-stars-coach-on-twitter",
+          "date": "2026-12-28"
+        },
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "FKF to Unveil New Harambee Stars Coach in Coming Days",
+          "url": "https://www.kenyans.co.ke/news/130524-fkf-unveil-new-harambee-stars-coach-coming-days-president-hussein-mohammed-confirms",
+          "date": "2026-12-24"
+        },
+        {
+          "outlet": "Pulse Kenya",
+          "title": "Harambee Stars coach: FKF reveals when McCarthy's successor will be unveiled",
+          "url": "https://www.pulse.co.ke/story/harambee-stars-coach-fkf-reveals-when-benni-mccarthys-successor-will-be-unveiled-amid-links-to-belgian-tactician-2026122420582474238",
+          "date": "2026-12-25"
+        },
+        {
+          "outlet": "Football Web Pages",
+          "title": "Premier League fixtures, 29 December",
+          "url": "https://www.footballwebpages.co.uk/premier-league/20261229",
+          "date": "2026-12-28"
+        },
+        {
+          "outlet": "Manchester City",
+          "title": "Newcastle v City Boxing Day 2026 match report",
+          "url": "https://www.mancity.com/news/mens/newcastle-v-city-boxing-day-2026-match-report-63933909",
+          "date": "2026-12-26"
+        },
+        {
+          "outlet": "Sky Sports",
+          "title": "Fulham vs Brighton report",
+          "url": "https://www.skysports.com/football/fulham-vs-brighton/report/559608",
+          "date": "2026-12-26"
+        },
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "Kenya, Tanzania and Uganda to Wait Until 2027 for AFCON Final Venue Decision",
+          "url": "https://www.kenyans.co.ke/news/129868-caf-official-gives-way-forward-afcon-final-hosts-amid-battle-between-kenya-uganda-and",
+          "date": "2026-12-02"
+        }
+      ],
+      "date": "2026-12-29T00:23:22Z",
+      "id": "2026-12-29-sports-roundup-kenyans-win-christmas-marathon-in-nigeria",
+      "image_alt": "KASS-mtv news graphic: Sports roundup: Kenyans win Christmas marathon in Nigeria; City visit Everton tonight",
+      "image": "images/2026-12-29-sports-roundup-kenyans-win-christmas-marathon-in-nigeria.jpg"
+    },
+    {
+      "title": "World roundup: UN to meet on US strikes on Cuba; Sudan calls Ethiopia an aggressor",
+      "slug": "world-roundup-un-cuba-meeting-sudan-ethiopia-aggressor-hormuz",
+      "category": "News",
+      "tags": [
+        "Cuba",
+        "UN Security Council",
+        "Sudan",
+        "Ethiopia",
+        "Strait of Hormuz"
+      ],
+      "key_points": [
+        "The UN Security Council meets on Tuesday at 7am Pacific (6pm Kenya) on the US strikes on Cuba; UN chief António Guterres condemned the attack.",
+        "Sudan declared Ethiopia an \"aggressor state\" over cross-border attacks; Ethiopia denies involvement.",
+        "Putin admitted a Russian cruise missile entered NATO member Finland, calling it unintentional.",
+        "Iran says three tankers hit mines near the Strait of Hormuz; the claim has not been verified."
+      ],
+      "content": "<h2>UN Security Council to meet on Cuba strikes</h2>\n<p>The UN Security Council will hold an emergency meeting on Tuesday, December 29, at 10am New York time (7am Pacific, 6pm Kenya) on the US air strikes on Cuba, AFP and other outlets reported. Russia and China asked for the meeting after Havana appealed for one.</p>\n<p>UN Secretary-General António Guterres condemned the strikes. \"I condemn this attack which is in violation of international law,\" he said, Al Jazeera reported. The African Union Commission expressed deep concern and solidarity with the Cuban people.</p>\n<p>US jets carried out 32 strikes on a military site at Havana's port early on Monday, according to Al Jazeera and ABC News (Australia). Cuba says one person was injured and no deaths have been reported. President Miguel Díaz-Canel said Cuba would not hold talks under \"coercion\". President Donald Trump said that if talks led by Secretary of State Marco Rubio fail, \"we're not finished\", ABC reported. CBS, citing administration sources, said no further operations are planned for now.</p>\n<p>In Washington, Senate Democratic leader Chuck Schumer said officials at a briefing could not show a direct or imminent threat from Cuba. China, Russia, Brazil, Mexico and Iran condemned the strikes, while Argentina's President Javier Milei backed them.</p>\n<h2>Sudan declares Ethiopia an \"aggressor state\"</h2>\n<p>Sudan's army-led government declared Ethiopia an \"aggressor state\" on Sunday, December 27, after fighting around the Gallabat border crossing in Gedaref state. Sudan says Rapid Support Forces (RSF) fighters crossed from Ethiopia with Ethiopian help, and it has complained to the African Union and the UN Security Council. Sudan also recalled its ambassador to Ethiopia, The Defense Post reported.</p>\n<p>Ethiopia denies that the attack came from its territory and has called for a ceasefire. Sudan's Defence Minister Hassan Daoud Kabroun said about 5,000 RSF fighters took part and that they had been pushed back, The National reported; the RSF-led coalition said it had seized the crossing. Neither claim has been independently confirmed.</p>\n<p>The International Organization for Migration said nearly 5,000 people fled Gallabat on December 25 alone. The African Union and the regional bloc IGAD called on both sides to stop fighting and avoid statements that raise tensions. The Security Council was due to be briefed on the crisis on Monday afternoon in New York.</p>\n<p>For Kenyans: the UN Assistant Secretary-General for Africa, Martin Kimani, is a Kenyan diplomat who was Kenya's ambassador to the UN from 2020 to 2024. At a Council briefing on December 21 he warned that the border area was a tinderbox, according to UN News as reported by The Rio Times.</p>\n<h2>Putin admits missile entered Finland</h2>\n<p>Russian President Vladimir Putin confirmed that a Russian Kh-101 cruise missile entered Finland last week, calling it unintentional and blaming a technical fault, Al Jazeera reported. Finnish jets shot it down. Finland's President Alexander Stubb called the incident extremely serious but said there were no grounds to think it was deliberate.</p>\n<p>Russian attacks killed at least four people in Zaporizhzhia and Zhytomyr on Monday, according to AP; Al Jazeera put the toll at eight, including four in the Kharkiv region. President Volodymyr Zelenskyy said Ukrainian intelligence shows Russia is preparing a new massive strike this week. A second holiday truce is planned for December 31 to January 2.</p>\n<h2>Iran says tankers hit mines near Hormuz</h2>\n<p>Iran's army said three oil tankers caught fire after hitting naval mines east of the Strait of Hormuz overnight into Monday, in a statement carried by the ISNA news agency. It gave no names or casualty figures, and the claim has not been independently verified. Iranian Foreign Minister Abbas Araghchi said no serious talks with Washington are under way.</p>\n<p>Brent crude traded just under $90 a barrel on Monday.</p>\n<p>For Kenyans: the Energy and Petroleum Regulatory Authority (EPRA) cut pump prices for December 15 to January 14, citing lower world prices and relative calm in the Middle East. Those prices run until January 14.</p>",
+      "sources": [
+        {
+          "outlet": "Arab News (AFP)",
+          "title": "UN Security Council to hold emergency meeting on Cuba on Tuesday at 1500 GMT: Russian mission",
+          "url": "https://www.arabnews.pk/world/un-security-council-to-hold-emergency-meeting-on-cuba-on-tuesday-at-1500-gmt-russian-mission-3011326",
+          "date": "2026-12-28"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "World reacts to US military attack on Cuba",
+          "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba",
+          "date": "2026-12-28"
+        },
+        {
+          "outlet": "ABC News (Australia)",
+          "title": "Cuba attack live updates",
+          "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794",
+          "date": "2026-12-29"
+        },
+        {
+          "outlet": "Africanews",
+          "title": "Sudan declares Ethiopia an aggressor state as thousands flee border clashes",
+          "url": "https://www.africanews.com/2026/12/28/sudan-declares-ethiopia-an-aggressor-state-as-thousands-flee-border-clashes/",
+          "date": "2026-12-28"
+        },
+        {
+          "outlet": "The Defense Post",
+          "title": "African Union, EU Urge Restraint on Ethiopia-Sudan Border",
+          "url": "https://thedefensepost.com/2026/12/28/african-union-eu-restraint-ethiopia-sudan/",
+          "date": "2026-12-28"
+        },
+        {
+          "outlet": "The National",
+          "title": "Sudan's military-backed government claims major RSF offensive thwarted",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/28/sudans-military-backed-government-claims-major-rsf-offensive-thwarted/",
+          "date": "2026-12-28"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+          "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland",
+          "date": "2026-12-28"
+        },
+        {
+          "outlet": "AP via PBS NewsHour",
+          "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of 2nd planned ceasefire",
+          "url": "https://www.pbs.org/newshour/world/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-ahead-of-2nd-planned-ceasefire",
+          "date": "2026-12-28"
+        },
+        {
+          "outlet": "Siasat Daily",
+          "title": "Three tankers catch fire after hitting mines in Strait of Hormuz",
+          "url": "https://www.siasat.com/three-tankers-catch-fire-after-hitting-mines-in-strait-of-hormuz-3609512/",
+          "date": "2026-12-28"
+        },
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "EPRA Announces New Fuel Prices as Petrol Drops to Ksh223.96, Diesel to Ksh224.76",
+          "url": "https://www.kenyans.co.ke/news/130269-epra-announces-new-fuel-prices-petrol-drops-ksh22396-diesel-ksh22476",
+          "date": "2026-12-14"
+        }
+      ],
+      "date": "2026-12-29T00:23:22Z",
+      "id": "2026-12-29-world-roundup-un-to-meet-on-us-strikes",
+      "image_alt": "KASS-mtv news graphic: World roundup: UN to meet on US strikes on Cuba; Sudan calls Ethiopia an aggressor",
+      "image": "images/2026-12-29-world-roundup-un-to-meet-on-us-strikes.jpg"
+    },
+    {
+      "title": "Kenya's visitor health insurance rule catches diaspora families with US-born children",
+      "slug": "kenya-visitor-health-insurance-diaspora-families-us-born-children",
+      "category": "Diaspora",
+      "tags": [
+        "Kenya",
+        "eCitizen",
+        "Travel health insurance",
+        "Kenyans in America",
+        "Aden Duale"
+      ],
+      "key_points": [
+        "Non-Kenyans visiting for under 12 months must have Kenya-approved travel health insurance, a rule in force since October 5, 2026.",
+        "Mwakilishi says it is catching diaspora families out, because US-born children and foreign spouses on non-Kenyan passports are covered.",
+        "Kenyan citizens, including dual nationals travelling on a Kenyan passport, are exempt.",
+        "Reports differ on whether a traveller's own foreign insurance is accepted, and on the price."
+      ],
+      "content": "<p>Kenyan families in the United States flying home for the holidays are being caught out by Kenya's new rule on health insurance for visitors, which applies to their US-born children and foreign spouses, the diaspora news site Mwakilishi reported on December 26.</p>\n<p>Since October 5, 2026, foreign nationals visiting Kenya for less than 12 months must hold health insurance that meets Kenya's rules before they travel. Mwakilishi said airlines check for it at check-in, and that travellers without it risk being refused entry at the border.</p>\n<p>The rule covers anyone travelling on a non-Kenyan passport who does not hold Kenyan citizenship documents or a valid residence permit. In many diaspora families that means the children born in America and husbands or wives who are not Kenyan.</p>\n<h2>Who is exempt</h2>\n<p>Kenyan citizens are exempt, including dual nationals who travel on a valid Kenyan passport, according to Mwakilishi. Citizens of East African Community countries, diplomats, airline crew and transit passengers who do not pass through immigration are also exempt. The Standard reported that holders of valid Kenyan residence status and asylum seekers are exempt as well.</p>\n<p>None of the reports says how the rule treats Kenyan-born people who have given up Kenyan citizenship and travel only on a US passport.</p>\n<h2>The cover and the cost</h2>\n<p>The minimum policy must pay out at least $50,000 in total, including up to $20,000 for medical treatment, $25,000 for emergency evacuation and $5,000 to send home the remains of someone who dies, according to the Ministry of Health's requirements reported by Kenyans.co.ke. The rules rest on Section 26(6) of the Social Health Insurance Act, 2023.</p>\n<p>Mwakilishi said the cover costs about $44 per person, or about $52 with fees, and lasts 90 days with multiple entries. Every traveller, including babies, needs a separate certificate linked to their passport. The Standard, citing a notice from Zambia's foreign ministry, put the price at Sh6,240 per traveller and said the policy is bought on the eCitizen insurance portal.</p>\n<h2>Foreign insurance: conflicting reports</h2>\n<p>Reports disagree on whether a visitor's own insurance from abroad can be used. In August, Health Cabinet Secretary Aden Duale said visitors with cover from their home country that meets Kenya's standards should upload it in the Electronic Travel Authorisation (eTA) system, Kenyans.co.ke reported.</p>\n<p>But the Zambian notice cited by The Standard said existing foreign travel insurance would not be accepted as a substitute, and Mwakilishi reported that the rule applies even to travellers who already have private international cover.</p>\n<p>Mwakilishi said people whose eTA was approved before October 5 should log back into eCitizen and get the insurance certificate separately before flying.</p>\n<h2>Court challenge</h2>\n<p>The Consumers Federation of Kenya (COFEK) has gone to court seeking to suspend the rollout, calling it unconstitutional, Kenyans.co.ke reported. No ruling has been reported.</p>\n<p>Families planning trips can check the current requirements on Kenya's official eTA and eCitizen portals before booking, since the reports above do not agree on every detail.</p>",
+      "sources": [
+        {
+          "outlet": "Mwakilishi",
+          "title": "Mandatory Kenyan Travel Health Insurance Rules Catch Diaspora Families Off Guard",
+          "url": "https://mwakilishi.com/news/2026-12-26/mandatory-kenyan-travel-health-insurance-rules-catch-diaspora-families-off-guard",
+          "date": "2026-12-26"
+        },
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "Visitors to Kenya Must Upload Health Insurance Before eTA Approval, MoH Says",
+          "url": "https://www.kenyans.co.ke/news/125986-visitors-kenya-must-upload-health-insurance-eta-approval-moh-says",
+          "date": "2026-08-07"
+        },
+        {
+          "outlet": "The Standard",
+          "title": "Kenya introduces mandatory health insurance for foreign visitors",
+          "url": "https://www.standardmedia.co.ke/business/national/article/2001561046/kenya-introduces-mandatory-health-insurance-for-foreign-visitors",
+          "date": "2026-10"
+        }
+      ],
+      "date": "2026-12-29T00:23:21Z",
+      "id": "2026-12-29-kenyas-visitor-health-insurance-rule-catches-diaspora-families",
+      "image_alt": "KASS-mtv news graphic: Kenya's visitor health insurance rule catches diaspora families with US-born children",
+      "image": "images/2026-12-29-kenyas-visitor-health-insurance-rule-catches-diaspora-families.jpg"
+    },
+    {
+      "title": "Kioni's TNA pulls out of January 5 anti-IEBC protests, urges talks instead",
+      "slug": "kioni-tna-pulls-out-january-5-iebc-protests",
+      "category": "Politics",
+      "tags": [
+        "Jeremiah Kioni",
+        "IEBC",
+        "Rigathi Gachagua",
+        "Nyahururu",
+        "2027 election"
+      ],
+      "key_points": [
+        "TNA leader Jeremiah Kioni said on December 28 his party will not join the opposition's January 5 protests against the IEBC.",
+        "He said talks with the commission are not exhausted and families face school fees in January.",
+        "TNA will write to the IEBC asking for a consultative meeting; no date has been set.",
+        "Other opposition figures, including Wiper's Ndegwa Njiru, say the January 5 protests are still on."
+      ],
+      "content": "<p>Jeremiah Kioni, leader of The National Alliance (TNA), said on Monday, December 28, that his party will not take part in the street protests the opposition has called for January 5 against the Independent Electoral and Boundaries Commission (IEBC).</p>\n<p>Speaking to reporters in Nyahururu, Kioni said negotiations with the commission should come first. TNA will instead write to the IEBC asking for a consultative meeting, The Star, The Standard and Citizen Digital reported. He did not say when the letter would be sent.</p>\n<p>\"We will not be party to any demonstrations that have been called,\" Kioni said, according to Kenyans.co.ke, which also reported that he urged the other opposition parties to call the protests off.</p>\n<p>The move breaks ranks with the rest of the opposition over the protests, which are aimed at the IEBC's handling of the 2027 election, including its contract with Miru Systems for election technology.</p>\n<h2>Kioni's reasons</h2>\n<p>Kioni said the opposition had not used up its chances to engage the commission. He also pointed to timing: schools reopen in the first week of January, parents are paying fees, and many businesses are still recovering from festive season spending.</p>\n<p>He said no single leader speaks for the whole opposition, and suggested that the protests would only help President William Ruto. \"There is no easier way of handing over this power to William Ruto,\" he said, according to The Star. He also hinted that commercial interests were part of the dispute over the IEBC tender, without giving details.</p>\n<p>On December 25, Kioni had welcomed the commission's offer to talk and called for a structured and continuous way for parties to engage it.</p>\n<h2>Protests still on for others</h2>\n<p>Other opposition leaders have not changed course. On December 28, Wiper Patriotic Front spokesperson Ndegwa Njiru said on X that the protests would go ahead, People Daily reported.</p>\n<p>In a Christmas Day statement, former Deputy President Rigathi Gachagua, leader of the Democracy for the Citizens Party (DCP), threatened nationwide demonstrations and a general strike if the Miru Systems contract goes ahead. Wiper leader Kalonzo Musyoka has also said the opposition will protest on January 5 if its concerns are not addressed, People Daily reported. Neither had responded publicly to Kioni by Monday night.</p>\n<h2>The IEBC dispute</h2>\n<p>On December 24, the IEBC wrote to former Chief Justice David Maraga, inviting opposition leaders to talks on January 12. The letter responded to five opposition demands, including an audit of the voter register and openness on election technology and the sending of presidential results, according to The Star.</p>\n<p>The IEBC says it cannot discuss the Miru Systems tender while a challenge by Laxton Limited is before the Public Procurement Administrative Review Board. The board has suspended the award, so the commission cannot sign with Miru until it rules, People Daily reported.</p>\n<p>President Ruto, speaking in Turkana County on December 27, warned against threats of violence.</p>\n<h2>What comes next</h2>\n<p>The opposition plans to meet on January 5 to decide its next steps. The IEBC's proposed talks with opposition leaders are set for January 12. The review board has not said when it will rule on the Miru tender. The General Election is due on August 10, 2027.</p>",
+      "sources": [
+        {
+          "outlet": "The Star",
+          "title": "Kioni breaks ranks with opposition over January 5 anti-IEBC protests",
+          "url": "https://www.the-star.co.ke/news/2026-12-28-kioni-breaks-ranks-with-opposition-over-january-5-anti-iebc-protests",
+          "date": "2026-12-28"
+        },
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "TNA Breaks Ranks With Opposition Over Planned January 5 Anti-IEBC Protests",
+          "url": "https://www.kenyans.co.ke/news/130567-tna-breaks-ranks-opposition-over-planned-january-5-iebc-protests",
+          "date": "2026-12-28"
+        },
+        {
+          "outlet": "The Standard",
+          "title": "Kioni breaks ranks with opposition over January 5 anti-IEBC protests",
+          "url": "https://www.standardmedia.co.ke/politics/article/2001565042/kioni-breaks-ranks-with-opposition-over-january-5-anti-iebc-protests",
+          "date": "2026-12-28"
+        },
+        {
+          "outlet": "Citizen Digital",
+          "title": "TNA, Kioni distance from planned January IEBC protests",
+          "url": "https://citizen.digital/article/tna-kioni-distance-from-planned-january-iebc-protests-n396244",
+          "date": "2026-12-28"
+        },
+        {
+          "outlet": "People Daily",
+          "title": "Ndegwa Njiru reaffirms opposition's January 5 IEBC protests over Miru Systems",
+          "url": "https://peopledaily.digital/inside-politics/ndegwa-njiru-reaffirms-oppositions-january-5-iebc-protests-over-miru-systems",
+          "date": "2026-12-28"
+        }
+      ],
+      "date": "2026-12-29T00:23:21Z",
+      "id": "2026-12-29-kionis-tna-pulls-out-of-january-5-anti-iebc",
+      "image_alt": "KASS-mtv news graphic: Kioni's TNA pulls out of January 5 anti-IEBC protests, urges talks instead",
+      "image": "images/2026-12-29-kionis-tna-pulls-out-of-january-5-anti-iebc.jpg"
+    },
+    {
       "title": "US strikes Cuba: Trump says jets hit military targets in Havana",
       "slug": "us-strikes-cuba-havana-trump",
       "category": "News",
@@ -1763,481 +2262,7 @@
       "id": "2026-12-25-world-roundup-ukraine-truce-strained-by-claims-funeral",
       "image": "images/2026-12-25-world-roundup-ukraine-truce-strained-by-claims-funeral.jpg",
       "image_alt": "KASS-mtv news graphic: World roundup: Ukraine truce strained by claims; funeral bombing kills 27 in Pakistan"
-    },
-    {
-      "title": "Appeal court refuses to revive Kenya-US health deal before March hearing",
-      "slug": "appeal-court-refuses-revive-kenya-us-health-deal",
-      "category": "Diaspora",
-      "tags": [
-        "Kenya-US relations",
-        "Court of Appeal",
-        "Aden Duale",
-        "Okiya Omtatah",
-        "Katiba Institute"
-      ],
-      "key_points": [
-        "Three Court of Appeal judges on December 22 declined to suspend the ruling that voided the Kenya-US health agreements.",
-        "The deal promised up to $1.6 billion in US health support over five years.",
-        "The High Court had found the deal was made without public participation and without a data protection assessment.",
-        "The government's full appeal is set to be heard in March 2027."
-      ],
-      "content": "<p>Kenya's health cooperation deal with the United States will stay cancelled until at least March 2027, after the Court of Appeal refused the government's request to suspend a High Court ruling that voided it.</p>\n<p>Justices Gatembu Kairu, Hellen Omondi and Paul Lilan declined to issue interim orders on Tuesday, December 22, Mwakilishi, Dawan Africa and The Kenyan Diaspora reported on Thursday. The judges said the government's application, filed on December 9, will be handled together with the main appeal. Until then, both the health cooperation framework and the data-sharing agreement that came with it remain void.</p>\n<h2>What the deal promised</h2>\n<p>The framework was signed in Washington on December 4, 2025. Under it, the United States was to provide up to $1.6 billion (about Sh208 billion, according to Dawan Africa) in health support over five years, while Kenya committed about $850 million of its own money. Dawan Africa reported that Prime Cabinet Secretary Musalia Mudavadi and US Secretary of State Marco Rubio signed it, with President William Ruto present.</p>\n<h2>Why the High Court cancelled it</h2>\n<p>On December 8, High Court Judge Patricia Nyaundi declared both agreements unconstitutional. She found the government had broken Article 10 of the Constitution, which requires public participation, openness and accountability. She also found that no data protection impact assessment had been done before Kenyans' health data was covered by the sharing agreement. \"Constitutional compliance is not optional,\" the judge said, according to Reuters.</p>\n<p>The petitions were brought by groups including the Katiba Institute and Senator Okiya Omtatah, who appeared in person at the Court of Appeal. The health rights group KELIN also opposes the deal, The Kenyan Diaspora reported.</p>\n<h2>The government's case</h2>\n<p>The Attorney General, Health Cabinet Secretary Aden Duale, Mudavadi and the National Treasury appealed. They told the court the ruling put the US money at risk of going to other countries and threatened HIV, TB, malaria, immunisation and laboratory programmes. They said about 1.3 million Kenyans are on antiretroviral drugs, Dawan Africa reported. Dawan noted the state did not claim that any patient had already lost treatment.</p>\n<p>After the December 8 ruling, Duale said the government respected the courts and urged patients not to stop taking their medicine, saying essential services would continue.</p>\n<p>The United States has not said publicly how it will treat the funding while the agreement is void. Reuters reported on December 8 that the State Department did not immediately respond to a request for comment, and Dawan Africa said on Thursday that the US position was still unclear.</p>\n<h2>What happens next</h2>\n<p>The government has seven days from December 22 to serve its memorandum and record of appeal. The two sides then have 21 days each to file written arguments. The appeal itself is set for March 2027; no exact date has been given.</p>",
-      "sources": [
-        {
-          "outlet": "Mwakilishi",
-          "title": "Court of Appeal Declines to Suspend Ruling Nullifying US-Kenya Health Deals",
-          "url": "https://mwakilishi.com/news/2026-12-24/court-of-appeal-declines-to-suspend-ruling-nullifying-sh16-billion-us-kenya-health",
-          "date": "2026-12-24"
-        },
-        {
-          "outlet": "Dawan Africa",
-          "title": "Court of Appeal Declines Kenya-US Health Deal",
-          "url": "https://www.dawan.africa/news/court-of-appeal-declines-kenya-us-health-deal",
-          "date": "2026-12-24"
-        },
-        {
-          "outlet": "The Kenyan Diaspora",
-          "title": "Court of Appeal rejects bid to revive Kenya-US health deal",
-          "url": "https://thekenyandiaspora.com/stories/10283/Court-of-Appeal-rejects-bid-to-revive-Kenya_US-health-deal",
-          "date": "2026-12-24"
-        },
-        {
-          "outlet": "Reuters via BusinessDay",
-          "title": "Kenyan court annuls $1.6bn US health funding pact",
-          "url": "https://www.businessday.co.za/world/international-companies/2026-12-08-kenyan-court-annuls-16bn-us-health-funding-pact/",
-          "date": "2026-12-08"
-        }
-      ],
-      "date": "2026-12-25T00:21:45Z",
-      "id": "2026-12-25-appeal-court-refuses-to-revive-kenya-us-health-deal",
-      "image": "images/2026-12-25-appeal-court-refuses-to-revive-kenya-us-health-deal.jpg",
-      "image_alt": "KASS-mtv news graphic: Appeal court refuses to revive Kenya-US health deal before March hearing"
-    },
-    {
-      "title": "IEBC rejects key opposition demands, offers talks on January 12",
-      "slug": "iebc-rejects-opposition-demands-january-12-talks",
-      "category": "Politics",
-      "tags": [
-        "IEBC",
-        "David Maraga",
-        "Edwin Sifuna",
-        "Kalonzo Musyoka",
-        "2027 election"
-      ],
-      "key_points": [
-        "IEBC wrote to David Maraga on December 24 turning down a joint technical committee and the call to scrap the National Tallying Centre.",
-        "The commission set an independent audit of the voter register for February 15 to March 16, 2027.",
-        "It invited opposition leaders to talks on Tuesday, January 12, 2027.",
-        "In Kitale, Senator Edwin Sifuna warned the commission against rigging and said the opposition would hold a public meeting in January."
-      ],
-      "content": "<p>The Independent Electoral and Boundaries Commission (IEBC) has turned down the opposition's main demands for changes before the 2027 election, but has invited opposition leaders to talks on Tuesday, January 12, 2027.</p>\n<p>The commission set out its position in a 16-page letter dated Thursday, December 24, addressed to former Chief Justice David Maraga, a co-convener of the People's Coalition on Electoral Reforms, Dawan Africa and Kenya Today reported. The opposition first tabled its demands at a meeting of political party leaders on November 19, which its leaders walked out of. Maraga later sent them in writing.</p>\n<h2>What the commission said no to</h2>\n<p>IEBC rejected the call to do away with the National Tallying Centre in Nairobi. It pointed to a High Court ruling of September 22, 2026, and said results declared at the constituency cannot be changed at the national centre, Dawan Africa reported. It said forms will be open to the public through an online portal, and Kenya Today reported that the public will be able to download them and tally results on their own.</p>\n<p>The commission also said no to a joint technical committee with the opposition. It said such a body could look like special treatment for one side and damage its neutrality, according to Kenya Today. It wants proposals to go through the Political Parties Liaison Committee, where all parties sit.</p>\n<p>On election technology, IEBC said the procurement involving Miru Systems is before the Public Procurement Administrative Review Board, so it would not discuss it. Opposition ideas such as independent system audits and keeping the source code with a neutral party will be studied, Dawan Africa and Mwakilishi reported. On tougher punishment for election offences, the commission said that is a job for Parliament.</p>\n<h2>Dates for the voter register</h2>\n<p>The commission accepted part of the demand on the voter register. It said an independent firm will audit the register from February 15 to March 16, 2027, followed by biometric verification of voters from April 23 to May 22, 2027. It also promised to spread out the hiring of returning officers so that no two come from the same constituency, and to gazette their names, Mwakilishi reported.</p>\n<p>Proposed topics for the January 12 talks include voter registration, technology, sending of results and live-streaming. The venue has not been announced.</p>\n<h2>Sifuna and Kalonzo respond</h2>\n<p>Speaking in Kitale on Thursday at the final of Trans Nzoia Governor George Natembeya's football tournament, Nairobi Senator Edwin Sifuna, who is running for president, said the commission had ignored the opposition's letters. \"Don't try and steal votes,\" he said, according to Mwakilishi. Mwakilishi described his remarks as a threat of protests; in the words it quoted, Sifuna spoke of a public meeting in January.</p>\n<p>Wiper leader Kalonzo Musyoka, giving his Christmas address in Nairobi on the same day, rejected President William Ruto's statement that he never ordered police to shoot protesters, including in the legs. Ruto had made the denial on Tuesday during an online meeting with beneficiaries of the NYOTA youth programme. Kalonzo said the opposition would take to the streets over the election and that its leaders meet on January 5, Mwakilishi reported.</p>\n<p>Interior Cabinet Secretary Kipchumba Murkomen, speaking in Marakwet East, said voters and not machines would decide the 2027 result, The Star reported. He also asked retired President Uhuru Kenyatta to say publicly what he discussed with former Deputy President Rigathi Gachagua at their meeting this month.</p>\n<p>Kenya's general election is due on August 10, 2027.</p>",
-      "sources": [
-        {
-          "outlet": "Dawan Africa",
-          "title": "IEBC Rejects Opposition Demands, Offers January Reform Talks",
-          "url": "https://www.dawan.africa/news/iebc-rejects-opposition-demands-offers-january-reform-talks",
-          "date": "2026-12-24"
-        },
-        {
-          "outlet": "Kenya Today",
-          "title": "IEBC Rejects Opposition Call for Joint Technical Committee, Schedules New Talks for January 2027",
-          "url": "https://kenya-today.com/report-iebc-rejects-opposition-call-for-joint-technical-committee-schedules-new-talks-for-january-2027-47493",
-          "date": "2026-12-24"
-        },
-        {
-          "outlet": "Mwakilishi",
-          "title": "Sifuna Threatens January Protests Against IEBC",
-          "url": "https://mwakilishi.com/news/2026-12-24/sifuna-threatens-january-protests-against-iebc",
-          "date": "2026-12-24"
-        },
-        {
-          "outlet": "Mwakilishi",
-          "title": "Kalonzo Rejects Ruto's Denial of Orders to Shoot Protesters in the Legs",
-          "url": "https://mwakilishi.com/news/2026-12-24/kalonzo-rejects-rutos-denial-of-orders-to-shoot-protesters-in-the-legs",
-          "date": "2026-12-24"
-        },
-        {
-          "outlet": "The Star",
-          "title": "Murkomen challenges Uhuru to reveal details of meeting with Gachagua",
-          "url": "https://www.the-star.co.ke/news/2026-12-24-murkomen-to-uhuru-reveal-details-of-meeting-with-gachagua",
-          "date": "2026-12-24"
-        }
-      ],
-      "date": "2026-12-25T00:21:45Z",
-      "id": "2026-12-25-iebc-rejects-key-opposition-demands-offers-talks-on",
-      "image": "images/2026-12-25-iebc-rejects-key-opposition-demands-offers-talks-on.jpg",
-      "image_alt": "KASS-mtv news graphic: IEBC rejects key opposition demands, offers talks on January 12"
-    },
-    {
-      "title": "Merry Christmas from KASS-mtv: Krismasi Njema to Kenyans at home and abroad",
-      "slug": "merry-christmas-krismasi-njema-from-kass-mtv",
-      "category": "Community",
-      "tags": [
-        "Christmas",
-        "Kenyans abroad",
-        "KASS MTV USA",
-        "New Year 2027"
-      ],
-      "image_alt": "KASS-mtv Christmas poster with a decorated Christmas tree and the words Merry Christmas, Krismasi Njema na Heri ya Mwaka Mpya 2027",
-      "key_points": [
-        "KASS MTV USA wishes all readers a Merry Christmas and a Happy New Year 2027.",
-        "The greeting goes to Kenyans at home and in the USA, South Africa, Canada, the UK and beyond.",
-        "Travellers should note that the airport workers' strike is only suspended until January 8.",
-        "SHA patients in hospitals without new contracts must be moved by December 29."
-      ],
-      "content": "<p><strong>Krismasi Njema na Heri ya Mwaka Mpya 2027.</strong> From all of us at KASS MTV USA, Merry Christmas to every reader, at home in Kenya and across the diaspora.</p>\n<p>This year KASS-mtv Diaspora News has brought you the news that matters to Kenyans in the United States, South Africa, Canada, the United Kingdom and beyond: politics at home, immigration rules in America, sport, and the stories of our own people abroad. Thank you for reading, sharing our stories with family and friends, and following our WhatsApp channel and Facebook page.</p>\n<p>Christmas means different things for each of us. Some of you are travelling home to see family for the first time in years. Others are celebrating far from home, at church, with friends or at community gatherings in cities from Dallas and Minneapolis to Johannesburg, Toronto and London. Some families are spending this season remembering loved ones they have lost. Our thoughts are with all of you.</p>\n<h2>Before you travel</h2>\n<ul>\n<li>The Kenya Aviation Workers Union has suspended its strike at Kenyan airports, but only until January 8, 2027, when many diaspora travellers will be flying back. Check with your airline before you leave.</li>\n<li>The Social Health Authority (SHA) says patients in hospitals that have not signed new contracts must be discharged or moved by 11:59pm on December 29. If a relative is in hospital in Kenya, check the hospital's status.</li>\n<li>In South Africa, the weather service has warned of strong winds and high waves on the Durban coast, and very hot weather in the Western Cape over Christmas.</li>\n</ul>\n<h2>Our news over the holidays</h2>\n<p>The KASS-mtv newsroom will keep publishing every day through Christmas and the New Year, on kassmtvusa.com, our WhatsApp channel and our Facebook page. If you have a story from your community, a celebration, an achievement or a family in need of help, tell us.</p>\n<p>Merry Christmas, stay safe, and see you in 2027.</p>\n<p><em>KASS MTV USA</em></p>",
-      "sources": [
-        {
-          "outlet": "Capital FM",
-          "title": "Aviation Workers suspend planned strike after truce with KCAA",
-          "url": "https://capitalfm.africa/aviation-workers-suspend-planned-strike-after-truce-with-kcaa/",
-          "date": "2026-12-19"
-        },
-        {
-          "outlet": "Mwakilishi",
-          "title": "What SHA's December 29 patient transfer deadline means for Kenyans abroad",
-          "url": "https://mwakilishi.com/news/2026-12-22/what-shas-december-29-patient-transfer-deadline-means-for-kenyans-abroad",
-          "date": "2026-12-22"
-        },
-        {
-          "outlet": "TimesLIVE",
-          "title": "Summer showers and temperatures of up to 40°C expected this Christmas",
-          "url": "https://www.timeslive.co.za/news/south-africa/2026-12-23-summer-showers-and-temperatures-of-up-to-40c-expected-this-christmas/",
-          "date": "2026-12-23"
-        }
-      ],
-      "date": "2026-12-24T19:00:41Z",
-      "id": "2026-12-24-merry-christmas-from-kass-mtv-krismasi-njema-to-kenyans",
-      "image": "images/2026-12-24-merry-christmas-from-kass-mtv-krismasi-njema-to-kenyans.jpg"
-    },
-    {
-      "title": "South Africa roundup: Nine suspected illegal miners shot dead in Toekomsrus; MPs fault Mchunu",
-      "slug": "south-africa-roundup-toekomsrus-nine-dead-mkhwanazi-report",
-      "category": "News",
-      "tags": [
-        "South Africa",
-        "Toekomsrus",
-        "Senzo Mchunu",
-        "Brown Mogotsi",
-        "Durban"
-      ],
-      "key_points": [
-        "Police found the bodies of nine men, believed to be illegal miners, in open veld at Toekomsrus near Randfontein.",
-        "A parliamentary committee says Senzo Mchunu should be held accountable for disbanding the Political Killings Task Team.",
-        "Brown Mogotsi will spend Christmas in custody after the magistrate delayed the bail ruling to December 31.",
-        "Durban is on alert for waves of up to six metres, while parts of the Western Cape expect 40°C."
-      ],
-      "content": "<h2>Nine bodies found in Toekomsrus</h2>\n<p>Police are investigating nine murders after the bodies of nine men were found in open veld in Toekomsrus, near Randfontein on Gauteng's West Rand, on Wednesday, December 23. The men are believed to be illegal miners, known as zama zamas, Reuters and AFP reported.</p>\n<p>Residents reported gunfire at about 11pm on Tuesday, The Star reported. Two officers at the local satellite police station saw a group of suspected miners pass and called for help. When police arrived, they were shot at from the veld and pulled back. No officers were hurt.</p>\n<p>Gauteng Deputy Provincial Commissioner Major General Fred Kekana said the shooting appeared to be among the miners themselves, Reuters reported. Police have not ruled out a turf war or personal grudges. \"This area has been a thorn in our flesh for some time,\" Kekana said, according to AFP. No arrests have been made and the men have not been identified.</p>\n<p>A task team has been set up and more police and soldiers may be sent to the area. Kekana said a joint operation the week before had led to 44 arrests for illegal mining. Ward councillor Koekie Allie told The Star that shootings happen almost daily and that old mine shafts should be sealed.</p>\n<h2>MPs report on police interference claims</h2>\n<p>Parliament's ad hoc committee on claims made in July 2025 by Lieutenant General Nhlanhla Mkhwanazi, then KwaZulu-Natal police commissioner, has found that Senzo Mchunu, then police minister, should be held politically accountable for ordering the Political Killings Task Team to be disbanded on December 31, 2024. The report was made public on Wednesday, Daily Sun and Sunday World reported.</p>\n<p>The committee found the order lacked a sound basis and that Mchunu's freeze on Crime Intelligence appointments went beyond his legal powers. It did not find that he lied deliberately or acted corruptly, Sunday World reported. It found no direct link between Mchunu and businessman Vusimuzi \"Cat\" Matlala, and no evidence that any single cartel controls the police or the justice system.</p>\n<p>The committee recommends a review of the South African Police Service Act to separate the minister's role from operational command, an audit of police task teams and stronger protection for whistleblowers. It said its findings are not criminal findings. The National Assembly will debate the report in 2027.</p>\n<h2>Mogotsi stays in custody</h2>\n<p>North West businessman Brown Mogotsi, who the committee found had \"extraordinary access\" to Mchunu, will spend Christmas in custody. On Wednesday Pretoria magistrate Thobile Mbhele postponed the bail ruling to December 31, saying her judgment was not ready and her court roll was full, IOL and Sowetan reported.</p>\n<p>Mogotsi is charged with perjury and breaking the Commissions Act over evidence he gave to the Madlanga Commission. His lawyer asked for R10,000 bail; the state opposed it. He is presumed innocent.</p>\n<h2>Waves and heat over Christmas</h2>\n<p>The South African Weather Service warned of damaging winds and waves of four to six metres along the eThekwini coast until late on Thursday, December 24, IOL and The Witness reported. The municipality has put emergency teams on standby and told people to stay away from beaches, piers and rocks.</p>\n<p>The NSRI said a supermoon on Thursday will make tides stronger through the weekend. In the Western Cape and Northern Cape, temperatures of 36°C to 40°C are expected from Christmas Day to Sunday, TimesLIVE reported.</p>",
-      "sources": [
-        {
-          "outlet": "Yahoo News (Reuters)",
-          "title": "South African police say nine bodies found in suspected mass shooting",
-          "url": "https://www.yahoo.com/news/articles/south-african-police-nine-bodies-103406386.html",
-          "date": "2026-12-23"
-        },
-        {
-          "outlet": "The Star (IOL)",
-          "title": "Nine illegal miners' bodies found in Toekomsrus",
-          "url": "https://thestar.co.za/news/2026-12-23-nine-illegal-miners-bodies-found-in-toekomsrus/",
-          "date": "2026-12-23"
-        },
-        {
-          "outlet": "Sunday World",
-          "title": "Mkhwanazi vindicated: Parliament slams SAPS for poor governance, R360m tender",
-          "url": "https://sundayworld.co.za/politics/mkhwanazi-vindicated-parliament-slams-saps-for-poor-governance-r360m-tender/",
-          "date": "2026-12-23"
-        },
-        {
-          "outlet": "Daily Sun",
-          "title": "Parly releases Mkhwanazi report",
-          "url": "https://www.snl24.com/news/parly-releases-mkhwanazi-report-20261223/",
-          "date": "2026-12-23"
-        },
-        {
-          "outlet": "IOL Pretoria News",
-          "title": "Mogotsi to spend Christmas in custody as bail ruling is delayed",
-          "url": "https://iol.co.za/pretoria-news/news/2026-12-23-mogotsi-to-spend-christmas-in-custody-as-bail-ruling-is-delayed/",
-          "date": "2026-12-23"
-        },
-        {
-          "outlet": "TimesLIVE",
-          "title": "Summer showers and temperatures of up to 40°C expected this Christmas",
-          "url": "https://www.timeslive.co.za/news/south-africa/2026-12-23-summer-showers-and-temperatures-of-up-to-40c-expected-this-christmas/",
-          "date": "2026-12-23"
-        }
-      ],
-      "date": "2026-12-24T00:21:11Z",
-      "id": "2026-12-24-south-africa-roundup-nine-suspected-illegal-miners-shot",
-      "image": "images/2026-12-24-south-africa-roundup-nine-suspected-illegal-miners-shot.jpg",
-      "image_alt": "KASS-mtv news graphic: South Africa roundup: Nine suspected illegal miners shot dead in Toekomsrus; MPs fault Mchunu"
-    },
-    {
-      "title": "Kenyan-born ex-Dickinson State running star John Kungu dies after being hit in Bismarck",
-      "slug": "john-kungu-dickinson-state-runner-dies-bismarck",
-      "category": "Community",
-      "tags": [
-        "John Kungu",
-        "Bismarck",
-        "North Dakota",
-        "Dickinson State University"
-      ],
-      "key_points": [
-        "John Kungu, 43, a former Dickinson State University runner originally from Kenya, has died after being hit by a pickup in Bismarck, North Dakota.",
-        "Police say he was lying in the road on East Broadway when he was struck on December 10.",
-        "Bismarck Police were told of his death on December 21; the investigation is continuing.",
-        "Kungu was inducted into Dickinson State's athletics Hall of Fame in October."
-      ],
-      "content": "<p>John Kungu, a former Dickinson State University track star who was originally from Kenya, has died nearly two weeks after he was hit by a pickup truck in Bismarck, North Dakota, police said.</p>\n<p>Kungu, 43, lived in Bismarck. Police said he was lying in the road near East Broadway and 24th Street on December 10 when the pickup struck him, KFYR-TV and KFGO radio reported. The driver called police to report the crash, according to KFGO.</p>\n<p>Kungu was seriously injured and taken to a hospital in Bismarck. KFGO reported that he was later moved to a hospital outside the city for further treatment. Bismarck Police were notified of his death on Monday, December 21. Police have not said where he died.</p>\n<h2>What police have said</h2>\n<p>Bismarck Police say the investigation is continuing. They have not named the driver, and no charges have been reported. Police have not explained why Kungu was in the road.</p>\n<h2>A record at Dickinson State</h2>\n<p>Kungu was one of the best distance runners in the history of Dickinson State, a university in western North Dakota. According to the university, as reported by KFYR, he ran one of the fastest 3,000-metre steeplechase times in school history and finished second in the steeplechase at the 2006 NAIA national championships. He was also an All-American in cross country. He studied nursing.</p>\n<p>In August the university named him to its 2026 Blue Hawk Athletic Hall of Fame class for track and field. The class was honoured at a luncheon at the All In Events Center in Dickinson on October 2, about two months before the crash.</p>\n<p>Kenyan athletes have long been a strong presence in US college running, especially in the steeplechase and cross country.</p>\n<h2>Family and funeral plans</h2>\n<p>His family has not made a public statement, and no funeral or memorial arrangements have been announced. Neither the university nor his former coaches have been quoted in local reports. KASS-mtv will update this story when the family or officials share more information.</p>",
-      "sources": [
-        {
-          "outlet": "KFYR-TV",
-          "title": "Former Dickinson State Track star killed in Bismarck",
-          "url": "https://www.kfyrtv.com/2026/12/22/former-dickinson-state-track-star-killed-bismarck/",
-          "date": "2026-12-22"
-        },
-        {
-          "outlet": "KFGO",
-          "title": "Man dies from injuries after being hit by car earlier this month",
-          "url": "https://kfgo.com/2026/12/22/1387935/",
-          "date": "2026-12-22"
-        },
-        {
-          "outlet": "Dickinson State Athletics",
-          "title": "Dickinson State announces 2026 Blue Hawk Athletic Hall of Fame class",
-          "url": "https://dsubluehawks.com/news/2026/8/14/general-dickinson-state-announces-2026-blue-hawk-athletic-hall-of-fame-class.aspx",
-          "date": "2026-08-14"
-        }
-      ],
-      "date": "2026-12-24T00:21:11Z",
-      "id": "2026-12-24-kenyan-born-ex-dickinson-state-running-star-john-kungu-dies",
-      "image": "images/2026-12-24-kenyan-born-ex-dickinson-state-running-star-john-kungu-dies.jpg",
-      "image_alt": "KASS-mtv news graphic: Kenyan-born ex-Dickinson State running star John Kungu dies after being hit in Bismarck"
-    },
-    {
-      "title": "Judge halts Trump plan to deport Somali refugees without green cards until January 8",
-      "slug": "judge-halts-deportation-somali-refugees-january-8",
-      "category": "Immigration",
-      "tags": [
-        "Somali refugees",
-        "DHS",
-        "Marco Rubio",
-        "Massachusetts",
-        "USCIS"
-      ],
-      "key_points": [
-        "Judge Myong Joun in Boston has paused the plan to deport Somali refugees who do not have green cards until at least January 8, 2027.",
-        "The government says more than 4,400 refugees are affected; DHS had told them to leave by February 15.",
-        "Refugee groups sued on December 22, saying the policy breaks the Constitution and immigration law.",
-        "The State Department says Somalis cannot be properly vetted."
-      ],
-      "content": "<p>A federal judge in Boston has temporarily blocked the Trump administration from deporting Somali refugees who have not yet received green cards, a day after the groups representing them went to court.</p>\n<p>US District Judge Myong J. Joun issued an administrative stay on Wednesday, December 23. It stops the government from carrying out the policy until January 8, 2027, to give the court time to hear both sides, CBS News and the Associated Press reported.</p>\n<h2>Who is affected</h2>\n<p>The White House and State Department say the policy covers more than 4,400 Somali nationals who were admitted to the United States as refugees, have lived in the country for over a year and do not have green cards. CBS News reported a government estimate of more than 5,000 people when Somalis who lost Temporary Protected Status (TPS) are included.</p>\n<p>Refugees can normally apply for a green card after one year in the country. Advocates say many of the Somalis do not have one because the administration stopped processing their applications, AP reported.</p>\n<p>The policy names only Somali nationals. No other nationality, including Kenyans, is covered.</p>\n<h2>How the policy came about</h2>\n<p>On Friday, December 18, Secretary of State Marco Rubio decided that Somali refugees without green cards pose \"serious adverse foreign policy consequences\" for the United States, NPR reported. That finding, based on rarely used parts of immigration law, opened the way for removals.</p>\n<p>On December 22, Homeland Security Secretary Markwayne Mullin said on X that the refugees had until February 15 to leave. Those who leave through the CBP Home app are offered $3,000 and a free flight; those who stay face removal, Fox News and AP reported. ICE said removal operations were beginning.</p>\n<p>The State Department said on Wednesday that Somalis are impossible to screen properly because Somalia lacks a central authority that issues passports and civil documents.</p>\n<h2>The lawsuit</h2>\n<p>African Communities Together, the International Institute of New England and Church World Service filed the case in federal court in Massachusetts on December 22. They are represented by Democracy Forward and the International Refugee Assistance Project. They argue that the policy violates equal protection and due process, goes beyond the powers in the Immigration and Nationality Act and breaks the Administrative Procedure Act. The groups called it \"brazen, cruel and patently unlawful\", AP reported.</p>\n<p>Fox News reported that the parties must file a joint status report by December 31. Either side can ask the court to change the stay before January 8.</p>\n<h2>Other changes coming in January</h2>\n<p>Separately, US Citizenship and Immigration Services (USCIS) has filed a notice raising the minimum investment for the EB-5 investor green card for petitions filed from January 1, 2027. It is due to be published in the Federal Register on December 28. According to Envoy Global, the standard amount rises from $1,050,000 to $1,250,000, and the amount for targeted employment areas from $800,000 to $937,500.</p>\n<p>Somali refugees and others affected by these changes should check their own case with an immigration lawyer or an accredited representative.</p>",
-      "sources": [
-        {
-          "outlet": "CBS News",
-          "title": "Judge pauses Trump administration's new plan to deport Somali refugees",
-          "url": "https://www.cbsnews.com/news/judge-somali-refugees-trump-administration-deportations/",
-          "date": "2026-12-23"
-        },
-        {
-          "outlet": "PBS NewsHour (AP)",
-          "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
-          "url": "https://www.pbs.org/newshour/politics/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees",
-          "date": "2026-12-23"
-        },
-        {
-          "outlet": "Fox News",
-          "title": "Federal judge blocks Somali refugee deportation policy through Jan. 8",
-          "url": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees",
-          "date": "2026-12-23"
-        },
-        {
-          "outlet": "OPB (NPR)",
-          "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
-          "url": "https://www.opb.org/article/2026/12/19/rubio-says-somali-refugees-are-a-threat-moves-to-deport-thousands/",
-          "date": "2026-12-19"
-        },
-        {
-          "outlet": "Federal Register",
-          "title": "Adjustment of the EB-5 Minimum Investment Amounts (public inspection 2026-26241)",
-          "url": "https://www.federalregister.gov/public-inspection/2026-26241/adjustment-of-the-eb-5-minimum-investment-amounts",
-          "date": "2026-12-23"
-        }
-      ],
-      "date": "2026-12-24T00:21:11Z",
-      "id": "2026-12-24-judge-halts-trump-plan-to-deport-somali-refugees",
-      "image": "images/2026-12-24-judge-halts-trump-plan-to-deport-somali-refugees.jpg",
-      "image_alt": "KASS-mtv news graphic: Judge halts Trump plan to deport Somali refugees without green cards until January 8"
-    },
-    {
-      "title": "Sports roundup: FKF hands Ulinzi walkover win over Gor; Villa stun Chelsea",
-      "slug": "sports-roundup-fkf-ulinzi-walkover-gor-villa-chelsea",
-      "category": "Sports",
-      "tags": [
-        "Gor Mahia",
-        "Ulinzi Stars",
-        "FKF Premier League",
-        "Aston Villa",
-        "NBA"
-      ],
-      "key_points": [
-        "FKF has awarded Ulinzi Stars a 2-0 win over Gor Mahia after the floodlights failed at Nyayo Stadium on December 17.",
-        "Gor Mahia chairman Ambrose Rachier disputes the ruling and says the club did everything to secure the venue.",
-        "Ten-man Aston Villa won 2-0 at Chelsea to stretch their unbeaten league run to 12 games.",
-        "Five NBA games are on Christmas Day, starting with Spurs at Knicks at 9am Pacific, 8pm in Kenya."
-      ],
-      "content": "<p>The Football Kenya Federation (FKF) has awarded Ulinzi Stars a 2-0 win and three points over Gor Mahia after their FKF Premier League match at Nyayo National Stadium was called off when the floodlights failed.</p>\n<p>The match was due to kick off at 7pm on Thursday, December 17. Only one floodlight mast was working at kick-off and a backup generator was late, and the officials abandoned the game at 8:10pm, The Star and Pulse reported.</p>\n<h2>Why Gor lost the points</h2>\n<p>The FKF Leagues and Competitions Committee, chaired by Peter Kamau Chege, ruled that Gor Mahia, as the home side, had failed to secure the venue. It said the club had no written confirmation from the stadium managers and had not paid Sports Kenya. The committee found Gor in breach of Article 3.4.1 of the league rules, The Star reported.</p>\n<p>Gor chairman Ambrose Rachier rejected the decision on Wednesday. In a statement reported by Mozzart Sport, he said the club \"made every effort to secure the venue\". Gor says it first asked for Nyayo on October 22, wrote again on December 7, got confirmation on December 13 and handed over a KSh500,000 cheque before the match. The club also asked why fans were let into the stadium from 2pm. Gor has not said whether it will appeal.</p>\n<p>The three points lift Ulinzi from 13 to 16 points. KCB lead the league with 33 points. The league is on its Christmas break and FKF has not given a restart date.</p>\n<h2>No word on Harambee Stars coach</h2>\n<p>More than three weeks after FKF sacked Benni McCarthy on December 1, the federation has not named a new Harambee Stars coach. Belgian Tom Saintfiet has been widely reported as the favourite, but there is no official announcement. The first test event for AFCON 2027, Bayern Munich against Ajax at Talanta Stadium in Nairobi, is on January 5.</p>\n<h2>Villa win at Stamford Bridge</h2>\n<p>Aston Villa beat Chelsea 2-0 at Stamford Bridge on Monday night despite having a player sent off. Alysson scored both goals, each set up by Johan Manzambi, AP reported. Villa's Joao Gomes was sent off, while a red card shown to Alysson was reduced to a yellow after a VAR review.</p>\n<p>The win stretches Villa's unbeaten league run to 12 games and lifts them to seventh. Xabi Alonso's Chelsea dropped to tenth, Gulf News reported.</p>\n<p>The Premier League returns on Saturday, December 26, with Villa against Leeds at 4:30am Pacific, 3:30pm in Kenya. Arsenal lead with 37 points, six ahead of Manchester City.</p>\n<h2>Carabao Cup semi-finals</h2>\n<p>Everton will play Manchester City and Liverpool will face Crystal Palace in the Carabao Cup semi-finals. First legs are on January 11 and second legs on February 1. The final is at Wembley on March 21.</p>\n<h2>NBA on Christmas Day</h2>\n<p>The NBA plays five games on Friday, December 25, all on ABC and ESPN in the United States. Times are US Pacific, then Kenya:</p>\n<ul>\n<li>San Antonio Spurs at New York Knicks: 9am / 8pm</li>\n<li>Miami Heat at Boston Celtics: 11:30am / 10:30pm</li>\n<li>Philadelphia 76ers at Los Angeles Lakers: 2pm / 1am Saturday</li>\n<li>Oklahoma City Thunder at Minnesota Timberwolves: 5pm / 4am Saturday</li>\n<li>Denver Nuggets at Golden State Warriors: 7:30pm / 6:30am Saturday</li>\n</ul>",
-      "sources": [
-        {
-          "outlet": "The Star",
-          "title": "Gor Mahia docked points after FKF awards Ulinzi Stars walkover",
-          "url": "https://www.the-star.co.ke/sports/football/2026-12-23-gor-mahia-docked-points-after-fkf-awards-ulinzi-stars-walkover",
-          "date": "2026-12-23"
-        },
-        {
-          "outlet": "Mozzart Sport",
-          "title": "Gor Mahia demand answers after FKF awards Ulinzi Stars three points",
-          "url": "https://www.mozzartsport.co.ke/football/news/gor-mahia-demand-answers-after-fkf-awards-ulinzi-stars-three-points/71537",
-          "date": "2026-12-23"
-        },
-        {
-          "outlet": "Pulse Kenya",
-          "title": "Gor Mahia vs Ulinzi Stars: Why K'Ogalo Lost 3 Points Without Kicking a Ball",
-          "url": "https://www.pulse.co.ke/story/gor-mahia-vs-ulinzi-stars-why-kogalo-lost-3-points-without-kicking-a-ball-2026122305393608322",
-          "date": "2026-12-23"
-        },
-        {
-          "outlet": "KSL (AP)",
-          "title": "10-man Aston Villa survives Chelsea onslaught to extend unbeaten run to 12 games",
-          "url": "https://www.ksl.com/article/51653688/10-man-aston-villa-survives-chelsea-onslaught-to-extend-unbeaten-run-to-12-games",
-          "date": "2026-12-21"
-        },
-        {
-          "outlet": "Fox Sports",
-          "title": "2026 NBA Christmas games schedule",
-          "url": "https://www.foxsports.com/stories/nba/2026-nba-christmas-games-schedule-matchups-start-times",
-          "date": "2026-12"
-        }
-      ],
-      "date": "2026-12-24T00:21:10Z",
-      "id": "2026-12-24-sports-roundup-fkf-hands-ulinzi-walkover-win-over",
-      "image": "images/2026-12-24-sports-roundup-fkf-hands-ulinzi-walkover-win-over.jpg",
-      "image_alt": "KASS-mtv news graphic: Sports roundup: FKF hands Ulinzi walkover win over Gor; Villa stun Chelsea"
-    },
-    {
-      "title": "World roundup: Russia pounds Ukraine before Christmas truce; UN picks first woman leader",
-      "slug": "world-roundup-ukraine-strikes-christmas-truce-un-pollard",
-      "category": "News",
-      "tags": [
-        "Ukraine",
-        "Russia",
-        "United Nations",
-        "Catherine Pollard",
-        "Zambia"
-      ],
-      "key_points": [
-        "Russian missiles and drones killed at least 17 people across Ukraine hours before a holiday ceasefire, Kyiv Post reported.",
-        "Two more liquefied gas tankers were hit in the Gulf; oil fell about 3% after Trump said there was no immediate plan on Iran.",
-        "The UN General Assembly named Catherine Pollard of Guyana caretaker secretary-general from January 1.",
-        "Zambia's parliament backed a motion to remove the two-term limit on presidents."
-      ],
-      "content": "<h2>Deadly strikes before Ukraine ceasefire</h2>\n<p>Russia fired dozens of missiles and more than 240 attack drones at Ukraine from late Tuesday into Wednesday, hours before a short Christmas ceasefire was due to begin. President Volodymyr Zelensky said the attack included 36 ballistic missiles and 40 cruise and air-launched missiles, Kyiv Post reported.</p>\n<p>At least 17 people were killed across the country, according to Kyiv Post. Local officials said nine died in Zaporizhzhia and three in the Dnipropetrovsk region. In Kyiv, police said two people were killed and 20 injured, and Mayor Vitali Klitschko said parts of the city lost power, heating and water. Al Jazeera reported that a school was hit.</p>\n<p>Russia's Defence Ministry said it struck military, energy and port targets. Both sides deny targeting civilians.</p>\n<p>The ministry said the first truce would run from one minute past midnight Moscow time on December 24, which is the same time in Kenya, until midnight on December 26. Two more pauses are planned over New Year and Orthodox Christmas on January 7. The truces were agreed after US President Donald Trump spoke separately to Zelensky and Vladimir Putin, Al Jazeera reported. Zelensky said about 700 more Ukrainian prisoners are expected home soon.</p>\n<h2>More gas tankers hit in the Gulf</h2>\n<p>Attacks on shipping in the Gulf hit two more liquefied natural gas (LNG) carriers. Qatar's Nakilat said its tanker Al Shamal was struck by an \"unidentified object\" with no injuries to the crew, gCaptain reported. Near Fujairah in the UAE, the Bermuda-flagged GasLog Greece caught fire after being hit; the crew put out the fire and no one was hurt, the owner said, according to the Cyprus Mail. No group has claimed either attack.</p>\n<p>The US military also disabled a Panama-flagged bulk carrier, the Ken G, off Sohar in Oman as part of its blockade of Iran, gCaptain said.</p>\n<p>Oil prices still fell on Wednesday, by about 3 per cent, after Trump said there was \"no immediate plan\" to act against Iran, Reuters reported. Brent crude had closed at $93.90 a barrel on Tuesday.</p>\n<p>For Kenyans: Kenya buys most of its fuel from Gulf suppliers, and world oil prices feed into the monthly pump prices set by the Energy and Petroleum Regulatory Authority (EPRA).</p>\n<h2>UN chooses a caretaker chief</h2>\n<p>The UN General Assembly on Wednesday appointed Catherine Pollard, a 66-year-old diplomat from Guyana, as interim secretary-general. She will be the first woman to lead the United Nations, Al Jazeera and Euronews reported.</p>\n<p>Pollard will serve from January 1 to February 28, 2027, after Antonio Guterres's term ends on December 31. The 193 members approved her without a vote after the Security Council recommended her. It is the first time since 1961 that the UN has failed to choose a full secretary-general in time: after 11 rounds of voting since July, none of the seven candidates has the support of all five permanent members of the Security Council. Pollard has worked at the UN since 1989 and has headed its management department since 2019.</p>\n<h2>Zambia moves on term limits</h2>\n<p>Zambia's National Assembly has adopted a motion asking the government to change the constitution and remove the two-term limit on presidents, AFP reported. The motion, by independent MP Kondwani Winga, passed on Tuesday without a recorded vote.</p>\n<p>Any bill would come from the justice minister no earlier than 2027 and needs a two-thirds majority. Justice Minister Jack Mwiimbu said the government would follow the procedure in Article 79 of the constitution, Lusaka Times reported. Opposition parties, church groups and the Law Association of Zambia oppose the change. The governing UPND denies sponsoring it. President Hakainde Hichilema has not stated his position.</p>",
-      "sources": [
-        {
-          "outlet": "Kyiv Post",
-          "title": "Russia Launches Missiles and Drones at Ukraine Hours Before Christmas Ceasefire, Killing 17",
-          "url": "https://www.kyivpost.com/post/93797",
-          "date": "2026-12-23"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Russia pounds Ukraine's Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-          "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
-          "date": "2026-12-23"
-        },
-        {
-          "outlet": "gCaptain",
-          "title": "Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught",
-          "url": "https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught/",
-          "date": "2026-12-23"
-        },
-        {
-          "outlet": "Arab News (Reuters)",
-          "title": "Oil prices fall after Trump says no immediate plan on Iran",
-          "url": "https://www.arabnews.com/energy/oil-prices-fall-after-trump-says-no-immediate-plan-on-iran-3017491",
-          "date": "2026-12-23"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
-          "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock",
-          "date": "2026-12-23"
-        },
-        {
-          "outlet": "The Standard (AFP)",
-          "title": "Zambia Parliament moves to end presidential term limit",
-          "url": "https://www.standardmedia.co.ke/africa/article/2001564779/zambia-parliament-moves-to-end-presidential-term-limit",
-          "date": "2026-12-23"
-        }
-      ],
-      "date": "2026-12-24T00:21:10Z",
-      "id": "2026-12-24-world-roundup-russia-pounds-ukraine-before-christmas-truce",
-      "image": "images/2026-12-24-world-roundup-russia-pounds-ukraine-before-christmas-truce.jpg",
-      "image_alt": "KASS-mtv news graphic: World roundup: Russia pounds Ukraine before Christmas truce; UN picks first woman leader"
-    },
-    {
-      "title": "Mudavadi puts jobs abroad and protection of Kenyans overseas at heart of 2027 diplomacy",
-      "slug": "mudavadi-2027-diplomacy-jobs-abroad-kenyans-overseas",
-      "category": "Diaspora",
-      "tags": [
-        "Musalia Mudavadi",
-        "Ministry of Foreign and Diaspora Affairs",
-        "United States",
-        "Labour migration"
-      ],
-      "key_points": [
-        "Mudavadi's year-end statement says Kenya will push destination countries for more legal jobs for Kenyans in 2027.",
-        "He promised tighter checks on recruitment agents and consular help for Kenyans in trouble abroad.",
-        "He listed the new Kenya-US Bilateral Strategic Dialogue Framework, signed at the G20 summit in Miami, among 2026 wins.",
-        "The statement gives no new figures on jobs, remittances or diaspora voting."
-      ],
-      "content": "<p>Prime Cabinet Secretary Musalia Mudavadi says Kenya's foreign policy in 2027 will focus on finding legal jobs for Kenyans abroad, tightening control of recruitment agents and helping citizens who get into trouble overseas.</p>\n<p>Mudavadi, who also heads the Ministry of Foreign and Diaspora Affairs, set out the plans in an end-of-year statement released on Wednesday, December 23. The Star, The Standard, People Daily and Mwakilishi all reported it.</p>\n<h2>Jobs and recruitment agents</h2>\n<p>The ministry will step up talks with countries that hire Kenyan workers to open more legitimate jobs, the statement said. It promised stronger safeguards on recruitment, an area where Kenyan workers in the Gulf and elsewhere have reported abuse and unpaid wages in recent years.</p>\n<p>The Standard and People Daily reported that the statement also mentions labour mobility agreements and protection against the exploitation of migrant workers. The Star said the statement described the welfare of Kenyans abroad as a central part of foreign policy, with embassies and consulates expected to help citizens facing emergencies or legal problems.</p>\n<p>Diplomacy \"must not simply be about who we meet\" or where officials travel, Mudavadi said, according to The Star.</p>\n<p>The statement does not give figures for the number of Kenyans placed in jobs abroad, money sent home or plans for diaspora voting in 2027. Mwakilishi noted that its section on labour migration was short.</p>\n<h2>The US deal</h2>\n<p>Among the year's achievements, Mudavadi listed the 2026 Kenya-US Bilateral Strategic Dialogue Framework, signed on the sidelines of the G20 Leaders' Summit in Miami. It covers investment, trade, job creation, skills, technology transfer and critical minerals. The Star reported that the ministry described it as a structured pathway for Kenyan businesses and workers.</p>\n<p>A photo caption in The Standard says Mudavadi and US Deputy Secretary of State Christopher Landau signed the framework on December 15. The other reports do not give a date. None of the four reports mentions visas or the African Growth and Opportunity Act (AGOA).</p>\n<h2>Other items on the list</h2>\n<ul>\n<li>The proposed Dangote refinery and petrochemicals complex in Lamu, valued at Sh2.2 trillion. Ground was broken on September 30.</li>\n<li>The Africa Forward Summit in Nairobi in May, co-hosted with French President Emmanuel Macron and attended by more than 30 heads of state and government.</li>\n<li>Expansion of the UN office in Nairobi, valued at Sh44.31 billion by The Standard and People Daily.</li>\n<li>Three agreements with India and a $100 million credit line.</li>\n<li>The election of Kenyan judges Njoki Ndung'u to the International Criminal Court and Phoebe Okowa to the International Court of Justice.</li>\n</ul>\n<p>The Standard said the ministry has also started a public-private partnership with the National Treasury to rebuild and earn money from Kenya's diplomatic properties abroad, and has relaunched its digital diplomacy platform.</p>\n<p>\"Kenya is increasingly being heard, respected and sought after,\" Mudavadi said, as quoted by The Standard.</p>\n<h2>Questions from the diaspora</h2>\n<p>The statement comes days after diaspora leaders at the 13th Kenya Diaspora Homecoming Convention in Nairobi asked for more polling stations and wider voter registration abroad before the 2027 election, Mshale reported. In 2022 about 10,400 Kenyans abroad were registered to vote, in 12 countries. The United States had 744 registered voters at three centres, according to Mshale.</p>",
-      "sources": [
-        {
-          "outlet": "The Star",
-          "title": "Mudavadi eyes more jobs, exports and foreign investment in diplomatic push",
-          "url": "https://www.the-star.co.ke/news/2026-12-23-mudavadi-eyes-more-jobs-exports-and-foreign-investment-in-kenyas-2027-diplomatic-push",
-          "date": "2026-12-23"
-        },
-        {
-          "outlet": "The Standard",
-          "title": "Mudavadi hails Kenya's diplomatic resurgence",
-          "url": "https://www.standardmedia.co.ke/national/article/2001564810/mudavadi-hails-kenyas-diplomatic-resurgence",
-          "date": "2026-12-23"
-        },
-        {
-          "outlet": "People Daily",
-          "title": "Mudavadi lists Kenya's major diplomatic achievements in 2026",
-          "url": "https://peopledaily.digital/news/mudavadi-lists-kenyas-major-diplomatic-achievements-in-2026",
-          "date": "2026-12-23"
-        },
-        {
-          "outlet": "Mwakilishi",
-          "title": "Kenya Shifts 2027 Foreign Policy Focus to Jobs, Investments and Diaspora Protection",
-          "url": "https://mwakilishi.com/news/2026-12-23/kenya-shifts-2027-foreign-policy-focus-to-jobs-investments-and-diaspora-protection",
-          "date": "2026-12-23"
-        },
-        {
-          "outlet": "Mshale",
-          "title": "Kenya Diaspora Homecoming Convention calls for inclusion",
-          "url": "https://mshale.com/2026/12/23/kenya-diaspora-homecoming-convention-2026-political-inclusion/",
-          "date": "2026-12-23"
-        }
-      ],
-      "date": "2026-12-24T00:21:10Z",
-      "id": "2026-12-24-mudavadi-puts-jobs-abroad-and-protection-of-kenyans",
-      "image": "images/2026-12-24-mudavadi-puts-jobs-abroad-and-protection-of-kenyans.jpg",
-      "image_alt": "KASS-mtv news graphic: Mudavadi puts jobs abroad and protection of Kenyans overseas at heart of 2027 diplomacy"
     }
   ],
-  "updated": "2026-12-28T11:34:15Z"
+  "updated": "2026-12-29T00:24:38Z"
 }
