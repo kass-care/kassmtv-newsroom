@@ -2,6 +2,451 @@
   "version": 1,
   "stories": [
     {
+      "title": "Cartoon: Debe tupu – insults on the stage, an empty unga tin at home",
+      "slug": "kassmtv-cartoon-debe-tupu",
+      "category": "Opinion",
+      "cartoon": true,
+      "tags": [
+        "Cartoon",
+        "Siasa",
+        "2027 election",
+        "Cost of living"
+      ],
+      "key_points": [
+        "Two politicians on rival stages call each other “debe tupu” (empty vessel).",
+        "At home, Mama Wanjiku says the only empty tin is her flour tin, and Kijana asks where the jobs plan is."
+      ],
+      "content": "<p>In today's KASS-mtv cartoon, two politicians stand at rival podiums. Mheshimiwa A shouts “Wewe ni debe tupu!” Mheshimiwa B shouts back: “Wewe ndiye debe tupu!”</p>\n<p>In the second panel, back home, Mama Wanjiku holds an empty sufuria next to an empty unga tin. “Debe tupu kweli ni hili la unga,” she says: the real empty tin is the one for flour. A young graduate, Kijana, adds: “Matusi tumesikia. Mpango wa kazi uko wapi?” We have heard the insults; where is the plan for jobs?</p>\n<p>The cartoon follows the war of words between government and opposition leaders as the 2027 race heats up. On December 30, President William Ruto called Senator Edwin Sifuna an “empty vessel” and told the opposition to present an agenda. Read the story: <a href='https://kassmtvusa.com/ruto-calls-sifuna-mr-empty-homa-bay/'>Ruto calls Sifuna 'Mr Empty' in Homa Bay, dares opposition to show its plan</a>.</p>\n<p><em>The characters are fictional. They do not stand for any real person or party.</em></p>",
+      "sources": [
+        {
+          "outlet": "KASS-mtv",
+          "title": "Ruto calls Sifuna 'Mr Empty' in Homa Bay, dares opposition to show its plan",
+          "url": "https://kassmtvusa.com/ruto-calls-sifuna-mr-empty-homa-bay/",
+          "date": "2026-12-31"
+        },
+        {
+          "outlet": "Citizen Digital",
+          "title": "Ruto calls Sifuna 'empty vessel,' defends his own development record",
+          "url": "https://citizen.digital/article/ruto-calls-sifuna-empty-vessel-defends-his-own-development-record-n396349",
+          "date": "2026-12-30"
+        }
+      ],
+      "date": "2026-12-31T00:22:06Z",
+      "id": "2026-12-31-cartoon-debe-tupu-insults-on-the-stage-an",
+      "image_alt": "KASS-mtv cartoon: Cartoon: Debe tupu – insults on the stage, an empty unga tin at home",
+      "image": "images/2026-12-31-cartoon.png"
+    },
+    {
+      "title": "Bei ya Leo: Shilling at 130.00 to the dollar",
+      "slug": "bei-ya-leo-2026-12-31",
+      "category": "Business",
+      "feature": true,
+      "tags": [
+        "Bei ya Leo",
+        "Central Bank of Kenya",
+        "Kenya shilling",
+        "EPRA",
+        "Fuel prices"
+      ],
+      "key_points": [
+        "CBK's latest indicative rate, for Tuesday, December 29, is KSh 129.9962 to the US dollar, about KSh 130.00.",
+        "The shilling gained about 5 cents from December 24 and about 28 cents from December 23.",
+        "Sending $100 home: about KSh 13,000 before fees.",
+        "Nairobi pump prices until January 14: petrol KSh 223.96, diesel KSh 224.76, kerosene KSh 195.24."
+      ],
+      "content": "<p>These are the Central Bank of Kenya's (CBK) latest indicative exchange rates, for Tuesday, December 29, 2026. They were the newest rates on the CBK website when we checked.</p>\n<h2>Shilling against major currencies</h2>\n<ul>\n<li>US dollar: KSh 129.9962</li>\n<li>British pound: KSh 165.3811</li>\n<li>Euro: KSh 138.0040</li>\n<li>South African rand: KSh 7.2423</li>\n</ul>\n<p>CBK does not list a rate for the Canadian dollar in its daily table.</p>\n<h2>How the dollar rate moved</h2>\n<ul>\n<li>Thursday, December 24: KSh 130.05, so the shilling has gained about 5 cents since then.</li>\n<li>Wednesday, December 23: KSh 130.28, so the shilling has gained about 28 cents in just under a week.</li>\n</ul>\n<p>We could not read CBK's rate for Monday, December 28 on its website, so the comparison above uses the most recent earlier rates we were able to check.</p>\n<p>Sending $100 home: about KSh 13,000 before fees.</p>\n<p>The pound and the euro also bought fewer shillings than on December 24, when CBK set them at KSh 166.08 and KSh 138.95. CBK has not published a reason for the latest small moves.</p>\n<h2>Fuel prices in Nairobi</h2>\n<p>The Energy and Petroleum Regulatory Authority (EPRA) set these maximum pump prices for Nairobi for December 15, 2026 to January 14, 2027:</p>\n<ul>\n<li>Super petrol: KSh 223.96 a litre</li>\n<li>Diesel: KSh 224.76 a litre</li>\n<li>Kerosene: KSh 195.24 a litre</li>\n</ul>\n<p>EPRA's next monthly review is due on January 14.</p>",
+      "sources": [
+        {
+          "outlet": "Central Bank of Kenya",
+          "title": "Forex: indicative exchange rates, 29 December 2026",
+          "url": "https://www.centralbank.go.ke/forex/",
+          "date": "2026-12-29"
+        },
+        {
+          "outlet": "Central Bank of Kenya",
+          "title": "Kenya Shilling Exchange Rates",
+          "url": "https://centralbank.go.ke/exchange-rates/",
+          "date": "2026-12-24"
+        },
+        {
+          "outlet": "Capital FM",
+          "title": "Petrol, Diesel prices drop by KSh3 in latest EPRA review",
+          "url": "https://capitalfm.africa/petrol-diesel-prices-drop-by-ksh3-in-latest-epra-review/",
+          "date": "2026-12-14"
+        },
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "EPRA Announces New Fuel Prices as Petrol Drops to Ksh223.96, Diesel to Ksh224.76",
+          "url": "https://www.kenyans.co.ke/news/130269-epra-announces-new-fuel-prices-petrol-drops-ksh22396-diesel-ksh22476",
+          "date": "2026-12-14"
+        }
+      ],
+      "date": "2026-12-31T00:21:11Z",
+      "id": "2026-12-31-bei-ya-leo-shilling-at-13000-to-the",
+      "image_alt": "KASS-mtv news graphic: Bei ya Leo: Shilling at 130.00 to the dollar",
+      "image": "images/2026-12-31-bei-ya-leo-shilling-at-13000-to-the.jpg"
+    },
+    {
+      "title": "South Africa roundup: NSFAS gets R12.8bn pledge; Treasury readies pension cases",
+      "slug": "south-africa-roundup-nsfas-r12-8bn-treasury-pension-cases",
+      "category": "News",
+      "tags": [
+        "South Africa",
+        "NSFAS",
+        "National Treasury",
+        "Cuba",
+        "Rand"
+      ],
+      "key_points": [
+        "Higher Education Minister Buti Manamela said government has agreed in principle to find an extra R12.8 billion for NSFAS students in 2027.",
+        "Treasury is preparing criminal cases against municipal managers who keep workers' pension deductions, Finance Minister Enoch Godongwana told Parliament.",
+        "Cuba's ambassador urged South Africa and the African Union to do more for Cuba after the US strikes on Havana.",
+        "The rand traded near 17.90 to the dollar on Wednesday, close to its weakest level of 2026."
+      ],
+      "content": "<h2>Extra R12.8 billion promised for student aid</h2>\n<p>Higher Education Minister Buti Manamela said on Tuesday, December 29, that government had agreed in principle to find an additional R12.8 billion so that qualifying students can be funded by the National Student Financial Aid Scheme (NSFAS) in 2027. He said the decision followed talks with Finance Minister Enoch Godongwana and President Cyril Ramaphosa, and that NSFAS “has not been cut”, SAnews reported. The amount is expected to be confirmed in the February budget.</p>\n<p>The NSFAS board said on December 17 that its indicative 2027 allocation of R52.55 billion, R42.65 billion for universities and R9.90 billion for TVET colleges, was not enough to meet demand. The scheme received more than 1.4 million new applications. Provisional decisions for new applicants are due by January 10.</p>\n<h2>Criminal cases for pension defaulters</h2>\n<p>National Treasury is preparing to lay criminal charges against municipal managers whose councils keep deducting pension contributions from workers' pay but fail to pass the money on to pension funds. Godongwana said this in a written reply to DA MP Anna-Maria van Zyl, The Citizen reported on December 30. Van Zyl had asked about 16 municipalities whose July equitable share payments were withheld over unpaid pension contributions. The reply said Treasury was first tracking cases already reported to police and would notify incoming mayors of municipalities that do not comply. It gave no figures.</p>\n<h2>Cuban envoy appeals for African support</h2>\n<p>Cuba's ambassador to South Africa, Fakri Rodríguez Pinelo, called on South Africa and the African Union to take stronger action in support of Cuba after the US air strikes on Havana on December 28, The Citizen reported. He said Cuba was ready to defend itself. Pretoria has already condemned the strikes and asked the UN Security Council to act. About 192 South African students are studying in Cuba.</p>\n<h2>Rand stays near its 2026 low</h2>\n<p>The rand traded at about 17.90 to the US dollar early on Wednesday, December 30, barely changed from the previous close, Reuters reported. It fell to its weakest level of the year on Monday after the strikes on Cuba and has stayed close to that level, while the dollar is heading for its biggest yearly gain in more than a decade. The Reserve Bank releases money supply and private-sector credit figures on Thursday, December 31, with trade data from SARS due the same day.</p>\n<p>The South African Weather Service warned of severe thunderstorms, extreme heat and high fire danger in several provinces for New Year's Eve, according to The Citizen.</p>",
+      "sources": [
+        {
+          "outlet": "SAnews",
+          "title": "South Africa news listing (NSFAS has not been cut, December 29)",
+          "url": "https://www.sanews.gov.za/south-africa",
+          "date": "2026-12-29"
+        },
+        {
+          "outlet": "South African Government (NSFAS)",
+          "title": "NSFAS on student funding for 2027 academic year",
+          "url": "https://www.gov.za/news/media-statements/nsfas-student-funding-2027-academic-year-17-dec-2026",
+          "date": "2026-12-17"
+        },
+        {
+          "outlet": "The Citizen",
+          "title": "In case you missed it: 30 December 2026",
+          "url": "https://www.citizen.co.za/news/in-case-you-missed-it-30-december-2026/",
+          "date": "2026-12-30"
+        },
+        {
+          "outlet": "Parliamentary Monitoring Group",
+          "title": "Question NW6366 to the Minister of Finance",
+          "url": "https://pmg.org.za/committee-question/42536/",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "CNBC Africa (Reuters)",
+          "title": "South African rand steady as month-end data trickles in",
+          "url": "https://www.cnbcafrica.com/2026/south-african-rand-steady-as-month-end-data-trickles-in",
+          "date": "2026-12-30"
+        },
+        {
+          "outlet": "The Rio Times",
+          "title": "Africa Intelligence Brief — Wednesday, December 30, 2026",
+          "url": "https://www.riotimesonline.com/africa-intelligence-brief-wednesday-december-30-2026/",
+          "date": "2026-12-30"
+        }
+      ],
+      "date": "2026-12-31T00:21:11Z",
+      "id": "2026-12-31-south-africa-roundup-nsfas-gets-r128bn-pledge-treasury",
+      "image_alt": "KASS-mtv news graphic: South Africa roundup: NSFAS gets R12.8bn pledge; Treasury readies pension cases",
+      "image": "images/2026-12-31-south-africa-roundup-nsfas-gets-r128bn-pledge-treasury.jpg"
+    },
+    {
+      "title": "Kenyan-born lawmaker Huldah Momanyi-Hiltsley to co-chair Minnesota House POCI caucus",
+      "slug": "huldah-momanyi-hiltsley-minnesota-poci-caucus",
+      "category": "Community",
+      "tags": [
+        "Huldah Momanyi-Hiltsley",
+        "Minnesota",
+        "Brooklyn Park",
+        "Kenyan Americans"
+      ],
+      "key_points": [
+        "Minnesota state Rep. Huldah Momanyi-Hiltsley, born in Kenya, was elected co-chair of the House People of Color and Indigenous (POCI) Caucus for 2027-2028.",
+        "The caucus announced the choice on Monday, December 28; Rep.-elect Amáda Márquez Simula is the other co-chair.",
+        "She represents House District 38A, covering Brooklyn Park and Osseo, and is the first Kenyan-born member of the Minnesota Legislature, Mshale reported.",
+        "Mshale reported on December 21 that she has announced a run for Congress in Minnesota's Third District."
+      ],
+      "content": "<p>Huldah Momanyi-Hiltsley, the first Kenyan-born lawmaker elected to the Minnesota Legislature, will help lead the state House's caucus of lawmakers of colour and Indigenous lawmakers for the next two years.</p>\n<p>The Minnesota House People of Color and Indigenous (POCI) Caucus announced on Monday, December 28, that Momanyi-Hiltsley and Rep.-elect Amáda Márquez Simula of Columbia Heights will serve as co-chairs for 2027 and 2028, Mshale, the Minnesota-based African news outlet, reported. Rep. Xp Lee will be vice chair.</p>\n<h2>A caucus entering its second decade</h2>\n<p>The caucus has 20 members, all from the Democratic-Farmer-Labor (DFL) Party. Ten of them chair House committees or divisions, according to Mshale. The caucus says its priorities for the coming session are health equity, housing stability, economic opportunity, and immigrant protections, including accountability for Immigration and Customs Enforcement (ICE).</p>\n<p>Momanyi-Hiltsley represents House District 38A, which covers Brooklyn Park and Osseo in the northern suburbs of Minneapolis. Mshale quoted her describing herself as “a proud Kenyan American.”</p>\n<h2>From near-deportation to the Capitol</h2>\n<p>Mshale reported in 2024 that her family once came close to being deported and was able to stay in the US after the late Senator Paul Wellstone intervened on their behalf.</p>\n<p>On December 21, Mshale reported that she had announced a campaign for the US House of Representatives in Minnesota's Third Congressional District.</p>\n<p>Her new role was announced on the same day that another Kenyan-born Minnesotan, Samuel Mwangi, took the oath as a member of the Champlin City Council.</p>\n<p>The Minnesota Legislature's 2027 session opens in January, when the new caucus leadership takes over.</p>",
+      "sources": [
+        {
+          "outlet": "Mshale",
+          "title": "Huldah Momanyi-Hiltsley to help lead Minnesota House POCI Caucus as it enters second decade",
+          "url": "https://mshale.com/2026/12/29/minnesota-house-poci-caucus-2027/",
+          "date": "2026-12-29"
+        },
+        {
+          "outlet": "Mshale",
+          "title": "Huldah Momanyi Hiltsley announces run for Congress in Minnesota's Third District",
+          "url": "https://mshale.com/2026/12/21/huldah-momanyi-hiltsley-congress/",
+          "date": "2026-12-21"
+        },
+        {
+          "outlet": "Mshale",
+          "title": "Samuel Mwangi sworn in as Champlin's first African-born council member",
+          "url": "https://mshale.com/2026/12/28/samuel-mwangi-champlin-city-council-swearing-in/",
+          "date": "2026-12-28"
+        }
+      ],
+      "date": "2026-12-31T00:21:11Z",
+      "id": "2026-12-31-kenyan-born-lawmaker-huldah-momanyi-hiltsley-to-co-chair-minnesota-house",
+      "image_alt": "KASS-mtv news graphic: Kenyan-born lawmaker Huldah Momanyi-Hiltsley to co-chair Minnesota House POCI caucus",
+      "image": "images/2026-12-31-kenyan-born-lawmaker-huldah-momanyi-hiltsley-to-co-chair-minnesota-house.jpg"
+    },
+    {
+      "title": "ICE detains Haitian couple at green card interview, holds them in two states",
+      "slug": "ice-detains-haitian-couple-green-card-interview",
+      "category": "Immigration",
+      "tags": [
+        "ICE",
+        "USCIS",
+        "Green card",
+        "New York",
+        "Supreme Court"
+      ],
+      "key_points": [
+        "ICE detained Ralph and Isenada Jules, Haitian hospital workers from Long Island, at their green card interviews on December 17, Newsweek reported.",
+        "Ralph is held in Newark, New Jersey; his wife was last known to be at a detention centre in Dilley, Texas, according to their union.",
+        "Their son, a New York police officer, filed the green card petitions in 2024; the couple have lived in the US for more than 30 years.",
+        "The Supreme Court will hear a case on detention without bond hearings in February 2027, Mwakilishi reported."
+      ],
+      "content": "<p>Immigration agents detained a married couple who have lived in the United States for more than 30 years when they went to their green card interviews in New York, and are holding them in different states, their union and lawyer said.</p>\n<p>Ralph and Isenada Jules, patient care technicians from Centereach on Long Island, were taken into custody by Immigration and Customs Enforcement (ICE) on December 17, Newsweek reported on December 30. Both came from Haiti around 1990 and married in 2003. Their son, an officer with the New York Police Department, filed green card petitions for them in 2024.</p>\n<h2>Held in New Jersey and Texas</h2>\n<p>According to the health workers' union 1199SEIU, Ralph Jules is being held at Delaney Hall in Newark, New Jersey. His wife was last known to be at the immigration processing centre in Dilley, Texas. The union said agents handcuffed the couple after briefly showing what the family described as an administrative warrant. Neither had any past contact with law enforcement, the union said.</p>\n<p>Ralph Jules works at Peconic Bay Medical Center, part of Northwell Health, and his wife at Stony Brook Medicine. He had Temporary Protected Status (TPS) from 2010, after the Haiti earthquake, and holds a work permit linked to his pending green card case. TPS for Haitians was ended after a Supreme Court ruling in June, Newsweek reported.</p>\n<p>The union said Ralph Jules, who has survived cancer twice, has had only patchy access to his medicine in detention and risks missing a monthly infusion. “My client did exactly what the government asked of him,” his lawyer, Carmelia Taylor, told Newsweek. She said federal law allows detainees with serious medical conditions to be released. 1199SEIU president Yvonne Armstrong called the detention “cruelty of the highest order”. Newsweek said it had asked the Department of Homeland Security (DHS) for comment and was awaiting a reply.</p>\n<h2>A pattern at USCIS offices</h2>\n<p>Lawyers have reported a growing number of arrests of applicants at US Citizenship and Immigration Services (USCIS) interviews in recent months. An analysis cited by Mwakilishi on December 29 said the arrests involve two main groups: people who came on valid visas and overstayed, and people who crossed the border without inspection and later married US citizens or found sponsors. How a person first entered shapes each case. Under US law, a person who entered on a valid visa, overstayed and then married a US citizen can generally still apply for a green card from inside the country. People who crossed the border without being inspected usually cannot, and must normally complete the process at a US embassy abroad, such as the one in Nairobi.</p>\n<p>A person arrested after an interview is usually placed in removal proceedings before an immigration judge, where a pending green card application can sometimes be renewed.</p>\n<h2>Supreme Court to hear detention case</h2>\n<p>The Supreme Court has scheduled a hearing in February 2027 on the government's policy of holding some immigrants without a bond hearing, Mwakilishi reported, citing the legal outlet Law Commentary. A decision is expected by the end of June.</p>\n<p>Kenyans and other immigrants with an upcoming USCIS interview and any concern about their immigration history should check their own case with an immigration lawyer or accredited representative before the appointment.</p>",
+      "sources": [
+        {
+          "outlet": "Newsweek (via Yahoo News)",
+          "title": "ICE detains married hospital workers at green card interview",
+          "url": "https://www.yahoo.com/news/us/articles/ice-detains-married-hospital-workers-105632147.html",
+          "date": "2026-12-30"
+        },
+        {
+          "outlet": "Mwakilishi",
+          "title": "Immigrants Arrested at US Green Card Interviews as Entry Route Shapes Each Case, Analysis Finds",
+          "url": "https://mwakilishi.com/news/2026-12-29/immigrants-arrested-at-us-green-card-interviews-as-entry-route-shapes-each-case",
+          "date": "2026-12-29"
+        },
+        {
+          "outlet": "Mwakilishi",
+          "title": "US Supreme Court Sets February 2027 Hearing on Trump's No-Bond Immigration Detention Policy",
+          "url": "https://mwakilishi.com/news/2026-12-29/us-supreme-court-sets-february-2027-hearing-on-trumps-no-bond-immigration-detention",
+          "date": "2026-12-29"
+        }
+      ],
+      "date": "2026-12-31T00:21:11Z",
+      "id": "2026-12-31-ice-detains-haitian-couple-at-green-card-interview",
+      "image_alt": "KASS-mtv news graphic: ICE detains Haitian couple at green card interview, holds them in two states",
+      "image": "images/2026-12-31-ice-detains-haitian-couple-at-green-card-interview.jpg"
+    },
+    {
+      "title": "Sports roundup: Liverpool hit 10-man Villa for five; Arsenal go six points clear",
+      "slug": "sports-roundup-liverpool-villa-arsenal-six-clear",
+      "category": "Sports",
+      "tags": [
+        "Liverpool",
+        "Arsenal",
+        "Premier League",
+        "Chelsea",
+        "Manchester United"
+      ],
+      "key_points": [
+        "Liverpool came from 2-0 down to win 5-2 at Aston Villa after Tyrone Mings was sent off before half-time.",
+        "Arsenal beat Fulham 2-1 to move six points clear of Manchester City at the top, on 41 points.",
+        "Chelsea won 4-0 at Ipswich and Manchester United beat Sunderland 2-0.",
+        "Bournemouth won 2-0 at Crystal Palace, leaving Palace 19th."
+      ],
+      "content": "<p>Liverpool scored five unanswered goals to beat 10-man Aston Villa 5-2 at Villa Park on Wednesday, December 30, while Arsenal won 2-1 at Fulham to open a six-point lead at the top of the Premier League.</p>\n<h2>Villa collapse after red card</h2>\n<p>Villa led 2-0 in the first half through Pau Torres and a John McGinn penalty. The game turned shortly before half-time, when defender Tyrone Mings was sent off after a video review for a high tackle on Alexis Mac Allister, the Associated Press reported.</p>\n<p>Trey Nyoni pulled one back deep in first-half stoppage time with his first Premier League goal. After the break Mac Allister equalised and Federico Chiesa put Liverpool ahead. Substitute Lewis Koumas and Florian Wirtz added late goals. The win lifts Liverpool to 33 points and back to fourth, ahead of Leeds.</p>\n<h2>Arsenal stretch their lead</h2>\n<p>Nigeria's Calvin Bassey gave Fulham a 12th-minute lead at Craven Cottage, but Piero Hincapié and Christos Tzolis scored before half-time to turn the game around. Arsenal now have 41 points from 18 matches, six more than second-placed Manchester City, who drew 0-0 at Everton on Tuesday.</p>\n<h2>Wednesday's other results</h2>\n<ul>\n<li>Ipswich 0-4 Chelsea (Moisés Caicedo 2, Morgan Rogers, João Pedro)</li>\n<li>Manchester United 2-0 Sunderland (Marcus Rashford, Bruno Fernandes)</li>\n<li>Newcastle 2-2 Nottingham Forest (Harvey Barnes 2; Liam Delap, Morgan Gibbs-White)</li>\n<li>Crystal Palace 0-2 Bournemouth (David Brooks, Justin Kluivert penalty)</li>\n<li>Coventry 1-3 Brentford</li>\n</ul>\n<p>Rashford scored inside two minutes at Old Trafford. Fernandes missed a first-half penalty, saved by Robin Roefs, before scoring the second on 67 minutes. Ipswich goalkeeper Christian Walton made nine saves but could not stop Chelsea, who climbed to 29 points. Ipswich are bottom on goal difference, with Palace 19th and Fulham 18th.</p>\n<h2>Top of the table</h2>\n<ul>\n<li>1. Arsenal 41 points</li>\n<li>2. Manchester City 35</li>\n<li>3. Brighton 34</li>\n<li>4. Liverpool 33</li>\n</ul>\n<h2>Coming up</h2>\n<p>The league plays again over the New Year weekend. Arsenal host Ipswich on Saturday, January 2, and Fulham travel to Nottingham Forest the same day.</p>",
+      "sources": [
+        {
+          "outlet": "KSAT (Associated Press)",
+          "title": "Man United wins again, Arsenal extends lead at top of the Premier League, Liverpool victorious",
+          "url": "https://www.ksat.com/sports/2026/12/30/man-united-wins-again-arsenal-extends-lead-at-top-of-the-premier-league-liverpool-victorious/",
+          "date": "2026-12-30"
+        },
+        {
+          "outlet": "Bleacher Report",
+          "title": "Live Updates, Scores, Highlights and Standings From the Premier League (12/30)",
+          "url": "https://bleacherreport.com/liveblogs/25550396-live-updates-scores-highlights-and-standings-premier-league-1230",
+          "date": "2026-12-30"
+        },
+        {
+          "outlet": "Dave",
+          "title": "Premier League News Today: Villa 2–5 Liverpool",
+          "url": "https://dave.sport/news/premier-league-news-today-30-december-2026/",
+          "date": "2026-12-30"
+        },
+        {
+          "outlet": "ESPN",
+          "title": "Fulham vs Arsenal match page",
+          "url": "https://www.espn.com/soccer/report/_/gameId/401879191",
+          "date": "2026-12-30"
+        }
+      ],
+      "date": "2026-12-31T00:21:11Z",
+      "id": "2026-12-31-sports-roundup-liverpool-hit-10-man-villa-for-five",
+      "image_alt": "KASS-mtv news graphic: Sports roundup: Liverpool hit 10-man Villa for five; Arsenal go six points clear",
+      "image": "images/2026-12-31-sports-roundup-liverpool-hit-10-man-villa-for-five.jpg"
+    },
+    {
+      "title": "World roundup: Zelensky rejects Trump's Putin peace claim; Niger expulsion deadline",
+      "slug": "world-roundup-zelensky-putin-niger-expulsion-deadline",
+      "category": "News",
+      "tags": [
+        "Ukraine",
+        "Cuba",
+        "Niger",
+        "DR Congo",
+        "Ebola"
+      ],
+      "key_points": [
+        "Zelensky said Putin only wants to inflict pain after Trump wrote that Putin would like to end the war; Russia and Ukraine swapped 350 prisoners each on December 30.",
+        "Trump says Marco Rubio is delivering terms to Cuba; Cuba's UN envoy says there have been no talks since the US strikes.",
+        "Niger's December 31 deadline for the Arab Mahamid community to leave has arrived; UN figures put those who have fled at more than 14,700.",
+        "DR Congo's Ebola outbreak passed 14,000 confirmed cases and 7,066 deaths, the Health Ministry said on December 27."
+      ],
+      "content": "<h2>Zelensky dismisses Trump's view of Putin</h2>\n<p>Ukrainian President Volodymyr Zelensky rejected a claim by US President Donald Trump that Vladimir Putin wants peace. After a phone call with the Russian leader on Wednesday, December 30, Trump wrote on Truth Social that he had “the strong feeling” Putin would like to end the war. Zelensky replied on Telegram that Putin's real aim was to inflict pain on Ukrainians, pointing to Russian strikes that cut power across northern, eastern and central Ukraine, the Kyiv Independent reported.</p>\n<p>Russia and Ukraine each released 350 prisoners of war on December 30, with another 350 from each side expected on December 31. Ukrainian MP David Arakhamia said a further exchange of 500 each is planned for January 7. Kremlin aide Yuri Ushakov said US envoys Steve Witkoff and Jared Kushner would work towards new talks in Abu Dhabi as early as January, according to Reuters. A US-brokered New Year ceasefire was due to begin as the year closed.</p>\n<h2>Trump says Rubio is talking to Havana</h2>\n<p>Two days after US jets struck military sites in Havana, Trump said he had sent Secretary of State Marco Rubio to deliver terms to Cuba and that he was speaking with Cuban leaders daily, Al Jazeera reported. Cuba's UN ambassador, Ernesto Soberón Guzmán, said there had been no talks with Washington since the attack and called US claims that Cuba was building offensive weapons false. Washington says the strikes targeted drones.</p>\n<h2>Niger's deadline for the Mahamid</h2>\n<p>Thursday, December 31, is the date by which Niger's military government ordered the Mahamid, an Arab herding community in the Diffa and Zinder regions, to leave the country. The authorities say the community poses a security threat and accuse some members of arms trafficking. Community members deny this.</p>\n<p>The UN refugee agency said in mid-December that at least 14,759 Mahamid had already fled to Nigeria and Chad, Al Jazeera reported. Human Rights Watch said on December 22 that the expulsion was unlawful and that authorities had seized up to 2,000 identity cards, which could leave people stateless. Nigeria's counter-terrorism coordinator, Maj Gen Adamu Laka, said officials had found no terrorists among the arrivals.</p>\n<h2>Congo's Ebola cases pass 14,000</h2>\n<p>DR Congo's Health Ministry said on December 27 that its Ebola outbreak, declared in May, had reached 14,001 confirmed cases and 7,066 deaths, making it the second-deadliest Ebola outbreak on record, according to Al Jazeera and AP. Eight of the country's 26 provinces are affected, most of all Ituri and North Kivu. The World Health Organization says fighting in the east is hampering the response, with more than 130 attacks on health facilities since May. There is no approved vaccine for the Bundibugyo strain behind the outbreak.</p>\n<p>For Kenyans: Kenya, which recorded nine cases linked to the outbreak, was declared Ebola-free on December 23.</p>",
+      "sources": [
+        {
+          "outlet": "Kyiv Independent",
+          "title": "'All he really wants is to inflict pain' — Zelensky rebuffs Trump's claim Putin wants peace",
+          "url": "https://kyivindependent.com/all-he-really-wants-is-to-inflict-pain-zelensky-rebuffs-trumps-claim-putin-wants-peace/",
+          "date": "2026-12-30"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders",
+          "date": "2026-12-30"
+        },
+        {
+          "outlet": "bdnews24 (Reuters)",
+          "title": "Cuba calls for emergency meeting of UN Security Council after US strikes",
+          "url": "https://bdnews24.com/world/isd7lxiraf",
+          "date": "2026-12-29"
+        },
+        {
+          "outlet": "Human Rights Watch",
+          "title": "Niger: Arab Community Faces Mass Expulsion",
+          "url": "https://www.hrw.org/news/2026/12/22/niger-arab-community-faces-mass-expulsion",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Uprooted after generations: Mahamid Arabs flee Niger for Nigeria",
+          "url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria",
+          "date": "2026-12-21"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Ebola cases soar to 14,000 in DR Congo",
+          "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo",
+          "date": "2026-12-27"
+        }
+      ],
+      "date": "2026-12-31T00:21:11Z",
+      "id": "2026-12-31-world-roundup-zelensky-rejects-trumps-putin-peace-claim",
+      "image_alt": "KASS-mtv news graphic: World roundup: Zelensky rejects Trump's Putin peace claim; Niger expulsion deadline",
+      "image": "images/2026-12-31-world-roundup-zelensky-rejects-trumps-putin-peace-claim.jpg"
+    },
+    {
+      "title": "Kuwait lifts Ebola travel curbs on Kenya as Saudi ban stays in place",
+      "slug": "kuwait-lifts-ebola-travel-curbs-kenya-saudi-ban-stays",
+      "category": "Diaspora",
+      "tags": [
+        "Kuwait",
+        "Saudi Arabia",
+        "Ebola",
+        "Korir Sing'oei",
+        "Kenyan workers"
+      ],
+      "key_points": [
+        "Kuwait has lifted the Ebola travel restrictions it placed on Kenya in November, Foreign Affairs PS Korir Sing'oei said on December 30.",
+        "Saudi Arabia's suspension of visas and entry for travellers from Kenya, in place since October 30, has not been lifted.",
+        "Sing'oei said Kenya has been talking to Saudi officials for about a month and the decision may take longer because of the pilgrim season.",
+        "Kenya was declared Ebola-free on December 23 after 42 days with no new case."
+      ],
+      "content": "<p>Kuwait has lifted the Ebola-related travel restrictions it imposed on Kenya two months ago, but Saudi Arabia, a much bigger destination for Kenyan workers, is still keeping its doors shut.</p>\n<p>Foreign Affairs Principal Secretary Korir Sing'oei announced the Kuwaiti decision on Wednesday, December 30. He said Kenya had received formal notice from the Kuwaiti government in a diplomatic note dated December 28, Mwakilishi reported. The move ends a rule, in place since November 2, that travellers from Kenya first spend 21 days in another country before entering Kuwait. Direct travel can now resume. Labour Cabinet Secretary Alfred Mutua welcomed the decision.</p>\n<h2>Saudi talks drag on</h2>\n<p>In a separate statement the same day, Sing'oei said Kenya had been engaging Saudi authorities for about a month. He said the kingdom receives millions of pilgrims every year, so its decision “may take longer”, according to Mwakilishi. He said teams in Riyadh and Nairobi were working towards a quicker answer. He gave no date.</p>\n<p>Saudi Arabia acted on October 30. It told its citizens not to travel to Kenya, stopped issuing all types of visas to travellers from Kenya, and banned entry for anyone who had been in Kenya or another Ebola-affected country in the previous 21 days, including people arriving through a third country, the Saudi Gazette reported at the time.</p>\n<h2>Workers caught in the ban</h2>\n<p>The Saudi measures hit Kenyans heading to the Gulf for jobs, many of them domestic and hospitality workers. Mwakilishi reported that in November more than 350 Kenyans holding valid Saudi employment visas were sent home after being refused entry, about 150 more were stuck in transit, and recruitment agencies had prepared papers for about 2,200 other job seekers.</p>\n<p>The Africa Centres for Disease Control and Prevention (Africa CDC) called the Saudi ban unjustified in November and asked the kingdom to review it, the Nation reported. Africa CDC praised Kenya's handling of the outbreak and said countries should not be punished for reporting cases openly.</p>\n<h2>Kenya now Ebola-free</h2>\n<p>Kenya confirmed its first Ebola case on October 6. In all, nine people were infected, two died and seven recovered, the Associated Press reported. The last patient left hospital on November 11, and the Health Ministry declared the country free of Ebola on December 23, after 42 days without a new case. Health Cabinet Secretary Aden Duale then called on all countries to drop their remaining Ebola travel rules for Kenya. The ministry says Kenya is now in a 90-day period of closer disease surveillance.</p>\n<p>Israel lifted similar restrictions on Kenya in June after a diplomatic protest. Kenya's embassy in Riyadh has asked Kenyans not to trust rumours or unofficial dates for the Saudi ban to end.</p>",
+      "sources": [
+        {
+          "outlet": "Mwakilishi",
+          "title": "Kuwait Lifts Ebola Travel Restrictions on Kenya",
+          "url": "https://mwakilishi.com/news/2026-12-30/kuwait-lifts-ebola-travel-restrictions-on-kenya",
+          "date": "2026-12-30"
+        },
+        {
+          "outlet": "Mwakilishi",
+          "title": "Kenya in Talks With Saudi Arabia to Lift Travel Suspension",
+          "url": "https://mwakilishi.com/news/2026-12-30/kenya-in-talks-with-saudi-arabia-to-lift-travel-suspension",
+          "date": "2026-12-30"
+        },
+        {
+          "outlet": "Saudi Gazette",
+          "title": "Saudi Arabia suspends travel to Kenya, bans arrivals over Ebola outbreak risks",
+          "url": "https://saudigazette.com.sa/article/665862/",
+          "date": "2026-10-30"
+        },
+        {
+          "outlet": "Boston Globe (AP)",
+          "title": "Kenya declared Ebola-free after 42 days with no new infections",
+          "url": "https://www.bostonglobe.com/2026/12/23/world/kenya-ebola/",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "Nation",
+          "title": "Saudi travel ban on Kenya unjustified, says Africa CDC",
+          "url": "https://nation.africa/kenya/health/saudi-travel-ban-on-kenya-unjustified-says-africa-cdc-5664656",
+          "date": "2026-11"
+        }
+      ],
+      "date": "2026-12-31T00:21:11Z",
+      "id": "2026-12-31-kuwait-lifts-ebola-travel-curbs-on-kenya-as",
+      "image_alt": "KASS-mtv news graphic: Kuwait lifts Ebola travel curbs on Kenya as Saudi ban stays in place",
+      "image": "images/2026-12-31-kuwait-lifts-ebola-travel-curbs-on-kenya-as.jpg"
+    },
+    {
+      "title": "Ruto calls Sifuna 'Mr Empty' in Homa Bay, dares opposition to show its plan",
+      "slug": "ruto-calls-sifuna-mr-empty-homa-bay",
+      "category": "Politics",
+      "tags": [
+        "William Ruto",
+        "Edwin Sifuna",
+        "Homa Bay",
+        "Rigathi Gachagua",
+        "2027 election"
+      ],
+      "key_points": [
+        "President William Ruto called Nairobi Senator Edwin Sifuna an “empty vessel” during a tour of Homa Bay and Migori on Wednesday, December 30.",
+        "He told Sifuna, Rigathi Gachagua and Fred Matiang'i to stop using young people for regional politics and present an agenda.",
+        "ODM's Junet Mohamed urged security agencies to act firmly if Gachagua's camp holds protests in January.",
+        "The United Opposition meets on January 5 over the IEBC's Sh14.3 billion election technology tender."
+      ],
+      "content": "<p>President William Ruto used a youth event in Homa Bay on Wednesday, December 30, to attack three of his main 2027 rivals, calling Nairobi Senator Edwin Sifuna an “empty vessel” and daring the opposition to say what it would do in government.</p>\n<p>Ruto spoke at Raila Odinga Stadium during the final of the Genowa Governors Cup, after attending a county youth empowerment programme with Governor Gladys Wanga, The Star reported. Citizen Digital said he also toured Migori County the same day and that the Homa Bay programme supports 700 youth groups.</p>\n<h2>“Mr Empty”</h2>\n<p>According to Citizen Digital, Ruto described Sifuna, who leads the Linda Mwananchi movement, as “Mr Empty”. He said the senator had failed Nairobi residents and that the national government had been forced to fund projects in the capital. Ruto said his own record as MP, minister, Deputy President and President spoke for itself.</p>\n<p>The Star reported that the President also named former Deputy President Rigathi Gachagua of the DCP and Jubilee's Fred Matiang'i, saying the three offered slogans and divisive talk rather than plans. “Stop using the youth, come up with an agenda,” he said. He said his government was focused on jobs and business opportunities for young people.</p>\n<p>Citizen Digital's report carried no response from Sifuna. The senator has in past months accused the President of name-calling instead of answering questions on the economy and devolution.</p>\n<h2>ODM leaders line up behind the President</h2>\n<p>National Assembly Minority Leader Junet Mohamed, who was at the event, said security agencies should act firmly if Gachagua and his supporters go ahead with protests next month, Citizen Digital reported. Wanga, who is ODM's national chairperson, said Nyanza residents would back Ruto in 2027 under the broad-based arrangement between ODM and the ruling side.</p>\n<h2>The fight over the IEBC tender</h2>\n<p>The exchange comes a day after the Public Procurement Administrative Review Board dismissed challenges by Laxton and Smartmatic to the IEBC's Sh14.3 billion contract for election technology, awarded to Miru Systems. Gachagua said after the ruling that talks with the IEBC planned for January 12 were “out of the question”, The Standard reported. The United Opposition, which also includes Kalonzo Musyoka, Martha Karua and Eugene Wamalwa, is due to meet on January 5 to agree on its next steps against the tender.</p>\n<p>Ruto has said the IEBC alone manages election procurement and that politicians should not threaten the commission. The general election is set for August 10, 2027.</p>",
+      "sources": [
+        {
+          "outlet": "The Star",
+          "title": "Ruto takes swipe at Sifuna, Matiang'i and Gachagua as 2027 race gathers pace",
+          "url": "https://www.the-star.co.ke/news/2026-12-30-ruto-takes-swipe-at-empty-opposition-as-2027-race-gathers-pace",
+          "date": "2026-12-30"
+        },
+        {
+          "outlet": "Citizen Digital",
+          "title": "Ruto calls Sifuna 'empty vessel,' defends his own development record",
+          "url": "https://citizen.digital/article/ruto-calls-sifuna-empty-vessel-defends-his-own-development-record-n396349",
+          "date": "2026-12-30"
+        },
+        {
+          "outlet": "The Standard",
+          "title": "'Out of the question': Gachagua rejects IEBC talks after MIRU tender ruling",
+          "url": "https://www.standardmedia.co.ke/article/2001565066/out-of-the-question-gachagua-rejects-iebc-talks-after-miru-tender-ruling",
+          "date": "2026-12-29"
+        },
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "Ruto Warns Politicians Against Interfering With IEBC's Management of 2027 Elections",
+          "url": "https://www.kenyans.co.ke/news/130548-ruto-warns-politicians-against-interfering-iebcs-management-2027-elections",
+          "date": "2026-12-27"
+        }
+      ],
+      "date": "2026-12-31T00:21:11Z",
+      "id": "2026-12-31-ruto-calls-sifuna-mr-empty-in-homa-bay",
+      "image_alt": "KASS-mtv news graphic: Ruto calls Sifuna 'Mr Empty' in Homa Bay, dares opposition to show its plan",
+      "image": "images/2026-12-31-ruto-calls-sifuna-mr-empty-in-homa-bay.jpg"
+    },
+    {
       "title": "Cartoon: Mashine ya bilioni – the vote machine is ready, the jobs machine is 'Phase Two'",
       "slug": "kassmtv-cartoon-mashine-ya-bilioni",
       "category": "Opinion",
@@ -1751,514 +2196,7 @@
       "id": "2026-12-27-nairobi-raised-chef-marck-kabacho-runs-his-own-restaurant",
       "image": "images/2026-12-27-nairobi-raised-chef-marck-kabacho-runs-his-own-restaurant.jpg",
       "image_alt": "KASS-mtv news graphic: Nairobi-raised chef Marck Kabacho runs his own restaurant near Tacoma"
-    },
-    {
-      "title": "Judge orders ICE to put thousands of detainees back on its online locator",
-      "slug": "judge-orders-ice-restore-detainees-online-locator",
-      "category": "Immigration",
-      "tags": [
-        "ICE",
-        "Allison Burroughs",
-        "Boston",
-        "Detainee locator",
-        "Deportation"
-      ],
-      "key_points": [
-        "US District Judge Allison Burroughs in Boston ruled on December 24 that ICE must restore detainees it dropped from its online locator.",
-        "Since September, ICE had stopped listing people with final removal orders; the plaintiffs say about 21,700 were affected.",
-        "The order is temporary while the lawsuit continues; it does not free anyone or stop deportations.",
-        "ICE and DHS did not immediately comment, and no appeal had been reported."
-      ],
-      "content": "<p>A federal judge in Boston has ordered US Immigration and Customs Enforcement to put back thousands of detained immigrants it had quietly removed from its public online locator, the tool families use to find where a relative is being held.</p>\n<p>US District Judge Allison Burroughs issued the 16-page order on Thursday, December 24, the Boston Globe reported.</p>\n<h2>What ICE changed</h2>\n<p>From September 2026, ICE stopped showing the location of detainees who have a final order of removal in its Online Detainee Locator System. The groups that sued say about 21,700 people dropped off the system, according to CBS12 and KOMO News. The Globe described the number as \"thousands\".</p>\n<p>ICE officials told the court the change was \"merely an internal, discretionary operational decision\". Government lawyers argued that judges should not interfere with how the executive branch runs the system and that families could find detainees in other ways.</p>\n<p>Judge Burroughs rejected that. She said the other methods are \"often delayed, unreliable, or ineffective in practice\", LiveNOW from FOX reported, and restored what she called a \"longstanding status quo\" of more than 15 years.</p>\n<h2>Who brought the case</h2>\n<p>The lawsuit, filed on October 28, was brought by Greater Boston Legal Services, the Rian Immigrant Center, the Florence Immigrant and Refugee Rights Project and the Amica Center for Immigrant Rights. They are represented by groups including the ACLU, the ACLU of Massachusetts, the National Immigration Project and the National Immigration Law Center. They argue the policy breaks federal rules on agency decisions, the First Amendment and the Freedom of Information Act.</p>\n<h2>What the order does and does not do</h2>\n<p>The ruling pauses ICE's policy while the case goes on. It does not order anyone's release, cancel any deportation order or stop removals, CBS12 reported. None of the reports gave a deadline for ICE to update the locator.</p>\n<p>ICE and the Department of Homeland Security did not immediately respond to requests for comment. No appeal had been reported by Saturday.</p>\n<p>The ruling matters for Kenyan and other African families with relatives in detention after a final removal order. DHS said in November that ICE made more than 491,000 arrests and 483,200 deportations in the 2026 fiscal year.</p>\n<p>The public locator is at locator.ice.gov. Searches use the person's A-number and country of birth, or their name and country of birth. Families with a relative in detention should get advice on their case from an immigration lawyer or a DOJ-accredited representative.</p>",
-      "sources": [
-        {
-          "outlet": "Boston Globe",
-          "title": "Boston federal judge orders ICE to stop hiding detainees' locations",
-          "url": "https://www.bostonglobe.com/2026/12/24/metro/ice-detainees-locations-dhs-immigration/",
-          "date": "2026-12-24"
-        },
-        {
-          "outlet": "LiveNOW from FOX via Yahoo News",
-          "title": "Judge orders ICE to restore 'disappeared' detainees to tracker",
-          "url": "https://www.yahoo.com/news/us/articles/judge-orders-ice-restore-disappeared-220503201.html",
-          "date": "2026-12-24"
-        },
-        {
-          "outlet": "KOMO News / CBS12",
-          "title": "Christmas Eve ICE ruling could help Florida families locate detained loved ones",
-          "url": "https://komonews.com/news/nation-world/christmas-eve-federal-judge-ice-detainee-locator-ruling-deportation-orders-palm-beach-county-south-florida-immigration-custody-allison-burroughs-december-25-2026",
-          "date": "2026-12-25"
-        }
-      ],
-      "date": "2026-12-27T00:19:43Z",
-      "id": "2026-12-27-judge-orders-ice-to-put-thousands-of-detainees",
-      "image": "images/2026-12-27-judge-orders-ice-to-put-thousands-of-detainees.jpg",
-      "image_alt": "KASS-mtv news graphic: Judge orders ICE to put thousands of detainees back on its online locator"
-    },
-    {
-      "title": "Sports roundup: Hull hold Liverpool on Boxing Day; Man City go second",
-      "slug": "sports-roundup-hull-hold-liverpool-man-city-second-boxing-day",
-      "category": "Sports",
-      "tags": [
-        "Premier League",
-        "Liverpool",
-        "Manchester City",
-        "Harambee Stars",
-        "Proteas"
-      ],
-      "key_points": [
-        "Hull City drew 1-1 with Liverpool, and Manchester City won 2-1 at Newcastle to move back to second.",
-        "Brighton won 4-0 at Fulham; Sunderland beat Everton 2-0 and Spurs edged Bournemouth 1-0.",
-        "Leaders Arsenal visit Crystal Palace on Sunday at 11am Pacific, 10pm Kenya time.",
-        "Kenyan runners won road races in Taipei, Nanning and Sevilla last weekend."
-      ],
-      "content": "<p>Liverpool dropped points at Hull City on Boxing Day, while Manchester City won at Newcastle to climb back into second place in the Premier League.</p>\n<h2>Boxing Day results</h2>\n<p>Alexis Mac Allister headed Liverpool in front just before half-time at Hull, but defender John Egan equalised in the second half, a goal Liverpool disputed. At St James' Park, Erling Haaland put City ahead and Jeremy Doku scored the winner in a 2-1 victory that lifted City above Brighton.</p>\n<p>Brighton still had a big day. Jack Hinshelwood scored twice in their 4-0 win at Fulham.</p>\n<ul>\n<li>Aston Villa 2-0 Leeds United (Nicolas Jackson; Ilia Gruev own goal)</li>\n<li>Everton 0-2 Sunderland (Noah Sadiki among the scorers)</li>\n<li>Fulham 0-4 Brighton</li>\n<li>Hull City 1-1 Liverpool</li>\n<li>Ipswich Town 0-0 Brentford</li>\n<li>Newcastle United 1-2 Manchester City</li>\n<li>Tottenham 1-0 Bournemouth (James Maddison, 12th minute)</li>\n</ul>\n<p>Villa's win ended a run of four straight Boxing Day defeats, Fish4News reported. The Everton game was David Moyes' 600th in charge of the club.</p>\n<h2>Sunday's games</h2>\n<p>Arsenal, who led the table at Christmas, did not play on Boxing Day. They visit Crystal Palace on Sunday, December 27.</p>\n<ul>\n<li>Coventry City v Chelsea: 6am Pacific, 5pm Kenya</li>\n<li>Manchester United v Nottingham Forest: 8:30am Pacific, 7:30pm Kenya</li>\n<li>Crystal Palace v Arsenal: 11am Pacific, 10pm Kenya</li>\n</ul>\n<h2>Harambee Stars coach</h2>\n<p>Kenyan fans are still waiting for the new Harambee Stars coach. FKF president Hussein Mohammed said on December 24 that the coach and technical bench would be named \"in just a couple of days\", Kenyans.co.ke reported. Benni McCarthy was relieved of his duties on December 1. Kenya co-hosts AFCON 2027 with Uganda and Tanzania from June 19 to July 18, 2027.</p>\n<h2>Kenyans on the road</h2>\n<p>Kenyan runners picked up several wins on the weekend of December 20, according to results compiled by IKS:</p>\n<ul>\n<li>Taipei Marathon: Collins Kipkorir won the men's race in 2:12:46; Winfrida Moseti was second among women in 2:26:45.</li>\n<li>Nanning Marathon, China: Wilfred Kirwa Keegan won the men's race in 2:14:32.</li>\n<li>Tata Steel World 25K, Kolkata: Isaiah Lasoy was second in 1:12:04.</li>\n<li>Sevilla-Los Palacios Half Marathon, Spain: Ken Kipkoech won the men's race in 1:02:51.</li>\n</ul>\n<h2>Proteas bowled out at Centurion</h2>\n<p>South Africa were all out for 247 on the first day of the second Test against England at SuperSport Park, Centurion, on Boxing Day. England closed on 8 without loss, 239 behind. England won the first Test by 218 runs.</p>",
-      "sources": [
-        {
-          "outlet": "Fish4News",
-          "title": "Boxing Day Football Results 2026: Premier League, EFL and Scores Across the UK",
-          "url": "https://fish4news.co.uk/boxing-day-football-results-2026-premier-league-efl-uk/",
-          "date": "2026-12-26"
-        },
-        {
-          "outlet": "The Bay Area Brief",
-          "title": "Premier League Boxing Day wrap: Spurs edge Bournemouth 1-0, Sunderland stun Everton 2-0, Brighton rout Fulham 4-0",
-          "url": "https://thebayareabrief.com/articles/premier-league-boxing-day-results-spurs-bournemouth-everton-sunderland-brighton-fulham-dec-26-2026",
-          "date": "2026-12-26"
-        },
-        {
-          "outlet": "Dongqiudi",
-          "title": "Premier League Boxing Day 2026 fixtures and results",
-          "url": "https://m.dongqiudi.com/en/boxing-day-2026",
-          "date": "2026-12-26"
-        },
-        {
-          "outlet": "Kenyans.co.ke",
-          "title": "FKF to Unveil New Harambee Stars Coach in Coming Days, President Hussein Mohammed Confirms",
-          "url": "https://www.kenyans.co.ke/news/130524-fkf-unveil-new-harambee-stars-coach-coming-days-president-hussein-mohammed-confirms",
-          "date": "2026-12-24"
-        },
-        {
-          "outlet": "IKS Results",
-          "title": "Sports news: third weekend of December 2026",
-          "url": "https://www.iks.org.ua/en/2026/12/24/novyny-sportu-tretii-vikend-hrudnia-2026-roku/",
-          "date": "2026-12-24"
-        },
-        {
-          "outlet": "The Citizen (SA)",
-          "title": "In case you missed it: 26 December 2026",
-          "url": "https://www.citizen.co.za/news/south-africa/weather/in-case-you-missed-it-26-december-2026/",
-          "date": "2026-12-26"
-        }
-      ],
-      "date": "2026-12-27T00:19:43Z",
-      "id": "2026-12-27-sports-roundup-hull-hold-liverpool-on-boxing-day",
-      "image": "images/2026-12-27-sports-roundup-hull-hold-liverpool-on-boxing-day.jpg",
-      "image_alt": "KASS-mtv news graphic: Sports roundup: Hull hold Liverpool on Boxing Day; Man City go second"
-    },
-    {
-      "title": "World roundup: Russia strikes Kyiv after truce; US warship seen off Cuba",
-      "slug": "world-roundup-kyiv-strike-cuba-warship-south-sudan-crash",
-      "category": "News",
-      "tags": [
-        "Ukraine",
-        "Cuba",
-        "South Sudan",
-        "China",
-        "Finland"
-      ],
-      "key_points": [
-        "Russian missiles and drones hit Kyiv about an hour after the 48-hour Christmas truce ended; AP reported one dead and 13 in hospital.",
-        "A US Navy ship was filmed off Cuba as President Trump said he would decide on military action within weeks.",
-        "All 15 people aboard a South Sudan military helicopter died in a crash on Christmas Day.",
-        "Trump said he will sign a law tightening exports of AI chips; China threatened to respond."
-      ],
-      "content": "<h2>Kyiv hit as Christmas truce ends</h2>\n<p>Russia fired ballistic missiles and 73 drones at Ukraine overnight into Saturday, December 26, starting about an hour after a 48-hour, US-backed Christmas truce ended at 9:01pm GMT on Friday. Ukraine's air force said 56 drones were shot down.</p>\n<p>Ukrainian emergency services said one person was killed and 13 were taken to hospital in Kyiv, AP reported. The Kyiv Independent reported damage to a five-storey block of flats in Desnianskyi district. Water was cut to the left bank of the Dnieper and parts of the right bank. Russia's defence ministry said it hit a heat and power plant that it claimed supplies the Ukrainian army.</p>\n<p>AP said the truce was the first of three short pauses planned in White House-led talks, with two more around New Year and Orthodox Christmas. In Finland, Defence Minister Antti Häkkänen said an investigation was under way after a Russian military plane was suspected of entering Finnish airspace over the Gulf of Finland on Christmas evening.</p>\n<h2>US warship filmed off Cuba</h2>\n<p>A US Navy expeditionary sea base, the USS Hershel \"Woody\" Williams, was filmed about 12km off Cuba's coast by passengers on a cruise ship on Thursday, December 24. Reuters said it verified the video, Al Jazeera reported.</p>\n<p>President Donald Trump said on Christmas Eve he would decide in the \"next couple of weeks\" whether military action against Cuba is needed. Washington cut off fuel supplies to the island months ago. Trinidad and Tobago said on Thursday it was pulling its diplomats out of Havana. Cuban President Miguel Díaz-Canel has warned against any attack and said Cuba remains open to talks.</p>\n<h2>South Sudan helicopter crash kills 15</h2>\n<p>A South Sudanese military helicopter crashed on Christmas Day, killing all 15 people on board, army spokesman Maj Gen Lul Ruai Koang said on Saturday. AP said the aircraft was carrying two pilots, two engineers, seven National Security Service officers and four civilians, and was flying wounded servicemen and civilians from Tonj North County towards Juba.</p>\n<p>It had made an emergency stop at an airstrip in Tonj East for a technical problem and crashed soon after taking off again. The spokesman said it exploded in mid-air. A committee will investigate the cause, according to AP, while officials who spoke to AFP called it an accident. UN peacekeepers sent a helicopter to recover the bodies.</p>\n<h2>US tightens AI chip exports</h2>\n<p>Trump told NBC News he will sign a law that tightens US control over exports of advanced AI chips and chip-making machines, Reuters reported. Both houses of Congress passed the bill unanimously. It requires companies to track their chips to stop smuggling and limits sales of chip-making equipment to China by US allies.</p>\n<p>China's commerce ministry said the law \"gravely infringes upon the sovereignty of other countries\". Reuters reported that Beijing is considering wide limits on rare-earth exports if it takes effect.</p>",
-      "sources": [
-        {
-          "outlet": "ABC News (AP)",
-          "title": "Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach",
-          "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061",
-          "date": "2026-12-26"
-        },
-        {
-          "outlet": "Kyiv Independent",
-          "title": "Russia launches ballistic missile at Kyiv shortly after Christmas ceasefire ends",
-          "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
-          "date": "2026-12-26"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "US warship spotted off Cuban coast as fears of strike grow",
-          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow",
-          "date": "2026-12-26"
-        },
-        {
-          "outlet": "AP via KRMG",
-          "title": "A South Sudan military helicopter crashes on Christmas Day, killing all 15 aboard",
-          "url": "https://krmg.com/2026/12/26/a-south-sudan-military-helicopter-crashes-on-christmas-day-killing-all-15-aboard/",
-          "date": "2026-12-26"
-        },
-        {
-          "outlet": "Citizen Digital (AFP)",
-          "title": "Military helicopter crash in S. Sudan kills 15",
-          "url": "https://citizen.digital/article/military-helicopter-crash-in-s-sudan-kills-15-n396191",
-          "date": "2026-12-26"
-        },
-        {
-          "outlet": "Reuters via Yahoo News",
-          "title": "Trump says he will sign law restricting China's access to US AI chips",
-          "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html",
-          "date": "2026-12-24"
-        }
-      ],
-      "date": "2026-12-27T00:19:43Z",
-      "id": "2026-12-27-world-roundup-russia-strikes-kyiv-after-truce-us",
-      "image": "images/2026-12-27-world-roundup-russia-strikes-kyiv-after-truce-us.jpg",
-      "image_alt": "KASS-mtv news graphic: World roundup: Russia strikes Kyiv after truce; US warship seen off Cuba"
-    },
-    {
-      "title": "Families of Kenyans in Russia's war spend Christmas waiting as new report puts price at $7,500",
-      "slug": "kenyans-russia-war-families-christmas-7500-recruitment",
-      "category": "Diaspora",
-      "tags": [
-        "Russia",
-        "Ukraine",
-        "Musalia Mudavadi",
-        "Evans Kibet",
-        "Human trafficking"
-      ],
-      "key_points": [
-        "A column published in Ukraine on December 23 says about $7,500 changes hands for each Kenyan recruited to fight for Russia.",
-        "The government told MPs in October it had documented 354 Kenyans, including 84 killed or missing and five prisoners of war in Ukraine.",
-        "Journalists For Justice says at least 841 Kenyans were recruited and at least 76 died; this is not a government figure.",
-        "Families, including the parents of POW Evans Kibet, spent Christmas without news of their sons."
-      ],
-      "content": "<p>Several Kenyan families spent Christmas without word from sons who went to Russia for work and ended up in the war against Ukraine, Mwakilishi reported on December 25. Their wait comes as a new account from Kyiv says recruiters earn about $7,500 for each Kenyan they send.</p>\n<h2>The $7,500 claim</h2>\n<p>The figure comes from a column published on December 23 by ZMINA, a Ukrainian human rights outlet. It was written by Paul King'ori Wangechi, a producer and host at Tuko Media, and is based on his remarks at a conference in Kyiv in October.</p>\n<p>\"A Kenyan life has a price, about $7,500,\" he wrote. He says young men are promised jobs as drivers, guards or cooks, sign contracts written in Russian, and have bank accounts opened in their names with two signatories. The money, he says, is then split between agents in Russia and Kenya. These are his claims and have not been confirmed by Kenyan or Russian officials. Russia denies that its authorities recruit illegally.</p>\n<h2>How many Kenyans are involved</h2>\n<p>The numbers differ depending on who is counting.</p>\n<ul>\n<li><strong>Government:</strong> In October, Prime Cabinet Secretary Musalia Mudavadi told parliamentary committees that 354 Kenyans had been documented. Of these, 84 were killed or missing, five were prisoners of war in Ukraine and 62 had been brought home, according to Mwakilishi.</li>\n<li><strong>Journalists For Justice:</strong> The Nairobi-based group said in an October report that at least 841 Kenyans had been recruited since October 2024 and at least 76 had died, Citizen Digital reported. It counted at least 3,034 Africans from 40 countries, with Kenya the largest group.</li>\n</ul>\n<p>The JFJ report also says one Nairobi recruitment agency held meetings at KICC in mid-2025 and sent at least 500 Kenyan men to Russia. No court has ruled on these allegations.</p>\n<h2>A family waiting in Kenya</h2>\n<p>Among those held is Evans Kibet, who left Kenya in 2025. The government has confirmed he is one of the five Kenyan prisoners of war in Ukraine, Mwakilishi reported. His parents, Jane Muneria and Leonard Sullo, spent the holiday hoping for news.</p>\n<p>Other families do not know if their sons are alive. JFJ's survey of 57 households found an average of 44 days between arrival in Russia and death, injury or capture.</p>\n<h2>What Nairobi has done</h2>\n<p>Mudavadi travelled to Moscow in March and announced a deal to stop further enlistment of Kenyans. By October he said Kenya was on a Russian \"stop list\". Wangechi writes that recruitment of Kenyans fell after that visit.</p>\n<p>Kenyans abroad who are offered jobs in Russia through agents should check the agency with the National Employment Authority and the Ministry of Foreign and Diaspora Affairs before travelling.</p>",
-      "sources": [
-        {
-          "outlet": "ZMINA",
-          "title": "The price of an African life is $7,500: how Russia recruits Kenyans",
-          "url": "https://zmina.info/en/columns-en/the-price-of-an-african-life-is-7500-how-russia-recruits-kenyans/",
-          "date": "2026-12-23"
-        },
-        {
-          "outlet": "Mwakilishi",
-          "title": "Kenyan Parents Spend Christmas Hoping for News of Sons in Russia",
-          "url": "https://mwakilishi.com/news/2026-12-25/kenyan-parents-spend-christmas-hoping-for-news-of-sons-in-russia",
-          "date": "2026-12-25"
-        },
-        {
-          "outlet": "Mwakilishi",
-          "title": "Russia Recruiting Kenyans for Ukraine War at $7,500 Per Life, Ukrainian Human Rights Report Finds",
-          "url": "https://mwakilishi.com/news/2026-12-24/russia-recruiting-kenyans-for-ukraine-war-at-7500-per-life-ukrainian-human-rights",
-          "date": "2026-12-24"
-        },
-        {
-          "outlet": "Citizen Digital",
-          "title": "How 841 Kenyans were recruited into Russia's war against Ukraine - JFJ Report",
-          "url": "https://citizen.digital/article/how-841-kenyans-were-recruited-into-russias-war-against-ukraine-jfj-report-n395293",
-          "date": "2026-12-26"
-        }
-      ],
-      "date": "2026-12-27T00:19:43Z",
-      "id": "2026-12-27-families-of-kenyans-in-russias-war-spend-christmas",
-      "image": "images/2026-12-27-families-of-kenyans-in-russias-war-spend-christmas.jpg",
-      "image_alt": "KASS-mtv news graphic: Families of Kenyans in Russia's war spend Christmas waiting as new report puts price at $7,500"
-    },
-    {
-      "title": "Western Kenya leaders back Ruto for 2027 at Bukhungu III, eye 2032 for Mudavadi",
-      "slug": "bukhungu-iii-western-kenya-leaders-back-ruto-2027",
-      "category": "Politics",
-      "tags": [
-        "Musalia Mudavadi",
-        "William Ruto",
-        "Kakamega",
-        "Moses Wetang'ula",
-        "Fernandes Barasa"
-      ],
-      "key_points": [
-        "Western Kenya leaders met at Bukhungu Stadium, Kakamega, on Saturday, December 26.",
-        "Prime CS Musalia Mudavadi read five resolutions, the first backing President Ruto's re-election in August 2027.",
-        "Governor Fernandes Barasa said the region would back Ruto in 2027 and seek the presidency in 2032.",
-        "IEBC figures cited by The Star put registered voters in the five Western counties at 3,023,512."
-      ],
-      "content": "<p>Leaders from Western Kenya met at Bukhungu Stadium in Kakamega on Saturday, December 26, and passed a declaration backing President William Ruto for a second term in the August 2027 General Election.</p>\n<p>Prime Cabinet Secretary Musalia Mudavadi presented what the organisers called the Bukhungu III declaration. National Assembly Speaker Moses Wetang'ula, Kakamega Governor Fernandes Barasa and COTU Secretary General Francis Atwoli were among those on the dais, along with MPs and county leaders from Kakamega, Vihiga, Bungoma, Busia and Trans Nzoia.</p>\n<h2>The five resolutions</h2>\n<p>According to The Kenya Times, the meeting agreed to:</p>\n<ul>\n<li>support President Ruto's re-election in August 2027;</li>\n<li>back Ruto and broad-based government candidates to win a clear majority in Parliament and the county assemblies;</li>\n<li>push voter registration down to household level for everyone with an ID;</li>\n<li>commit to a free, fair and credible election;</li>\n<li>make Bukhungu a permanent forum on unity and development, covering jobs for young people, farming, industry, education, roads, investment and the diaspora.</li>\n</ul>\n<p>\"We refuse to remain numerically strong but politically fragmented,\" Mudavadi said, as quoted by The Kenya Times. He told the crowd that the region's leaders should stop meeting only at election time and should push an economic plan built on farming, jobs, investment and schools.</p>\n<p>He also urged calm ahead of the vote. \"We can disagree politically without becoming enemies,\" he said, according to The Star.</p>\n<h2>Barasa's 2032 pitch</h2>\n<p>Governor Barasa said the region would deliver its votes to Ruto in 2027 and then go for the presidency in 2032, naming Mudavadi and Wetang'ula as its leaders for that race. The Star reported that he set a target of at least one million votes for the President and asked young people to register.</p>\n<p>The Star, citing IEBC data, said the five counties have 3,023,512 registered voters.</p>\n<p>Atwoli used the rally to say that former President Uhuru Kenyatta and former Deputy President Rigathi Gachagua could not choose a leader for Western Kenya, Citizen Digital reported.</p>\n<h2>The opposition's fight with IEBC</h2>\n<p>The Kakamega meeting came as the opposition steps up pressure on the electoral commission. Gachagua has accused government officials of working with IEBC on the election technology tender, claims that have not been independently checked. On Saturday, government ally Opiyo Wandayi questioned Gachagua's plan to meet the commission, Citizen Digital reported.</p>\n<p>IEBC has invited opposition leaders to talks on January 12, 2027. Its next voter registration drive is set to run from January 11 to February 9, 2027.</p>",
-      "sources": [
-        {
-          "outlet": "The Kenya Times",
-          "title": "Bukhungu III Declaration: Mudavadi Unveils 5 Major Resolutions on Western Kenya's Political Future",
-          "url": "https://thekenyatimes.com/latest-kenya-times-news/mudavadi-bukhungu-iii/",
-          "date": "2026-12-26"
-        },
-        {
-          "outlet": "The Star",
-          "title": "Mudavadi: Political differences should not turn Kenyans into enemies",
-          "url": "https://www.the-star.co.ke/news/2026-12-26-mudavadi-political-differences-should-not-turn-kenyans-into-enemies",
-          "date": "2026-12-26"
-        },
-        {
-          "outlet": "The Star",
-          "title": "Ruto for 2027, Mudavadi and Wetang'ula for 2032, declares Barasa",
-          "url": "https://www.the-star.co.ke/news/2026-12-26-barasa-pledges-western-kenya-votes-for-ruto-eyes-mudavadi-and-wetangula-for-2032",
-          "date": "2026-12-26"
-        },
-        {
-          "outlet": "Citizen Digital",
-          "title": "Atwoli: Uhuru and Gachagua cannot impose a leader on Western Kenya",
-          "url": "https://citizen.digital/article/atwoli-uhuru-and-gachagua-cannot-impose-a-leader-on-western-kenya-n396173",
-          "date": "2026-12-26"
-        },
-        {
-          "outlet": "Citizen Digital",
-          "title": "As who? Wandayi questions Gachagua's planned meeting with IEBC",
-          "url": "https://citizen.digital/article/as-who-wandayi-questions-gachaguas-planned-meeting-with-iebc-n396163",
-          "date": "2026-12-26"
-        }
-      ],
-      "date": "2026-12-27T00:19:43Z",
-      "id": "2026-12-27-western-kenya-leaders-back-ruto-for-2027-at",
-      "image": "images/2026-12-27-western-kenya-leaders-back-ruto-for-2027-at.jpg",
-      "image_alt": "KASS-mtv news graphic: Western Kenya leaders back Ruto for 2027 at Bukhungu III, eye 2032 for Mudavadi"
-    },
-    {
-      "title": "South Africa roundup: Police question person over Sbahle Mpisane killing; KZN storms kill 11",
-      "slug": "south-africa-roundup-sbahle-mpisane-kzn-storms",
-      "category": "News",
-      "tags": [
-        "South Africa",
-        "Sbahle Mpisane",
-        "KwaZulu-Natal",
-        "Ntuzuma",
-        "Clarence Munyai"
-      ],
-      "key_points": [
-        "Police are questioning a person of interest after influencer Sbahle Mpisane was found dead in Johannesburg.",
-        "Weather-related deaths in KwaZulu-Natal since December 20 have reached at least 11.",
-        "A grandmother and four children died in a Christmas Eve shack fire in Ntuzuma near Durban.",
-        "Sprinter Clarence Munyai, South Africa's 200m record holder, has died aged 28."
-      ],
-      "content": "<h2>Sbahle Mpisane found dead in Brixton</h2>\n<p>Police in Johannesburg are questioning a person of interest after fitness influencer Sbahle Mpisane, 33, was found dead on the morning of Thursday, December 24, near the Slovo informal settlement in Brixton.</p>\n<p>Mpisane, known online as \"Fitness Bunny\", was the daughter of businessman Sbu Mpisane and stepdaughter of businesswoman Shauwn \"MaMkhize\" Mkhize. She appeared on the reality show <em>Kwa Mam'Khize</em>.</p>\n<p>Early reports said she had been shot. Gauteng deputy provincial commissioner Major General Fred Kekana later said preliminary forensic findings pointed to stab wounds, and police spokesperson Colonel Noxolo Kweza confirmed she was stabbed, The Citizen reported. Kekana said the person being questioned is not a suspect, IOL reported. No arrest has been announced. Reports differ on which specialist police unit is now leading the case.</p>\n<p>The Mpisane and Mkhize families have asked for privacy.</p>\n<h2>KwaZulu-Natal storm deaths rise</h2>\n<p>At least 11 people have died in storms and floods in KwaZulu-Natal since December 20, IOL and SABC News reported on Christmas Day. Four deaths were recorded on Thursday. Two people died when a wall collapsed in uMsinga, a 13-year-old girl was struck by lightning in the same area, and a 47-year-old man drowned crossing a swollen stream in Richmond.</p>\n<p>A provincial briefing on December 21 said 639 homes had been destroyed and 674 damaged, affecting 3,928 people. The South African Weather Service issued a yellow level 2 warning for severe thunderstorms and flooding over central and eastern parts of the country on Saturday.</p>\n<h2>Five die in Ntuzuma fire</h2>\n<p>A 68-year-old grandmother and four children aged between three and eight died when fire swept through their home in an informal settlement in Ntuzuma, north of Durban, shortly before midnight on Christmas Eve, the African News Agency reported. An 11-year-old boy survived.</p>\n<p>Police said early findings suggest a two-plate stove that the boy had switched off was turned back on before the fire. No foul play is suspected.</p>\n<h2>Sprinter Clarence Munyai dies at 28</h2>\n<p>Clarence Munyai, who holds South Africa's 200m record of 19.69 seconds, set in Pretoria in 2018, has died aged 28, his family announced. They did not give a cause of death. TimesLIVE reported that he died on Christmas Eve. Munyai ran at two Olympic Games.</p>",
-      "sources": [
-        {
-          "outlet": "eNCA",
-          "title": "Police question person of interest in Sbahle Mpisane murder case",
-          "url": "https://www.enca.com/news-top-stories/police-question-person-interest-sbahle-mpisane-murder-case",
-          "date": "2026-12-24"
-        },
-        {
-          "outlet": "TimesLIVE",
-          "title": "MaMkhize's stepdaughter Sbahle Mpisane found murdered at Joburg dumping site",
-          "url": "https://www.timeslive.co.za/news/south-africa/2026-12-24-mamkhizes-daughter-sbahle-mpisane-found-murdered-at-joburg-dumping-site/",
-          "date": "2026-12-24"
-        },
-        {
-          "outlet": "IOL",
-          "title": "Sbahle Mpisane murder: PKTT takes over investigation as person of interest questioned",
-          "url": "https://iol.co.za/sunday-tribune/news/2026-12-25-sbahle-mpisane-murder-pktt-takes-over-investigation-as-person-of-interest-questioned/",
-          "date": "2026-12-25"
-        },
-        {
-          "outlet": "The Citizen",
-          "title": "In case you missed it: 25 December 2026",
-          "url": "https://www.citizen.co.za/news/in-case-you-missed-it-25-december-2026/",
-          "date": "2026-12-25"
-        },
-        {
-          "outlet": "IOL",
-          "title": "KZN weather death toll rises to 11 after additional fatalities in uMsinga and Richmond",
-          "url": "https://iol.co.za/news/south-africa/2026-12-25-kzn-weather-death-toll-rises-to-11-after-additional-fatalities-in-umsinga-and-richmond/",
-          "date": "2026-12-25"
-        },
-        {
-          "outlet": "SABC News",
-          "title": "KZN weather related death toll rises to 11",
-          "url": "https://www.sabcnews.com/sabcnews/kzn-weather-related-death-toll-rises-to-11/",
-          "date": "2026-12-25"
-        },
-        {
-          "outlet": "African News Agency",
-          "title": "Grandmother and four children burnt to death in Ntuzuma house fire on Christmas Eve",
-          "url": "https://africannewsagency.com/grandmother-and-four-children-burnt-to-death-in-ntuzuma-house-fire-on-christmas-eve/",
-          "date": "2026-12-25"
-        },
-        {
-          "outlet": "TimesLIVE",
-          "title": "Athlete Clarence Munyai dies on Christmas Eve aged 28",
-          "url": "https://www.timeslive.co.za/news/south-africa/2026-12-25-athlete-clarence-munyai-dies-on-christmas-eve-aged-28/",
-          "date": "2026-12-25"
-        },
-        {
-          "outlet": "ABC News (Australia)",
-          "title": "Clarence Munyai, South African sprinter, dies aged 28",
-          "url": "https://www.abc.net.au/news/2026-12-26/clarence-munyai-sprinter-dies-aged-28/107537544",
-          "date": "2026-12-26"
-        }
-      ],
-      "date": "2026-12-26T00:19:55Z",
-      "id": "2026-12-26-south-africa-roundup-police-question-person-over-sbahle",
-      "image": "images/2026-12-26-south-africa-roundup-police-question-person-over-sbahle.jpg",
-      "image_alt": "KASS-mtv news graphic: South Africa roundup: Police question person over Sbahle Mpisane killing; KZN storms kill 11"
-    },
-    {
-      "title": "Veteran Kenyan actress Ruth Apondi honoured at African awards in Seattle area",
-      "slug": "kenyan-actress-ruth-apondi-honoured-african-achievement-awards",
-      "category": "Community",
-      "tags": [
-        "Ruth Apondi",
-        "African Achievement Awards",
-        "SeaTac",
-        "Washington",
-        "Kenyan film"
-      ],
-      "key_points": [
-        "Kenyan actress Ruth Apondi was honoured at the 2026 African Achievement Awards in SeaTac, Washington.",
-        "The ceremony was held on December 13 at the Hilton Seattle Airport & Conference Center.",
-        "Apondi taught for more than 34 years before retiring early in 2022 to act full-time.",
-        "She is known for roles in Tausi, Salem and the 2026 film Anam's Wake."
-      ],
-      "content": "<p>Kenyan actress Ruth Apondi has been honoured at the 2026 African Achievement Awards in Washington State for her contribution to African film, television, the arts and cultural storytelling, TNX Africa reported on December 23.</p>\n<p>The ceremony took place on Sunday, December 13, at the Hilton Seattle Airport &amp; Conference Center in SeaTac, near Seattle. According to TNX Africa, a Standard Group outlet, the evening brought together diplomats, entertainers, cultural ambassadors, community leaders and people working in film and television. Apondi addressed the guests after receiving the honour.</p>\n<p>Dr Davies Chirwa, the founder of the awards, said the honour was \"not only a celebration of her extraordinary artistic legacy.\" He said it also recognised African women in entertainment whose work had opened the way for younger artists, TNX Africa reported.</p>\n<h2>From Shauri Moyo to the screen</h2>\n<p>Apondi, whose full name is Ruth Apondi Ringos, was born and raised in Shauri Moyo, Nairobi. She spent more than 34 years in education, working as a primary school English teacher and later as a headmistress. In 2022 she took voluntary early retirement from teaching so that she could act full-time.</p>\n<p>Her acting career began long before she left the classroom. She became a household name as Muhonja, better known as Mama Dama, in the Kenyan television drama <em>Tausi</em>. She also appeared in <em>Kisulisuli</em> and other local productions.</p>\n<p>In 2022, the year she retired, she returned to mainstream television as Mama Zee in the Maisha Magic telenovela <em>Salem</em>. This year she played Aunt Kavata in <em>Anam's Wake</em>, a psychological thriller written and directed by Kenyan filmmaker Likarion Wainaina.</p>\n<h2>The awards</h2>\n<p>The African Achievement Awards are held each year in the Pacific Northwest and celebrate Africans who make a contribution to society around the world.</p>\n<p>TNX Africa did not name any other Kenyans honoured at this year's event, and it did not say whether Apondi travelled from Kenya for the ceremony. KASS-mtv could not find a second report of the event.</p>",
-      "sources": [
-        {
-          "outlet": "TNX Africa (The Standard Group)",
-          "title": "Veteran actress Ruth Apondi honoured at 2026 African Achievement Awards in US",
-          "url": "https://tnx.africa/newsbeat/article/2001564783/veteran-actress-ruth-apondi-honoured-at-2026-african-achievement-awards-in-us",
-          "date": "2026-12-23"
-        }
-      ],
-      "date": "2026-12-26T00:19:55Z",
-      "id": "2026-12-26-veteran-kenyan-actress-ruth-apondi-honoured-at-african",
-      "image": "images/2026-12-26-veteran-kenyan-actress-ruth-apondi-honoured-at-african.jpg",
-      "image_alt": "KASS-mtv news graphic: Veteran Kenyan actress Ruth Apondi honoured at African awards in Seattle area"
-    },
-    {
-      "title": "Courts freeze orders to reopen 2027 green card lottery, ending hopes of December start",
-      "slug": "courts-freeze-orders-reopen-dv-2027-green-card-lottery",
-      "category": "Immigration",
-      "tags": [
-        "Diversity Visa",
-        "DV-2027",
-        "State Department",
-        "Ninth Circuit",
-        "Green card"
-      ],
-      "key_points": [
-        "A Los Angeles judge on December 23 paused his own order to open DV-2027 registration, according to Immigration Analytics.",
-        "The Ninth Circuit had already paused a San Diego order that set a December 31 opening.",
-        "No court order now requires the State Department to open the lottery on any date.",
-        "More court filings are due on December 29, January 8 and January 12."
-      ],
-      "content": "<p>Registration for the 2027 Diversity Visa lottery will not open this month, after courts paused the two orders that had told the State Department to start it.</p>\n<p>On Wednesday, December 23, US District Judge André Birotte Jr. in Los Angeles put on hold his own December 17 order in <em>Ivannikov v. Rubio</em>, according to Immigration Analytics, which cited court records. That order had told the department to announce registration dates within 14 days and open registration within 30 days. The same day, a Ninth Circuit Court of Appeals panel issued a temporary stay in the case, the outlet reported.</p>\n<p>A separate order from Judge Jinsook Ohta in San Diego, in <em>Kuznetsova v. Rubio</em>, had set a deadline of December 28 to announce dates and December 31 to open a 30-day entry period. The Ninth Circuit paused that order on Friday, December 18, Newsweek and Immigration Analytics reported.</p>\n<p>With both orders on hold, no court now requires the department to open DV-2027 registration on any date.</p>\n<h2>Who is affected</h2>\n<p>The Diversity Visa programme, often called the green card lottery, offers up to 55,000 immigrant visas a year to people from countries with low rates of immigration to the United States. Kenya is normally one of the eligible countries, and the lottery has long been a route to the US for Kenyan families.</p>\n<p>Usually, entries open in October and results come out the following May. For DV-2027, the State Department said in November 2025 that it was changing the entry period and would announce a registration date later. That announcement has not come. Its notice says the period in which winners can apply for visas remains October 1, 2026 to September 30, 2027.</p>\n<h2>The court fight so far</h2>\n<p>Applicants and lawyers have filed several lawsuits to force the department to hold the lottery. In October, the Ninth Circuit paused an earlier order in a case brought by Red Eagle Law, which had required registration to open on November 1.</p>\n<p>In his December 17 ruling, Judge Birotte wrote that \"there is no mechanism for the Secretary to hold a lottery for one person,\" Newsweek reported. Attorney Curtis Morrison told Newsweek the department was \"using meritless appeals as gamesmanship.\" The State Department had not commented on the rulings when Newsweek published.</p>\n<h2>What comes next</h2>\n<p>According to Immigration Analytics, responses to the government's request to join the Ivannikov and Kuznetsova appeals are due on December 29. Applicants must answer the government's stay requests by January 8, 2027, and the government's replies are due on January 12.</p>\n<p>Any DV-2027 visas must be issued by September 30, 2027, so a long delay would leave little time for winners to complete interviews.</p>\n<h2>Beware of fake sites</h2>\n<p>The only official entry site is dvprogram.state.gov, and entry is free. Any website or agent asking for money to \"register\" for DV-2027 now is not official, as the lottery is not open. Readers with questions about their own case should speak to an immigration lawyer or accredited representative.</p>",
-      "sources": [
-        {
-          "outlet": "Immigration Analytics",
-          "title": "DV-2027 Lottery Order Stayed by Los Angeles Judge Pending Appeal",
-          "url": "https://immigration-analytics.com/2026/12/24/dv-2027-lottery-ivannikov-stay-pending-appeal/",
-          "date": "2026-12-24"
-        },
-        {
-          "outlet": "Newsweek",
-          "title": "Green card lottery 2027: court rulings and registration",
-          "url": "https://www.newsweek.com/green-card-lottery-2027-court-rulings-registration-12848541",
-          "date": "2026-12-21"
-        },
-        {
-          "outlet": "National Law Review",
-          "title": "2027 Diversity Visa Lottery Remains on Hold After Ninth Circuit Stay",
-          "url": "https://natlawreview.com/article/2027-diversity-visa-lottery-remains-hold-after-ninth-circuit-stay",
-          "date": "2026-11-09"
-        },
-        {
-          "outlet": "US State Department",
-          "title": "Changes to Entry Period for 2027 Diversity Visa (DV) Program",
-          "url": "https://travel.state.gov/content/travel/en/News/visas-news/changes-to-2027-dv-program-entry-period.html",
-          "date": "2025-11-05"
-        }
-      ],
-      "date": "2026-12-26T00:19:55Z",
-      "id": "2026-12-26-courts-freeze-orders-to-reopen-2027-green-card",
-      "image": "images/2026-12-26-courts-freeze-orders-to-reopen-2027-green-card.jpg",
-      "image_alt": "KASS-mtv news graphic: Courts freeze orders to reopen 2027 green card lottery, ending hopes of December start"
-    },
-    {
-      "title": "Sports roundup: FKF sends offer to new Stars coach; Liverpool chase Boxing Day record",
-      "slug": "sports-roundup-fkf-offer-stars-coach-boxing-day",
-      "category": "Sports",
-      "tags": [
-        "Harambee Stars",
-        "FKF",
-        "Premier League",
-        "Liverpool",
-        "NBA"
-      ],
-      "key_points": [
-        "FKF president Hussein Mohammed says the federation has picked one coach and sent an offer letter.",
-        "Seven Premier League games are played on Boxing Day, starting with Aston Villa v Leeds.",
-        "Arsenal lead the table at Christmas; Liverpool go for a ninth Boxing Day win in a row at Hull.",
-        "Victor Wembanyama scored 41 as San Antonio beat New York 93-91 on Christmas Day."
-      ],
-      "content": "<h2>FKF picks a new Stars coach</h2>\n<p>Football Kenya Federation (FKF) president Hussein Mohammed says the federation has settled on one candidate to coach Harambee Stars and has sent him an offer letter. Speaking on Radio Generation on Thursday, December 24, he said about 30 applicants were cut to 15, then 10, and finally to a shortlist of two or three, Pulse Kenya reported.</p>\n<p>He did not name the coach. \"Until it is done, we cannot say that this is the person,\" he said, adding that the name would be known once the contract is signed in a couple of days.</p>\n<p>Pulse Kenya reported that the choice is Belgian Tom Saintfiet, 53, a former coach of The Gambia and Mali. FKF has not confirmed this, and earlier reports this month that he would be unveiled did not come true. The post has been empty since Benni McCarthy was sacked on December 1. Kenya will co-host the Africa Cup of Nations with Uganda and Tanzania from June 19 to July 18, 2027.</p>\n<h2>Talanta Stadium seats spark debate</h2>\n<p>New dugout seats branded \"TALANTA\" at the 60,000-seat stadium in Nairobi have caused an argument online, with some fans saying they should carry the stadium's Raila Odinga name, according to Pulse Kenya. The stadium is due to be opened on January 5, 2027, with a friendly between Bayern Munich and Ajax, the outlet reported.</p>\n<h2>Boxing Day in the Premier League</h2>\n<p>Arsenal go into the festive games top of the table. Before this week's matches, they had 37 points, ahead of Manchester City on 31, Brighton on 30 and Liverpool on 29. Manchester United are bottom with 11 points, their first Christmas at the foot of the table since 1936, according to myKhel.</p>\n<p>Liverpool have won eight Boxing Day league games in a row and visit Hull City, who are unbeaten at home this season. Arsenal manager Mikel Arteta said on December 23 that Bukayo Saka's recovery was \"ahead of where we believed\", but the winger had not yet trained.</p>\n<p>Saturday's games (Pacific time / Kenya time):</p>\n<ul>\n<li>Aston Villa v Leeds: 4:30am PT / 3:30pm EAT</li>\n<li>Everton v Sunderland: 7:00am PT / 6:00pm EAT</li>\n<li>Fulham v Brighton: 7:00am PT / 6:00pm EAT</li>\n<li>Ipswich v Brentford: 7:00am PT / 6:00pm EAT</li>\n<li>Tottenham v Bournemouth: 7:00am PT / 6:00pm EAT</li>\n<li>Hull City v Liverpool: 9:30am PT / 8:30pm EAT</li>\n<li>Newcastle v Manchester City: 12:00pm PT / 11:00pm EAT</li>\n</ul>\n<p>Sunday, December 27:</p>\n<ul>\n<li>Coventry v Chelsea: 6:00am PT / 5:00pm EAT</li>\n<li>Manchester United v Nottingham Forest: 8:30am PT / 7:30pm EAT</li>\n<li>Crystal Palace v Arsenal: 11:00am PT / 10:00pm EAT</li>\n</ul>\n<p>In the US, the games are shown on USA Network, Peacock and NBC.</p>\n<h2>NBA on Christmas Day</h2>\n<p>Victor Wembanyama scored 41 points and took 13 rebounds as the San Antonio Spurs beat the New York Knicks 93-91 at Madison Square Garden. Jalen Brunson scored 32 for New York. The Boston Celtics beat the Miami Heat 131-85, with Jayson Tatum scoring 30, according to NBA.com.</p>\n<h2>Boxing Day Test under way</h2>\n<p>Australia and New Zealand began the third Test at the Melbourne Cricket Ground at 2:30am Kenya time on Saturday (3:30pm PT Friday). New Zealand lead the series 1-0 after winning the second Test in Adelaide by 77 runs. They have never won a Test at the MCG.</p>",
-      "sources": [
-        {
-          "outlet": "Pulse Kenya",
-          "title": "Harambee Stars coach: FKF reveals when Benni McCarthy's successor will be unveiled amid links to Belgian tactician",
-          "url": "https://www.pulse.co.ke/story/harambee-stars-coach-fkf-reveals-when-benni-mccarthys-successor-will-be-unveiled-amid-links-to-belgian-tactician-2026122420582474238",
-          "date": "2026-12-25"
-        },
-        {
-          "outlet": "Kenyans.co.ke",
-          "title": "FKF to unveil new Harambee Stars coach in coming days, president Hussein Mohammed confirms",
-          "url": "https://www.kenyans.co.ke/news/130524-fkf-unveil-new-harambee-stars-coach-coming-days-president-hussein-mohammed-confirms",
-          "date": "2026-12-25"
-        },
-        {
-          "outlet": "Pulse Kenya",
-          "title": "Kenyans Clash Over Branding on Newly Installed Talanta Stadium Seats",
-          "url": "https://pulse.co.ke/story/kenyans-clash-over-branding-on-newly-installed-talanta-stadium-seats-2026122511273549691",
-          "date": "2026-12-25"
-        },
-        {
-          "outlet": "USA Today via Yahoo Sports",
-          "title": "Premier League Boxing Day schedule: How to watch every 2026 game",
-          "url": "https://uk.sports.yahoo.com/news/premier-league-boxing-day-schedule-110505266.html",
-          "date": "2026-12-24"
-        },
-        {
-          "outlet": "myKhel",
-          "title": "Arsenal Aim to Stay Six Clear, Liverpool Chase Boxing Day Record",
-          "url": "https://www.mykhel.com/football/premier-league-2026-27-arsenal-aim-to-stay-six-clear-liverpool-chase-boxing-day-record-463059.html",
-          "date": "2026-12-25"
-        },
-        {
-          "outlet": "The False9",
-          "title": "Arsenal News Today, 25 December 2026",
-          "url": "https://thefalse9.com/2026/12/arsenal-news-today-25-december-2026.html",
-          "date": "2026-12-25"
-        },
-        {
-          "outlet": "NBA.com",
-          "title": "NBA Christmas Day 2026: Live updates, scores and highlights",
-          "url": "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights",
-          "date": "2026-12-25"
-        },
-        {
-          "outlet": "ESPN",
-          "title": "Spurs 93-91 Knicks (Dec 25, 2026) Game Recap",
-          "url": "https://www.espn.com/nba/recap/_/gameId/401909097",
-          "date": "2026-12-25"
-        },
-        {
-          "outlet": "cricket.com.au",
-          "title": "Australia v New Zealand, third Test: match preview",
-          "url": "https://www.cricket.com.au/news/4627469/",
-          "date": "2026-12-24"
-        }
-      ],
-      "date": "2026-12-26T00:19:55Z",
-      "id": "2026-12-26-sports-roundup-fkf-sends-offer-to-new-stars",
-      "image": "images/2026-12-26-sports-roundup-fkf-sends-offer-to-new-stars.jpg",
-      "image_alt": "KASS-mtv news graphic: Sports roundup: FKF sends offer to new Stars coach; Liverpool chase Boxing Day record"
     }
   ],
-  "updated": "2026-12-30T00:21:44Z"
+  "updated": "2026-12-31T00:22:06Z"
 }
