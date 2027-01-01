@@ -2,6 +2,68 @@
   "version": 1,
   "stories": [
     {
+      "title": "US and Israel launch new strikes on Iran; Iran fires missiles at Israel",
+      "slug": "us-israel-strike-iran-missiles-fired-at-israel",
+      "category": "News",
+      "breaking": true,
+      "tags": [
+        "Iran",
+        "Israel",
+        "United States",
+        "Oil prices",
+        "Middle East"
+      ],
+      "key_points": [
+        "The US and Israel resumed major strikes on Iran on Friday, January 1; Israel calls the campaign “Operation True Alliance”.",
+        "Explosions were reported in Tehran, Mashhad, Isfahan, Tabriz and other cities, according to Iranian state media and other reports.",
+        "Iran fired missiles towards Israel and sirens sounded across the country, including in Tel Aviv and Jerusalem.",
+        "Oil jumped 7.1% to $90.33 a barrel on December 31 on fears of new strikes; markets reopen on Sunday evening."
+      ],
+      "content": "<p>The United States and Israel launched a new wave of strikes on Iran on Friday, January 1, ending a pause in the war that began in February 2026. Iran responded by firing missiles towards Israel, and sirens sounded across the country, including in Tel Aviv and Jerusalem.</p>\n<p>Explosions were first reported in Iran at about 3pm US Pacific time on Friday, 2am Saturday in Kenya. A senior US official confirmed to Reuters that the US and Israel had resumed strikes, and President Donald Trump announced the attack on Truth Social. An Israeli official told Axios the joint campaign is called “Operation True Alliance”.</p>\n<h2>What was hit</h2>\n<p>The Israeli military said its first wave targeted military commanders, missile launch sites and air defence systems in central and western Iran. Iranian state media reported strikes in Tehran, Qom, Isfahan, Karaj and other cities, Axios reported. Other reports also named Mashhad, Tabriz and Bandar Abbas.</p>\n<p>Axios, citing three sources, reported that Israel tried to kill Iran's Supreme Leader Mojtaba Khamenei in Mashhad. This has not been confirmed, and the Israeli military's statement did not mention him. No official casualty figures had been released in the first hours.</p>\n<h2>Why now</h2>\n<p>Both governments gave their reasons. Trump said Iran's conduct had become “increasingly brazen” in recent months. He accused Iran of plotting against officials, working on chemical weapons, attacking ships in the Strait of Hormuz and renewing its push for a nuclear weapon. He warned that any Iranian attack on regional energy sites would bring strikes on Iran's own infrastructure.</p>\n<p>The Israeli military said it resumed strikes “to degrade the nuclear program” and to stop Iran rebuilding it. Axios reported that months of economic pressure, including a US naval blockade of Iranian oil, and diplomacy had failed to change Iran's course. Trump went ahead even though some aides urged him to reconsider, according to Axios. Iran has denied seeking a nuclear weapon.</p>\n<h2>Iran's response</h2>\n<p>Iran's state broadcaster and the Israeli military both said missiles were fired from Iran towards Israel. Mohsen Rezaei, secretary of Iran's Supreme National Security Council, had warned that new strikes would cause “an unprecedented global economic crisis.”</p>\n<p>Israel closed its airspace and halted passenger flights. Its Home Front Command banned gatherings and school, and limited work to essential sectors, until 8pm on Sunday, January 3. The US embassy told staff to shelter in place.</p>\n<h2>Fuel prices</h2>\n<p>Oil prices were already rising on fears of new strikes. On December 31, the last trading day of 2026, Brent crude jumped 7.1% to $90.33 a barrel and US crude rose 5.9% to $80.87. Brent ended 2026 about 48% higher than a year earlier. Markets were closed for New Year's Day, so prices have not yet traded since the strikes. Oil futures reopen on Sunday evening in the US, when the first market reaction will show.</p>\n<p>Iran's oil exports are already blocked by the US naval blockade, and attacks on shipping in the Strait of Hormuz, the route for much of the world's oil, pushed prices up through December. For Kenyans: the Energy and Petroleum Regulatory Authority's next monthly review of pump prices is due on January 14.</p>\n<h2>What happens next</h2>\n<p>In Washington, House Democratic leader Hakeem Jeffries said the House will move early next week on binding legislation to end the war. Democrats take control of the House when the new Congress is sworn in on Sunday, January 3.</p>\n<p>This is a developing story. KASS-mtv will update it as more is confirmed.</p>",
+      "sources": [
+        {
+          "outlet": "Axios",
+          "title": "U.S. and Israel launch major strikes against Iran",
+          "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+          "date": "2027-01-01"
+        },
+        {
+          "outlet": "AP via WSLS",
+          "title": "The Latest: US and Israel have launched joint campaign against Iran",
+          "url": "https://www.wsls.com/news/world/2027/01/01/the-latest-us-and-israel-have-launched-joint-campaign-against-iran/",
+          "date": "2027-01-01"
+        },
+        {
+          "outlet": "The Defense Post",
+          "title": "US, Israel Resume Major Strikes on Iran in Joint Operation 'True Alliance'",
+          "url": "https://thedefensepost.com/2027/01/01/us-israel-resume-major-strikes-on-iran-in-joint-operation-true-alliance/",
+          "date": "2027-01-01"
+        },
+        {
+          "outlet": "ABC News (Australia)",
+          "title": "Iran live updates: US and Israel launch fresh strikes on Iran, Trump and IDF confirm",
+          "url": "https://abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+          "date": "2027-01-02"
+        },
+        {
+          "outlet": "The National",
+          "title": "Brent posts biggest annual gain in five years as Iran looms over 2027",
+          "url": "https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/",
+          "date": "2027-01-01"
+        },
+        {
+          "outlet": "The Primary",
+          "title": "Trump says Iran strike is not imminent",
+          "url": "https://theprimary.com/government/2027-01-01/trump-iran-strike-oil-prices",
+          "date": "2027-01-01"
+        }
+      ],
+      "date": "2027-01-01T23:47:12Z",
+      "id": "2027-01-01-us-and-israel-launch-new-strikes-on-iran",
+      "image_alt": "KASS-mtv news graphic: US and Israel launch new strikes on Iran; Iran fires missiles at Israel",
+      "image": "images/2027-01-01-us-and-israel-launch-new-strikes-on-iran.jpg"
+    },
+    {
       "title": "Heri ya Mwaka Mpya 2027 from the KASS-mtv family",
       "slug": "heri-ya-mwaka-mpya-2027-kassmtv",
       "category": "Community",
@@ -1983,62 +2045,7 @@
       "id": "2026-12-28-uscis-to-accept-only-new-citizenship-form-from",
       "image_alt": "KASS-mtv news graphic: USCIS to accept only new citizenship form from January 19, with social media questions",
       "image": "images/2026-12-28-uscis-to-accept-only-new-citizenship-form-from.jpg"
-    },
-    {
-      "title": "South Africa roundup: Armed gang cuts power in Tshwane; storm warning for Gauteng",
-      "slug": "south-africa-roundup-tshwane-cable-theft-storm-warning",
-      "category": "News",
-      "tags": [
-        "South Africa",
-        "Tshwane",
-        "SAWS",
-        "Rand",
-        "Atteridgeville"
-      ],
-      "key_points": [
-        "About 15 armed suspects stole cable at Tshwane's Laudium substation, leaving about 19,000 connections without power, TimesLIVE reported.",
-        "The weather service issued a yellow level 2 warning for severe storms in Gauteng and nearby provinces on Monday.",
-        "A murdered Zimbabwean activist had been in a court dispute over defending Zanu-PF, Daily Maverick reported.",
-        "Petrol and diesel levies rise on January 6 when temporary relief ends."
-      ],
-      "content": "<h2>Armed gang hits Tshwane substation</h2>\n<p>About 15 armed suspects overpowered security guards at the City of Tshwane's Laudium substation on Sunday, December 27, held them hostage and stole hundreds of metres of cable, TimesLIVE reported. About 19,000 individual connections lost power.</p>\n<p>City spokesperson Oarabile Motabogi said repair teams were working on the damage but that the time power would return \"cannot be confirmed\". No arrests had been reported by Sunday evening.</p>\n<h2>Storm, fire and heat warnings for Monday</h2>\n<p>The South African Weather Service issued a yellow level 2 warning for severe thunderstorms on Monday, December 28, for Gauteng, eastern North West and Free State, northern Eastern Cape, western KwaZulu-Natal, the Mpumalanga Highveld and south-western Limpopo, The Citizen reported. The storms could bring localised flooding, hail and damaging winds.</p>\n<p>The service warned of extremely high fire danger over most of the Northern and Western Cape, and a heatwave in the Central and Little Karoo until Wednesday. The warnings come two days after storms killed 11 people in KwaZulu-Natal.</p>\n<h2>Murdered Zimbabwean activist was in court dispute</h2>\n<p>Rutendo Benson Matinyarare, a co-founder of the Zimbabwe Anti-Sanctions Movement, had been in a legal fight with a fellow director of the group over defending Zimbabwe's ruling Zanu-PF party, Daily Maverick reported on Sunday.</p>\n<p>Matinyarare and Easy Ngome were found dead in a Porsche Cayenne that had crashed into a tree in Atteridgeville, Tshwane, on December 20. Police spokesperson Brigadier Athlenda Mathe said the driver's window had several bullet holes. Police have not linked the killing to politics or said who they suspect. Zanu-PF spokesperson Farai Marapira said the party had no direct links to Matinyarare.</p>\n<h2>Rand weak and fuel levy to rise</h2>\n<p>The rand ended the week before Christmas near its weakest level of 2026, at about R17.75 to the US dollar on December 24, Business Day reported. It touched R17.81 earlier that week, its weakest since August 2025. Analysts quoted by the paper pointed to the US Federal Reserve's rate rise on December 9, high oil prices and inflation of 5.4% in November. Nedbank expects the South African Reserve Bank to raise interest rates in January, according to Business Day.</p>\n<p>Motorists also face higher fuel taxes. Temporary relief on the general fuel levy ends on January 5. From January 6, the levy rises by R1 a litre on petrol and R1.50 a litre on diesel, The Citizen reported. The official January pump prices will be announced by the Department of Mineral and Petroleum Resources closer to the date.</p>",
-      "sources": [
-        {
-          "outlet": "TimesLIVE",
-          "title": "Parts of Tshwane without electricity after massive cable theft",
-          "url": "https://www.timeslive.co.za/news/2026-12-27-parts-of-tshwane-without-electricity-after-massive-cable-theft/",
-          "date": "2026-12-27"
-        },
-        {
-          "outlet": "The Citizen",
-          "title": "Weather alert: Severe thunderstorms across SA, fire danger and heatwave persists in Karoo",
-          "url": "https://www.citizen.co.za/news/south-africa/weather/weather-forecast-28-december-2026/",
-          "date": "2026-12-27"
-        },
-        {
-          "outlet": "Daily Maverick",
-          "title": "Murdered Zim activist was involved in court dispute over defending Zanu-PF",
-          "url": "https://www.dailymaverick.co.za/article/2026-12-27-murdered-zim-activist-was-involved-in-court-battle-over-defending-zanu-pf/",
-          "date": "2026-12-27"
-        },
-        {
-          "outlet": "Business Day",
-          "title": "Rand heads into Christmas near its weakest level this year",
-          "url": "https://www.businessday.co.za/markets/2026-12-24-rand-heads-into-christmas-near-its-weakest-level-this-year/",
-          "date": "2026-12-24"
-        },
-        {
-          "outlet": "The Citizen",
-          "title": "In case you missed it: 27 December 2026",
-          "url": "https://www.citizen.co.za/news/in-case-you-missed-it-27-december-2026/",
-          "date": "2026-12-27"
-        }
-      ],
-      "date": "2026-12-28T00:20:55Z",
-      "id": "2026-12-28-south-africa-roundup-armed-gang-cuts-power-in",
-      "image_alt": "KASS-mtv news graphic: South Africa roundup: Armed gang cuts power in Tshwane; storm warning for Gauteng",
-      "image": "images/2026-12-28-south-africa-roundup-armed-gang-cuts-power-in.jpg"
     }
   ],
-  "updated": "2027-01-01T00:44:25Z"
+  "updated": "2027-01-01T23:47:12Z"
 }
